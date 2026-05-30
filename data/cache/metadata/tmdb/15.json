@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:57.623052+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oUptKQLatCgywVDx0ETVhq7knHt.jpg",
+    "genre_ids": [
+      18,
+      10402
+    ],
+    "id": 2054,
+    "original_language": "en",
+    "original_title": "Mr. Holland's Opus",
+    "overview": "In 1965, passionate musician Glenn Holland takes a day job as a high school music teacher, convinced it's just a small obstacle on the road to his true calling: writing a historic opus. As the decades roll by with the composition unwritten but generations of students inspired through his teaching, Holland must redefine his life's purpose.",
+    "popularity": 1.7965,
+    "poster_path": "/kBmwWeSN3ajnYHZ3dSybEobxEPI.jpg",
+    "release_date": "1995-12-29",
+    "title": "Mr. Holland's Opus",
+    "video": false,
+    "vote_average": 6.961,
+    "vote_count": 444
+  },
+  "request": {
+    "query": "Mr. Holland's Opus",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oUptKQLatCgywVDx0ETVhq7knHt.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 2054,
+        "original_language": "en",
+        "original_title": "Mr. Holland's Opus",
+        "overview": "In 1965, passionate musician Glenn Holland takes a day job as a high school music teacher, convinced it's just a small obstacle on the road to his true calling: writing a historic opus. As the decades roll by with the composition unwritten but generations of students inspired through his teaching, Holland must redefine his life's purpose.",
+        "popularity": 1.7965,
+        "poster_path": "/kBmwWeSN3ajnYHZ3dSybEobxEPI.jpg",
+        "release_date": "1995-12-29",
+        "title": "Mr. Holland's Opus",
+        "video": false,
+        "vote_average": 6.961,
+        "vote_count": 444
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

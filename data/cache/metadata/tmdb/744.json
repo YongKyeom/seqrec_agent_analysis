@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:19:32.440846+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/A4Ikk4bR7R16rMFrDUsbUrurEHM.jpg",
+    "genre_ids": [
+      10752,
+      18,
+      53,
+      36
+    ],
+    "id": 1770,
+    "original_language": "en",
+    "original_title": "Michael Collins",
+    "overview": "Michael Collins plays a crucial role in the establishment of the Irish Free State in the 1920s, but becomes vilified by those hoping to create a completely independent Irish republic.",
+    "popularity": 2.062,
+    "poster_path": "/brIBbU6t9glEGAKRTJ4PMj9OiDC.jpg",
+    "release_date": "1996-10-25",
+    "title": "Michael Collins",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 509
+  },
+  "request": {
+    "query": "Michael Collins",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A4Ikk4bR7R16rMFrDUsbUrurEHM.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          53,
+          36
+        ],
+        "id": 1770,
+        "original_language": "en",
+        "original_title": "Michael Collins",
+        "overview": "Michael Collins plays a crucial role in the establishment of the Irish Free State in the 1920s, but becomes vilified by those hoping to create a completely independent Irish republic.",
+        "popularity": 2.062,
+        "poster_path": "/brIBbU6t9glEGAKRTJ4PMj9OiDC.jpg",
+        "release_date": "1996-10-25",
+        "title": "Michael Collins",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 509
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

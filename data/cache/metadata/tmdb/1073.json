@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:23.349987+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qPm2JWGq3LnoTmfbi8flzJRImbc.jpg",
+    "genre_ids": [
+      80,
+      53
+    ],
+    "id": 9905,
+    "original_language": "en",
+    "original_title": "Shallow Grave",
+    "overview": "When David, Juliet, and Alex find their new roommate dead with a large sum of money, they agree to hide the body and keep the cash. However, this newfound fortune gradually corrodes their friendship.",
+    "popularity": 12.4516,
+    "poster_path": "/gqvSKLbfIg1mja1ulVkVcLhdwWF.jpg",
+    "release_date": "1994-12-22",
+    "title": "Shallow Grave",
+    "video": false,
+    "vote_average": 6.999,
+    "vote_count": 1116
+  },
+  "request": {
+    "query": "Shallow Grave",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qPm2JWGq3LnoTmfbi8flzJRImbc.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 9905,
+        "original_language": "en",
+        "original_title": "Shallow Grave",
+        "overview": "When David, Juliet, and Alex find their new roommate dead with a large sum of money, they agree to hide the body and keep the cash. However, this newfound fortune gradually corrodes their friendship.",
+        "popularity": 12.4516,
+        "poster_path": "/gqvSKLbfIg1mja1ulVkVcLhdwWF.jpg",
+        "release_date": "1994-12-22",
+        "title": "Shallow Grave",
+        "video": false,
+        "vote_average": 6.999,
+        "vote_count": 1116
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

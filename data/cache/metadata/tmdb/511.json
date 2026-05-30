@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:19.532644+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/z30x999Uku15xcFbe5s3hLvQPDl.jpg",
+    "genre_ids": [
+      12,
+      36,
+      10752
+    ],
+    "id": 947,
+    "original_language": "en",
+    "original_title": "Lawrence of Arabia",
+    "overview": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
+    "popularity": 6.3925,
+    "poster_path": "/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg",
+    "release_date": "1962-12-11",
+    "title": "Lawrence of Arabia",
+    "video": false,
+    "vote_average": 7.994,
+    "vote_count": 3357
+  },
+  "request": {
+    "query": "Lawrence of Arabia",
+    "year": 1962
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z30x999Uku15xcFbe5s3hLvQPDl.jpg",
+        "genre_ids": [
+          12,
+          36,
+          10752
+        ],
+        "id": 947,
+        "original_language": "en",
+        "original_title": "Lawrence of Arabia",
+        "overview": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
+        "popularity": 6.3925,
+        "poster_path": "/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg",
+        "release_date": "1962-12-11",
+        "title": "Lawrence of Arabia",
+        "video": false,
+        "vote_average": 7.994,
+        "vote_count": 3357
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

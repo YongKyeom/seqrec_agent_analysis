@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:51.080451+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xDwDhLtQnA7jK4f7DVkdeSvZnAp.jpg",
+    "genre_ids": [
+      12,
+      35,
+      10751
+    ],
+    "id": 6878,
+    "original_language": "en",
+    "original_title": "Homeward Bound: The Incredible Journey",
+    "overview": "Before the Seavers leave for a family vacation to San Francisco, they drop off their pets -- Chance, an adventurous American bulldog; Shadow, a wise golden retriever; and Sassy, a cautious cat -- at a friend's ranch. But when the animals start to worry that they've been left for good, the three embark together on a treacherous and thrilling journey to find their way back home through the California wilderness.",
+    "popularity": 7.7469,
+    "poster_path": "/el6dJEpK97OJRQiQhuiSGk2jkV5.jpg",
+    "release_date": "1993-02-03",
+    "title": "Homeward Bound: The Incredible Journey",
+    "video": false,
+    "vote_average": 6.986,
+    "vote_count": 1106
+  },
+  "request": {
+    "query": "Homeward Bound: The Incredible Journey",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xDwDhLtQnA7jK4f7DVkdeSvZnAp.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10751
+        ],
+        "id": 6878,
+        "original_language": "en",
+        "original_title": "Homeward Bound: The Incredible Journey",
+        "overview": "Before the Seavers leave for a family vacation to San Francisco, they drop off their pets -- Chance, an adventurous American bulldog; Shadow, a wise golden retriever; and Sassy, a cautious cat -- at a friend's ranch. But when the animals start to worry that they've been left for good, the three embark together on a treacherous and thrilling journey to find their way back home through the California wilderness.",
+        "popularity": 7.7469,
+        "poster_path": "/el6dJEpK97OJRQiQhuiSGk2jkV5.jpg",
+        "release_date": "1993-02-03",
+        "title": "Homeward Bound: The Incredible Journey",
+        "video": false,
+        "vote_average": 6.986,
+        "vote_count": 1106
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

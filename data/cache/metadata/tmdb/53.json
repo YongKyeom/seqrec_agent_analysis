@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:32.698114+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k3TOt50cHvTLXWYPnXP0szhiXB8.jpg",
+    "genre_ids": [
+      80,
+      53,
+      18
+    ],
+    "id": 241,
+    "original_language": "en",
+    "original_title": "Natural Born Killers",
+    "overview": "Two victims of traumatized childhoods become lovers and serial murderers irresponsibly glorified by the mass media.",
+    "popularity": 7.9582,
+    "poster_path": "/fEKZwT91gxvkAoyPgpNXo8W5fu0.jpg",
+    "release_date": "1994-08-26",
+    "title": "Natural Born Killers",
+    "video": false,
+    "vote_average": 7.052,
+    "vote_count": 3719
+  },
+  "request": {
+    "query": "Natural Born Killers",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k3TOt50cHvTLXWYPnXP0szhiXB8.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 241,
+        "original_language": "en",
+        "original_title": "Natural Born Killers",
+        "overview": "Two victims of traumatized childhoods become lovers and serial murderers irresponsibly glorified by the mass media.",
+        "popularity": 7.9582,
+        "poster_path": "/fEKZwT91gxvkAoyPgpNXo8W5fu0.jpg",
+        "release_date": "1994-08-26",
+        "title": "Natural Born Killers",
+        "video": false,
+        "vote_average": 7.052,
+        "vote_count": 3719
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

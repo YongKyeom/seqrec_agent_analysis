@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:21.864519+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tvIZRw8AF4m1krMJWpmJDYgBad2.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "id": 88224,
+    "original_language": "en",
+    "original_title": "Manny & Lo",
+    "overview": "A pregnant teen and her younger sister run away from foster homes and kidnap a woman whom they believe can help with the pregnancy.",
+    "popularity": 1.0396,
+    "poster_path": "/1aaykv8QSg5iXOVXcaIy1mm0qd4.jpg",
+    "release_date": "1996-07-26",
+    "title": "Manny & Lo",
+    "video": false,
+    "vote_average": 6.267,
+    "vote_count": 43
+  },
+  "request": {
+    "query": "Manny & Lo",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tvIZRw8AF4m1krMJWpmJDYgBad2.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 88224,
+        "original_language": "en",
+        "original_title": "Manny & Lo",
+        "overview": "A pregnant teen and her younger sister run away from foster homes and kidnap a woman whom they believe can help with the pregnancy.",
+        "popularity": 1.0396,
+        "poster_path": "/1aaykv8QSg5iXOVXcaIy1mm0qd4.jpg",
+        "release_date": "1996-07-26",
+        "title": "Manny & Lo",
+        "video": false,
+        "vote_average": 6.267,
+        "vote_count": 43
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

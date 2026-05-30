@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:21:31.497715+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/g6jT5XdfDN72THwXI01WtCSTA35.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 24405,
+    "original_language": "en",
+    "original_title": "Chasers",
+    "overview": "Military men Rock Reilly and Eddie Devane are tasked with taking a prisoner, blonde bombshell Toni Johnson, on what becomes an unforgettable road trip. Toni, an enlistee who's in trouble for deserting her unit, soon proves that she's craftier than most inmates.",
+    "popularity": 3.7391,
+    "poster_path": "/mEG6fTyTjsA1vzTTqCXsiJzjdQ5.jpg",
+    "release_date": "1994-04-22",
+    "title": "Chasers",
+    "video": false,
+    "vote_average": 5.413,
+    "vote_count": 167
+  },
+  "request": {
+    "query": "Chasers",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g6jT5XdfDN72THwXI01WtCSTA35.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 24405,
+        "original_language": "en",
+        "original_title": "Chasers",
+        "overview": "Military men Rock Reilly and Eddie Devane are tasked with taking a prisoner, blonde bombshell Toni Johnson, on what becomes an unforgettable road trip. Toni, an enlistee who's in trouble for deserting her unit, soon proves that she's craftier than most inmates.",
+        "popularity": 3.7391,
+        "poster_path": "/mEG6fTyTjsA1vzTTqCXsiJzjdQ5.jpg",
+        "release_date": "1994-04-22",
+        "title": "Chasers",
+        "video": false,
+        "vote_average": 5.413,
+        "vote_count": 167
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/apqjnaR3vuh3admgf0lbARj42GR.jpg",
+        "genre_ids": [
+          10749,
+          878,
+          18
+        ],
+        "id": 31380,
+        "original_language": "en",
+        "original_title": "Time Chasers",
+        "overview": "Inventor Nick Miller dreams of traveling through time, of stopping war and curing humanity's problems. He invents the Transport, a time machine, to better the world. When he sells his invention to a defense contractor, the time machine is used by its evil CEO as a sinister weapon. Nick soon discovers that the future has been changed into a desolate wasteland controlled by gangs. Robertson has sold use of the Transport to anyone who wants to take advantage of knowing the normal course of history. The only way Nick can stop the destruction of the future is to erase his past. If somehow he can prevent his past-self from creating the Transport, the threat will be averted. In this pulse-pounding race through time that takes you from the future of 2041 to the Revolutionary War, Nick must risk everything to try and save the future!",
+        "popularity": 0.4588,
+        "poster_path": "/PDxAAvSnsjEIY128Au2Glvo5oM.jpg",
+        "release_date": "1994-03-17",
+        "title": "Time Chasers",
+        "video": false,
+        "vote_average": 2.7,
+        "vote_count": 42
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

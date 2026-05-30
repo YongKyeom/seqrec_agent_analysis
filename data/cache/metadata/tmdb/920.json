@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:21:06.546765+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6iIw7Dw3wsaW5EIcfeBpavvEnGu.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "id": 40628,
+    "original_language": "en",
+    "original_title": "Two Bits",
+    "overview": "It's a hot summer day in 1933 in South Philly, where 12-year old Gennaro lives with his widowed mom and his ailing grandpa, who sits outside holding tight to his last quarter, which he's promised to Gennaro and which Gennaro would like to have to buy a ticket to the plush new movie theater. But grandpa's not ready to pass on the quarter or pass on to his final reward: he has some unfinished business with a woman from his past, and he enlists Gennaro to act as his emissary.",
+    "popularity": 3.2232,
+    "poster_path": "/ianK4zwR5Vv4JSDm3sNDh3kH86I.jpg",
+    "release_date": "1995-10-22",
+    "title": "Two Bits",
+    "video": false,
+    "vote_average": 5.7,
+    "vote_count": 63
+  },
+  "request": {
+    "query": "Two Bits",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6iIw7Dw3wsaW5EIcfeBpavvEnGu.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 40628,
+        "original_language": "en",
+        "original_title": "Two Bits",
+        "overview": "It's a hot summer day in 1933 in South Philly, where 12-year old Gennaro lives with his widowed mom and his ailing grandpa, who sits outside holding tight to his last quarter, which he's promised to Gennaro and which Gennaro would like to have to buy a ticket to the plush new movie theater. But grandpa's not ready to pass on the quarter or pass on to his final reward: he has some unfinished business with a woman from his past, and he enlists Gennaro to act as his emissary.",
+        "popularity": 3.2232,
+        "poster_path": "/ianK4zwR5Vv4JSDm3sNDh3kH86I.jpg",
+        "release_date": "1995-10-22",
+        "title": "Two Bits",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 63
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/AqtI6IcOhsbwNK7tVZGtVsQILzw.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          12
+        ],
+        "id": 76771,
+        "original_language": "en",
+        "original_title": "Two Bits & Pepper",
+        "overview": "Comedy about idiotic (the two can't even add 1+1) kidnappers, both played for unknown reasons by Joe Piscopo, who capture two young girls and hold them for ransom. However, in \"Home Alone\" fashion, the two girls make fools of the two men. The film becomes even sillier as two horses who talk to one another decide to rescue the girls from the kidnappers",
+        "popularity": 0.4647,
+        "poster_path": "/l7HaEcfrE9BQd9VrBxcUwenGONN.jpg",
+        "release_date": "1995-01-01",
+        "title": "Two Bits & Pepper",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 9
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

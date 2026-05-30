@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:27:06.527467+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pV1Kdxjk05NfTUtfXB3ZZyD95s0.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 13203,
+    "original_language": "en",
+    "original_title": "Son in Law",
+    "overview": "Country girl Rebecca has spent most of her life on a farm in South Dakota, and, when she goes away to college in Los Angeles, Rebecca immediately feels out of place in the daunting urban setting. She is befriended by a savvy party animal named Crawl, who convinces the ambivalent Rebecca to stay in the city. When Thanksgiving break rolls around, Rebecca, no longer an innocent farm girl, invites Crawl back to South Dakota, where he pretends to be her fiancé.",
+    "popularity": 5.4568,
+    "poster_path": "/gj4afHL9bMQ18opZzMp77tlPkAq.jpg",
+    "release_date": "1993-07-02",
+    "title": "Son in Law",
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 298
+  },
+  "request": {
+    "query": "Son in Law",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pV1Kdxjk05NfTUtfXB3ZZyD95s0.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 13203,
+        "original_language": "en",
+        "original_title": "Son in Law",
+        "overview": "Country girl Rebecca has spent most of her life on a farm in South Dakota, and, when she goes away to college in Los Angeles, Rebecca immediately feels out of place in the daunting urban setting. She is befriended by a savvy party animal named Crawl, who convinces the ambivalent Rebecca to stay in the city. When Thanksgiving break rolls around, Rebecca, no longer an innocent farm girl, invites Crawl back to South Dakota, where he pretends to be her fiancé.",
+        "popularity": 5.4568,
+        "poster_path": "/gj4afHL9bMQ18opZzMp77tlPkAq.jpg",
+        "release_date": "1993-07-02",
+        "title": "Son in Law",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 298
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

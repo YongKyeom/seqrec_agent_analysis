@@ -1,0 +1,119 @@
+# 가상 환경
+.venv*/
+
+# VS Code 설정
+.vscode/
+
+# Markdown 문서
+*.md
+!README.md
+!docs/assets/
+!docs/assets/**
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!docs/**/*.svg
+*.docx
+*.pdf
+
+# IDE 상속 파일
+*.sublime-project
+*.sublime-workspace
+
+# 환경 파일
+*.env
+*.DS_Store
+src/.DS_Store
+src/data/.DS_Store
+data/.DS_Store
+
+# 테스트 폴더
+src/test/*
+scripts/
+z.*/
+output/*
+.claude/*
+.codex/*
+
+# 참조 코드
+official_code/
+
+# 소스 코드 디렉터리는 항상 추적
+!/src/data/
+!/src/data/**
+
+# 결과 폴더
+result/*
+!result/.gitkeep
+# 학습 산출물: checkpoint·metric·추론 번들·preset 입력
+!result/ml-100k/
+!result/ml-100k/**
+# 분석 산출물: preset 사례·런타임 점검
+!result/analysis/
+!result/analysis/**
+# 정량 실험 수치 JSON만 추적
+!result/reports/
+result/reports/*
+!result/reports/final_analysis/
+result/reports/final_analysis/*
+!result/reports/final_analysis/genre_removal_quant.json
+
+# DGL 폴더
+dgl/
+dgl_backup/
+src/data/.DS_Store
+
+# Python 캐시
+*__pycache__*
+*.pyc
+*.py[cod]
+*cache*
+
+# 로그 및 임시 파일
+*.log
+*.tmp
+.src/log/*
+.log/*
+tmp/
+*.jsonl
+
+# 빈 폴더 Tracing
+data/raw/*
+!log/.gitkeep
+!log/analysis/.gitkeep
+!data/cache/metadata/tmdb/.gitkeep
+
+# -----------------------------------------
+# 제출용 추적 예외 
+# -----------------------------------------
+
+# 모듈·폴더별 README.md
+!src/**/README.md
+!data/README.md
+
+# 분석 원본 데이터 — MovieLens 100K u.data·u.item만 추적
+# (ml-100k.zip 아카이브와 압축 해제 중첩 폴더는 중복이라 제외)
+!data/raw/ml-100k/
+data/raw/ml-100k/*
+!data/raw/ml-100k/u.data
+!data/raw/ml-100k/u.item
+
+# TMDb API 수집 캐시 — json 응답만 추적
+!data/cache/
+!data/cache/**/
+!data/cache/**/*.json
+
+# Docs
+!docs/ARCHITECTURE.md
+!docs/ARTIFACTS.md
+!docs/README.md
+
+# src 소스 모듈 — *cache* 패턴에 걸린 cache 모듈도 소스라 추적
+!src/metadata/cache/
+!src/metadata/cache/*.py
+
+# config 폴더 README
+!config/**/README.md
+
+# DS_Store 추적 금지
+**/.DS_Store

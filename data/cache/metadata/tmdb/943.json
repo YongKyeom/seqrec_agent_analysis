@@ -1,0 +1,37 @@
+{
+  "fetched_at": "2026-03-10T16:21:20.467377+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Killing Zoe",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lA2EYuuyvWDDSL9rqONIByoQRDy.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 507,
+        "original_language": "en",
+        "original_title": "Killing Zoe",
+        "overview": "Zed is an American vault-cracker who travels to Paris to meet up with his old friend Eric. Eric and his gang have planned to raid the only bank in the city which is open on Bastille day. After offering his services, Zed soon finds himself trapped in a situation beyond his control when heroin abuse, poor planning and a call-girl named Zoe all conspire to turn the robbery into a very bloody siege.",
+        "popularity": 6.5305,
+        "poster_path": "/k3UEKMVnkljOlsO5sLmz87YGlaG.jpg",
+        "release_date": "1993-10-01",
+        "title": "Killing Zoe",
+        "video": false,
+        "vote_average": 6.202,
+        "vote_count": 363
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

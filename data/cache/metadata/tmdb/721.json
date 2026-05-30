@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:18.805317+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/h8fMLx6zJ5qfp8uT2DXzbHCFoJC.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 2293,
+    "original_language": "en",
+    "original_title": "Mallrats",
+    "overview": "Both dumped by their girlfriends, two best friends seek refuge in the local mall. Eventually, they decide to try and win back their significant others and take care of their respective nemeses.",
+    "popularity": 4.4173,
+    "poster_path": "/2ip0sGIMPN0XEN6q3lQIoaNI6tP.jpg",
+    "release_date": "1995-10-20",
+    "title": "Mallrats",
+    "video": false,
+    "vote_average": 6.762,
+    "vote_count": 1355
+  },
+  "request": {
+    "query": "Mallrats",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h8fMLx6zJ5qfp8uT2DXzbHCFoJC.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 2293,
+        "original_language": "en",
+        "original_title": "Mallrats",
+        "overview": "Both dumped by their girlfriends, two best friends seek refuge in the local mall. Eventually, they decide to try and win back their significant others and take care of their respective nemeses.",
+        "popularity": 4.4173,
+        "poster_path": "/2ip0sGIMPN0XEN6q3lQIoaNI6tP.jpg",
+        "release_date": "1995-10-20",
+        "title": "Mallrats",
+        "video": false,
+        "vote_average": 6.762,
+        "vote_count": 1355
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

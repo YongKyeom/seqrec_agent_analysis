@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:43.839879+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mfAyTW6lEMWulqocDbiPyfDcMRD.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80
+    ],
+    "id": 26180,
+    "original_language": "en",
+    "original_title": "Excess Baggage",
+    "overview": "A rich brat fakes her own kidnapping, but in the process ends up locked in the trunk of a car that gets stolen.",
+    "popularity": 4.3481,
+    "poster_path": "/dfKaCA32iSkEQiu37drvIAZWZFz.jpg",
+    "release_date": "1997-08-29",
+    "title": "Excess Baggage",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 255
+  },
+  "request": {
+    "query": "Excess Baggage",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mfAyTW6lEMWulqocDbiPyfDcMRD.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 26180,
+        "original_language": "en",
+        "original_title": "Excess Baggage",
+        "overview": "A rich brat fakes her own kidnapping, but in the process ends up locked in the trunk of a car that gets stolen.",
+        "popularity": 4.3481,
+        "poster_path": "/dfKaCA32iSkEQiu37drvIAZWZFz.jpg",
+        "release_date": "1997-08-29",
+        "title": "Excess Baggage",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 255
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

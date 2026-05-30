@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-03-10T14:22:54.090012+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1r9lH3DaSWKGyvZaoo6BF5STOk5.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18
+    ],
+    "id": 9277,
+    "original_language": "en",
+    "original_title": "The Sting",
+    "overview": "A novice con man teams up with an acknowledged master to avenge the murder of a mutual friend by pulling off the ultimate big con and swindling a fortune from a big-time mobster.",
+    "popularity": 9.454,
+    "poster_path": "/ckmYng37zey8INYf6d10cVgIG93.jpg",
+    "release_date": "1973-12-25",
+    "title": "The Sting",
+    "video": false,
+    "vote_average": 8.018,
+    "vote_count": 2896
+  },
+  "request": {
+    "query": "The Sting",
+    "year": 1973
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1r9lH3DaSWKGyvZaoo6BF5STOk5.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 9277,
+        "original_language": "en",
+        "original_title": "The Sting",
+        "overview": "A novice con man teams up with an acknowledged master to avenge the murder of a mutual friend by pulling off the ultimate big con and swindling a fortune from a big-time mobster.",
+        "popularity": 9.454,
+        "poster_path": "/ckmYng37zey8INYf6d10cVgIG93.jpg",
+        "release_date": "1973-12-25",
+        "title": "The Sting",
+        "video": false,
+        "vote_average": 8.018,
+        "vote_count": 2896
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xbvDynHG0R8tagQ4rdndUY4K32t.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 106410,
+        "original_language": "fr",
+        "original_title": "L'Insolent",
+        "overview": "Having escaped from prison Ristack contacts his partner, to organize an attack on a van full of gold. The heist goes well but each man is trying to keep all the loot for himself...",
+        "popularity": 1.1278,
+        "poster_path": "/6mYGvhLHyDQBT4aWwvKxfN5n2Ti.jpg",
+        "release_date": "1973-01-25",
+        "title": "The Insolent",
+        "video": false,
+        "vote_average": 2.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/k0HFsAEQtameklVT0CJgbETRUxs.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 105145,
+        "original_language": "it",
+        "original_title": "Il fiore dai petali d'acciaio",
+        "overview": "A doctor kills his girlfriend when he accidentally causes her to fall onto an ornamental flower which has metal spikes.  He disposes of her by chopping up and then dissolving her corpse.  The woman's sister accuses the doctor and an investigation begins.  In the meantime, a second woman is killed and the doctor begins to receive metal petals through the post.",
+        "popularity": 0.374,
+        "poster_path": "/x6E2sKbSzzLnZryKFDwigO0inXE.jpg",
+        "release_date": "1973-11-13",
+        "title": "The Flower with Petals of Steel",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3bTsKnGMeTw9uj5DIfhjZ3CMTy8.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 122880,
+        "original_language": "zh",
+        "original_title": "跆拳震九州",
+        "overview": "The story is about the Japanese occupation of Korea during World War II. A Korean patriot played by Carter Wong gets into a fight with some Japanese people and is chased into a church. The priest there is captured and tortured. Trying to secure his release, the leader of the resistance, Jhoon Rhee is himself captured and tortured by the Japanese. Carter Wong, Angela Mao and Anne Winton have to now try and rescue him. This leads to an explosive climax with the heroes having to fight the likes of Wong In Sik (Hwang In-Shik), Sammo Hung and Kenji Kazama.",
+        "popularity": 5.6315,
+        "poster_path": "/zEj2sEjqGpEawmaoOr4tBGaTPfe.jpg",
+        "release_date": "1973-09-09",
+        "title": "When Taekwondo Strikes",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

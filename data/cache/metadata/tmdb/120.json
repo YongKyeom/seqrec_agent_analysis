@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:20:03.487320+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2T6zTAacQMCQo3T4AsuZmB1htlM.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18
+    ],
+    "id": 9879,
+    "original_language": "en",
+    "original_title": "Striptease",
+    "overview": "Bounced from her job, Erin Grant needs money if she's to have any chance of winning back custody of her child. But, eventually, she must confront the naked truth: to take on the system, she'll have to take it all off. Erin strips to conquer, but she faces unintended circumstances when a hound dog of a Congressman zeroes in on her and sharpens the shady tools at his fingertips, including blackmail and murder.",
+    "popularity": 3.8711,
+    "poster_path": "/4zMy6R7acotCmGoDk4sjzRtDwKn.jpg",
+    "release_date": "1996-06-28",
+    "title": "Striptease",
+    "video": false,
+    "vote_average": 5.554,
+    "vote_count": 1158
+  },
+  "request": {
+    "query": "Striptease",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2T6zTAacQMCQo3T4AsuZmB1htlM.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 9879,
+        "original_language": "en",
+        "original_title": "Striptease",
+        "overview": "Bounced from her job, Erin Grant needs money if she's to have any chance of winning back custody of her child. But, eventually, she must confront the naked truth: to take on the system, she'll have to take it all off. Erin strips to conquer, but she faces unintended circumstances when a hound dog of a Congressman zeroes in on her and sharpens the shady tools at his fingertips, including blackmail and murder.",
+        "popularity": 3.8711,
+        "poster_path": "/4zMy6R7acotCmGoDk4sjzRtDwKn.jpg",
+        "release_date": "1996-06-28",
+        "title": "Striptease",
+        "video": false,
+        "vote_average": 5.554,
+        "vote_count": 1158
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/AuGiKl2zHNoBIgEX3FW8Rwh96Of.jpg",
+        "genre_ids": [
+          80
+        ],
+        "id": 96357,
+        "original_language": "en",
+        "original_title": "Headless Body in Topless Bar",
+        "overview": "An ex-con holds a group of people hostage in a topless bar.",
+        "popularity": 5.757,
+        "poster_path": "/tmYFCTwTLh7WW9dY4cuDF8gqLRC.jpg",
+        "release_date": "1995-05-20",
+        "title": "Headless Body in Topless Bar",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

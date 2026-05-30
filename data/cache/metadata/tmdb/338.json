@@ -1,0 +1,110 @@
+{
+  "fetched_at": "2026-03-10T14:24:28.593141+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rHTAgPq6ZGoj5CqxFAh04Q3hJWH.jpg",
+    "genre_ids": [
+      10751,
+      12,
+      35
+    ],
+    "id": 1281,
+    "original_language": "en",
+    "original_title": "Bean",
+    "overview": "Childlike Englishman, Mr. Bean, is an incompetent watchman at the Royal National Gallery. After the museum's board of directors' attempt to have him fired is blocked by the chairman, who has taken a liking to Bean, they send him to Los Angeles to act as their ambassador for the unveiling of a historic painting to humiliate him. Fooled, Mr. Bean must now successfully unveil the painting or risk his and a hapless Los Angeles curator's termination.",
+    "popularity": 5.7866,
+    "poster_path": "/IwrDPrB4d2DMcpnGkvan46yINL.jpg",
+    "release_date": "1997-07-03",
+    "title": "Bean",
+    "video": false,
+    "vote_average": 6.468,
+    "vote_count": 2552
+  },
+  "request": {
+    "query": "Bean",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rHTAgPq6ZGoj5CqxFAh04Q3hJWH.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          35
+        ],
+        "id": 1281,
+        "original_language": "en",
+        "original_title": "Bean",
+        "overview": "Childlike Englishman, Mr. Bean, is an incompetent watchman at the Royal National Gallery. After the museum's board of directors' attempt to have him fired is blocked by the chairman, who has taken a liking to Bean, they send him to Los Angeles to act as their ambassador for the unveiling of a historic painting to humiliate him. Fooled, Mr. Bean must now successfully unveil the painting or risk his and a hapless Los Angeles curator's termination.",
+        "popularity": 5.7866,
+        "poster_path": "/IwrDPrB4d2DMcpnGkvan46yINL.jpg",
+        "release_date": "1997-07-03",
+        "title": "Bean",
+        "video": false,
+        "vote_average": 6.468,
+        "vote_count": 2552
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ucCA4QFB3gRjWc7DY3Qw4CRzYrR.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          35
+        ],
+        "id": 402220,
+        "original_language": "ru",
+        "original_title": "Принцесса на бобах",
+        "overview": "A wealthy businessman tries to change his not so good sounding last name by marrying the heir of aristocratic family.",
+        "popularity": 0.2811,
+        "poster_path": "/wh2vjVYHZLfP7Nsdjxr86ol9Tpn.jpg",
+        "release_date": "1997-12-01",
+        "title": "The Princess and the Beans",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          99
+        ],
+        "id": 681261,
+        "original_language": "en",
+        "original_title": "The Story of Bean",
+        "overview": "Pending release of the movie \"Bean,\" Rowan Atkinson reflects on his comedy career and reveals how his comic creation Mr Bean evolved. This 1997 documentary includes career clips as well as interviews with Atkinson, writers Richard Curtis and Ben Elton, British comedians Lenny Henry and Mel Smith and movie celebrities Jeff Goldblum and Burt Reynolds.",
+        "popularity": 1.7932,
+        "poster_path": "/2YbNUELcSJoQV3lrUlHFefZp64g.jpg",
+        "release_date": "1997-07-31",
+        "title": "The Story of Bean",
+        "video": true,
+        "vote_average": 7.1,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 302082,
+        "original_language": "en",
+        "original_title": "Beansprouts and Salted Fish",
+        "overview": "Beansprouts and salted fish is a story about the unintentional lies and unthinking acts that grown ups inflict upon children -- and the sad humour of the consequences.",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1997-01-01",
+        "title": "Beansprouts and Salted Fish",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

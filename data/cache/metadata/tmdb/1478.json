@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:28.153802+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/c8H6Xi9im1tT6HP9PA9HpFE3sOy.jpg",
+    "genre_ids": [
+      80,
+      18,
+      28
+    ],
+    "id": 11443,
+    "original_language": "en",
+    "original_title": "Dead Presidents",
+    "overview": "On the streets they call cash dead presidents. And that's just what a Vietnam veteran is after when he returns home from the war only to find himself drawn into a life of crime. With the aid of his fellow vets he plans the ultimate heist -- a daring robbery of an armored car filled with unmarked U.S. currency!",
+    "popularity": 7.0022,
+    "poster_path": "/wRLepMZoUCwjLFb1WSbuUT6uVWR.jpg",
+    "release_date": "1995-09-29",
+    "title": "Dead Presidents",
+    "video": false,
+    "vote_average": 6.667,
+    "vote_count": 318
+  },
+  "request": {
+    "query": "Dead Presidents",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c8H6Xi9im1tT6HP9PA9HpFE3sOy.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 11443,
+        "original_language": "en",
+        "original_title": "Dead Presidents",
+        "overview": "On the streets they call cash dead presidents. And that's just what a Vietnam veteran is after when he returns home from the war only to find himself drawn into a life of crime. With the aid of his fellow vets he plans the ultimate heist -- a daring robbery of an armored car filled with unmarked U.S. currency!",
+        "popularity": 7.0022,
+        "poster_path": "/wRLepMZoUCwjLFb1WSbuUT6uVWR.jpg",
+        "release_date": "1995-09-29",
+        "title": "Dead Presidents",
+        "video": false,
+        "vote_average": 6.667,
+        "vote_count": 318
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

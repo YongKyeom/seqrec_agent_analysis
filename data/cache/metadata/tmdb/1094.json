@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:35.567273+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1Y7ZE94BTwXhYDDzzS7MY8sXBr1.jpg",
+    "genre_ids": [
+      35,
+      80,
+      10749
+    ],
+    "id": 28121,
+    "original_language": "en",
+    "original_title": "A Thin Line Between Love and Hate",
+    "overview": "Nightclub manager Darnell Wright is a perpetual playboy who is almost as devoted to his job as he is to the pursuit of beautiful women. After he sets his sights on the ultra-classy Brandi Web, he launches an all-out assault to win her heart. Ultimately, charm, lust and passion prevail, but Darnell learns the hard way that when you play, you pay. Brandi is much harder to get rid of than she was to get--especially when she realizes that she has a rival vying for Darnell's affection. When he finally decides to call it quits, Brandi becomes an obsessed femme fatale stalking the new love of her life.",
+    "popularity": 8.6222,
+    "poster_path": "/wo9AGi5LlFXZUj8MDPq3eKCUMpd.jpg",
+    "release_date": "1996-04-04",
+    "title": "A Thin Line Between Love and Hate",
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 90
+  },
+  "request": {
+    "query": "A Thin Line Between Love and Hate",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Y7ZE94BTwXhYDDzzS7MY8sXBr1.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10749
+        ],
+        "id": 28121,
+        "original_language": "en",
+        "original_title": "A Thin Line Between Love and Hate",
+        "overview": "Nightclub manager Darnell Wright is a perpetual playboy who is almost as devoted to his job as he is to the pursuit of beautiful women. After he sets his sights on the ultra-classy Brandi Web, he launches an all-out assault to win her heart. Ultimately, charm, lust and passion prevail, but Darnell learns the hard way that when you play, you pay. Brandi is much harder to get rid of than she was to get--especially when she realizes that she has a rival vying for Darnell's affection. When he finally decides to call it quits, Brandi becomes an obsessed femme fatale stalking the new love of her life.",
+        "popularity": 8.6222,
+        "poster_path": "/wo9AGi5LlFXZUj8MDPq3eKCUMpd.jpg",
+        "release_date": "1996-04-04",
+        "title": "A Thin Line Between Love and Hate",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 90
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

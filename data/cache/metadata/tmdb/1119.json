@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:49.599332+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k5LISwQzFyNiw0o1G0azI3YmFnO.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 15143,
+    "original_language": "en",
+    "original_title": "Some Kind of Wonderful",
+    "overview": "Keith Nelson, an artsy high school outcast, tries to land a date with popular girl Amanda Jones with some help from his tomboy best friend, Watts. However, Watts realizes she likes Keith as more than just a friend and tries to convince him to stop pursuing Amanda. Matters are further complicated when Keith's invitation draws the ire of Amanda's rich yet snobby ex-boyfriend, Hardy Jenns, who makes plans to get even.",
+    "popularity": 3.7451,
+    "poster_path": "/6z6ZUrwbAJl9Nq43OY77O7iY80x.jpg",
+    "release_date": "1987-02-27",
+    "title": "Some Kind of Wonderful",
+    "video": false,
+    "vote_average": 6.847,
+    "vote_count": 526
+  },
+  "request": {
+    "query": "Some Kind of Wonderful",
+    "year": 1987
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k5LISwQzFyNiw0o1G0azI3YmFnO.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 15143,
+        "original_language": "en",
+        "original_title": "Some Kind of Wonderful",
+        "overview": "Keith Nelson, an artsy high school outcast, tries to land a date with popular girl Amanda Jones with some help from his tomboy best friend, Watts. However, Watts realizes she likes Keith as more than just a friend and tries to convince him to stop pursuing Amanda. Matters are further complicated when Keith's invitation draws the ire of Amanda's rich yet snobby ex-boyfriend, Hardy Jenns, who makes plans to get even.",
+        "popularity": 3.7451,
+        "poster_path": "/6z6ZUrwbAJl9Nq43OY77O7iY80x.jpg",
+        "release_date": "1987-02-27",
+        "title": "Some Kind of Wonderful",
+        "video": false,
+        "vote_average": 6.847,
+        "vote_count": 526
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

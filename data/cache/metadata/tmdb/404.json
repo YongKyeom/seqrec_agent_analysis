@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:11.672527+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/crKA6WzkjWhvGdzvonRnGr1ZFv8.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      14
+    ],
+    "id": 10895,
+    "original_language": "en",
+    "original_title": "Pinocchio",
+    "overview": "When the gentle woodcarver Geppetto builds a marionette to be his substitute son, a benevolent fairy brings the toy to life. The puppet, named Pinocchio, is not yet a human boy. He must earn the right to be real by proving that he is brave, truthful, and unselfish.",
+    "popularity": 7.8413,
+    "poster_path": "/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
+    "release_date": "1940-02-23",
+    "title": "Pinocchio",
+    "video": false,
+    "vote_average": 7.104,
+    "vote_count": 6193
+  },
+  "request": {
+    "query": "Pinocchio",
+    "year": 1940
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/crKA6WzkjWhvGdzvonRnGr1ZFv8.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          14
+        ],
+        "id": 10895,
+        "original_language": "en",
+        "original_title": "Pinocchio",
+        "overview": "When the gentle woodcarver Geppetto builds a marionette to be his substitute son, a benevolent fairy brings the toy to life. The puppet, named Pinocchio, is not yet a human boy. He must earn the right to be real by proving that he is brave, truthful, and unselfish.",
+        "popularity": 7.8413,
+        "poster_path": "/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
+        "release_date": "1940-02-23",
+        "title": "Pinocchio",
+        "video": false,
+        "vote_average": 7.104,
+        "vote_count": 6193
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

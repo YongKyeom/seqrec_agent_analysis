@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:24:39.404999+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rSoWawQFVINi3yMyeMfq4aCny0U.jpg",
+    "genre_ids": [
+      878,
+      9648,
+      53
+    ],
+    "id": 10153,
+    "original_language": "en",
+    "original_title": "Sphere",
+    "overview": "A spacecraft is discovered at the bottom of the Pacific Ocean, presumed to be at least 300 years old and of alien origin. A crack team of scientists and experts is assembled and taken to the ocean floor to investigate. However, the ship is not as it seems and when a giant perfect sphere is discovered in the cargo bay, things begin to fall apart.",
+    "popularity": 9.2976,
+    "poster_path": "/reR7C7EYe3DiHm5OYpA0ACUMDld.jpg",
+    "release_date": "1998-02-13",
+    "title": "Sphere",
+    "video": false,
+    "vote_average": 6.126,
+    "vote_count": 1775
+  },
+  "request": {
+    "query": "Sphere",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rSoWawQFVINi3yMyeMfq4aCny0U.jpg",
+        "genre_ids": [
+          878,
+          9648,
+          53
+        ],
+        "id": 10153,
+        "original_language": "en",
+        "original_title": "Sphere",
+        "overview": "A spacecraft is discovered at the bottom of the Pacific Ocean, presumed to be at least 300 years old and of alien origin. A crack team of scientists and experts is assembled and taken to the ocean floor to investigate. However, the ship is not as it seems and when a giant perfect sphere is discovered in the cargo bay, things begin to fall apart.",
+        "popularity": 9.2976,
+        "poster_path": "/reR7C7EYe3DiHm5OYpA0ACUMDld.jpg",
+        "release_date": "1998-02-13",
+        "title": "Sphere",
+        "video": false,
+        "vote_average": 6.126,
+        "vote_count": 1775
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8K9tLbmEwmHBYC9cZgZrhrfFdsg.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 743021,
+        "original_language": "en",
+        "original_title": "Shaping the Sphere: The Art of the Visual Effects Supervisor",
+        "overview": "Special Effects Supervisor Jeff Okun gives an overview of his responsibilities on Sphere, and takes us through some of the techniques used to create the illusions that sell the film, from storyboards and concept drawings through scaled miniatures and CGI. The segment ends with Elkins giving some advice for those who might want a career in the special effects industry.",
+        "popularity": 0.1446,
+        "poster_path": "/qo23Kb0iIAYvCoJLtOCeo513amJ.jpg",
+        "release_date": "1998-02-13",
+        "title": "Shaping the Sphere: The Art of the Visual Effects Supervisor",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

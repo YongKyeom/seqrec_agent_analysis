@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:51.002175+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tH4b7x5XjfuXXttonpSEHhGtohL.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 76996,
+    "original_language": "en",
+    "original_title": "Love and Other Catastrophes",
+    "overview": "Over the course of one frantic day, five university students try to keep their heads above water.",
+    "popularity": 3.1275,
+    "poster_path": "/38v256eDGv8XN6bHAEzCzKYULyV.jpg",
+    "release_date": "1996-08-01",
+    "title": "Love and Other Catastrophes",
+    "video": false,
+    "vote_average": 5.3,
+    "vote_count": 30
+  },
+  "request": {
+    "query": "Love and Other Catastrophes",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tH4b7x5XjfuXXttonpSEHhGtohL.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 76996,
+        "original_language": "en",
+        "original_title": "Love and Other Catastrophes",
+        "overview": "Over the course of one frantic day, five university students try to keep their heads above water.",
+        "popularity": 3.1275,
+        "poster_path": "/38v256eDGv8XN6bHAEzCzKYULyV.jpg",
+        "release_date": "1996-08-01",
+        "title": "Love and Other Catastrophes",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 30
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

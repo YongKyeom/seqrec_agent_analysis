@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:08.450792+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/im6mZxeUMq71cBqqQmzLGDVdIXd.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "id": 2259,
+    "original_language": "en",
+    "original_title": "The House of the Spirits",
+    "overview": "A rancher, his clairvoyant wife and their family face turbulent years in South America.",
+    "popularity": 2.4493,
+    "poster_path": "/pS5xqILNBxcjRqLZROIkO4wszrU.jpg",
+    "release_date": "1993-10-21",
+    "title": "The House of the Spirits",
+    "video": false,
+    "vote_average": 6.948,
+    "vote_count": 725
+  },
+  "request": {
+    "query": "The House of the Spirits",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/im6mZxeUMq71cBqqQmzLGDVdIXd.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 2259,
+        "original_language": "en",
+        "original_title": "The House of the Spirits",
+        "overview": "A rancher, his clairvoyant wife and their family face turbulent years in South America.",
+        "popularity": 2.4493,
+        "poster_path": "/pS5xqILNBxcjRqLZROIkO4wszrU.jpg",
+        "release_date": "1993-10-21",
+        "title": "The House of the Spirits",
+        "video": false,
+        "vote_average": 6.948,
+        "vote_count": 725
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

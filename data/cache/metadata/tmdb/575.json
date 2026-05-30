@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:27:00.742750+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kuq99XpsY2wyI0yMMNjK5pTLafY.jpg",
+    "genre_ids": [
+      35,
+      37
+    ],
+    "id": 11310,
+    "original_language": "en",
+    "original_title": "City Slickers II: The Legend of Curly's Gold",
+    "overview": "Mitch Robbins' 40th birthday begins quite well until he returns home and finds his brother Glen, the black sheep of the family, in his sofa. Nevertheless he is about to have a wonderful birthday-night with his wife when he discovers a treasure map of Curly by chance. Together with Phil and unfortunately Glen he tries to find the hidden gold of Curly's father in the desert of Arizona.",
+    "popularity": 5.5766,
+    "poster_path": "/gh0lsyJARglhpbKmnY8i8M7V5bI.jpg",
+    "release_date": "1994-06-10",
+    "title": "City Slickers II: The Legend of Curly's Gold",
+    "video": false,
+    "vote_average": 5.289,
+    "vote_count": 336
+  },
+  "request": {
+    "query": "City Slickers II: The Legend of Curly's Gold",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kuq99XpsY2wyI0yMMNjK5pTLafY.jpg",
+        "genre_ids": [
+          35,
+          37
+        ],
+        "id": 11310,
+        "original_language": "en",
+        "original_title": "City Slickers II: The Legend of Curly's Gold",
+        "overview": "Mitch Robbins' 40th birthday begins quite well until he returns home and finds his brother Glen, the black sheep of the family, in his sofa. Nevertheless he is about to have a wonderful birthday-night with his wife when he discovers a treasure map of Curly by chance. Together with Phil and unfortunately Glen he tries to find the hidden gold of Curly's father in the desert of Arizona.",
+        "popularity": 5.5766,
+        "poster_path": "/gh0lsyJARglhpbKmnY8i8M7V5bI.jpg",
+        "release_date": "1994-06-10",
+        "title": "City Slickers II: The Legend of Curly's Gold",
+        "video": false,
+        "vote_average": 5.289,
+        "vote_count": 336
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

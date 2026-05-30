@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:18:34.366965+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Once Upon a Time in the West",
+    "year": 1969
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h31SOVlekuHXsMWVGxI8nPPfY82.jpg",
+        "genre_ids": [
+          18,
+          37
+        ],
+        "id": 335,
+        "original_language": "it",
+        "original_title": "C'era una volta il West",
+        "overview": "As the railroad builders advance unstoppably through the Arizona desert on their way to the sea, Jill arrives in the small town of Flagstone with the intention of starting a new life.",
+        "popularity": 17.5991,
+        "poster_path": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
+        "release_date": "1968-12-21",
+        "title": "Once Upon a Time in the West",
+        "video": false,
+        "vote_average": 8.28,
+        "vote_count": 4799
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

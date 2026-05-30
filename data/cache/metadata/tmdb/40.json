@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:09.487874+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xga9dXEIJHAjNLGMjw4VDPH7LJB.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 9090,
+    "original_language": "en",
+    "original_title": "To Wong Foo, Thanks for Everything! Julie Newmar",
+    "overview": "Manhattan drag queens Vida Boheme and Noxeema Jackson impress regional judges in competition, securing berths in the Nationals in Los Angeles. When the two meet pathetic drag novice Chi-Chi Rodriguez — one of the losers that evening — the charmed Vida and Noxeema agree to take the hopeless youngster under their joined wing. Soon the three set off on a madcap road trip across America and struggle to make it to Los Angeles in time.",
+    "popularity": 13.4102,
+    "poster_path": "/8bkJiI6N8wDxAtQ49bLUt0qCBII.jpg",
+    "release_date": "1995-09-08",
+    "title": "To Wong Foo, Thanks for Everything! Julie Newmar",
+    "video": false,
+    "vote_average": 7.365,
+    "vote_count": 750
+  },
+  "request": {
+    "query": "To Wong Foo, Thanks for Everything! Julie Newmar",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xga9dXEIJHAjNLGMjw4VDPH7LJB.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 9090,
+        "original_language": "en",
+        "original_title": "To Wong Foo, Thanks for Everything! Julie Newmar",
+        "overview": "Manhattan drag queens Vida Boheme and Noxeema Jackson impress regional judges in competition, securing berths in the Nationals in Los Angeles. When the two meet pathetic drag novice Chi-Chi Rodriguez — one of the losers that evening — the charmed Vida and Noxeema agree to take the hopeless youngster under their joined wing. Soon the three set off on a madcap road trip across America and struggle to make it to Los Angeles in time.",
+        "popularity": 13.4102,
+        "poster_path": "/8bkJiI6N8wDxAtQ49bLUt0qCBII.jpg",
+        "release_date": "1995-09-08",
+        "title": "To Wong Foo, Thanks for Everything! Julie Newmar",
+        "video": false,
+        "vote_average": 7.365,
+        "vote_count": 750
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

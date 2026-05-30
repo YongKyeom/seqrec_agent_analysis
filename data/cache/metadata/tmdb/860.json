@@ -1,0 +1,93 @@
+{
+  "fetched_at": "2026-03-10T16:20:34.285143+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wlu2sDytH49B2Q5pOyO558tjCbW.jpg",
+    "genre_ids": [
+      27,
+      9648,
+      53
+    ],
+    "id": 32076,
+    "original_language": "en",
+    "original_title": "The Believers",
+    "overview": "Mourning the accidental death of his wife and having just moved to New York with his young son, laconic police psychologist Cal Jamison is reluctantly drawn into a series of grisly, ritualistic murders involving the immolation of two youths.",
+    "popularity": 4.8209,
+    "poster_path": "/wMDOgjHoDdKKj3UNZzjP8AW0wxR.jpg",
+    "release_date": "1987-06-09",
+    "title": "The Believers",
+    "video": false,
+    "vote_average": 5.947,
+    "vote_count": 178
+  },
+  "request": {
+    "query": "The Believers",
+    "year": 1987
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wlu2sDytH49B2Q5pOyO558tjCbW.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 32076,
+        "original_language": "en",
+        "original_title": "The Believers",
+        "overview": "Mourning the accidental death of his wife and having just moved to New York with his young son, laconic police psychologist Cal Jamison is reluctantly drawn into a series of grisly, ritualistic murders involving the immolation of two youths.",
+        "popularity": 4.8209,
+        "poster_path": "/wMDOgjHoDdKKj3UNZzjP8AW0wxR.jpg",
+        "release_date": "1987-06-09",
+        "title": "The Believers",
+        "video": false,
+        "vote_average": 5.947,
+        "vote_count": 178
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eVbDEVjNIj2fRBiWObMTcuI5bI3.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 21028,
+        "original_language": "ru",
+        "original_title": "Москва слезам не верит",
+        "overview": "This is a life story of three girlfriends from youth to autumn ages. Their dreams and wishes, love, disillusions...",
+        "popularity": 2.5536,
+        "poster_path": "/r0VULHcfJ2njqOI0GuQHe4TNF5e.jpg",
+        "release_date": "1980-02-11",
+        "title": "Moscow Does Not Believe in Tears",
+        "video": false,
+        "vote_average": 7.559,
+        "vote_count": 272
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6OW1HKMBhaJA6yltm7OhC4fsacu.jpg",
+        "genre_ids": [
+          10749
+        ],
+        "id": 895246,
+        "original_language": "ru",
+        "original_title": "Верую в любовь",
+        "overview": "The film is a fantasy about how the destinies of Sergei and Varya Lukonin, a brave tanker and theater actress, could have turned out.",
+        "popularity": 3.2083,
+        "poster_path": "/9cNsn2xpYO02RbYs7XnlM2Ot5Em.jpg",
+        "release_date": "1987-01-01",
+        "title": "I Believe in Love",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

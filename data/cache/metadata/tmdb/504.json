@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:15.037191+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fyzSiE8IWezmd3ls1amHNeOkrEf.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "id": 475,
+    "original_language": "en",
+    "original_title": "Bonnie and Clyde",
+    "overview": "In the 1930s, bored European-American waitress Bonnie Parker falls in love with a European-American ex-con named Clyde Barrow and together they start a violent crime spree through the country, stealing cars and robbing banks.",
+    "popularity": 5.2485,
+    "poster_path": "/sCSQFK9kMsprT4jgWqgw82dT6WI.jpg",
+    "release_date": "1967-08-13",
+    "title": "Bonnie and Clyde",
+    "video": false,
+    "vote_average": 7.492,
+    "vote_count": 1765
+  },
+  "request": {
+    "query": "Bonnie and Clyde",
+    "year": 1967
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fyzSiE8IWezmd3ls1amHNeOkrEf.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 475,
+        "original_language": "en",
+        "original_title": "Bonnie and Clyde",
+        "overview": "In the 1930s, bored European-American waitress Bonnie Parker falls in love with a European-American ex-con named Clyde Barrow and together they start a violent crime spree through the country, stealing cars and robbing banks.",
+        "popularity": 5.2485,
+        "poster_path": "/sCSQFK9kMsprT4jgWqgw82dT6WI.jpg",
+        "release_date": "1967-08-13",
+        "title": "Bonnie and Clyde",
+        "video": false,
+        "vote_average": 7.492,
+        "vote_count": 1765
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,184 @@
+{
+  "fetched_at": "2026-03-10T16:18:07.214436+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oslaee3VX9kJAjVezbjZKlEJDzn.jpg",
+    "genre_ids": [
+      18,
+      16,
+      10751
+    ],
+    "id": 10545,
+    "original_language": "en",
+    "original_title": "The Hunchback of Notre Dame",
+    "overview": "Isolated bell-ringer Quasimodo wishes to leave Notre Dame tower against the wishes of Judge Claude Frollo, his stern guardian and Paris' strait-laced Minister of Justice. His first venture to the outside world finds him Esmeralda, a kind-hearted and fearless Romani woman who openly stands up to Frollo's tyranny.",
+    "popularity": 5.9815,
+    "poster_path": "/hImMgT9B27evYSRmfztqdDtX6qi.jpg",
+    "release_date": "1996-06-21",
+    "title": "The Hunchback of Notre Dame",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 5303
+  },
+  "request": {
+    "query": "The Hunchback of Notre Dame",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oslaee3VX9kJAjVezbjZKlEJDzn.jpg",
+        "genre_ids": [
+          18,
+          16,
+          10751
+        ],
+        "id": 10545,
+        "original_language": "en",
+        "original_title": "The Hunchback of Notre Dame",
+        "overview": "Isolated bell-ringer Quasimodo wishes to leave Notre Dame tower against the wishes of Judge Claude Frollo, his stern guardian and Paris' strait-laced Minister of Justice. His first venture to the outside world finds him Esmeralda, a kind-hearted and fearless Romani woman who openly stands up to Frollo's tyranny.",
+        "popularity": 5.9815,
+        "poster_path": "/hImMgT9B27evYSRmfztqdDtX6qi.jpg",
+        "release_date": "1996-06-21",
+        "title": "The Hunchback of Notre Dame",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 5303
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bSyjHI2LknNk3XlkUhvjyrvyy0O.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 461275,
+        "original_language": "de",
+        "original_title": "Der Glöckner von Notre Dame",
+        "overview": "Quasimodo grew up under the protection of the Abbott of Notre Dame.  He never left the church, because people did not like him and he did not like people, until he saw the pretty gypsy Esmeralda dancing one day. Quasimodo decided to be there for her always.",
+        "popularity": 0.111,
+        "poster_path": "/7rPwW7szadvIZ8gZUZcgh7AQrmn.jpg",
+        "release_date": "1996-07-22",
+        "title": "The Hunchback of Notre Dame",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eR20AsnNEYX4Qg2CW1hVMZBuL7e.jpg",
+        "genre_ids": [
+          16,
+          12,
+          18
+        ],
+        "id": 258712,
+        "original_language": "en",
+        "original_title": "The Hunchback of Notre Dame",
+        "overview": "The classic tale of a loveable, outcast hunchback and the gypsy girl he adores is transformed into a musical, warmhearted animated classic in this delightfully updated version of a stirring masterpiece.",
+        "popularity": 0.6105,
+        "poster_path": "/wdUMiBncff92O4JlYisMZc7o3TS.jpg",
+        "release_date": "1996-01-01",
+        "title": "The Hunchback of Notre Dame",
+        "video": false,
+        "vote_average": 6.629,
+        "vote_count": 31
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gZoyKuPoUD7a68uAbcMnEuiZKP2.jpg",
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 378127,
+        "original_language": "en",
+        "original_title": "The Hunchback of Notre Dame",
+        "overview": "The classic tale of a loveable, outcast hunchback and the Romani girl he adores.",
+        "popularity": 0.2814,
+        "poster_path": "/lBZxbNnzK8L88YRN4GlFTe6U195.jpg",
+        "release_date": "1996-04-16",
+        "title": "The Hunchback of Notre Dame",
+        "video": false,
+        "vote_average": 3.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          16
+        ],
+        "id": 268762,
+        "original_language": "en",
+        "original_title": "The Hunchback of Notre Dame",
+        "overview": "Set in the middle ages, this is the wonderful, poignant story of a deaf hunchback, \"Quasimodo\", and his undying but unrequited love for the beautiful Gypsy girl, \"Esmeralda\", with whom, it seems, everyone falls in love. Follow their escape from the besotted Captain of the Royal Guards, Frollo. A classic tale that is retold in a lighter fashion in superb animation to delight the children of the world.",
+        "popularity": 0.4564,
+        "poster_path": "/8ukDXsxGLoImwhsiG8MIML0mMpG.jpg",
+        "release_date": "1996-04-10",
+        "title": "The Hunchback of Notre Dame",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 579323,
+        "original_language": "en",
+        "original_title": "Sing-Along Songs from The Hunchback of Notre Dame",
+        "overview": "Sing Along Songs: From the Hunchback of Notre Dame is a Disney Sing Along Songs video released on June 26, 1996.",
+        "popularity": 0.0143,
+        "poster_path": "/bUtUgKcVSxLOa8ri6yl77sDYQJP.jpg",
+        "release_date": "1996-06-26",
+        "title": "Sing-Along Songs from The Hunchback of Notre Dame",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tBGj9WEuJPuEqHwu6xAp9pOTZDt.jpg",
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 229389,
+        "original_language": "en",
+        "original_title": "The Secret of the Hunchback",
+        "overview": "After being arrested by the sinister sheriff, Quasimodo must reveal an amazing secret in order to save himself, his friends, and the cathedral. Victor Hugo's timeless story is brought to life in this lively animated version. You'll meet the deformed Quasimodo; the lovely Gypsy girl, Esmeralda; and Frollo, the devious official who threatens them.  An enchanting tale.",
+        "popularity": 0.1116,
+        "poster_path": "/27A8aU3URx0CZnhjHuNq5tAqPdz.jpg",
+        "release_date": "1996-02-28",
+        "title": "The Secret of the Hunchback",
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hRHt9x6C2uiBt4iQTD5wF7EcVsf.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 745440,
+        "original_language": "it",
+        "original_title": "Quasimodo - Il gobbo di Notre Dame",
+        "overview": "Quasimodo is still a baby when is taken in by Archdeacon Frollo and is turned into the bell-ringer.",
+        "popularity": 0.1843,
+        "poster_path": "/4Wk1zsJv8HPvdSybVUZxXklDHSx.jpg",
+        "release_date": "1996-12-12",
+        "title": "Quasimodo: The Hunchback of NotreDame",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-03-10T16:21:07.605205+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/a7DtgKB187dUm9n81IlvNzVXsK1.jpg",
+    "genre_ids": [
+      18,
+      14,
+      37
+    ],
+    "id": 922,
+    "original_language": "en",
+    "original_title": "Dead Man",
+    "overview": "On the run after committing murder, an accountant encounters a strange Native American man who prepares him for his journey into the spiritual world.",
+    "popularity": 8.5258,
+    "poster_path": "/jX3wGBVoYoAY3IixBpwYk1fjT4z.jpg",
+    "release_date": "1995-12-23",
+    "title": "Dead Man",
+    "video": false,
+    "vote_average": 7.308,
+    "vote_count": 1699
+  },
+  "request": {
+    "query": "Dead Man",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a7DtgKB187dUm9n81IlvNzVXsK1.jpg",
+        "genre_ids": [
+          18,
+          14,
+          37
+        ],
+        "id": 922,
+        "original_language": "en",
+        "original_title": "Dead Man",
+        "overview": "On the run after committing murder, an accountant encounters a strange Native American man who prepares him for his journey into the spiritual world.",
+        "popularity": 8.5258,
+        "poster_path": "/jX3wGBVoYoAY3IixBpwYk1fjT4z.jpg",
+        "release_date": "1995-12-23",
+        "title": "Dead Man",
+        "video": false,
+        "vote_average": 7.308,
+        "vote_count": 1699
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gwRWQeHfPuA8mg73kydQsM8rdXq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 687,
+        "original_language": "en",
+        "original_title": "Dead Man Walking",
+        "overview": "A death row inmate turns for spiritual guidance to a local nun in the days leading up to his scheduled execution for the murders of a young couple.",
+        "popularity": 4.66,
+        "poster_path": "/eShxyjhWoFl3BwsuEmVsr4nLaMZ.jpg",
+        "release_date": "1995-12-29",
+        "title": "Dead Man Walking",
+        "video": false,
+        "vote_average": 7.321,
+        "vote_count": 1470
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 1394383,
+        "original_language": "en",
+        "original_title": "The Manhattan Book of the Dead",
+        "overview": "The Manhattan Book of the Dead was my response to the ongoing AIDS crisis that was plaguing NYC (and elsewhere in the late 80s-mid 90s). I just felt like I needed to do something more concrete than merely going about my business. Putting my own particular talents to use seemed like a good way to go about it, and it was cathartic for me as well. It explored many sides of my musical personality—including the first “songs” I’d written in many years. But it also had some of the most advanced just intonation drone pieces and corresponding rhythmic structures I’d ever done. Also, the root/fifth drones heard throughout much of it was two ebows on the piano—I believe the first time that had been done..",
+        "popularity": 0.1079,
+        "poster_path": "/pOi9Gcn9G9KwP6c4doyfaWYpHiT.jpg",
+        "release_date": "1995-05-01",
+        "title": "The Manhattan Book of the Dead",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uLZ3NgKf2qLjSPyqNIEYYMABboB.jpg",
+        "genre_ids": [
+          27,
+          878,
+          28
+        ],
+        "id": 16139,
+        "original_language": "en",
+        "original_title": "Phantasm III: Lord of the Dead",
+        "overview": "The Tall Man, that imposing menace from Morningside Mortuary, is back and once again haunting the thoughts of the now-adult Mike and his friend, ex-Ice Cream vendor Reggie. The two continue their hunt for the mysterious figure and in his path of destruction encounter a variety of dangerous situations, friends and enemies.",
+        "popularity": 1.0584,
+        "poster_path": "/uFv3H39YgyL568PTse5jGB6Ll8a.jpg",
+        "release_date": "1994-05-06",
+        "title": "Phantasm III: Lord of the Dead",
+        "video": false,
+        "vote_average": 5.806,
+        "vote_count": 278
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

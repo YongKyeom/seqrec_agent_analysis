@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:01.445533+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ykiw5tftmlCsAXa8dMFA3rDbMKR.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 10467,
+    "original_language": "en",
+    "original_title": "The Road to Wellville",
+    "overview": "An unhappy young couple visit the infamous Kellogg spa in Battle Creek, Michigan while a young hustler tries get into the breakfast-cereal business and compete against John Kellogg's corn flakes.",
+    "popularity": 3.9654,
+    "poster_path": "/zh7OVdFMpqpZ027z9RgVIwzxYjZ.jpg",
+    "release_date": "1994-10-28",
+    "title": "The Road to Wellville",
+    "video": false,
+    "vote_average": 5.558,
+    "vote_count": 189
+  },
+  "request": {
+    "query": "The Road to Wellville",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ykiw5tftmlCsAXa8dMFA3rDbMKR.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 10467,
+        "original_language": "en",
+        "original_title": "The Road to Wellville",
+        "overview": "An unhappy young couple visit the infamous Kellogg spa in Battle Creek, Michigan while a young hustler tries get into the breakfast-cereal business and compete against John Kellogg's corn flakes.",
+        "popularity": 3.9654,
+        "poster_path": "/zh7OVdFMpqpZ027z9RgVIwzxYjZ.jpg",
+        "release_date": "1994-10-28",
+        "title": "The Road to Wellville",
+        "video": false,
+        "vote_average": 5.558,
+        "vote_count": 189
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

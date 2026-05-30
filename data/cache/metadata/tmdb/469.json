@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:52.503359+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/a0OjGWE9ru1OlKLBujbz3mAYYxU.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "id": 695,
+    "original_language": "en",
+    "original_title": "Short Cuts",
+    "overview": "Many loosely connected characters cross paths in this film, based on the stories of Raymond Carver. Waitress Doreen Piggot accidentally runs into a boy with her car. Soon after walking away, the child lapses into a coma. While at the hospital, the boy's grandfather tells his son, Howard, about his past affairs. Meanwhile, a baker starts harassing the family when they fail to pick up the boy's birthday cake.",
+    "popularity": 8.2576,
+    "poster_path": "/mbNTvbtWfV4soyErimDTdX67OAr.jpg",
+    "release_date": "1993-10-01",
+    "title": "Short Cuts",
+    "video": false,
+    "vote_average": 7.199,
+    "vote_count": 662
+  },
+  "request": {
+    "query": "Short Cuts",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a0OjGWE9ru1OlKLBujbz3mAYYxU.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 695,
+        "original_language": "en",
+        "original_title": "Short Cuts",
+        "overview": "Many loosely connected characters cross paths in this film, based on the stories of Raymond Carver. Waitress Doreen Piggot accidentally runs into a boy with her car. Soon after walking away, the child lapses into a coma. While at the hospital, the boy's grandfather tells his son, Howard, about his past affairs. Meanwhile, a baker starts harassing the family when they fail to pick up the boy's birthday cake.",
+        "popularity": 8.2576,
+        "poster_path": "/mbNTvbtWfV4soyErimDTdX67OAr.jpg",
+        "release_date": "1993-10-01",
+        "title": "Short Cuts",
+        "video": false,
+        "vote_average": 7.199,
+        "vote_count": 662
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

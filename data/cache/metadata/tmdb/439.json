@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:33.898765+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gCTYIrKy7YerAjGWpGem8juIca3.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 33519,
+    "original_language": "en",
+    "original_title": "Amityville: A New Generation",
+    "overview": "Keyes, a successful photographer who lives at the border of Skid Row, notices a homeless man with a strange old mirror. Immediately struck by it for reasons he cannot explain, he convinces the man to sell it to him, soon behaving in increasingly erratic and unhinged ways.",
+    "popularity": 2.7761,
+    "poster_path": "/jjWkIHRRj2kOgVMXpK8im4KOcTu.jpg",
+    "release_date": "1993-09-29",
+    "title": "Amityville: A New Generation",
+    "video": false,
+    "vote_average": 4.245,
+    "vote_count": 104
+  },
+  "request": {
+    "query": "Amityville: A New Generation",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gCTYIrKy7YerAjGWpGem8juIca3.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 33519,
+        "original_language": "en",
+        "original_title": "Amityville: A New Generation",
+        "overview": "Keyes, a successful photographer who lives at the border of Skid Row, notices a homeless man with a strange old mirror. Immediately struck by it for reasons he cannot explain, he convinces the man to sell it to him, soon behaving in increasingly erratic and unhinged ways.",
+        "popularity": 2.7761,
+        "poster_path": "/jjWkIHRRj2kOgVMXpK8im4KOcTu.jpg",
+        "release_date": "1993-09-29",
+        "title": "Amityville: A New Generation",
+        "video": false,
+        "vote_average": 4.245,
+        "vote_count": 104
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

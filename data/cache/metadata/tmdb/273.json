@@ -1,0 +1,298 @@
+{
+  "fetched_at": "2026-03-10T14:23:46.226608+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kMRdsjSHifqGZPfHdZIS8YfNMk0.jpg",
+    "genre_ids": [
+      80,
+      18,
+      28
+    ],
+    "id": 949,
+    "original_language": "en",
+    "original_title": "Heat",
+    "overview": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
+    "popularity": 17.4879,
+    "poster_path": "/e09dLw1Ljtccd2P4NsuUvVtS5du.jpg",
+    "release_date": "1995-12-15",
+    "title": "Heat",
+    "video": false,
+    "vote_average": 7.929,
+    "vote_count": 8144
+  },
+  "request": {
+    "query": "Heat",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kMRdsjSHifqGZPfHdZIS8YfNMk0.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 949,
+        "original_language": "en",
+        "original_title": "Heat",
+        "overview": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
+        "popularity": 17.4879,
+        "poster_path": "/e09dLw1Ljtccd2P4NsuUvVtS5du.jpg",
+        "release_date": "1995-12-15",
+        "title": "Heat",
+        "video": false,
+        "vote_average": 7.929,
+        "vote_count": 8144
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/o1G9i9BzY598fE5RNmSWXCz24d4.jpg",
+        "genre_ids": [
+          28,
+          16,
+          14
+        ],
+        "id": 83091,
+        "original_language": "ja",
+        "original_title": "聖闘士星矢 神々の熱き戦い",
+        "overview": "Hyoga is missing somewhere in Asgard... When Seiya and the others are looking for him, Athena is kidnapped and they have to rescue her from Dolvar and some mysterious warriors.",
+        "popularity": 8.0531,
+        "poster_path": "/zwL4R8y2b18nLe8q0OgSr5vbnnc.jpg",
+        "release_date": "1988-03-12",
+        "title": "Saint Seiya: The Heated Battle of the Gods",
+        "video": false,
+        "vote_average": 7.6,
+        "vote_count": 200
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9YhcK0LSe9xWvIV6zgNZGDA7ZIb.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 161285,
+        "original_language": "zh",
+        "original_title": "阳光灿烂的日子",
+        "overview": "Beijing, 1970s. The Cultural Revolution has driven most adults to the provinces leaving 14-year-old Monkey and his pals have free reign over the city. They hang around, get up to no good, and discover that unsolvable mystery known as \"girls.\"",
+        "popularity": 4.816,
+        "poster_path": "/ky7JiHPlwb0vKNSwWgXHQnQs6d7.jpg",
+        "release_date": "1995-06-29",
+        "title": "In the Heat of the Sun",
+        "video": false,
+        "vote_average": 7.8,
+        "vote_count": 136
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pXP7d3RJdEwhNujKsSKsWfjV4ua.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 881863,
+        "original_language": "ja",
+        "original_title": "色欲怪談 発情女ゆうれい",
+        "overview": "Yuichi and Akie Kanzaki have decided to follow in their father's footsteps and open a hospital. They are excited to start their new life together, but on the night they move in, a beautiful female ghost appears and violently rapes Yuichi and sucks the life out of him while Akie is tied up. After that, the ghost appears day and night. One day, Akie hears a terrible story. What is the purpose of the ghost?",
+        "popularity": 6.0185,
+        "poster_path": "/442cMaZi8tQhdqQ0xl8NrrjSA0o.jpg",
+        "release_date": "1995-08-25",
+        "title": "Erotic Ghost Story: Female Ghost in Heat",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bbFdcVKLDPyj1DDahOMse4yIcdL.jpg",
+        "genre_ids": [
+          878
+        ],
+        "id": 222848,
+        "original_language": "en",
+        "original_title": "Caged Heat 3000",
+        "overview": "It's the year 3000 AD. The world's most dangerous women are banished to a remote asteroid 45 million light years from earth. Kira Murphy doesn't belong; wrongfully accused of a crime she did not commit, she's thrown in this interplanetary prison and left to her own defenses. But Kira's a fighter, and soon she finds herself in the middle of a female gang war; where everyone wants a piece of the action... and a piece of her! \"Caged Heat 3000\" takes the Women-in-Prison genre to a whole new level... and a whole new galaxy!",
+        "popularity": 0.8477,
+        "poster_path": "/un9pLM0KuqZBxmWKVvRjR6wmhgn.jpg",
+        "release_date": "1995-01-01",
+        "title": "Caged Heat 3000",
+        "video": false,
+        "vote_average": 2.9,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f8xSrxnGtwaKvBWb26yS02ezrY6.jpg",
+        "genre_ids": [
+          28,
+          878
+        ],
+        "id": 146926,
+        "original_language": "en",
+        "original_title": "Heatseeker",
+        "overview": "A kickboxing champion is forced to fight cyborgs in a tournament when the company kidnaps his fiancee.",
+        "popularity": 0.563,
+        "poster_path": "/9nEpgNNbTY67vnvyJs9VxyrAiPe.jpg",
+        "release_date": "1995-06-27",
+        "title": "Heatseeker",
+        "video": false,
+        "vote_average": 4.607,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 1240107,
+        "original_language": "en",
+        "original_title": "In the Heat of the Night: Grow Old Along with Me",
+        "overview": "When a former cop marries a wealthy widow, his ex-girlfriend sees an opportunity for blackmail. But their plan to keep her quiet and out of their lives does not exactly go as planned.",
+        "popularity": 4.3516,
+        "poster_path": "/rlIaw8OXiZziFr54jcUFl7DZlRd.jpg",
+        "release_date": "1995-05-16",
+        "title": "In the Heat of the Night: Grow Old Along with Me",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zYSK7QFwGMj9DbwFWlQSkztoBMS.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 823115,
+        "original_language": "en",
+        "original_title": "In the Heat of the Night: By Duty Bound",
+        "overview": "Gillepsie's term as County Sheriff is coming to an end, and his enemies have found a local businessman, Kerry Madigan, who has high political aspiration, to run against him. They even attempt to enlist Forbes' support and the support of the local press in painting an unfavorable picture of Gillepsie. Meanwhile, the police suspect Frank Cole, one of Madigan's employees, of murdering a pregnant woman. When they request a warrant to test Cole's blood for a DNA match of the dead woman's baby, the judge, who respects Madigan and his employees, is unwilling to approve it.",
+        "popularity": 0.8444,
+        "poster_path": "/m3IKVl4zRTNGA4FbyMvA8tXDBXc.jpg",
+        "release_date": "1995-02-17",
+        "title": "In the Heat of the Night: By Duty Bound",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 128141,
+        "original_language": "en",
+        "original_title": "California Heat",
+        "overview": "A lifeguard bets he can be true to just one woman.",
+        "popularity": 7.9603,
+        "poster_path": "/c31vApJvyVzFGPwUQV6thacL5Lt.jpg",
+        "release_date": "1995-01-01",
+        "title": "California Heat",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yJWJ2C5uX7uERog0t1u40btl2bP.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 706330,
+        "original_language": "en",
+        "original_title": "ECW Heat Wave 1995",
+        "overview": "The Public Enemy battle The Gangstas in a Steel Cage Match. Tommy Dreamer & The Pitbulls battle Raven & The Dudleys in Six-Man Tag Team action. ECW Champion The Sandman defends his title against Axl Rotten. Also featuring Stevie Richards, Luna Vachon, Dean Malenko, Eddie Guerrero and more.",
+        "popularity": 0.4715,
+        "poster_path": "/4miPIzrKBaSznoTBv1bS0sZwoMG.jpg",
+        "release_date": "1995-07-15",
+        "title": "ECW Heat Wave 1995",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2g3lyECk6FYFruEZPIeA2ebEvOF.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 45050,
+        "original_language": "en",
+        "original_title": "Undercover",
+        "overview": "A female cop goes undercover in a high price whorehouse to find a murderer and discovers she likes the assignment more than she should.",
+        "popularity": 1.4908,
+        "poster_path": "/cKyE0zJNi5TuabHZ0F9AJMH7TtW.jpg",
+        "release_date": "1995-04-11",
+        "title": "Undercover",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 24
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4XpX8FhFBu7pDoAnVPu19eEmwQY.jpg",
+        "genre_ids": [
+          80,
+          53,
+          9648
+        ],
+        "id": 85564,
+        "original_language": "en",
+        "original_title": "Nature of the Beast",
+        "overview": "Two men, both hiding a deadly secret, are on a murderous rampage through the desert.",
+        "popularity": 0.8969,
+        "poster_path": "/l633GuQGaHJFfNhQg2cEBZHoVjI.jpg",
+        "release_date": "1995-10-23",
+        "title": "Nature of the Beast",
+        "video": false,
+        "vote_average": 5.91,
+        "vote_count": 67
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bN7smquEQdeo0epJPCVsIHPp3Yo.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 312839,
+        "original_language": "ja",
+        "original_title": "すけべ妻　夫の留守に",
+        "overview": "Fearing dead-end futures, abused schoolgirl Alisa and neglected housewife Harumi plan a new life together, bankrolled by a bag of stolen cash. But with an incestuous father and a jealous mother-in-law in hot pursuit, their journey to the other side of the night becomes longer — and stranger — than they could’ve expected.",
+        "popularity": 5.7447,
+        "poster_path": "/hJVrkDthU8egpAKLM3ZTNsR0twh.jpg",
+        "release_date": "1995-01-06",
+        "title": "Rafureshia",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dN6tbjCKhXt40INImju9zFlRvLv.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 103616,
+        "original_language": "en",
+        "original_title": "Dangerous Prey",
+        "overview": "On a trip to Europe, a woman gets abducted and soon finds herself in a training facility for female mercenaries...",
+        "popularity": 0.7378,
+        "poster_path": "/9XEqKQX1vXmgpgfhBcZbjJ3MtDf.jpg",
+        "release_date": "1995-11-28",
+        "title": "Dangerous Prey",
+        "video": false,
+        "vote_average": 3.3,
+        "vote_count": 11
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 14
+  },
+  "status": "matched"
+}

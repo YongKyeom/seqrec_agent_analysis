@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:24:23.200400+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "187",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/U4NA0YZinyEQ8lJSVW8QPcffTN.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 6072,
+        "original_language": "en",
+        "original_title": "One Eight Seven",
+        "overview": "After surviving a stabbing by a student, teacher Trevor Garfield moves from New York to Los Angeles. There, he resumes teaching as a substitute teacher.",
+        "popularity": 2.777,
+        "poster_path": "/rPmmyspi1MZBItSvfx40qwep8ow.jpg",
+        "release_date": "1997-07-29",
+        "title": "One Eight Seven",
+        "video": false,
+        "vote_average": 6.657,
+        "vote_count": 617
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

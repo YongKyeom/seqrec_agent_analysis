@@ -1,0 +1,61 @@
+{
+  "fetched_at": "2026-03-10T14:27:07.630881+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jPcfz03Gs4hEa7257BiJRKKviSs.jpg",
+    "genre_ids": [
+      18,
+      36,
+      53,
+      80,
+      10749,
+      9648
+    ],
+    "id": 70912,
+    "original_language": "en",
+    "original_title": "The Hour of the Pig",
+    "overview": "In medieval France, young lawyer Richard Courtois leaves Paris for the simpler life in the country. However, he is soon drawn into amorous and political intrigues. At the same time, he is pushed to defend a pig, owned by the mysterious gypsy Samira. The pig has been arrested for the murder of a young boy.",
+    "popularity": 1.0275,
+    "poster_path": "/e6JNPDyNlbVMgLPT7Dbd5WRRHij.jpg",
+    "release_date": "1993-09-25",
+    "title": "The Hour of the Pig",
+    "video": false,
+    "vote_average": 6.075,
+    "vote_count": 40
+  },
+  "request": {
+    "query": "The Hour of the Pig",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jPcfz03Gs4hEa7257BiJRKKviSs.jpg",
+        "genre_ids": [
+          18,
+          36,
+          53,
+          80,
+          10749,
+          9648
+        ],
+        "id": 70912,
+        "original_language": "en",
+        "original_title": "The Hour of the Pig",
+        "overview": "In medieval France, young lawyer Richard Courtois leaves Paris for the simpler life in the country. However, he is soon drawn into amorous and political intrigues. At the same time, he is pushed to defend a pig, owned by the mysterious gypsy Samira. The pig has been arrested for the murder of a young boy.",
+        "popularity": 1.0275,
+        "poster_path": "/e6JNPDyNlbVMgLPT7Dbd5WRRHij.jpg",
+        "release_date": "1993-09-25",
+        "title": "The Hour of the Pig",
+        "video": false,
+        "vote_average": 6.075,
+        "vote_count": 40
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

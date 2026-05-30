@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:23.988439+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AjYX2r2dn1s31A8fDaPPiYRrZ6L.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 1859,
+    "original_language": "en",
+    "original_title": "Ninotchka",
+    "overview": "A stern Russian woman sent to Paris on official business finds herself attracted to a man who represents everything she is supposed to detest.",
+    "popularity": 1.4521,
+    "poster_path": "/v4MkgNqZyodYwBDNbZ64MF9tVEL.jpg",
+    "release_date": "1939-11-16",
+    "title": "Ninotchka",
+    "video": false,
+    "vote_average": 7.508,
+    "vote_count": 425
+  },
+  "request": {
+    "query": "Ninotchka",
+    "year": 1939
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AjYX2r2dn1s31A8fDaPPiYRrZ6L.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 1859,
+        "original_language": "en",
+        "original_title": "Ninotchka",
+        "overview": "A stern Russian woman sent to Paris on official business finds herself attracted to a man who represents everything she is supposed to detest.",
+        "popularity": 1.4521,
+        "poster_path": "/v4MkgNqZyodYwBDNbZ64MF9tVEL.jpg",
+        "release_date": "1939-11-16",
+        "title": "Ninotchka",
+        "video": false,
+        "vote_average": 7.508,
+        "vote_count": 425
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,210 @@
+{
+  "fetched_at": "2026-03-10T16:19:23.672934+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3Nv0jfMQvGKv4wL9rESZeyEw9Wl.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "id": 1945,
+    "original_language": "en",
+    "original_title": "Nell",
+    "overview": "In a remote woodland cabin, a small town doctor discovers Nell — a beautiful young hermit woman with many secrets.",
+    "popularity": 1.8195,
+    "poster_path": "/aIDp3x2YfijtdherR28pIH6yenn.jpg",
+    "release_date": "1994-12-23",
+    "title": "Nell",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 541
+  },
+  "request": {
+    "query": "Nell",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3Nv0jfMQvGKv4wL9rESZeyEw9Wl.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 1945,
+        "original_language": "en",
+        "original_title": "Nell",
+        "overview": "In a remote woodland cabin, a small town doctor discovers Nell — a beautiful young hermit woman with many secrets.",
+        "popularity": 1.8195,
+        "poster_path": "/aIDp3x2YfijtdherR28pIH6yenn.jpg",
+        "release_date": "1994-12-23",
+        "title": "Nell",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 541
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hHYoUYgto562dcQRjVuuVlosBKz.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 11881,
+        "original_language": "en",
+        "original_title": "Miracle on 34th Street",
+        "overview": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
+        "popularity": 4.1854,
+        "poster_path": "/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+        "release_date": "1947-06-04",
+        "title": "Miracle on 34th Street",
+        "video": false,
+        "vote_average": 7.367,
+        "vote_count": 828
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
+        "genre_ids": [
+          14,
+          18,
+          10751
+        ],
+        "id": 10510,
+        "original_language": "en",
+        "original_title": "Miracle on 34th Street",
+        "overview": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle—Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all—something to believe in.",
+        "popularity": 4.6751,
+        "poster_path": "/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg",
+        "release_date": "1994-11-18",
+        "title": "Miracle on 34th Street",
+        "video": false,
+        "vote_average": 6.751,
+        "vote_count": 1134
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/s5PP0ryxAo12jzvPntSEybahpCw.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 9516,
+        "original_language": "en",
+        "original_title": "Menace II Society",
+        "overview": "A young street hustler attempts to escape the rigors and temptations of the ghetto in a quest for a better life.",
+        "popularity": 8.5829,
+        "poster_path": "/nS7yqmSVeNoH22VXj69JoFCxW1h.jpg",
+        "release_date": "1993-05-26",
+        "title": "Menace II Society",
+        "video": false,
+        "vote_average": 7.488,
+        "vote_count": 871
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1Gj5fEY9UuNKm9551wnhmKqy047.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 26203,
+        "original_language": "en",
+        "original_title": "Blink",
+        "overview": "Emma is an attractive girl in her 20s who has been blind for 20 years. A new type of eye operation partially restores her sight, but she is having problems: sometimes she doesn't \"remember\" what she's seen until later. One night she is awakened by a commotion upstairs. Peering out of her door, she sees a shadowy figure descending the stairs. Convinced that her neighbour has been murdered she approaches the police, only to find that she is unsure if it was just her new eyes playing tricks on her.",
+        "popularity": 5.5892,
+        "poster_path": "/wP6dfv85SQLogoNguUd6jO1A4be.jpg",
+        "release_date": "1993-10-01",
+        "title": "Blink",
+        "video": false,
+        "vote_average": 6.13,
+        "vote_count": 193
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/a2kY2WzuR4xGXPcfFFB0JQdagnC.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12
+        ],
+        "id": 33539,
+        "original_language": "en",
+        "original_title": "Once Upon a Forest",
+        "overview": "A young mouse, mole and hedgehog risk their lives to find a cure for their badger friend, who's been poisoned by men.",
+        "popularity": 2.0109,
+        "poster_path": "/aGmed955Bv1ok2YBjjhAA71b7OF.jpg",
+        "release_date": "1993-06-18",
+        "title": "Once Upon a Forest",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 134
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ynhkGOZr8dBfXQHAvHcJ9ttdhSJ.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10770,
+          28
+        ],
+        "id": 75834,
+        "original_language": "en",
+        "original_title": "Hercules in the Underworld",
+        "overview": "When villagers begin disappearing it is discovered that they had fallen through a crack in the earth which goes straight to Hades. Hercules once again comes to the rescue and faces one of his most difficult challenges, and must prove himself as a man as well as a god. \"Hercules in the Underworld\" is the fourth made for TV movie in the series Hercules: The Legendary Journeys.",
+        "popularity": 1.8003,
+        "poster_path": "/bskH8CKf3f926IrZC6tvUmyt57O.jpg",
+        "release_date": "1994-11-07",
+        "title": "Hercules in the Underworld",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 104
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zdwRyIUnQvDA0eiwpKhWH7SwGDl.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 129542,
+        "original_language": "en",
+        "original_title": "Salmonberries",
+        "overview": "A young orphaned woman named Kotzebue is trying to find out who her parents are in the icy landscapes of Alaska. Kotzebue is helped by an East German librarian, whose husband was killed while fleeing from the GDR. Although both women could not be more different from each other, a fragile relationship forms.",
+        "popularity": 0.7407,
+        "poster_path": "/vEZ9SHgLCk1KVc1dz04K4E8jYzY.jpg",
+        "release_date": "1991-10-31",
+        "title": "Salmonberries",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yqHjZkCRoUOe3Q2BwoVnrRJas82.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 291625,
+        "original_language": "en",
+        "original_title": "Stalked",
+        "overview": "Clean-cut, handsome looking psychiatric patient Daryl Gleeson finds himself hopelessly falling in love with restaurant owner Brooke Daniels, after having instinctively rescued her little son Mikey from a traffic accident. When she doesn't return his love he snaps and begins to stalk her, eliminating all who stand in his way...",
+        "popularity": 1.0992,
+        "poster_path": "/u81vM2aN2rQXijrXPXmV6OKxjmc.jpg",
+        "release_date": "1994-01-01",
+        "title": "Stalked",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 9
+  },
+  "status": "matched"
+}

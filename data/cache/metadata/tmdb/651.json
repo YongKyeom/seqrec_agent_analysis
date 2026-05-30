@@ -1,0 +1,269 @@
+{
+  "fetched_at": "2026-03-10T16:18:37.756569+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3yHddfnAwI1kWOGjoQXZoqhnU5Z.jpg",
+    "genre_ids": [
+      18,
+      36,
+      10752
+    ],
+    "id": 9665,
+    "original_language": "en",
+    "original_title": "Glory",
+    "overview": "Robert Gould Shaw leads the US Civil War's first all-black volunteer company, fighting prejudices of both his own Union army and the Confederates.",
+    "popularity": 3.3305,
+    "poster_path": "/pGDzBjZvzmSCIEduQBfESLMiwtp.jpg",
+    "release_date": "1989-12-15",
+    "title": "Glory",
+    "video": false,
+    "vote_average": 7.476,
+    "vote_count": 1769
+  },
+  "request": {
+    "query": "Glory",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3yHddfnAwI1kWOGjoQXZoqhnU5Z.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 9665,
+        "original_language": "en",
+        "original_title": "Glory",
+        "overview": "Robert Gould Shaw leads the US Civil War's first all-black volunteer company, fighting prejudices of both his own Union army and the Confederates.",
+        "popularity": 3.3305,
+        "poster_path": "/pGDzBjZvzmSCIEduQBfESLMiwtp.jpg",
+        "release_date": "1989-12-15",
+        "title": "Glory",
+        "video": false,
+        "vote_average": 7.476,
+        "vote_count": 1769
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dtu7M9cu4mitYM9QiwGhLOYYmMh.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 261154,
+        "original_language": "zh",
+        "original_title": "沖天小子",
+        "overview": "Undercover cop Cheung returns to his police academy for training. He has to be discharged earlier. Once outside he is brutally murdered by the ‘Gang of Four.’ Three years later, his pupils now police officers, track down the gang and avenge the death of their tutor.",
+        "popularity": 2.608,
+        "poster_path": "/x9os4bUtLZ72RXWBibPqlRKfFvM.jpg",
+        "release_date": "1989-11-10",
+        "title": "The Path of Glory",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 223905,
+        "original_language": "en",
+        "original_title": "Glory! Glory!",
+        "overview": "A rock singer revives a failing TV ministry, but the cost may be high when she falls for a reporter planning an exposé.",
+        "popularity": 0.796,
+        "poster_path": "/2u9Q3zWSORsAtLs5YkVUVabeOGt.jpg",
+        "release_date": "1989-09-25",
+        "title": "Glory! Glory!",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1244109,
+        "original_language": "en",
+        "original_title": "玫瑰百合牵牛花",
+        "overview": "Taiwan movie",
+        "popularity": 0.0754,
+        "poster_path": "/euPwQe3U0Bpdn5vrKwPTyKRqejl.jpg",
+        "release_date": "1989-01-01",
+        "title": "Rose Lily Morning Glory",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          10770,
+          18
+        ],
+        "id": 357286,
+        "original_language": "en",
+        "original_title": "Guts and Glory: The Rise and Fall of Oliver North",
+        "overview": "Guts and Glory: The Rise and Fall of Oliver North follows the military career of Marine Lt. Col. Oliver North, beginning with his Naval Academy days through to his role in the Iran-Contra scandal.",
+        "popularity": 5.2238,
+        "poster_path": "/nOs5cQFVGu3chZySyHKn1Yp9GPv.jpg",
+        "release_date": "1989-04-30",
+        "title": "Guts and Glory: The Rise and Fall of Oliver North",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/imgxg2NdMQSDiy1g0JzGDyTuCtP.jpg",
+        "genre_ids": [
+          28,
+          12
+        ],
+        "id": 201363,
+        "original_language": "en",
+        "original_title": "Race for Glory",
+        "overview": "A member of an up and coming motorcycle racing team abandons his teamates to join a rival team. He ends up playing second fiddle to the champion of the new team. Not satisfied, and against the wishes of his new boss, he tries to beat the champion but fails. He leaves racing, eventually to return and reunite with his old friends in an attempt to win the Grand",
+        "popularity": 0.5732,
+        "poster_path": "/cvLmBMMe7SjAQeiOJ5klZPcITOv.jpg",
+        "release_date": "1989-11-02",
+        "title": "Race for Glory",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          28
+        ],
+        "id": 434638,
+        "original_language": "en",
+        "original_title": "Brutal Glory",
+        "overview": "The highly fictionalized making and breaking of Norman Selby, more recognizable as Kid McCoy, the real life American middleweight world boxing champion from the turn of the 20th century.",
+        "popularity": 6.6493,
+        "poster_path": "/yWL3fcVh2DFR2jIHzNuUI9kP4nY.jpg",
+        "release_date": "1989-09-01",
+        "title": "Brutal Glory",
+        "video": false,
+        "vote_average": 2.5,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 175088,
+        "original_language": "en",
+        "original_title": "NWA Clash of The Champions VII: Guts & Glory",
+        "overview": "Clash of the Champions VII took place on June 14, 1989 at the Ritz-Epps Fitness Center in Fort Bragg, North Carolina. The show drew a 3.8 rating on TBS. This show was used to build the Great American Bash 1989 PPV on July 23.",
+        "popularity": 2.5408,
+        "poster_path": "/vEcHGBqWdj5tL3lGZGOVQMmrYcU.jpg",
+        "release_date": "1989-06-14",
+        "title": "NWA Clash of The Champions VII: Guts & Glory",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5u4JHAi8edfJfx2CgBGmTplH29.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 471038,
+        "original_language": "en",
+        "original_title": "Calgary ’88: 16 Days of Glory",
+        "overview": "A documentary covering the 1988 Olympic Games in Calgary.",
+        "popularity": 3.989,
+        "poster_path": "/yfhd3ht3qeH1c2dyiSg8RKq9r3j.jpg",
+        "release_date": "1989-03-22",
+        "title": "Calgary ’88: 16 Days of Glory",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bBnJoLT2MQhNg4V1iZb12z0CtEK.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 163460,
+        "original_language": "en",
+        "original_title": "American Force 2: The Untouchable Glory",
+        "overview": "If the missiles are launched no one survives. They must be stopped at any cost. America and Russia make a move in a nuclear power-play in South East Asia. A team of elite American commandos are ready for action. Their mission is to eliminate the Soviet espionage team headed by General Karpov and give assistance to the 'Untouchables', a local counter-insurgency group led by ex-cop Domingo.",
+        "popularity": 0.401,
+        "poster_path": "/ZfajnqQKAfINOryLdgXDL0CG86.jpg",
+        "release_date": "1988-01-01",
+        "title": "American Force 2: The Untouchable Glory",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qYmMhPlqAma2gNXHgbgN7tvry9p.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 390674,
+        "original_language": "ja",
+        "original_title": "女腹切り・散華",
+        "overview": "Part of the Zankoku-bi: Onna harakiri 01 series.",
+        "popularity": 0.7446,
+        "poster_path": "/fvwrnUvdek6YhtTqomxCfU6M5sS.jpg",
+        "release_date": "1989-01-01",
+        "title": "Female Harakiri: Glorious Death",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 394516,
+        "original_language": "en",
+        "original_title": "Crimson Glory: [1989] Palmetto, Florida",
+        "overview": "Crimson Glory at Manatee Civic Center, Palmetto, FL, USA  In Dark Places\r Where Dragons Rule\r Masque of the Red Death\r Azrael\r Valhalla\r Red Sharks\r Painted Skies\r Dragon Lady\r Guitar Solo [Jon Drenning]\r Queen of the Masquerade\r Lonely\r Lost Reflection\r Eternal World",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1989-09-02",
+        "title": "Crimson Glory: [1989] Palmetto, Florida",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 216992,
+        "original_language": "en",
+        "original_title": "Running Wild: Death Or Glory Tour",
+        "overview": "Running Wild live on their Death Or Glory Tour",
+        "popularity": 0.0214,
+        "poster_path": "/6ZmHnl8NqS2QeeUveC8iamMJfwT.jpg",
+        "release_date": "1989-08-25",
+        "title": "Running Wild: Death Or Glory Tour",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 13
+  },
+  "status": "matched"
+}

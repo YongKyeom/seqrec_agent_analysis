@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:21:17.901960+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ugDa1khwE3yDFBQ7KXnvCnO93Ot.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 30528,
+    "original_language": "en",
+    "original_title": "Bye Bye Love",
+    "overview": "With varying degrees of success, recently divorced friends Dave, Vic and Donny are trying to move on with their lives. Vic feels vilified by his ex-wife's parents, while Donny has a shaky bond with his teen daughter, Emma. Dave, meanwhile, has an enviable problem -- he has more dates than he can handle. As they confront their post-marital challenges, the men take solace in one another's plights.",
+    "popularity": 1.0154,
+    "poster_path": "/qMAvEXDLLhIKJzCSiMUgn1ypsO4.jpg",
+    "release_date": "1995-03-16",
+    "title": "Bye Bye Love",
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 74
+  },
+  "request": {
+    "query": "Bye Bye, Love",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ugDa1khwE3yDFBQ7KXnvCnO93Ot.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 30528,
+        "original_language": "en",
+        "original_title": "Bye Bye Love",
+        "overview": "With varying degrees of success, recently divorced friends Dave, Vic and Donny are trying to move on with their lives. Vic feels vilified by his ex-wife's parents, while Donny has a shaky bond with his teen daughter, Emma. Dave, meanwhile, has an enviable problem -- he has more dates than he can handle. As they confront their post-marital challenges, the men take solace in one another's plights.",
+        "popularity": 1.0154,
+        "poster_path": "/qMAvEXDLLhIKJzCSiMUgn1ypsO4.jpg",
+        "release_date": "1995-03-16",
+        "title": "Bye Bye Love",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 74
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 1223760,
+        "original_language": "ja",
+        "original_title": "Hikaru Genji SUPER5 / Bye-Bye for Tomorrow. See You Again. P/S I Love You",
+        "overview": "\"Bye-Bye for Tomorrow See You Again P/SI LOVE YOU \" is Hikari GENJI SUPER5 's last concert video. The VHS was released in January 1996. The publisher is Johnny's Family Club .",
+        "popularity": 0.0927,
+        "poster_path": "/hfG5rnGfNaRffKrR4hKE3VicxSa.jpg",
+        "release_date": "1995-09-03",
+        "title": "Hikaru Genji SUPER5 / Bye-Bye for Tomorrow. See You Again. P/S I Love You",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

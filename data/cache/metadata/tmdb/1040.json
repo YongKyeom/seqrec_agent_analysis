@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:03.390897+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9YTwzhG4HcZICyWcwSGO3O9JBgw.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 19760,
+    "original_language": "en",
+    "original_title": "Two If by Sea",
+    "overview": "Frank O'Brien, a petty thief, and his 7-year-long girlfriend Roz want to put an end to their unsteady lifestyle and just do that last job, which involves stealing a valuable painting. Frank takes Roz to an island on the coast of New England, where he wants to sell the painting and also hopes that their sagging relationship will get a positive push back up. Not everything goes as planned.",
+    "popularity": 3.924,
+    "poster_path": "/xSfqAMYqrTtDeAjPtYo0S8nc5Zz.jpg",
+    "release_date": "1996-01-12",
+    "title": "Two If by Sea",
+    "video": false,
+    "vote_average": 4.9,
+    "vote_count": 97
+  },
+  "request": {
+    "query": "Two if by Sea",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9YTwzhG4HcZICyWcwSGO3O9JBgw.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 19760,
+        "original_language": "en",
+        "original_title": "Two If by Sea",
+        "overview": "Frank O'Brien, a petty thief, and his 7-year-long girlfriend Roz want to put an end to their unsteady lifestyle and just do that last job, which involves stealing a valuable painting. Frank takes Roz to an island on the coast of New England, where he wants to sell the painting and also hopes that their sagging relationship will get a positive push back up. Not everything goes as planned.",
+        "popularity": 3.924,
+        "poster_path": "/xSfqAMYqrTtDeAjPtYo0S8nc5Zz.jpg",
+        "release_date": "1996-01-12",
+        "title": "Two If by Sea",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 97
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:40.492540+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/Au2xkTRPU6xd4l4mcfCWfOMePuh.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      36
+    ],
+    "id": 87729,
+    "original_language": "en",
+    "original_title": "Jefferson in Paris",
+    "overview": "His wife having recently died, Thomas Jefferson accepts the post of United States ambassador to pre-revolutionary France, though he finds it difficult to adjust to life in a country where the aristocracy subjugates an increasingly restless peasantry. In Paris, he becomes smitten with cultured artist Maria Cosway, but, when his daughter visits from Virginia accompanied by her attractive slave, Sally Hemings, Jefferson's attentions are diverted.",
+    "popularity": 1.2728,
+    "poster_path": "/vcZCvsm920LoNDb7pMibJkxIE4n.jpg",
+    "release_date": "1995-03-31",
+    "title": "Jefferson in Paris",
+    "video": false,
+    "vote_average": 5.0,
+    "vote_count": 45
+  },
+  "request": {
+    "query": "Jefferson in Paris",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Au2xkTRPU6xd4l4mcfCWfOMePuh.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          36
+        ],
+        "id": 87729,
+        "original_language": "en",
+        "original_title": "Jefferson in Paris",
+        "overview": "His wife having recently died, Thomas Jefferson accepts the post of United States ambassador to pre-revolutionary France, though he finds it difficult to adjust to life in a country where the aristocracy subjugates an increasingly restless peasantry. In Paris, he becomes smitten with cultured artist Maria Cosway, but, when his daughter visits from Virginia accompanied by her attractive slave, Sally Hemings, Jefferson's attentions are diverted.",
+        "popularity": 1.2728,
+        "poster_path": "/vcZCvsm920LoNDb7pMibJkxIE4n.jpg",
+        "release_date": "1995-03-31",
+        "title": "Jefferson in Paris",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 45
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

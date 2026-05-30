@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:14.227124+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tMZ2iT1bu4zWNVzeQ8SZ040VQfG.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 10824,
+    "original_language": "en",
+    "original_title": "Candyman: Farewell to the Flesh",
+    "overview": "Annie, a young schoolteacher struggling to solve the brutal murder of her father, unwittingly summons the \"Candyman\" to New Orleans, where she learns the secret of his power, and discovers the link that connects them.",
+    "popularity": 1.0552,
+    "poster_path": "/2scgM9dFaHEppWb3tS99gCAh8KX.jpg",
+    "release_date": "1995-03-17",
+    "title": "Candyman: Farewell to the Flesh",
+    "video": false,
+    "vote_average": 5.45,
+    "vote_count": 409
+  },
+  "request": {
+    "query": "Candyman: Farewell to the Flesh",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tMZ2iT1bu4zWNVzeQ8SZ040VQfG.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10824,
+        "original_language": "en",
+        "original_title": "Candyman: Farewell to the Flesh",
+        "overview": "Annie, a young schoolteacher struggling to solve the brutal murder of her father, unwittingly summons the \"Candyman\" to New Orleans, where she learns the secret of his power, and discovers the link that connects them.",
+        "popularity": 1.0552,
+        "poster_path": "/2scgM9dFaHEppWb3tS99gCAh8KX.jpg",
+        "release_date": "1995-03-17",
+        "title": "Candyman: Farewell to the Flesh",
+        "video": false,
+        "vote_average": 5.45,
+        "vote_count": 409
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

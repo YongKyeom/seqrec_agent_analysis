@@ -1,0 +1,90 @@
+{
+  "fetched_at": "2026-03-10T16:19:35.703848+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wrz94zJpGWZgq2DKbxqLiy97Lbd.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 20457,
+    "original_language": "en",
+    "original_title": "The Matchmaker",
+    "overview": "Marcy, a worker in the reelection campaign of bumbling Senator John McGlory, is sent to Ireland on a quest to find the Irish ancestry of Sen. McGlory, to help him win the Irish vote. But when Marcy arrives in the small village of Ballinagra, she finds herself in the middle of a matchmaking festival, and the local matchmaker is determined to pair her off with one of the local bachelors.",
+    "popularity": 0.785,
+    "poster_path": "/3TlW75w0Lo4uT6l8WRf3pdxbHHs.jpg",
+    "release_date": "1997-10-03",
+    "title": "The Matchmaker",
+    "video": false,
+    "vote_average": 6.158,
+    "vote_count": 48
+  },
+  "request": {
+    "query": "The MatchMaker",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wrz94zJpGWZgq2DKbxqLiy97Lbd.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 20457,
+        "original_language": "en",
+        "original_title": "The Matchmaker",
+        "overview": "Marcy, a worker in the reelection campaign of bumbling Senator John McGlory, is sent to Ireland on a quest to find the Irish ancestry of Sen. McGlory, to help him win the Irish vote. But when Marcy arrives in the small village of Ballinagra, she finds herself in the middle of a matchmaking festival, and the local matchmaker is determined to pair her off with one of the local bachelors.",
+        "popularity": 0.785,
+        "poster_path": "/3TlW75w0Lo4uT6l8WRf3pdxbHHs.jpg",
+        "release_date": "1997-10-03",
+        "title": "The Matchmaker",
+        "video": false,
+        "vote_average": 6.158,
+        "vote_count": 48
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2tIyQTOHejaXqsYrOUyFSNfcl1X.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 843145,
+        "original_language": "zh",
+        "original_title": "四点金",
+        "overview": "Set in the late 30s and early 40s, this telemovie sees Xiang Gu as a sweet Cantonese lass left in the lurch when her matchmaker mom absconds with the tontine funds. Hokkien mee seller Ah Ba comes to her rescue and the rest is a refreshing romantic comedy.",
+        "popularity": 0.2687,
+        "poster_path": "/A53z9Udw0UsPsjFG2E9bhDjnLWV.jpg",
+        "release_date": "1997-01-04",
+        "title": "The Matchmaker's Match",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 1073191,
+        "original_language": "ru",
+        "original_title": "Биhирэм",
+        "overview": "When you are over 30 years old, it's time to think about starting a family. The heroes of this film are trying to solve this problem in their own way. A tractor driver falls in love with a milkmaid and, with the help of his friend, tries to woo her, getting into curious situations along the way. In such vicissitudes, the second pair also turns out to be.",
+        "popularity": 0.0071,
+        "poster_path": "/AmWuIP4MZjoX4qyIJFL8USyQWkS.jpg",
+        "release_date": "1997-01-01",
+        "title": "Matchmaking",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

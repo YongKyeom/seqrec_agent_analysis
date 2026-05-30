@@ -1,0 +1,171 @@
+{
+  "fetched_at": "2026-03-10T14:18:36.211634+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aXMQIcZ7RFYnE2PC50952msVq2E.jpg",
+    "genre_ids": [
+      35,
+      80,
+      10749
+    ],
+    "id": 9308,
+    "original_language": "en",
+    "original_title": "High School High",
+    "overview": "Richard Clark has just left the well-known Wellington Academy to teach at Marion Barry High School. Now, he will try to inspire the D-average students into making good grades and try to woo a fellow teacher.",
+    "popularity": 1.0443,
+    "poster_path": "/rVaKt2stFzTfae2VEuTz3hlF3yC.jpg",
+    "release_date": "1996-10-25",
+    "title": "High School High",
+    "video": false,
+    "vote_average": 5.466,
+    "vote_count": 218
+  },
+  "request": {
+    "query": "High School High",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aXMQIcZ7RFYnE2PC50952msVq2E.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10749
+        ],
+        "id": 9308,
+        "original_language": "en",
+        "original_title": "High School High",
+        "overview": "Richard Clark has just left the well-known Wellington Academy to teach at Marion Barry High School. Now, he will try to inspire the D-average students into making good grades and try to woo a fellow teacher.",
+        "popularity": 1.0443,
+        "poster_path": "/rVaKt2stFzTfae2VEuTz3hlF3yC.jpg",
+        "release_date": "1996-10-25",
+        "title": "High School High",
+        "video": false,
+        "vote_average": 5.466,
+        "vote_count": 218
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915108,
+        "original_language": "ja",
+        "original_title": "BE-BOP-HIGHSCHOOL 1 舌先三寸歩武堂々",
+        "overview": "Toru and Hiroshi, the strongest combination in history, are completely revived!",
+        "popularity": 0.6219,
+        "poster_path": "/jzna3sv1otDeO8OdoGroVA04hKs.jpg",
+        "release_date": "1996-03-08",
+        "title": "Be-Bop High School 1",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915136,
+        "original_language": "ja",
+        "original_title": "BE-BOP-HIGHSCHOOL 4 不良人生摩訶不思議",
+        "overview": "As a new Be-Bop, the degree of tightness is raised.",
+        "popularity": 0.3833,
+        "poster_path": "/r0ysgPsDsO0jOlOikfJSpvf2AhU.jpg",
+        "release_date": "1996-07-12",
+        "title": "Be-Bop High School 4",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915114,
+        "original_language": "ja",
+        "original_title": "BE-BOP-HIGHSCHOOL 2 青春野郎白昼夢",
+        "overview": "Fighting is strong but female is weak, Toru & Hiroshi rampage over a female college student!",
+        "popularity": 0.447,
+        "poster_path": "/8dfpy3o32D1MUEDwfinTSX9y0QJ.jpg",
+        "release_date": "1996-05-01",
+        "title": "Be-Bop High School 2",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915152,
+        "original_language": "ja",
+        "original_title": "BE-BOP-HIGHSCHOOL 6 ハッタリ野郎暴走篇",
+        "overview": "This is a quarrel of abandoned gangsters and stubbornness.",
+        "popularity": 0.3675,
+        "poster_path": "/4qbo4VbxWRnHZHgkXk3vvQjzz1c.jpg",
+        "release_date": "1996-11-08",
+        "title": "Be-Bop High School 6",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915129,
+        "original_language": "ja",
+        "original_title": "BE-BOP-HIGHSCHOOL 3 不良少年人生問答",
+        "overview": "Toru and Hiroshi heard that if you bring the runaway girl back, you will get a lot of thanks, but again you get into trouble with a woman.",
+        "popularity": 0.2008,
+        "poster_path": "/j065C3CCZYYWegOFjJrhVvQ3cAw.jpg",
+        "release_date": "1996-06-14",
+        "title": "Be-Bop High School 3",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915148,
+        "original_language": "ja",
+        "original_title": "BE-BOP-HIGHSCHOOL 5 舎弟番長デビュー篇",
+        "overview": "The ultimate Be-bop Highschool that made all of Japan enthusiastic! Power up harder and fight against the three villainous brothers! Authentic BE-BOP with full-blown wounds and the best tension!",
+        "popularity": 0.2975,
+        "poster_path": "/e0SkaFpmV3R40AYbil9WlYindNo.jpg",
+        "release_date": "1996-10-11",
+        "title": "Be-Bop High School 5",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 1024783,
+        "original_language": "th",
+        "original_title": "ม.6/2 ห้องครูวารี ภาค2",
+        "overview": "With the final exam around the corner, a rowdy crew of students prep for their big day - one misadventure at a time.",
+        "popularity": 0.2217,
+        "poster_path": "/1md23PRGhd74eylSn4q1hamD9SX.jpg",
+        "release_date": "1996-02-13",
+        "title": "High School Life 2",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

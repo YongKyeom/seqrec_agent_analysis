@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:19:07.906534+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hTofqSo4o05UOlpU79WfBAoCM9U.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 26949,
+    "original_language": "en",
+    "original_title": "In Love and War",
+    "overview": "After teenage ambulance driver Ernest Hemingway takes shrapnel in the leg during World War I, he falls in love with Agnes von Kurowsky, a beautiful older nurse at the hospital where he's sent to recover. Their affair slowly blossoms, until Hemingway boldly asks Agnes to be his wife and journey to America with him.",
+    "popularity": 1.2686,
+    "poster_path": "/sX6MAU5LnYgh4w4Pg0AV18NypQD.jpg",
+    "release_date": "1996-12-18",
+    "title": "In Love and War",
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 150
+  },
+  "request": {
+    "query": "In Love and War",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hTofqSo4o05UOlpU79WfBAoCM9U.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 26949,
+        "original_language": "en",
+        "original_title": "In Love and War",
+        "overview": "After teenage ambulance driver Ernest Hemingway takes shrapnel in the leg during World War I, he falls in love with Agnes von Kurowsky, a beautiful older nurse at the hospital where he's sent to recover. Their affair slowly blossoms, until Hemingway boldly asks Agnes to be his wife and journey to America with him.",
+        "popularity": 1.2686,
+        "poster_path": "/sX6MAU5LnYgh4w4Pg0AV18NypQD.jpg",
+        "release_date": "1996-12-18",
+        "title": "In Love and War",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 150
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 307294,
+        "original_language": "ja",
+        "original_title": "Sailor Moon SuperS Yume Senshi - Ai - Eien ni... Saturn Fukkatsu Hen",
+        "overview": "Sailor Moon SuperS - Dream Warriors - Love - Into Eternity (Revision) is the eighth Sera Myu musical.  Sailor Moon SuperS with a complete circus make-over. Features Zirconia and the Amazon Trio as enemies.",
+        "popularity": 0.1223,
+        "poster_path": "/eJy3W1x0Ct0m6APea3WdOK0Hi1N.jpg",
+        "release_date": "1996-03-24",
+        "title": "Sailor Moon SuperS - Dream Warriors - Love - Into Eternity (Revision)",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

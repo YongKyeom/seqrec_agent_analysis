@@ -1,0 +1,231 @@
+{
+  "fetched_at": "2026-03-10T14:23:36.927453+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yFkUPqBuUnbhYbQL8VFpTrAT9za.jpg",
+    "genre_ids": [
+      18,
+      878,
+      9648
+    ],
+    "id": 686,
+    "original_language": "en",
+    "original_title": "Contact",
+    "overview": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality.",
+    "popularity": 7.3786,
+    "poster_path": "/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
+    "release_date": "1997-07-11",
+    "title": "Contact",
+    "video": false,
+    "vote_average": 7.437,
+    "vote_count": 4880
+  },
+  "request": {
+    "query": "Contact",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yFkUPqBuUnbhYbQL8VFpTrAT9za.jpg",
+        "genre_ids": [
+          18,
+          878,
+          9648
+        ],
+        "id": 686,
+        "original_language": "en",
+        "original_title": "Contact",
+        "overview": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality.",
+        "popularity": 7.3786,
+        "poster_path": "/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
+        "release_date": "1997-07-11",
+        "title": "Contact",
+        "video": false,
+        "vote_average": 7.437,
+        "vote_count": 4880
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1XQlubcDrkTnsGIoJHuuLaszI6P.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 183507,
+        "original_language": "ko",
+        "original_title": "접속",
+        "overview": "The male radio presenter Dong-hyun and the female TV home shopping phone operator Soo-hyun are both lonely. While Dong-hyun is focused on getting back to his ex-girl-friend Young-hae who has sent him a special LP, Soo-hyun is crazy for her friend's boy-friend. Via Internet and music Soo-hyun and Dong-hyun get together in a special way.",
+        "popularity": 4.6917,
+        "poster_path": "/fOcwRDDi7yQy3a2B9BN3Rb8jHZ6.jpg",
+        "release_date": "1997-09-13",
+        "title": "The Contact",
+        "video": false,
+        "vote_average": 7.16,
+        "vote_count": 25
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wygUDDRNpeKUnkekRGeLCZM93tA.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12,
+          53
+        ],
+        "id": 199,
+        "original_language": "en",
+        "original_title": "Star Trek: First Contact",
+        "overview": "The Borg, a relentless race of cyborgs, are on a direct course for Earth. Violating orders to stay away from the battle, Captain Picard and the crew of the newly-commissioned USS Enterprise E pursue the Borg back in time to prevent the invaders from changing Federation history and assimilating the galaxy.",
+        "popularity": 3.6063,
+        "poster_path": "/iqhHe893Vcf07jNkNQ31tu85dKG.jpg",
+        "release_date": "1996-11-22",
+        "title": "Star Trek: First Contact",
+        "video": false,
+        "vote_average": 7.294,
+        "vote_count": 1919
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878,
+          35,
+          28
+        ],
+        "id": 206920,
+        "original_language": "fi",
+        "original_title": "Star Wreck V: Lost Contact",
+        "overview": "See how Pirk got stranded in the past! Star Wreck V: Lost Contact was the first film to use live actors instead of cartoons. Real sets would have cost too much, so we decided to try bluescreen, just for fun. Our expectations weren't high, but it worked. So the movie was shot against a cheap blue bed-sheet and the blue background was replaced with spaceship bridges.  The story was a parody of Star Trek: First Contact. The Korg send a ship back in time to 20th century Earth. The Kickstart, being the only functioning P-fleet ship around, has to follow.  The Korg plan to assassinate rockstar Jeffrey Cochbrane (Played by Rudi Airisto and a pair of sunglasses) and his band Dethdestro before their concert attracts the attention of Vulgars. This would stop humanity's first contact aliens and change the future. If that wasn't bad enough, all Jeff wants to do is play loud and drink too much, but now Pirk and his crew must force him to save the world...",
+        "popularity": 0.3355,
+        "poster_path": "/tRP1UXh2NJ9qEZHf87w7IXVtrmq.jpg",
+        "release_date": "1997-01-01",
+        "title": "Star Wreck V: Lost Contact",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1245927,
+        "original_language": "fr",
+        "original_title": "Contacts: Sophie Calle",
+        "overview": "Sophie Calle often defines herself as a \"narrative\" artist. Her photographs are items of evidence through which she tells stories that are both ordinary and disturbing, using her own life and experiences as the raw material for reconstructions that hover somewhere between truth and fiction.\r The Contacts collection is an invitation to discover the artistic approach of the greatest contemporary photographers from an original angle. Through a series of images (contact sheets, proofs, prints and slides), with a commentary by the photographer, the viewer enters the secret world of their creation and is guided into the heart of the photographic creative process.",
+        "popularity": 0.0543,
+        "poster_path": "/82xPwI2AGaVR0rFcrRvqdQH3rjP.jpg",
+        "release_date": "1997-01-01",
+        "title": "Contacts: Sophie Calle",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tJao1qKLYMKzyOvLHxxHeV6Jxzc.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 10835,
+        "original_language": "cn",
+        "original_title": "喋血雙雄",
+        "overview": "Mob assassin Jeffrey is no ordinary hired gun; the best in his business, he views his chosen profession as a calling rather than simply a job. So, when beautiful nightclub chanteuse Jennie is blinded in the crossfire of his most recent hit, Jeffrey chooses to retire after one last job to pay for his unintended victim's sight-restoring operation. But when Jeffrey is double-crossed, he reluctantly joins forces with a rogue policeman to make things right.",
+        "popularity": 9.6585,
+        "poster_path": "/8hTxlSqMAHBXAh1eB69ir0BXhzE.jpg",
+        "release_date": "1989-03-24",
+        "title": "The Killer",
+        "video": false,
+        "vote_average": 7.596,
+        "vote_count": 874
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/AsaW2VwcArvQmYjf2wsDjqWEn6f.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 1051,
+        "original_language": "en",
+        "original_title": "The French Connection",
+        "overview": "Tough narcotics detective 'Popeye' Doyle is in hot pursuit of a suave French drug dealer who may be the key to a huge heroin-smuggling operation.",
+        "popularity": 5.2074,
+        "poster_path": "/pH4saPwMjhnVGwmSH6RkMaHrt3s.jpg",
+        "release_date": "1971-10-09",
+        "title": "The French Connection",
+        "video": false,
+        "vote_average": 7.497,
+        "vote_count": 2087
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/25DaYsoZy4eJQSQAO9ModIWeLUk.jpg",
+        "genre_ids": [
+          878
+        ],
+        "id": 223271,
+        "original_language": "en",
+        "original_title": "Star Portal",
+        "overview": "An alien from a race dying of a disease crashes on Earth and assumes the body of a human. She then precedes to take blood from other humans to send back to her planet. Things get complicated when she starts to feel human emotions and other aliens show up to exterminate her. Her only hope lies with a curious and helpful doctor.",
+        "popularity": 0.4972,
+        "poster_path": "/uL6bKMWR5fQhUCnXjoxgAXRMp1w.jpg",
+        "release_date": "1997-01-01",
+        "title": "Star Portal",
+        "video": false,
+        "vote_average": 1.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fqGjwh4vmWUD4luen26Wtaf6xdd.jpg",
+        "genre_ids": [
+          878,
+          53,
+          27
+        ],
+        "id": 10547,
+        "original_language": "en",
+        "original_title": "The Arrival",
+        "overview": "Zane Ziminski is an astrophysicist who receives a message that seems to have extraterrestrial origins. Eerily soon after his discovery, Zane is fired. He then embarks on a search to determine the origins of the transmission that leads him into a Hitchcockian labyrinth of paranoia and intrigue.",
+        "popularity": 7.8011,
+        "poster_path": "/3051CM0SZfZJ3oOJG8P0YERQl1w.jpg",
+        "release_date": "1996-05-31",
+        "title": "The Arrival",
+        "video": false,
+        "vote_average": 6.019,
+        "vote_count": 814
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cwcy9jJuu3WfNs0QVIkmho472aM.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 36692,
+        "original_language": "en",
+        "original_title": "Bloodsport III",
+        "overview": "Bloodsport III brings us back to the world of Alex Cardo. This time he must battle in a fight to end all fights - The Kumite, the most vicious warrior alive - Beast. He must not only battle for his own honor, but also avenge the death of Sun, his mentor, teacher, and spiritual \"father\", when Sun is spitefully killed by crime boss Duvalier. In order to defeat Beast, destroy Duvalier, and avenge Sun's death, Alex turns to Leung to whom he was indebted in Bloodsport II. Leung directs him to the great shaman, Makato \"the Judge\", to whom Alex must turn for guidance. The judge teaches him to fully channel the energy in his mind and body in order to rout the Beast in the Kumite...",
+        "popularity": 0.6755,
+        "poster_path": "/xgr8VRMyNrw8RooFuwrIxGnITVg.jpg",
+        "release_date": "1996-12-05",
+        "title": "Bloodsport III",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 101
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 10
+  },
+  "status": "matched"
+}

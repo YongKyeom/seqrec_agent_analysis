@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:42.588560+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8IVxmM6ZXdYjJnxJEM2f3KOjQc4.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 15321,
+    "original_language": "en",
+    "original_title": "Twin Town",
+    "overview": "Jeremy and Julian Lewis, the \"Lewis Twins\", are two unruly brothers who terrorise the city of Swansea from the caravan park where they live with their family. When their father, Fatty, is injured while working on a roof for local kingpin Bryn Cartwright, they try in vain to claim compensation. Thus begins a campaign of terror, which local policemen Terry and Grayo are ill-equipped to prevent, involved as they are in a drugs deal with Cartwright.",
+    "popularity": 0.85,
+    "poster_path": "/b9rf32Mq0bQ0pJ3EZ5ghY52J4tS.jpg",
+    "release_date": "1997-04-11",
+    "title": "Twin Town",
+    "video": false,
+    "vote_average": 6.256,
+    "vote_count": 82
+  },
+  "request": {
+    "query": "Twin Town",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8IVxmM6ZXdYjJnxJEM2f3KOjQc4.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 15321,
+        "original_language": "en",
+        "original_title": "Twin Town",
+        "overview": "Jeremy and Julian Lewis, the \"Lewis Twins\", are two unruly brothers who terrorise the city of Swansea from the caravan park where they live with their family. When their father, Fatty, is injured while working on a roof for local kingpin Bryn Cartwright, they try in vain to claim compensation. Thus begins a campaign of terror, which local policemen Terry and Grayo are ill-equipped to prevent, involved as they are in a drugs deal with Cartwright.",
+        "popularity": 0.85,
+        "poster_path": "/b9rf32Mq0bQ0pJ3EZ5ghY52J4tS.jpg",
+        "release_date": "1997-04-11",
+        "title": "Twin Town",
+        "video": false,
+        "vote_average": 6.256,
+        "vote_count": 82
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

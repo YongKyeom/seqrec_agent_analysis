@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:24:23.751159+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rWFLgIRGXzECIbczgo7dmnwq55q.jpg",
+    "genre_ids": [
+      53,
+      28,
+      80
+    ],
+    "id": 8068,
+    "original_language": "en",
+    "original_title": "Desperado",
+    "overview": "El Mariachi plunges headfirst into the dark border underworld when he follows a trail of blood to the last of the infamous Mexican drug lords, Bucho, for an action-packed, bullet-riddled showdown. With the help of his friend and a beautiful bookstore owner, El Mariachi tracks Bucho, takes on his army of desperados, and leaves his own trail of blood.",
+    "popularity": 9.0529,
+    "poster_path": "/e3gwpBeXpvGZsxUya9zNym5QXrw.jpg",
+    "release_date": "1995-08-25",
+    "title": "Desperado",
+    "video": false,
+    "vote_average": 6.927,
+    "vote_count": 3083
+  },
+  "request": {
+    "query": "Desperado",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rWFLgIRGXzECIbczgo7dmnwq55q.jpg",
+        "genre_ids": [
+          53,
+          28,
+          80
+        ],
+        "id": 8068,
+        "original_language": "en",
+        "original_title": "Desperado",
+        "overview": "El Mariachi plunges headfirst into the dark border underworld when he follows a trail of blood to the last of the infamous Mexican drug lords, Bucho, for an action-packed, bullet-riddled showdown. With the help of his friend and a beautiful bookstore owner, El Mariachi tracks Bucho, takes on his army of desperados, and leaves his own trail of blood.",
+        "popularity": 9.0529,
+        "poster_path": "/e3gwpBeXpvGZsxUya9zNym5QXrw.jpg",
+        "release_date": "1995-08-25",
+        "title": "Desperado",
+        "video": false,
+        "vote_average": 6.927,
+        "vote_count": 3083
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 1003053,
+        "original_language": "zh",
+        "original_title": "浴血追杀情未了",
+        "overview": "",
+        "popularity": 0.1177,
+        "poster_path": "/nvgigrxz6f5BoPntAGIxTdFQJR5.jpg",
+        "release_date": "1995-01-01",
+        "title": "The Detective and The Desperado",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

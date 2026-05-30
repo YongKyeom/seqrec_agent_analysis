@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:05.499940+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yDjsUoEANHggKFabkAyTu3Y9j4N.jpg",
+    "genre_ids": [
+      14,
+      878,
+      12
+    ],
+    "id": 902,
+    "original_language": "fr",
+    "original_title": "La Cité des Enfants Perdus",
+    "overview": "A scientist in a surrealist society kidnaps children to steal their dreams, hoping that they slow his aging process.",
+    "popularity": 6.7335,
+    "poster_path": "/whwT3Q9JxbAYzEc3t7uYYcCbTMf.jpg",
+    "release_date": "1995-05-17",
+    "title": "The City of Lost Children",
+    "video": false,
+    "vote_average": 7.237,
+    "vote_count": 1192
+  },
+  "request": {
+    "query": "The City of Lost Children",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yDjsUoEANHggKFabkAyTu3Y9j4N.jpg",
+        "genre_ids": [
+          14,
+          878,
+          12
+        ],
+        "id": 902,
+        "original_language": "fr",
+        "original_title": "La Cité des Enfants Perdus",
+        "overview": "A scientist in a surrealist society kidnaps children to steal their dreams, hoping that they slow his aging process.",
+        "popularity": 6.7335,
+        "poster_path": "/whwT3Q9JxbAYzEc3t7uYYcCbTMf.jpg",
+        "release_date": "1995-05-17",
+        "title": "The City of Lost Children",
+        "video": false,
+        "vote_average": 7.237,
+        "vote_count": 1192
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

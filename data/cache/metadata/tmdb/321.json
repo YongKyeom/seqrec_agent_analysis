@@ -1,0 +1,407 @@
+{
+  "fetched_at": "2026-03-10T14:24:18.338337+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aViC67Gyp0BzAQjBcGJsRv2HlB0.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 27265,
+    "original_language": "en",
+    "original_title": "Mother",
+    "overview": "A neurotic, twice-divorced sci-fi writer moves back in with his mother to solve his personal problems.",
+    "popularity": 1.3017,
+    "poster_path": "/mxJJ0IEOOdvMo5yO7rcJBqyZ11n.jpg",
+    "release_date": "1996-12-25",
+    "title": "Mother",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 90
+  },
+  "request": {
+    "query": "Mother",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aViC67Gyp0BzAQjBcGJsRv2HlB0.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 27265,
+        "original_language": "en",
+        "original_title": "Mother",
+        "overview": "A neurotic, twice-divorced sci-fi writer moves back in with his mother to solve his personal problems.",
+        "popularity": 1.3017,
+        "poster_path": "/mxJJ0IEOOdvMo5yO7rcJBqyZ11n.jpg",
+        "release_date": "1996-12-25",
+        "title": "Mother",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 90
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8MGJxdtOirqdLQV1H5aCSTuiD9F.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 124625,
+        "original_language": "de",
+        "original_title": "My Mother's Courage",
+        "overview": "The deportation of 4000 Jews from Budapest to Auschwitz in July 1944, as told by George Tabori, and how the narrator’s mother escaped it, owing to coincidence, courage and some help from where you’d least expect it.",
+        "popularity": 2.2981,
+        "poster_path": "/s7kkNyAWJZuNuD30vrh8cY79AuU.jpg",
+        "release_date": "1995-09-12",
+        "title": "My Mother's Courage",
+        "video": false,
+        "vote_average": 5.1,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 1224173,
+        "original_language": "ja",
+        "original_title": "義母の長襦袢 淫らな匂い",
+        "overview": "Yuki entered the Azusa family's second wife on her fourth day. Makio Azusa was not only a successful businessman, but also energetic towards women. There were several women outside who were not satisfied with holding young Yuki every night.  That day, I ran to the woman without having breakfast. Of course, Yuki and her family called it work. Just that day, Shinichi, the son of the herdsman's wife, arrived. Previously, when Shinichi came back to this house, Yuki felt someone staring at her through the glass while she was taking a shower. Shinichi was peeking through the slightly opened gap...",
+        "popularity": 5.0576,
+        "poster_path": "/o7gWfVK6bVoKVbEmECRgCCo2aFx.jpg",
+        "release_date": "1996-05-31",
+        "title": "Mother-in-law's Long Undergarment, Lewd Smell",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pD08wZYOMOqSVXHs64XCPNRNSPO.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 115470,
+        "original_language": "es",
+        "original_title": "La madre muerta",
+        "overview": "Ismael breaks into the house of a fine art restorer and shoots the homeowner dead, leaving her daughter orphaned and traumatized for life. Years later, Ismael is working in a bar where he sees the daughter again. Paranoid that she has recognised him and will report him, he kidnaps her and holds her hostage, demanding that her hospital pay a ransom for her release. As he spends more time with her, a strange bond develops that causes him to delay the ransom request or fulfil his threats of throwing her in front of a train. But he can’t delay forever…",
+        "popularity": 0.9857,
+        "poster_path": "/tAvzP7zWN46dI1GO1TP5pirh0Mc.jpg",
+        "release_date": "1993-11-05",
+        "title": "The Dead Mother",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7xj9x2L6B2RVLifWn0lnZHI0XBS.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 361369,
+        "original_language": "tl",
+        "original_title": "Ama, Ina, Anak",
+        "overview": "A married couple decides to adopt a baby girl and raise her as their own, but internal family problems arise when the two are blessed with a biological child.",
+        "popularity": 2.3514,
+        "poster_path": "/rpbPDnaqdz7Oh3mNpxWTgooSKqG.jpg",
+        "release_date": "1996-02-29",
+        "title": "Father, Mother, Child",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 202818,
+        "original_language": "nl",
+        "original_title": "De nieuwe moeder",
+        "overview": "A widowed Latvian father's quest for a much-loved Dutch pen pal, whom he hasn't heard from in three decades, provides the basis of this comedy-drama. The father is accompanied by his traumatized and mute eight-year-old son whom he had to kidnap from a Riga hospital. Together, the two flee towards Holland where the father Yuris hopes to find his long-lost friend Marie, whom he remembers as a great beauty. During the long journey, father and son have several funny adventures, many of which occur because neither father nor son speak much Dutch. They finally arrive at Marie's door empty-handed. What they find, gives them little hope, for the lithe young idealist of Yuris' dreams has become middle-aged and cynical.",
+        "popularity": 0.0915,
+        "poster_path": "/1ErIEnNBZjoaMR2SlBwo7UxMb5T.jpg",
+        "release_date": "1996-10-03",
+        "title": "Another Mother",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          10752,
+          18
+        ],
+        "id": 1227341,
+        "original_language": "es",
+        "original_title": "Mater gloriosa",
+        "overview": "The mother and housewife of our time becomes involved in the Flag War.",
+        "popularity": 0.0588,
+        "poster_path": null,
+        "release_date": "1996-01-01",
+        "title": "Glorious Mother",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dfLxQ1DnfD4bEA4VUjUhLDLh39N.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 1179461,
+        "original_language": "mr",
+        "original_title": "पुत्रवती",
+        "overview": "Police Commissioner Krishnakant Deshmukh and his family are very religious and god fearing. His son Kapil is in love with Swati and despite their horoscopes not matching, he marries her, much to the annoyance of his parents. Days pass by but Swati can't bear a child. Many medical tests are performed on her but of no use. One day Swati meets Dr.Ashwani, a woman known to perform miracles, and under her treatment the much needed miracle happens.",
+        "popularity": 0.0795,
+        "poster_path": "/fMF7iVsyQ1XFbbK5a8SvXocW4OQ.jpg",
+        "release_date": "1996-04-12",
+        "title": "Mother of a Son",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 656933,
+        "original_language": "en",
+        "original_title": "Mutaflor",
+        "overview": "A constantly moving camera dives deep into Rist's mouth and pops out of her anus, only to whirl back up to her open mouth - giving you the sensation of being swallowed and expelled, swallowed and expelled, into infinity.",
+        "popularity": 0.0256,
+        "poster_path": "/9KrI8p0pnjegpVI8P9eeINZQjyh.jpg",
+        "release_date": "1996-05-13",
+        "title": "Mother Floor",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 1165965,
+        "original_language": "he",
+        "original_title": "Imma Mitchatenet Im Avram",
+        "overview": "Sharon Amrani's 1'st year movie at Sam Spiegel Film School",
+        "popularity": 0.0429,
+        "poster_path": "/5C6uksHoDwzxNb5JDBxKdrsJgbD.jpg",
+        "release_date": "1996-01-01",
+        "title": "Mother Marries Avram",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 574703,
+        "original_language": "el",
+        "original_title": "Όταν έρθει η μαμά για τα χριστούγεννα",
+        "overview": "Josephine works as a babysitter in Athens. She returns to Sri Lanka one Christmas to meet her children after an absence of 10 years.",
+        "popularity": 0.0143,
+        "poster_path": "/isr3HR28JnRG6soZllHGbjd6MVC.jpg",
+        "release_date": "1996-01-26",
+        "title": "When Mother Comes Home for Christmas",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 760006,
+        "original_language": "sl",
+        "original_title": "Spomini mame Manke",
+        "overview": "Independently produced comedy about Mother Manka, a Slovenian housewife played by actor/director/screenwriter Saso Dzukic.",
+        "popularity": 0.0168,
+        "poster_path": "/jPzuolGe5wo7IdUq69rNNIZPqHg.jpg",
+        "release_date": "1996-01-01",
+        "title": "Memories of Mother Manka",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1379187,
+        "original_language": "zh",
+        "original_title": "中国母亲",
+        "overview": "",
+        "popularity": 0.0193,
+        "poster_path": null,
+        "release_date": "1996-01-01",
+        "title": "Chinese Mother",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xyL8QHwMdWPdFYqe7Edu8N0F4Vx.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 20318,
+        "original_language": "en",
+        "original_title": "Mother Night",
+        "overview": "An American spy behind the lines during WWII serves as a Nazi propagandist, a role he cannot escape in his future life as he can never reveal his real role in the war.",
+        "popularity": 3.3285,
+        "poster_path": "/cJtOHLb96rcLjgLS4FM9fqEKcd6.jpg",
+        "release_date": "1996-11-01",
+        "title": "Mother Night",
+        "video": false,
+        "vote_average": 6.591,
+        "vote_count": 56
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/h3j37jPImzP4HTuGJHTUDa6wxyK.jpg",
+        "genre_ids": [
+          53,
+          10770
+        ],
+        "id": 133494,
+        "original_language": "en",
+        "original_title": "Mother, May I Sleep with Danger?",
+        "overview": "Laurel has the boyfriend of her dreams, Kevin. He can and will do anything for her. He is totally devoted to her but the downside is that he won't leave her alone. When she tries to get some distance he responds with aggressiveness. It finally dawns on Laurel that he is not good for her. Laurel's mother Jessica has already started to suspect that something is wrong with his background.",
+        "popularity": 5.172,
+        "poster_path": "/pX0dedYfB66zUAFmS4zJ4VW35Np.jpg",
+        "release_date": "1996-09-30",
+        "title": "Mother, May I Sleep with Danger?",
+        "video": false,
+        "vote_average": 4.525,
+        "vote_count": 20
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/QY6225iRF9U2DD16dGne6Q5bhP.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 58102,
+        "original_language": "en",
+        "original_title": "Some Mother's Son",
+        "overview": "Based on the true story of the 1981 hunger strike in a British prison, in which IRA prisoner Bobby Sands led a protest against the treatment of IRA prisoners as criminals rather than as prisoners of war. The film focuses on the mothers of two of the strikers, and their struggle to save the lives of their sons.",
+        "popularity": 3.0308,
+        "poster_path": "/ngy7zafrXEDCUOPfolcbFofMDmI.jpg",
+        "release_date": "1996-09-13",
+        "title": "Some Mother's Son",
+        "video": false,
+        "vote_average": 6.705,
+        "vote_count": 39
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 271993,
+        "original_language": "en",
+        "original_title": "Two Mothers for Zachary",
+        "overview": "A grandmother sues her daughter for custody of her grandson, because she believes that her daughter's homosexuality renders her unfit for motherhood.",
+        "popularity": 1.2793,
+        "poster_path": "/fcvD7OXU2uySXq42n0lHOmqdE4R.jpg",
+        "release_date": "1996-09-22",
+        "title": "Two Mothers for Zachary",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 605192,
+        "original_language": "en",
+        "original_title": "What Kind of Mother Are You?",
+        "overview": "Kelly keeps getting into trouble with the police. Her mother agrees to her going into a juvenile detention center overnight. She is kept there for much longer. During her incarceration, she is assaulted by inmates and abused by the system.",
+        "popularity": 7.0896,
+        "poster_path": "/pwhL7zijAeMVZRkFKoq0JA5HbsZ.jpg",
+        "release_date": "1996-11-18",
+        "title": "What Kind of Mother Are You?",
+        "video": false,
+        "vote_average": 3.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 805872,
+        "original_language": "en",
+        "original_title": "Mother Trucker: The Diana Kilmury Story",
+        "overview": "Real-life account of a Canadian hero, a determined female truck driver who took on the mob-controlled leadership of the International Teamsters Union.",
+        "popularity": 0.829,
+        "poster_path": "/uedLFqast5ey5jNQGEpckm6BTkS.jpg",
+        "release_date": "1996-10-22",
+        "title": "Mother Trucker: The Diana Kilmury Story",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kjpMmcDZryG3P6SOKhEYBAZsWU3.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10770
+        ],
+        "id": 367694,
+        "original_language": "en",
+        "original_title": "A Mother's Instinct",
+        "overview": "Holly Mitchell a divorcee, remarries widower, Carl Gibbons, the father of two small boys. When she begins to question his past, he disappears with the boys. She then learns that the boys' mother is still alive, having been deserted five years ago. The two 'wives' join forces to find him and the boys.",
+        "popularity": 0.4781,
+        "poster_path": "/8dV0GoPwCT3UWsl9cREc7LPJjCE.jpg",
+        "release_date": "1996-03-13",
+        "title": "A Mother's Instinct",
+        "video": false,
+        "vote_average": 5.25,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 27
+  },
+  "status": "matched"
+}

@@ -1,0 +1,91 @@
+{
+  "fetched_at": "2026-03-10T14:22:58.796277+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fIWsCpYR9iGDMSbMTSAzy8L7Kg5.jpg",
+    "genre_ids": [
+      12,
+      28,
+      53
+    ],
+    "id": 710,
+    "original_language": "en",
+    "original_title": "GoldenEye",
+    "overview": "When a powerful satellite system falls into the hands of Alec Trevelyan, AKA Agent 006, a former ally-turned-enemy, only James Bond can save the world from a dangerous space weapon that -- in one short pulse -- could destroy the earth! As Bond squares off against his former compatriot, he also battles Xenia Onatopp, an assassin who uses pleasure as her ultimate weapon.",
+    "popularity": 10.9654,
+    "poster_path": "/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
+    "release_date": "1995-11-16",
+    "title": "GoldenEye",
+    "video": false,
+    "vote_average": 6.898,
+    "vote_count": 4245
+  },
+  "request": {
+    "query": "GoldenEye",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fIWsCpYR9iGDMSbMTSAzy8L7Kg5.jpg",
+        "genre_ids": [
+          12,
+          28,
+          53
+        ],
+        "id": 710,
+        "original_language": "en",
+        "original_title": "GoldenEye",
+        "overview": "When a powerful satellite system falls into the hands of Alec Trevelyan, AKA Agent 006, a former ally-turned-enemy, only James Bond can save the world from a dangerous space weapon that -- in one short pulse -- could destroy the earth! As Bond squares off against his former compatriot, he also battles Xenia Onatopp, an assassin who uses pleasure as her ultimate weapon.",
+        "popularity": 10.9654,
+        "poster_path": "/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
+        "release_date": "1995-11-16",
+        "title": "GoldenEye",
+        "video": false,
+        "vote_average": 6.898,
+        "vote_count": 4245
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 777826,
+        "original_language": "en",
+        "original_title": "GoldenEye: The Secret Files - The Cast",
+        "overview": "A short documentary about the cast of GoldenEye.",
+        "popularity": 0.7262,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "GoldenEye: The Secret Files - The Cast",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 357723,
+        "original_language": "en",
+        "original_title": "Goldeneye: The Secret Files",
+        "overview": "Made for TV documentary including interview and behind the scenes footage from the James Bond movie GoldenEye (1995).",
+        "popularity": 0.5511,
+        "poster_path": "/eczTHD9MPGCU8xHhlnWSxLxVMHQ.jpg",
+        "release_date": "1995-12-26",
+        "title": "Goldeneye: The Secret Files",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

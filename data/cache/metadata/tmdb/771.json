@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:49.123189+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7FRYVIF2hnh1IbPtqMgF5iygdjz.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "id": 9886,
+    "original_language": "en",
+    "original_title": "Johnny Mnemonic",
+    "overview": "In a dystopian 2021, Johnny is a data trafficker who has an implant that allows him to securely store data too sensitive for regular computer networks. On one delivery run, he accepts a package that not only exceeds the implant's safety limits—and will kill him if the data is not removed in time—but also contains information far more important and valuable than he had ever imagined. On a race against time, he must avoid the assassins sent to kill him and remove the data before it, too, ends his life.",
+    "popularity": 3.7989,
+    "poster_path": "/iH8Jgi8qvb7pnBfI8fVGaUbyRna.jpg",
+    "release_date": "1995-05-26",
+    "title": "Johnny Mnemonic",
+    "video": false,
+    "vote_average": 5.763,
+    "vote_count": 1487
+  },
+  "request": {
+    "query": "Johnny Mnemonic",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7FRYVIF2hnh1IbPtqMgF5iygdjz.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12
+        ],
+        "id": 9886,
+        "original_language": "en",
+        "original_title": "Johnny Mnemonic",
+        "overview": "In a dystopian 2021, Johnny is a data trafficker who has an implant that allows him to securely store data too sensitive for regular computer networks. On one delivery run, he accepts a package that not only exceeds the implant's safety limits—and will kill him if the data is not removed in time—but also contains information far more important and valuable than he had ever imagined. On a race against time, he must avoid the assassins sent to kill him and remove the data before it, too, ends his life.",
+        "popularity": 3.7989,
+        "poster_path": "/iH8Jgi8qvb7pnBfI8fVGaUbyRna.jpg",
+        "release_date": "1995-05-26",
+        "title": "Johnny Mnemonic",
+        "video": false,
+        "vote_average": 5.763,
+        "vote_count": 1487
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

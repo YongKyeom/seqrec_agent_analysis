@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:22:53.503271+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jPdRlbRBHGl2POLLk6Oylbav7ac.jpg",
+    "genre_ids": [
+      18,
+      36,
+      12
+    ],
+    "id": 9549,
+    "original_language": "en",
+    "original_title": "The Right Stuff",
+    "overview": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges.",
+    "popularity": 5.6306,
+    "poster_path": "/kFR1p46HXJVVMpmOil8bNWnAQ50.jpg",
+    "release_date": "1983-10-20",
+    "title": "The Right Stuff",
+    "video": false,
+    "vote_average": 7.405,
+    "vote_count": 945
+  },
+  "request": {
+    "query": "The Right Stuff",
+    "year": 1983
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jPdRlbRBHGl2POLLk6Oylbav7ac.jpg",
+        "genre_ids": [
+          18,
+          36,
+          12
+        ],
+        "id": 9549,
+        "original_language": "en",
+        "original_title": "The Right Stuff",
+        "overview": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges.",
+        "popularity": 5.6306,
+        "poster_path": "/kFR1p46HXJVVMpmOil8bNWnAQ50.jpg",
+        "release_date": "1983-10-20",
+        "title": "The Right Stuff",
+        "video": false,
+        "vote_average": 7.405,
+        "vote_count": 945
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

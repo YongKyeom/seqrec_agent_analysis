@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:49.726802+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hNWte9XlfxBeNuLW7CxwnZHuY1J.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 28033,
+    "original_language": "en",
+    "original_title": "Stuart Saves His Family",
+    "overview": "A self-help advocate struggles to put his dysfunctional family in its place.",
+    "popularity": 7.4253,
+    "poster_path": "/80YaWpUokDoPynsJi0ittpts3J0.jpg",
+    "release_date": "1995-04-12",
+    "title": "Stuart Saves His Family",
+    "video": false,
+    "vote_average": 5.192,
+    "vote_count": 26
+  },
+  "request": {
+    "query": "Stuart Saves His Family",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hNWte9XlfxBeNuLW7CxwnZHuY1J.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 28033,
+        "original_language": "en",
+        "original_title": "Stuart Saves His Family",
+        "overview": "A self-help advocate struggles to put his dysfunctional family in its place.",
+        "popularity": 7.4253,
+        "poster_path": "/80YaWpUokDoPynsJi0ittpts3J0.jpg",
+        "release_date": "1995-04-12",
+        "title": "Stuart Saves His Family",
+        "video": false,
+        "vote_average": 5.192,
+        "vote_count": 26
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:26:52.031471+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wwdzmWC1Ra9SqPBrtCyRNJ4oYUO.jpg",
+    "genre_ids": [
+      37,
+      28,
+      18,
+      10749,
+      53
+    ],
+    "id": 12106,
+    "original_language": "en",
+    "original_title": "The Quick and the Dead",
+    "overview": "A mysterious woman comes to compete in a quick-draw elimination tournament, in a town taken over by a notorious gunman.",
+    "popularity": 5.7432,
+    "poster_path": "/jhEmrXJpP6F3cqwyLjvgBgxxxFA.jpg",
+    "release_date": "1995-02-09",
+    "title": "The Quick and the Dead",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 1912
+  },
+  "request": {
+    "query": "The Quick and the Dead",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wwdzmWC1Ra9SqPBrtCyRNJ4oYUO.jpg",
+        "genre_ids": [
+          37,
+          28,
+          18,
+          10749,
+          53
+        ],
+        "id": 12106,
+        "original_language": "en",
+        "original_title": "The Quick and the Dead",
+        "overview": "A mysterious woman comes to compete in a quick-draw elimination tournament, in a town taken over by a notorious gunman.",
+        "popularity": 5.7432,
+        "poster_path": "/jhEmrXJpP6F3cqwyLjvgBgxxxFA.jpg",
+        "release_date": "1995-02-09",
+        "title": "The Quick and the Dead",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 1912
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

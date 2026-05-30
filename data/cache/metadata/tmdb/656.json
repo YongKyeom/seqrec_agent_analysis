@@ -1,0 +1,407 @@
+{
+  "fetched_at": "2026-03-10T16:18:40.456367+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5Pk1rGAtyblh9Xaq72T7ARCQSDQ.jpg",
+    "genre_ids": [
+      18,
+      53,
+      80
+    ],
+    "id": 832,
+    "original_language": "de",
+    "original_title": "M - Eine Stadt sucht einen Mörder",
+    "overview": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense, panicked attempt to escape justice.",
+    "popularity": 5.7751,
+    "poster_path": "/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg",
+    "release_date": "1931-05-11",
+    "title": "M",
+    "video": false,
+    "vote_average": 8.061,
+    "vote_count": 2425
+  },
+  "request": {
+    "query": "M",
+    "year": 1931
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5Pk1rGAtyblh9Xaq72T7ARCQSDQ.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80
+        ],
+        "id": 832,
+        "original_language": "de",
+        "original_title": "M - Eine Stadt sucht einen Mörder",
+        "overview": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense, panicked attempt to escape justice.",
+        "popularity": 5.7751,
+        "poster_path": "/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg",
+        "release_date": "1931-05-11",
+        "title": "M",
+        "video": false,
+        "vote_average": 8.061,
+        "vote_count": 2425
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 872561,
+        "original_language": "en",
+        "original_title": "Dantes mysterier",
+        "overview": "Dante, the great conjurer, performs at the Café Grans, a fashionable hotel-restaurant. Face to a dumbfound patrons he does his most famous tricks among which card manipulations or sawing a woman in half.",
+        "popularity": 0.0983,
+        "poster_path": "/9j4rH1Wkt53DTa1ZKlIEzlYLLHS.jpg",
+        "release_date": "1931-02-23",
+        "title": "Dante's Mysteries",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cvAOkB5bryGWbxp8SqD1ovEsF4v.jpg",
+        "genre_ids": [
+          18,
+          878,
+          10749
+        ],
+        "id": 3007,
+        "original_language": "de",
+        "original_title": "Frau im Mond",
+        "overview": "A scientist discovers that there's gold on the moon. He builds a rocket to fly there, but there's too much rivalry among the crew to have a successful expedition.",
+        "popularity": 0.8428,
+        "poster_path": "/7s6zEsOAY3LD5qvzljmKKzjnLiT.jpg",
+        "release_date": "1929-10-15",
+        "title": "Woman in the Moon",
+        "video": false,
+        "vote_average": 7.25,
+        "vote_count": 112
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 286428,
+        "original_language": "de",
+        "original_title": "Mein Leopold",
+        "overview": "",
+        "popularity": 0.1713,
+        "poster_path": "/cg5mIhb0M9ncgFBD8MKkK3Z310f.jpg",
+        "release_date": "1931-12-18",
+        "title": "My Leopold",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 923112,
+        "original_language": "en",
+        "original_title": "Monerías",
+        "overview": "Alternate-language version of Rough Seas (1931)",
+        "popularity": 0.2137,
+        "poster_path": null,
+        "release_date": "1931-04-08",
+        "title": "Messing Around",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ggP9qxf4MSL2Gugbjp0d0Jl7YJt.jpg",
+        "genre_ids": [
+          14,
+          27,
+          18,
+          12
+        ],
+        "id": 113623,
+        "original_language": "it",
+        "original_title": "Maciste all'inferno",
+        "overview": "The devil takes Maciste down to hell in an attempt to corrupt and ruin his morality.",
+        "popularity": 0.2886,
+        "poster_path": "/ciU1RIIkbP1PKDj4flQ3IN8v2Lc.jpg",
+        "release_date": "1925-10-19",
+        "title": "Maciste in Hell",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 21
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 556728,
+        "original_language": "fr",
+        "original_title": "Le procès de Mary Dugan",
+        "overview": "",
+        "popularity": 4.7127,
+        "poster_path": "/3T4fR6iDy1Zt4jzqVQQho90JJNQ.jpg",
+        "release_date": "1931-11-06",
+        "title": "The Trial of Mary Dugan",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 80914,
+        "original_language": "de",
+        "original_title": "Man braucht kein Geld",
+        "overview": "In this German comedy, an enterprising American uncle comes from Chicago goes to the tiny town of Groditzkirchen to make a fortune on credit even though he only has $10 to his name. To do so, he enlists the aide of a bank clerk and begins posing as a millionaire.",
+        "popularity": 0.2866,
+        "poster_path": "/xwBumqsXDSPn2v5lOgzPXf6FvYl.jpg",
+        "release_date": "1931-12-24",
+        "title": "We Need No Money",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/p0cTw3ZtDPvIvOmHwe4wMWyvdjS.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 586403,
+        "original_language": "sv",
+        "original_title": "Falska miljonären",
+        "overview": "The American boat is on its way to Gothenburg. On board are the Swedish-American millionaire Fridolf F. Johnson from Detroit (Håkan Westergren) and his male secretary of the same name (Fridolf Rhudin). The millionaire stays hidden in his cabin with the secretary and does not appear on deck. A journalist arrives out at sea by airplane and asks for an interview, which the millionaire refuses to agree to. The journalist disguises himself as a steward, puts on a hidden camera (a spy camera) in the buttonhole, enters with a tea tray and photographs the wrong person - the secretary.",
+        "popularity": 2.4524,
+        "poster_path": "/oXty2paxr44lcUW7BYEMNLru3I.jpg",
+        "release_date": "1931-10-26",
+        "title": "The Wrong Millionaire",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aMmz0jlE4r06rPfBM7TnYeAhCEz.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 196362,
+        "original_language": "de",
+        "original_title": "Der Mann, der seinen Mörder sucht",
+        "overview": "A man in bad sorts hires a burglar to later kill him, then changes his mind when his fortunes turn and must find the contracted murderer before it is too late.",
+        "popularity": 0.5796,
+        "poster_path": "/1p3dNi2fpHBCrzPlPUnby8iOf1C.jpg",
+        "release_date": "1931-02-04",
+        "title": "The Man in Search of His Murderer",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 387894,
+        "original_language": "de",
+        "original_title": "Der Mann, der den Mord beging",
+        "overview": "The story is about Conrad Veidt as military attache in Turkey where he learns to know an English consul (Heinrich George) and his attractive wife who is treated badly. They begin an affair and soon the husband proves to be an obstacle that has to be disposed of.",
+        "popularity": 7.136,
+        "poster_path": "/h8UZtj3cfpc3aHVcS331yGKSOqG.jpg",
+        "release_date": "1931-01-23",
+        "title": "The Man Who Committed the Murder",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 327393,
+        "original_language": "it",
+        "original_title": "Antonio di Padova, Il santo dei miracoli",
+        "overview": "Born Fernando de Bulhões, he was a precocious Portuguese youth, concerned with the suffering of the poor. Grown into a contemplative young man he renounces the world to join first the Augustinian Order and then the Franciscans order (where he takes the name Anthony) in his dedicated service to the faith.",
+        "popularity": 0.1828,
+        "poster_path": "/tvp2sfbmCw1qVJzhO1iBD8PPUC5.jpg",
+        "release_date": "1931-04-25",
+        "title": "Anthony of Padua, The Saint of Miracles",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 262037,
+        "original_language": "de",
+        "original_title": "Meine Frau, die Hochstaplerin",
+        "overview": "A mousy bank clerk is married to an ambitious woman.",
+        "popularity": 0.0991,
+        "poster_path": "/oqXp9PqMVGCCvtb93T0LllKDFo1.jpg",
+        "release_date": "1931-09-17",
+        "title": "My Wife, the Adventuress",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/flsu9pkiPGOZLGsH8oarf6ex9LF.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 112499,
+        "original_language": "de",
+        "original_title": "Bomben auf Monte Carlo",
+        "overview": "The captain of a battleship of a small Balkan country is fed up with following strange orders from the country's queen.",
+        "popularity": 0.3252,
+        "poster_path": "/tzmu22UJfaFgDlqMQeDKJ3urOka.jpg",
+        "release_date": "1931-08-31",
+        "title": "Bombs Over Monte Carlo",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 557020,
+        "original_language": "fr",
+        "original_title": "Marions-nous",
+        "overview": "Gisèle accidentally marries her stalker when she thinks she is signing a hotel register in a foreign country.",
+        "popularity": 0.1356,
+        "poster_path": "/mrcCc8U6U1kpbKagNZdJD87kOzv.jpg",
+        "release_date": "1931-03-06",
+        "title": "Let's Get Married",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nfed1DF7Kc7mR96uQBr2Sl774lD.jpg",
+        "genre_ids": [
+          9648,
+          14
+        ],
+        "id": 136245,
+        "original_language": "fr",
+        "original_title": "Les Cinq Gentlemen maudits",
+        "overview": "When one of their number tries to tear away the veil from the face of a woman of Morocco, five French tourists find themselves cursed by an Arabic sorcerer to die in a specified order before the next new moon appears - and one by one, in different ways, they begin to die as predicted...",
+        "popularity": 5.7644,
+        "poster_path": "/xr8iGGnBxAUIScFBIkiAKY0orSL.jpg",
+        "release_date": "1931-10-29",
+        "title": "Moon over Morocco",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10749,
+          80,
+          18
+        ],
+        "id": 321273,
+        "original_language": "fr",
+        "original_title": "Les Amours de minuit",
+        "overview": "A bank employee who stole money at work falls in the hands of a dangerous escaped convict whose girlfriend is going to help him out of this mess.",
+        "popularity": 0.1,
+        "poster_path": "/wFz7EqQBz3FsMGnZgYLckIJANNl.jpg",
+        "release_date": "1931-01-16",
+        "title": "The Lovers of Midnight",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 557025,
+        "original_language": "fr",
+        "original_title": "Mon cœur et ses millions",
+        "overview": "Franck Crighton is a millionaire who is fed up with his hectic life. To have a bit of peace and quiet he has found the winning formula, passing himself off as Guillaume Aribeau, his own secretary. Under the cover of this modest condition Franck can both lead a freewheeling life and find true love.",
+        "popularity": 0.1355,
+        "poster_path": "/ltyDeOnVhZzH9jLZpY4olXicNqu.jpg",
+        "release_date": "1931-11-06",
+        "title": "My Heart and Its Millions",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 556949,
+        "original_language": "fr",
+        "original_title": "Je serai seule après minuit",
+        "overview": "A woman's marriage is on the rocks ; to avenge herself, she decides to take a lover for one night .So she buys all his stock from a balloon man and flies them through the Parisian sky ; all her balloons carry a message :\"I will be alone after midnight\" (hence the title); a lot a suitors comme to the rendezvous : a fisherman, a soldier, a traveler , a gentleman cambrioleur (a nod to Arsène Lupin?) and others ,much to Michel, a young man in love with her's displeasure.",
+        "popularity": 8.104,
+        "poster_path": "/gpq8GBBqab4tqQsw4ESgDvxSDWN.jpg",
+        "release_date": "1931-08-21",
+        "title": "I'll Be Alone After Midnight",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zVPixE9z5FvRpvi3R1tiXSHRPxa.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 187306,
+        "original_language": "cs",
+        "original_title": "Muži v offsidu",
+        "overview": "The owner of the ready-to-wear store, Mr. Richard Naceradec from Zizkov, is an enthusiastic fan of S.K. Slavia and despite his wife's opposition, he goes to football every Sunday. Tailor Emanuel Habásko lives alone with his adult son Eman. Widow Ouholicková chases Krejcí endlessly, but father Habásko bravely resists. Habásko do not recognize any other club except S.K. Viktoria. One day, Naceradec will face Eman at the match between Slavia and Viktoria.",
+        "popularity": 0.0875,
+        "poster_path": "/bV8MOObIE4PBpJe81TXluwVzVMl.jpg",
+        "release_date": "1931-09-11",
+        "title": "Men on the Offsides",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 27,
+    "total_results": 533
+  },
+  "status": "matched"
+}

@@ -1,0 +1,92 @@
+{
+  "fetched_at": "2026-03-10T14:24:45.328917+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gAeFtnwgF4asNVbmrudWMHOilWj.jpg",
+    "genre_ids": [
+      18,
+      14
+    ],
+    "id": 12665,
+    "original_language": "en",
+    "original_title": "Powder",
+    "overview": "Harassed by classmates who won't accept his shocking appearance, a shy young man known as \"Powder\" struggles to fit in. But the cruel taunts stop when Powder displays a mysterious power that allows him to do incredible things. This phenomenon changes the lives of all those around him in ways they never could have imagined.",
+    "popularity": 3.1887,
+    "poster_path": "/aQSA63T7zyzZxBZxr2MQaxt1gtO.jpg",
+    "release_date": "1995-10-27",
+    "title": "Powder",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 703
+  },
+  "request": {
+    "query": "Powder",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gAeFtnwgF4asNVbmrudWMHOilWj.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 12665,
+        "original_language": "en",
+        "original_title": "Powder",
+        "overview": "Harassed by classmates who won't accept his shocking appearance, a shy young man known as \"Powder\" struggles to fit in. But the cruel taunts stop when Powder displays a mysterious power that allows him to do incredible things. This phenomenon changes the lives of all those around him in ways they never could have imagined.",
+        "popularity": 3.1887,
+        "poster_path": "/aQSA63T7zyzZxBZxr2MQaxt1gtO.jpg",
+        "release_date": "1995-10-27",
+        "title": "Powder",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 703
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          9648,
+          53,
+          18
+        ],
+        "id": 734681,
+        "original_language": "en",
+        "original_title": "Powderburn",
+        "overview": "A private eye becomes involved with a client's teen stepdaughter, the possible victim of an embezzlement scheme.",
+        "popularity": 0.3779,
+        "poster_path": "/2QVA3FpoVZau3uAWEQafPtqRLYk.jpg",
+        "release_date": "1995-12-12",
+        "title": "Powderburn",
+        "video": false,
+        "vote_average": 2.333,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/phz3bJzsuJfv1ivFLFftjsxfo9T.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 865078,
+        "original_language": "zh",
+        "original_title": "白粉妹",
+        "overview": "The sad Xiao Dan seeks help from his classmate Zhou Jian (played by Chen Zhijian), but Zhou Jian also has a lot of troubles at home, and he is powerless.  　　 Under the temptation of big sister Hu Li (played by Pu Chaoying), Zhou Jian was contaminated with drugs and was out of control. Gradually, Zhou Jian and Xiao Dan began to help Hu Li with drug trafficking, and the two got deeper and deeper. Xiaodan became a showgirl in the karaoke bar run by Hu Li. In the end, Xiao Dan still became addicted to drugs. Xiong Jian abandoned her. Xiao Dan could only raise money to take drugs by selling himself. The desperate Xiao Dan felt that life was better than death, but still could not resist the call and temptation of drugs.",
+        "popularity": 0.3804,
+        "poster_path": "/hlWmg0gydD7bIjnQzvBbcYLtF26.jpg",
+        "release_date": "1995-01-01",
+        "title": "Drug Girl",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

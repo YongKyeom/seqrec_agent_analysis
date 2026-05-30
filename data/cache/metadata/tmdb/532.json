@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:26:33.192245+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Kama Sutra: A Tale of Love",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gftDU03xnFig2yrNYrNFPCBMQZC.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10749
+        ],
+        "id": 28005,
+        "original_language": "en",
+        "original_title": "Kama Sutra: A Tale of Love",
+        "overview": "Tara and Maya are inseparable, with the same tastes, habits, and hobbies. Years later, the two have matured but have maintained their friendship. Tara marries local prince Raj Singh, who succeeds the throne as the sole heir. After the marriage, Raj seeks another female to satisfy his sexual desires, with his sights settling on Maya, putting a perhaps unforgivable strain on a longtime friendship.",
+        "popularity": 6.4716,
+        "poster_path": "/sptijXzApZhbOyqYq9P7627RAYw.jpg",
+        "release_date": "1997-02-28",
+        "title": "Kama Sutra: A Tale of Love",
+        "video": false,
+        "vote_average": 5.701,
+        "vote_count": 184
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

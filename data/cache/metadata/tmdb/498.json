@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:26:10.851777+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The African Queen",
+    "year": 1951
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/doTKdtLfn2b7ZmeElmT6ZDW3XIk.jpg",
+        "genre_ids": [
+          10749,
+          12,
+          18
+        ],
+        "id": 488,
+        "original_language": "en",
+        "original_title": "The African Queen",
+        "overview": "At the start of the First World War, in the middle of Africa’s nowhere, a gin soaked riverboat captain is persuaded by a strong-willed missionary to go down river and face-off a German warship.",
+        "popularity": 3.1852,
+        "poster_path": "/2Ypg0KhQfFYWILelvHGtSHHR0dk.jpg",
+        "release_date": "1952-01-07",
+        "title": "The African Queen",
+        "video": false,
+        "vote_average": 7.361,
+        "vote_count": 1034
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

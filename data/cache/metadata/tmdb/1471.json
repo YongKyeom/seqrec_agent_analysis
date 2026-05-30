@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:25.465477+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wDjVua7LmH2yR3fhV2d2oNtrb9G.jpg",
+    "genre_ids": [
+      18,
+      53,
+      27
+    ],
+    "id": 27303,
+    "original_language": "en",
+    "original_title": "Hideaway",
+    "overview": "Hatch Harrison, his wife, Lindsey, and their daughter, Regina, are enjoying a pleasant drive when a car crash leaves wife and daughter unharmed but kills Hatch. However, an ingenious doctor, Jonas Nyebern, manages to revive Hatch after two lifeless hours. But Hatch does not come back unchanged. He begins to suffer horrible visions of murder -- only to find out the visions are the sights of a serial killer.",
+    "popularity": 14.0652,
+    "poster_path": "/cYWjgxgIJrak0BTemkij3gOCbMa.jpg",
+    "release_date": "1995-03-03",
+    "title": "Hideaway",
+    "video": false,
+    "vote_average": 5.225,
+    "vote_count": 169
+  },
+  "request": {
+    "query": "Hideaway",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wDjVua7LmH2yR3fhV2d2oNtrb9G.jpg",
+        "genre_ids": [
+          18,
+          53,
+          27
+        ],
+        "id": 27303,
+        "original_language": "en",
+        "original_title": "Hideaway",
+        "overview": "Hatch Harrison, his wife, Lindsey, and their daughter, Regina, are enjoying a pleasant drive when a car crash leaves wife and daughter unharmed but kills Hatch. However, an ingenious doctor, Jonas Nyebern, manages to revive Hatch after two lifeless hours. But Hatch does not come back unchanged. He begins to suffer horrible visions of murder -- only to find out the visions are the sights of a serial killer.",
+        "popularity": 14.0652,
+        "poster_path": "/cYWjgxgIJrak0BTemkij3gOCbMa.jpg",
+        "release_date": "1995-03-03",
+        "title": "Hideaway",
+        "video": false,
+        "vote_average": 5.225,
+        "vote_count": 169
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

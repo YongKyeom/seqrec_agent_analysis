@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:16.659158+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iAxwce4twFKiBrW10rxnoTPfnuB.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 40154,
+    "original_language": "en",
+    "original_title": "In the Bleak Midwinter",
+    "overview": "Out of work actor Joe volunteers to help try and save his sister's local church for the community by putting on a Christmas production of Hamlet, somewhat against the advice of his agent Margaretta. As the cast he assembles are still available even at Christmas and are prepared to do it on a 'profit sharing' basis (that is, they may not get paid anything) he cannot expect - and does not get - the cream of the cream. But although they all bring their own problems and foibles along, something bigger starts to emerge in the perhaps aptly named village of Hope.",
+    "popularity": 0.763,
+    "poster_path": "/eUrv3E65orbuPnFikjpjso4TVBN.jpg",
+    "release_date": "1995-09-29",
+    "title": "In the Bleak Midwinter",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 42
+  },
+  "request": {
+    "query": "In the Bleak Midwinter",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iAxwce4twFKiBrW10rxnoTPfnuB.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 40154,
+        "original_language": "en",
+        "original_title": "In the Bleak Midwinter",
+        "overview": "Out of work actor Joe volunteers to help try and save his sister's local church for the community by putting on a Christmas production of Hamlet, somewhat against the advice of his agent Margaretta. As the cast he assembles are still available even at Christmas and are prepared to do it on a 'profit sharing' basis (that is, they may not get paid anything) he cannot expect - and does not get - the cream of the cream. But although they all bring their own problems and foibles along, something bigger starts to emerge in the perhaps aptly named village of Hope.",
+        "popularity": 0.763,
+        "poster_path": "/eUrv3E65orbuPnFikjpjso4TVBN.jpg",
+        "release_date": "1995-09-29",
+        "title": "In the Bleak Midwinter",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 42
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

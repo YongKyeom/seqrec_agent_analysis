@@ -1,0 +1,152 @@
+{
+  "fetched_at": "2026-03-10T16:20:39.610285+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cTtWqyrUMLuo2d5TYb9HtSPfbOS.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 61563,
+    "original_language": "en",
+    "original_title": "Touch",
+    "overview": "At the discovery of his ability to work miracles, Juvenal becomes a media sensation, but now he's prone to those who want to exploit him.",
+    "popularity": 3.0907,
+    "poster_path": "/4KEkCiId2lhKgSM6sAGSuG9BjdH.jpg",
+    "release_date": "1997-02-14",
+    "title": "Touch",
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 45
+  },
+  "request": {
+    "query": "Touch",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cTtWqyrUMLuo2d5TYb9HtSPfbOS.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 61563,
+        "original_language": "en",
+        "original_title": "Touch",
+        "overview": "At the discovery of his ability to work miracles, Juvenal becomes a media sensation, but now he's prone to those who want to exploit him.",
+        "popularity": 3.0907,
+        "poster_path": "/4KEkCiId2lhKgSM6sAGSuG9BjdH.jpg",
+        "release_date": "1997-02-14",
+        "title": "Touch",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 45
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rg38c64yMOVC4EuIHiQqeylyKYa.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35
+        ],
+        "id": 79865,
+        "original_language": "cn",
+        "original_title": "初戀無限Touch",
+        "overview": "Only the lack of roses in every frame prevent this teen romance from being a live action Shojo Manga.",
+        "popularity": 0.9505,
+        "poster_path": "/tGekHBPpcarHu3C0UOV8m1sERBq.jpg",
+        "release_date": "1997-03-26",
+        "title": "First Love Unlimited",
+        "video": false,
+        "vote_average": 5.667,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 90414,
+        "original_language": "fr",
+        "original_title": "I Love You, Don't Touch Me!",
+        "overview": "When it comes to relationships, the \"First Law of the Jungle\" prevails: You have to kiss a lot of frogs before finding a prince! Katie is just your average hopeless romantic searching for the ideal man in the vast no man's land of Los Angeles. When Katie rejects her smitten best friend Ben and instead falls for Richard, a sexy and sophisticated composer, she thinks she's finally found the romance of her life. But Katie is about to discover that \"Mr. Perfect\" isn't necessarily \"Mr. Right,\" and that, sometimes, a frog is really a prince in disguise!",
+        "popularity": 0.3463,
+        "poster_path": "/1duymDZA3GKegDhEGmifu3pv9Qk.jpg",
+        "release_date": "1997-01-21",
+        "title": "I Love You, Don't Touch Me!",
+        "video": false,
+        "vote_average": 5.333,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          14,
+          35
+        ],
+        "id": 180375,
+        "original_language": "en",
+        "original_title": "The Midas Touch",
+        "overview": "Drama about a 12-year-old boy who fantasises about having enough money to be able to cure his grandmother's serious heart condition. When he finds himself in a haunted house, the mysterious owner 'grants' him one wish - the Midas touch. The boy soon learns that it is more of a curse than a blessing when everything he touches turns into gold.",
+        "popularity": 1.7243,
+        "poster_path": "/e723CaxQH7IxcgjE0ZMvYSr4a6f.jpg",
+        "release_date": "1997-12-30",
+        "title": "The Midas Touch",
+        "video": false,
+        "vote_average": 4.4,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 314351,
+        "original_language": "en",
+        "original_title": "Touch Me",
+        "overview": "Bridgette is an aspiring actress who teaches aerobics at a local gym that's run by the womanizing Adam. After a tryst with Adam, Bridgette scores a role in a big play, but then learns that a former boyfriend is dying of AIDS. While preparing to get tested, Bridgette suspects Adam of cheating on her, and must face the HIV tests alone, which shockingly come back positive. Building a support network, including a penitent Adam, Bridgette faces her own mortality.",
+        "popularity": 0.5781,
+        "poster_path": "/1f4Dp1d7LukSn0iokN36NqPayMq.jpg",
+        "release_date": "1997-09-05",
+        "title": "Touch Me",
+        "video": false,
+        "vote_average": 4.167,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 117201,
+        "original_language": "en",
+        "original_title": "Touched By Evil",
+        "overview": "Successful business advisor Ellen Collier is attacked by a serial rapist, and becomes frightened and withdrawn after the incident. She begins to regain her confidence with the help of her friends and her new boyfriend Jerry, but a series of events make her suspect Jerry was responsible for the crime.",
+        "popularity": 2.8136,
+        "poster_path": "/ijVLbRHu6xjYeCuXOhVogYCTHB5.jpg",
+        "release_date": "1997-01-12",
+        "title": "Touched By Evil",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

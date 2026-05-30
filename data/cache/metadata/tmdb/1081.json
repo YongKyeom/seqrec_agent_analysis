@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:27.569421+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2R7wWGQI5dwLFtE9MYk43Dza9Ss.jpg",
+    "genre_ids": [
+      35,
+      80,
+      53
+    ],
+    "id": 12241,
+    "original_language": "en",
+    "original_title": "Curdled",
+    "overview": "A death-obsessed cleaning woman uncovers a clue identifying a Florida bartender for a series of socialite murders.",
+    "popularity": 0.8039,
+    "poster_path": "/quXWXtOp6umg1qzPdWD6bB3x9EW.jpg",
+    "release_date": "1996-09-06",
+    "title": "Curdled",
+    "video": false,
+    "vote_average": 5.792,
+    "vote_count": 130
+  },
+  "request": {
+    "query": "Curdled",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2R7wWGQI5dwLFtE9MYk43Dza9Ss.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53
+        ],
+        "id": 12241,
+        "original_language": "en",
+        "original_title": "Curdled",
+        "overview": "A death-obsessed cleaning woman uncovers a clue identifying a Florida bartender for a series of socialite murders.",
+        "popularity": 0.8039,
+        "poster_path": "/quXWXtOp6umg1qzPdWD6bB3x9EW.jpg",
+        "release_date": "1996-09-06",
+        "title": "Curdled",
+        "video": false,
+        "vote_average": 5.792,
+        "vote_count": 130
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

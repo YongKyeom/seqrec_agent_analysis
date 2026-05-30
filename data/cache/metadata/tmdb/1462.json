@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:21:21.324483+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Thieves (Voleurs, Les)",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qiGO31RIzndpoJbVfwUoDGFUGre.jpg",
+        "genre_ids": [
+          10749,
+          80,
+          18
+        ],
+        "id": 49935,
+        "original_language": "fr",
+        "original_title": "Les Voleurs",
+        "overview": "In the middle of the night, someone brings Ivan's body home to his wife and his young son. Flashbacks reveal the relationships among Ivan and his brother Alex, a cop with a cleanliness fetish; siblings Juliette and Jimmy, Ivan's partners in a seedy nightclub; the love triangle of Alex, Juliette, and Marie, a professor of philosophy; and of Alex and his nephew, Ivan's dour, stoic son. Ivan's death changes every relationship.",
+        "popularity": 0.4485,
+        "poster_path": "/meeBmnlkMP8UhrPvZKv83jjhd2E.jpg",
+        "release_date": "1996-08-21",
+        "title": "Thieves",
+        "video": false,
+        "vote_average": 6.106,
+        "vote_count": 52
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

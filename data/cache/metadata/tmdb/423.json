@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:23.999980+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+    "genre_ids": [
+      878,
+      12,
+      10751,
+      14
+    ],
+    "id": 601,
+    "original_language": "en",
+    "original_title": "E.T. the Extra-Terrestrial",
+    "overview": "An alien is left behind on Earth and saved by the 10-year-old Elliott who decides to keep him hidden in his home. While a task force hunts for the extra-terrestrial, Elliott, his brother, and his little sister Gertie form an emotional bond with their new friend, and try to help him find his way home.",
+    "popularity": 13.4472,
+    "poster_path": "/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+    "release_date": "1982-06-11",
+    "title": "E.T. the Extra-Terrestrial",
+    "video": false,
+    "vote_average": 7.511,
+    "vote_count": 11854
+  },
+  "request": {
+    "query": "E.T. the Extra-Terrestrial",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+        "genre_ids": [
+          878,
+          12,
+          10751,
+          14
+        ],
+        "id": 601,
+        "original_language": "en",
+        "original_title": "E.T. the Extra-Terrestrial",
+        "overview": "An alien is left behind on Earth and saved by the 10-year-old Elliott who decides to keep him hidden in his home. While a task force hunts for the extra-terrestrial, Elliott, his brother, and his little sister Gertie form an emotional bond with their new friend, and try to help him find his way home.",
+        "popularity": 13.4472,
+        "poster_path": "/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+        "release_date": "1982-06-11",
+        "title": "E.T. the Extra-Terrestrial",
+        "video": false,
+        "vote_average": 7.511,
+        "vote_count": 11854
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

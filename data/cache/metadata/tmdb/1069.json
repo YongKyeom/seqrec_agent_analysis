@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:18:21.246381+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lF1vgyD1kNa2xfwWyOsS6LYPfmv.jpg",
+    "genre_ids": [
+      80,
+      35,
+      18
+    ],
+    "id": 30157,
+    "original_language": "en",
+    "original_title": "Amateur",
+    "overview": "A man wakes up in an alley, bleeding and with no memory of who he is. He stumbles into a coffee shop and is befriended by a charitable ex-nun who is failing in her attempts to write marketable pornography.",
+    "popularity": 1.2097,
+    "poster_path": "/n0lFhpnoctfsPo5GXvuvQSgv9Fj.jpg",
+    "release_date": "1994-08-05",
+    "title": "Amateur",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 103
+  },
+  "request": {
+    "query": "Amateur",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lF1vgyD1kNa2xfwWyOsS6LYPfmv.jpg",
+        "genre_ids": [
+          80,
+          35,
+          18
+        ],
+        "id": 30157,
+        "original_language": "en",
+        "original_title": "Amateur",
+        "overview": "A man wakes up in an alley, bleeding and with no memory of who he is. He stumbles into a coffee shop and is befriended by a charitable ex-nun who is failing in her attempts to write marketable pornography.",
+        "popularity": 1.2097,
+        "poster_path": "/n0lFhpnoctfsPo5GXvuvQSgv9Fj.jpg",
+        "release_date": "1994-08-05",
+        "title": "Amateur",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 103
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 349333,
+        "original_language": "ko",
+        "original_title": "연애는 프로, 결혼은 아마츄어",
+        "overview": "",
+        "popularity": 0.1924,
+        "poster_path": "/6y1ORIjiZT86o6pvwshN5dts9I9.jpg",
+        "release_date": "1994-02-19",
+        "title": "Love-Pro, Marriage-Amateur",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

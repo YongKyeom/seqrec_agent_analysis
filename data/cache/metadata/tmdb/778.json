@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T16:19:52.414790+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Don Juan DeMarco",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nnrITCU29fAVFDngn3eEwBsECPX.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35
+        ],
+        "id": 1909,
+        "original_language": "en",
+        "original_title": "Don Juan DeMarco",
+        "overview": "John Arnold DeMarco is a man who believes he is Don Juan, the greatest lover in the world. Clad in a cape and mask, DeMarco undergoes psychiatric treatment with Dr. Jack Mickler to cure him of his apparent delusion. But the psychiatric sessions have an unexpected effect on the psychiatric staff and, most profoundly, Dr Mickler, who rekindles the romance in his complacent marriage.",
+        "popularity": 3.6207,
+        "poster_path": "/fe0TuYz9jCKUba2Omj48K8bWJ8z.jpg",
+        "release_date": "1994-10-12",
+        "title": "Don Juan DeMarco",
+        "video": false,
+        "vote_average": 6.734,
+        "vote_count": 793
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

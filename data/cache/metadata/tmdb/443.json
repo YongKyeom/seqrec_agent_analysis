@@ -1,0 +1,145 @@
+{
+  "fetched_at": "2026-03-10T14:25:36.045306+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/il5zDHC5sGe3ZHLhVi3tNFZ9Tt5.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 571,
+    "original_language": "en",
+    "original_title": "The Birds",
+    "overview": "Thousands of birds flock into a seaside town and terrorize the residents in a series of deadly attacks.",
+    "popularity": 14.8226,
+    "poster_path": "/eClg8QPg8mwB6INIC4pyR5pAbDr.jpg",
+    "release_date": "1963-03-28",
+    "title": "The Birds",
+    "video": false,
+    "vote_average": 7.515,
+    "vote_count": 4398
+  },
+  "request": {
+    "query": "The Birds",
+    "year": 1963
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/il5zDHC5sGe3ZHLhVi3tNFZ9Tt5.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 571,
+        "original_language": "en",
+        "original_title": "The Birds",
+        "overview": "Thousands of birds flock into a seaside town and terrorize the residents in a series of deadly attacks.",
+        "popularity": 14.8226,
+        "poster_path": "/eClg8QPg8mwB6INIC4pyR5pAbDr.jpg",
+        "release_date": "1963-03-28",
+        "title": "The Birds",
+        "video": false,
+        "vote_average": 7.515,
+        "vote_count": 4398
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7Hhwr7YFLCKywkFPJXpzAIxMnVw.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 76685,
+        "original_language": "fr",
+        "original_title": "Du mouron pour les petits oiseaux",
+        "overview": "In a building close to the Place de la Contrescarpe in Paris, a tale of criss‑crossings in turn romantic, gourmet, interested or mystical, between an Italian gigolo and a nightclub hostess, a family of butchers and an apprentice rocker, a mystic tailor, a writer sending himself telegrams, an alert paralytic woman, a thoughtful concierge, a bird breeder and a just‑out‑of‑jail hooligan.  Little by little each one discovers each other’s more or less troubled history… when a mysterious death introduces the Police within this huis clos, hastens disclosure of well‑kept secrets and ruffle this little World.",
+        "popularity": 0.7902,
+        "poster_path": "/yYQA4RR7Zg4NTByn9iX0XNCoHaY.jpg",
+        "release_date": "1963-02-15",
+        "title": "Chicken Feed for Little Birds",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dq5x4V5udmvaHhgRYgBxzo7fbzh.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 261148,
+        "original_language": "vi",
+        "original_title": "Con chim vành khuyên",
+        "overview": "Story of an innocent and carefree little girl whose father is a member of the anti-French resistance.",
+        "popularity": 0.1298,
+        "poster_path": "/5I2M6vK1naUjQNN4KHmonDPoMdk.jpg",
+        "release_date": "1962-04-18",
+        "title": "The Passerine Bird",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 635919,
+        "original_language": "ru",
+        "original_title": "Слепая птица",
+        "overview": "",
+        "popularity": 5.1158,
+        "poster_path": "/14dX0jwYZpaTyjqx6NBNlICuxsD.jpg",
+        "release_date": "1963-12-30",
+        "title": "Blind Bird",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 577623,
+        "original_language": "pt",
+        "original_title": "Pássaros de Asas Cortadas",
+        "overview": "After a fatal crash involving her brother, Elsa tries to escape her corrupt & prejudiced background, making Francisco (the victim’s dad) – a wealthy family’s driver – resign himself with the unavoidable so as not to compromise his employer’s son, thus trying to gain something from the tragedy.",
+        "popularity": 1.3831,
+        "poster_path": "/yV6DbVGw9Hee0a3lA8CrVr5TSY6.jpg",
+        "release_date": "1963-05-03",
+        "title": "Birds with Clipped Wings",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1023855,
+        "original_language": "pl",
+        "original_title": "Ptaki",
+        "overview": "Pigeon breeders (men mostly) are a special kind of enthusiasts. Their hobby includes an element of competition – a long-distance race of carrier pigeons.",
+        "popularity": 0.0466,
+        "poster_path": "/pRU7GJ2efGxawiMaBhs82xTeWup.jpg",
+        "release_date": "1963-01-01",
+        "title": "Birds",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

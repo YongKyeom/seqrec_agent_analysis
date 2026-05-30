@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:40.579891+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Misérables, Les",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9uQMik14eqfgc3pjeQEHOZiE0t1.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 48750,
+        "original_language": "fr",
+        "original_title": "Les Misérables",
+        "overview": "In WWII France, poor and illiterate Henri Fortin is introduced to Victor Hugo's classic novel Les Misérables and begins to see parallels between the book and his own life.",
+        "popularity": 0.8721,
+        "poster_path": "/toQ6BJCiKVSnklpsma2GnJ6KKah.jpg",
+        "release_date": "1995-03-22",
+        "title": "Les Miserables",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 84
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/XJoyIHVpThnSGhcAvBi9xJSZ8i.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 37445,
+        "original_language": "en",
+        "original_title": "Les Misérables: 10th Anniversary Concert at the Royal Albert Hall",
+        "overview": "The top stars from the original London and Broadway productions join together with a 150-voice chorus and the Royal Philharmonic Orchestra in London's venerated Royal Albert Hall for a truly magical gala performance of Les Misérables. You'll watch and listen time and again to the magnificent Tony Award-winning score as sung by stars forever linked to these roles.",
+        "popularity": 1.1222,
+        "poster_path": "/yngQrpLlAKO273rLzX1zcBFr3lp.jpg",
+        "release_date": "1995-10-14",
+        "title": "Les Misérables: 10th Anniversary Concert at the Royal Albert Hall",
+        "video": false,
+        "vote_average": 8.7,
+        "vote_count": 23
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:24:59.530728+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jha4hsGYlxPSsZC2AL35PJNW3o5.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 10436,
+    "original_language": "en",
+    "original_title": "The Age of Innocence",
+    "overview": "In 19th century New York high society, a young lawyer falls in love with a woman separated from her husband, while he is engaged to the woman's cousin.",
+    "popularity": 3.2788,
+    "poster_path": "/5Tuyt26v7qNR8Cl3m7ZRx36rduf.jpg",
+    "release_date": "1993-09-10",
+    "title": "The Age of Innocence",
+    "video": false,
+    "vote_average": 6.961,
+    "vote_count": 1196
+  },
+  "request": {
+    "query": "The Age of Innocence",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jha4hsGYlxPSsZC2AL35PJNW3o5.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 10436,
+        "original_language": "en",
+        "original_title": "The Age of Innocence",
+        "overview": "In 19th century New York high society, a young lawyer falls in love with a woman separated from her husband, while he is engaged to the woman's cousin.",
+        "popularity": 3.2788,
+        "poster_path": "/5Tuyt26v7qNR8Cl3m7ZRx36rduf.jpg",
+        "release_date": "1993-09-10",
+        "title": "The Age of Innocence",
+        "video": false,
+        "vote_average": 6.961,
+        "vote_count": 1196
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 514579,
+        "original_language": "en",
+        "original_title": "Innocence and Experience: The Making of 'The Age of Innocence'",
+        "overview": "A documentary about the making of director Martin Scorsese's 1993 film adaptation of Edith Wharton's Pulitzer Prize-winning novel, The Age of Innocence. It features a conversation between Scorsese and the star of the film, Daniel Day Lewis, as well as rare behind-the-scenes footage.",
+        "popularity": 3.7072,
+        "poster_path": "/bzrbQYTvolvAFd7hBpkHeYi1Aq.jpg",
+        "release_date": "1993-09-01",
+        "title": "Innocence and Experience: The Making of 'The Age of Innocence'",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

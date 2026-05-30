@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:21:53.872986+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6YSj3paJAn3p6F6cyfSdgLncFTQ.jpg",
+    "genre_ids": [
+      37,
+      36,
+      28,
+      18
+    ],
+    "id": 35588,
+    "original_language": "en",
+    "original_title": "Geronimo: An American Legend",
+    "overview": "The Apache Indians have reluctantly agreed to settle on a US Government approved reservation. Not all the Apaches are able to adapt to the life of corn farmers. One in particular, Geronimo, is restless. Pushed over the edge by broken promises and necessary actions by the government, Geronimo and thirty or so other warriors form an attack team which humiliates the government by evading capture, while reclaiming what is rightfully theirs.",
+    "popularity": 1.6476,
+    "poster_path": "/9FNuwnhHngkblD6eVRXnmJN8kQq.jpg",
+    "release_date": "1993-12-10",
+    "title": "Geronimo: An American Legend",
+    "video": false,
+    "vote_average": 6.3,
+    "vote_count": 285
+  },
+  "request": {
+    "query": "Geronimo: An American Legend",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6YSj3paJAn3p6F6cyfSdgLncFTQ.jpg",
+        "genre_ids": [
+          37,
+          36,
+          28,
+          18
+        ],
+        "id": 35588,
+        "original_language": "en",
+        "original_title": "Geronimo: An American Legend",
+        "overview": "The Apache Indians have reluctantly agreed to settle on a US Government approved reservation. Not all the Apaches are able to adapt to the life of corn farmers. One in particular, Geronimo, is restless. Pushed over the edge by broken promises and necessary actions by the government, Geronimo and thirty or so other warriors form an attack team which humiliates the government by evading capture, while reclaiming what is rightfully theirs.",
+        "popularity": 1.6476,
+        "poster_path": "/9FNuwnhHngkblD6eVRXnmJN8kQq.jpg",
+        "release_date": "1993-12-10",
+        "title": "Geronimo: An American Legend",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 285
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

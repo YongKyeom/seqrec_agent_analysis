@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:18:44.641914+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/m6Si2vwNCorETZape82t6iuxTj3.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 18989,
+    "original_language": "en",
+    "original_title": "Moll Flanders",
+    "overview": "The daughter of a thief, young Moll is placed in the care of a nunnery after the execution of her mother. However, the actions of an abusive priest lead Moll to rebel as a teenager, escaping to the dangerous streets of London. Further misfortunes drive her to accept a job as a prostitute from the conniving Mrs. Allworthy. It is there that Moll first meets Hibble, who is working as Allworthy's servant but takes a special interest in the young woman's well-being. With his help, she retains hope for the future, ultimately falling in love with an unconventional artist who promises the possibility of romantic happiness.",
+    "popularity": 1.1402,
+    "poster_path": "/lHVpzsvjLU7qSCB8UWFqIAavSRu.jpg",
+    "release_date": "1996-06-14",
+    "title": "Moll Flanders",
+    "video": false,
+    "vote_average": 6.07,
+    "vote_count": 82
+  },
+  "request": {
+    "query": "Moll Flanders",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m6Si2vwNCorETZape82t6iuxTj3.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 18989,
+        "original_language": "en",
+        "original_title": "Moll Flanders",
+        "overview": "The daughter of a thief, young Moll is placed in the care of a nunnery after the execution of her mother. However, the actions of an abusive priest lead Moll to rebel as a teenager, escaping to the dangerous streets of London. Further misfortunes drive her to accept a job as a prostitute from the conniving Mrs. Allworthy. It is there that Moll first meets Hibble, who is working as Allworthy's servant but takes a special interest in the young woman's well-being. With his help, she retains hope for the future, ultimately falling in love with an unconventional artist who promises the possibility of romantic happiness.",
+        "popularity": 1.1402,
+        "poster_path": "/lHVpzsvjLU7qSCB8UWFqIAavSRu.jpg",
+        "release_date": "1996-06-14",
+        "title": "Moll Flanders",
+        "video": false,
+        "vote_average": 6.07,
+        "vote_count": 82
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5qjvicQOZYISL3fxbJqvaQDjmo2.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749,
+          10770
+        ],
+        "id": 174271,
+        "original_language": "en",
+        "original_title": "The Fortunes and Misfortunes of Moll Flanders",
+        "overview": "After being born in prison, Moll Flanders wends her way through the top and bottom of 18th-century English society, has five husbands and many male and female lovers, travels to America and back again, and in general discovers all that is cruel and sweet in life.",
+        "popularity": 1.6998,
+        "poster_path": "/xjzQhNnc8OZDnyFjLsuX62XmjtB.jpg",
+        "release_date": "1996-10-13",
+        "title": "The Fortunes and Misfortunes of Moll Flanders",
+        "video": false,
+        "vote_average": 6.029,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:54.693138+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xbqluNfftDJtxDsqcpx9kKme4LF.jpg",
+    "genre_ids": [
+      14,
+      28,
+      12,
+      18
+    ],
+    "id": 8840,
+    "original_language": "en",
+    "original_title": "DragonHeart",
+    "overview": "In an ancient time when majestic fire-breathers soared through the skies, a knight named Bowen comes face to face and heart to heart with the last dragon on Earth, Draco. Taking up arms to suppress a tyrant king, Bowen soon realizes his task will be harder than he'd imagined: If he kills the king, Draco will die as well.",
+    "popularity": 3.6333,
+    "poster_path": "/1J2FvxEoEKMFT9TjUdfhm0MJhZD.jpg",
+    "release_date": "1996-05-31",
+    "title": "DragonHeart",
+    "video": false,
+    "vote_average": 6.544,
+    "vote_count": 2113
+  },
+  "request": {
+    "query": "Dragonheart",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xbqluNfftDJtxDsqcpx9kKme4LF.jpg",
+        "genre_ids": [
+          14,
+          28,
+          12,
+          18
+        ],
+        "id": 8840,
+        "original_language": "en",
+        "original_title": "DragonHeart",
+        "overview": "In an ancient time when majestic fire-breathers soared through the skies, a knight named Bowen comes face to face and heart to heart with the last dragon on Earth, Draco. Taking up arms to suppress a tyrant king, Bowen soon realizes his task will be harder than he'd imagined: If he kills the king, Draco will die as well.",
+        "popularity": 3.6333,
+        "poster_path": "/1J2FvxEoEKMFT9TjUdfhm0MJhZD.jpg",
+        "release_date": "1996-05-31",
+        "title": "DragonHeart",
+        "video": false,
+        "vote_average": 6.544,
+        "vote_count": 2113
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

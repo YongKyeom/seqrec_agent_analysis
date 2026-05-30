@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:39.097015+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bfiTuF059P9Rsy2I61gGmcCCKWs.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 1968,
+    "original_language": "en",
+    "original_title": "Fools Rush In",
+    "overview": "After a one night stand with Alex, Isabel realizes that she is pregnant and they decide to get married. However, along with the marriage comes compromise of one's own cultural traditions.",
+    "popularity": 2.0567,
+    "poster_path": "/tcRaMjWoF8K7h1LqOH7FOOLRQ3e.jpg",
+    "release_date": "1997-02-14",
+    "title": "Fools Rush In",
+    "video": false,
+    "vote_average": 6.47,
+    "vote_count": 592
+  },
+  "request": {
+    "query": "Fools Rush In",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bfiTuF059P9Rsy2I61gGmcCCKWs.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 1968,
+        "original_language": "en",
+        "original_title": "Fools Rush In",
+        "overview": "After a one night stand with Alex, Isabel realizes that she is pregnant and they decide to get married. However, along with the marriage comes compromise of one's own cultural traditions.",
+        "popularity": 2.0567,
+        "poster_path": "/tcRaMjWoF8K7h1LqOH7FOOLRQ3e.jpg",
+        "release_date": "1997-02-14",
+        "title": "Fools Rush In",
+        "video": false,
+        "vote_average": 6.47,
+        "vote_count": 592
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

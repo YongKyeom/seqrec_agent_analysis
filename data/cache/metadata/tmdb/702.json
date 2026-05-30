@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:07.374748+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gyP4rLbexXLpXIBigzxGPJfZ3G9.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 16771,
+    "original_language": "en",
+    "original_title": "Barcelona",
+    "overview": "During the 1980s, uptight Ted Boynton is a salesman working in the Barcelona office of a Chicago-based company. He receives an unexpected visit from his cousin Fred, a naval officer who has come to Spain on a public relations mission for a U.S. fleet. Not exactly friends in the past, Ted and Fred strike up relationships with women in the Spanish city and experience conflicts -- Ted with his employer, and Fred with the Barcelona community.",
+    "popularity": 1.3298,
+    "poster_path": "/7dgX3naR9EsFMvQhwHY8My6r5FR.jpg",
+    "release_date": "1994-07-29",
+    "title": "Barcelona",
+    "video": false,
+    "vote_average": 6.23,
+    "vote_count": 87
+  },
+  "request": {
+    "query": "Barcelona",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gyP4rLbexXLpXIBigzxGPJfZ3G9.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 16771,
+        "original_language": "en",
+        "original_title": "Barcelona",
+        "overview": "During the 1980s, uptight Ted Boynton is a salesman working in the Barcelona office of a Chicago-based company. He receives an unexpected visit from his cousin Fred, a naval officer who has come to Spain on a public relations mission for a U.S. fleet. Not exactly friends in the past, Ted and Fred strike up relationships with women in the Spanish city and experience conflicts -- Ted with his employer, and Fred with the Barcelona community.",
+        "popularity": 1.3298,
+        "poster_path": "/7dgX3naR9EsFMvQhwHY8My6r5FR.jpg",
+        "release_date": "1994-07-29",
+        "title": "Barcelona",
+        "video": false,
+        "vote_average": 6.23,
+        "vote_count": 87
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

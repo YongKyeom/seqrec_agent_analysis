@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:33.924369+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/d34za8faZk2zeSnrXEthF0h7a8r.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 10363,
+    "original_language": "fr",
+    "original_title": "Plein soleil",
+    "overview": "Tom Ripley is a talented mimic, moocher, forger and all-around criminal improviser; but there's more to Tom Ripley than even he can guess.",
+    "popularity": 3.9247,
+    "poster_path": "/xGVRU34izQwG8YQNfVOSfKPhD3S.jpg",
+    "release_date": "1960-03-10",
+    "title": "Purple Noon",
+    "video": false,
+    "vote_average": 7.577,
+    "vote_count": 585
+  },
+  "request": {
+    "query": "Purple Noon",
+    "year": 1960
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d34za8faZk2zeSnrXEthF0h7a8r.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 10363,
+        "original_language": "fr",
+        "original_title": "Plein soleil",
+        "overview": "Tom Ripley is a talented mimic, moocher, forger and all-around criminal improviser; but there's more to Tom Ripley than even he can guess.",
+        "popularity": 3.9247,
+        "poster_path": "/xGVRU34izQwG8YQNfVOSfKPhD3S.jpg",
+        "release_date": "1960-03-10",
+        "title": "Purple Noon",
+        "video": false,
+        "vote_average": 7.577,
+        "vote_count": 585
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

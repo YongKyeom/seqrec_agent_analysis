@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:26:39.189782+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nMF6uj1Sv5dZHfmqOTIVOmDkB0Y.jpg",
+    "genre_ids": [
+      28,
+      18,
+      878,
+      53
+    ],
+    "id": 6950,
+    "original_language": "en",
+    "original_title": "Outbreak",
+    "overview": "A deadly airborne virus finds its way into the USA and starts killing off people at an epidemic rate. Col. Sam Daniels' job is to stop the virus spreading from a small town, which must be quarantined, and to prevent an over reaction by the White House.",
+    "popularity": 12.4844,
+    "poster_path": "/4KymNvlWR0XF0sqX2BWRd9Z3yXR.jpg",
+    "release_date": "1995-03-10",
+    "title": "Outbreak",
+    "video": false,
+    "vote_average": 6.56,
+    "vote_count": 2438
+  },
+  "request": {
+    "query": "Outbreak",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nMF6uj1Sv5dZHfmqOTIVOmDkB0Y.jpg",
+        "genre_ids": [
+          28,
+          18,
+          878,
+          53
+        ],
+        "id": 6950,
+        "original_language": "en",
+        "original_title": "Outbreak",
+        "overview": "A deadly airborne virus finds its way into the USA and starts killing off people at an epidemic rate. Col. Sam Daniels' job is to stop the virus spreading from a small town, which must be quarantined, and to prevent an over reaction by the White House.",
+        "popularity": 12.4844,
+        "poster_path": "/4KymNvlWR0XF0sqX2BWRd9Z3yXR.jpg",
+        "release_date": "1995-03-10",
+        "title": "Outbreak",
+        "video": false,
+        "vote_average": 6.56,
+        "vote_count": 2438
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

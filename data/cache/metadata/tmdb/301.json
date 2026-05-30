@@ -1,0 +1,353 @@
+{
+  "fetched_at": "2026-03-10T14:24:05.104368+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AlgiBrqgx9R21fJVORCDdrti7Z8.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 10806,
+    "original_language": "en",
+    "original_title": "In & Out",
+    "overview": "A midwestern teacher questions his sexuality after a former student makes a comment about him at the Academy Awards.",
+    "popularity": 1.7823,
+    "poster_path": "/jUTQp6cPgfOX4St2WfaeUvxZCts.jpg",
+    "release_date": "1997-09-10",
+    "title": "In & Out",
+    "video": false,
+    "vote_average": 6.457,
+    "vote_count": 737
+  },
+  "request": {
+    "query": "In & Out",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AlgiBrqgx9R21fJVORCDdrti7Z8.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 10806,
+        "original_language": "en",
+        "original_title": "In & Out",
+        "overview": "A midwestern teacher questions his sexuality after a former student makes a comment about him at the Academy Awards.",
+        "popularity": 1.7823,
+        "poster_path": "/jUTQp6cPgfOX4St2WfaeUvxZCts.jpg",
+        "release_date": "1997-09-10",
+        "title": "In & Out",
+        "video": false,
+        "vote_average": 6.457,
+        "vote_count": 737
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ndBaoKQXE8ILYngDr7W7PwWb0M5.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          36
+        ],
+        "id": 656000,
+        "original_language": "zh",
+        "original_title": "大进军2：南线大追歼",
+        "overview": "",
+        "popularity": 0.9848,
+        "poster_path": "/czhZa0LZPuiiLjovG5681t7RSCe.jpg",
+        "release_date": "1997-01-01",
+        "title": "The Great Military March Forward: Pursue and Wipe Out in the South",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8S3tJCaZGovW3P8W97myMhZyS8G.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 217765,
+        "original_language": "is",
+        "original_title": "Stikkfrí",
+        "overview": "A little girl \"kidnaps\" her half-sister in order to get the attention of her father who left her mother years ago for another woman (who gave birth to her half-sister)",
+        "popularity": 0.4489,
+        "poster_path": "/qTh594jvt5hYCs3qYZaJ8IJdzP6.jpg",
+        "release_date": "1997-12-26",
+        "title": "Count Me Out",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vrMDCQoaBlidRk42DciUD9DgIbZ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 152861,
+        "original_language": "sl",
+        "original_title": "Outsider",
+        "overview": "A teenager, son of an army officer moves with his family to Ljubljana in the fall of 1979. In the new surroundings, he'll fall in love, make friends and discover the world of punk rock. The latter will put him into the troubles with his strict father.",
+        "popularity": 0.7149,
+        "poster_path": "/gjqYFT64tUG56sAopi5oTZmpmUP.jpg",
+        "release_date": "1997-02-13",
+        "title": "Outsider",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cTuuVAzOGg7JQwJwytAQIBi3GdD.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 50827,
+        "original_language": "hu",
+        "original_title": "A miniszter félrelép",
+        "overview": "A Minister and the Secretary of the Opposition party go to a 5 star hotel to conduct a secret affair. Their plans are ruined when they discover a corpse lodged in the window of their room.",
+        "popularity": 0.2991,
+        "poster_path": "/xjqUeuSYTqNZC8nU2OqC0PoptB6.jpg",
+        "release_date": "1997-12-11",
+        "title": "Out of Order",
+        "video": false,
+        "vote_average": 5.587,
+        "vote_count": 23
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915685,
+        "original_language": "ja",
+        "original_title": "アウトブレイカー",
+        "overview": "Megumi, who has past as a professional wrestler throws herself into the dark world of professional wrestling while chasing the disappearance of her best friend.",
+        "popularity": 0.1445,
+        "poster_path": "/fnKcqAqIHMmtQzyulvKDegA8ZSl.jpg",
+        "release_date": "1997-10-10",
+        "title": "Outbreaker",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 334435,
+        "original_language": "en",
+        "original_title": "Yatzati L'Hapes Ahavah - Techef Ashuv",
+        "overview": "Dan Katzir's autobiographical film expresses the outcry of his generation, as it struggles to find love and privacy amidst the reality of daily terror and hate. Mr. Katzir, a former officer and paratrooper intimately reveals his loves story with Iris, a charming girl about to begin her army service. A truly poetic film filled with beauty innocence and wisdom. This film is also an important historic document with rare and shocking footage from the era of assassinated prime minister Yitzchak Rabin. Made with much love and humour, this brave film examines Israel's most painful scars.",
+        "popularity": 0.1282,
+        "poster_path": "/ocSrV9X6bJ9r27qpexqpEt7I0Np.jpg",
+        "release_date": "1997-01-02",
+        "title": "Out for Love... Be Back Shortly",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 295633,
+        "original_language": "ru",
+        "original_title": "Out of the Present",
+        "overview": "In May 1991 Soviet cosmonauts Anatoly Artsebarksy and Sergey Krikalev visit space station Mir in space mission Ozon. Artsebarski, the commander, returns to Earth according to plan 5 months later. Krikalev has to stay in space for ten months because of the chaotic political situation in his home country. He left the USSR to return to Russia. The 1991 coup ends an important era.",
+        "popularity": 0.224,
+        "poster_path": "/rRDPB4PboXME6qVtcH5DGauyTHy.jpg",
+        "release_date": "1997-01-06",
+        "title": "Out of the Present",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 783729,
+        "original_language": "fr",
+        "original_title": "La nuit de l'invasion des nains de jardin venus de l'espace",
+        "overview": "Garden gnomes seem so happy, good-natured in your home. But a spaceship lands on Earth and makes the garden gnomes naughty.",
+        "popularity": 0.1191,
+        "poster_path": "/ojAyox3KGoxeLxj75HnqnpWqo7V.jpg",
+        "release_date": "1997-07-01",
+        "title": "The night of the invasion of the garden dwarves from outer space",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 362792,
+        "original_language": "zh",
+        "original_title": "回到凤凰桥",
+        "overview": "Li Hong spends several months in a tiny room no bigger than a closet with four girls from a remote village in Hunan province who have come to Beijing to work as domestics.",
+        "popularity": 0.0143,
+        "poster_path": "/jJVXTYLJG91Fe6h60rHO0SSlvVk.jpg",
+        "release_date": "1997-07-01",
+        "title": "Out of Phoenix Bridge",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1BGWo4R9Ti7R6DcY4hRzOclXqiz.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 1513312,
+        "original_language": "ja",
+        "original_title": "THE DEAD P☆P STARS「OUT...D-DAY 〜狂うために愛する〜」",
+        "overview": "1997.3.14(FRI) SHIBUYA ON AIR EAST.",
+        "popularity": 0.0071,
+        "poster_path": "/yRYVlzuJPJPEzQYHg2tmrnAyzF1.jpg",
+        "release_date": "1997-06-30",
+        "title": "THE DEAD P☆P STARS「OUT...D-DAY ~Kuruu Tame ni Aisuru~」",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10770,
+          18
+        ],
+        "id": 1641945,
+        "original_language": "sr",
+        "original_title": "Naša Engleskinja",
+        "overview": "Movie about Englishwoman in Serbia during First World war.",
+        "popularity": 0.0256,
+        "poster_path": "/9BziLADBrb814WDVnXiwZUqSDyw.jpg",
+        "release_date": "1997-01-01",
+        "title": "Out Englishwoman",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tsSWHgaFlzzkp3o976juBZbmcs2.jpg",
+        "genre_ids": [
+          28,
+          80,
+          878
+        ],
+        "id": 754,
+        "original_language": "en",
+        "original_title": "Face/Off",
+        "overview": "In order to foil a terrorist plot, an FBI agent undergoes facial transplant surgery and assumes the identity of a criminal mastermind. The plan turns sour when the criminal wakes up prematurely and seeks revenge.",
+        "popularity": 8.6967,
+        "poster_path": "/69Xzn8UdPbVnmqSChKz2RTpoNfB.jpg",
+        "release_date": "1997-06-27",
+        "title": "Face/Off",
+        "video": false,
+        "vote_average": 7.052,
+        "vote_count": 5787
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/t9HN9ScASWf9RSLEoAukRbeDMKq.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 18167,
+        "original_language": "en",
+        "original_title": "Another 9 1/2 Weeks",
+        "overview": "Despondent at losing his lover, a man wanders the streets of Paris and has an affair with her kinky friend.",
+        "popularity": 1.3909,
+        "poster_path": "/lbQjiB1KTCX1Tmrby7CV7tP5Yq5.jpg",
+        "release_date": "1997-06-12",
+        "title": "Another 9 1/2 Weeks",
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 100
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wSm5McaHSAyOx4gGRYdlDHzj00y.jpg",
+        "genre_ids": [
+          878,
+          35,
+          80
+        ],
+        "id": 816,
+        "original_language": "en",
+        "original_title": "Austin Powers: International Man of Mystery",
+        "overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+        "popularity": 8.7657,
+        "poster_path": "/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
+        "release_date": "1997-05-02",
+        "title": "Austin Powers: International Man of Mystery",
+        "video": false,
+        "vote_average": 6.59,
+        "vote_count": 3718
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bWpk3hGj95bDxDVk4pvU2K7tN0H.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          35,
+          878,
+          12
+        ],
+        "id": 530,
+        "original_language": "en",
+        "original_title": "A Grand Day Out",
+        "overview": "Wallace and Gromit have run out of cheese, and this provides an excellent excuse for the duo to take their holiday to the moon, where, as everyone knows, there is ample cheese.",
+        "popularity": 18.4738,
+        "poster_path": "/h5e3r12VwfUotN36fBr1DNeCD4n.jpg",
+        "release_date": "1990-05-18",
+        "title": "A Grand Day Out",
+        "video": false,
+        "vote_average": 7.483,
+        "vote_count": 984
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878,
+          28
+        ],
+        "id": 322594,
+        "original_language": "ko",
+        "original_title": "파워킹",
+        "overview": "On the peaceful star of Andromeda, the reign of terror begins when the emperor of darkness, Lucas, takes over the planet. Lucas takes King Gaus hostage. Princess Shou Shou, Gaus' daughter and her protector, Sally the warrior, make a narrow escape to earth. Lucas sends his soldiers to capture the princess. At the same time, Young-gu and Yang-gu on earth are testing their new invention. The princess and Sally escape the soldiers and take refuge in Young-gu's house. The princess had escaped with a necklace that has the power to make the Power King with a good-hearted person. They try it on Yang-gu but it is Young-gu who turns into the Power King. Lucas sends Sanal, Lucifer and Monster to kill the Power King.",
+        "popularity": 2.7201,
+        "poster_path": "/pZOiIhqZFA7PgyWhDSPTA3ryFCm.jpg",
+        "release_date": "1995-07-18",
+        "title": "Power King",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 17
+  },
+  "status": "matched"
+}

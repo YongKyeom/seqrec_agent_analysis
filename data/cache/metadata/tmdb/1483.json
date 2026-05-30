@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:21:30.406439+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uhhtglfXNaTavkKtjer38qHLfVi.jpg",
+    "genre_ids": [
+      12,
+      28,
+      18
+    ],
+    "id": 9313,
+    "original_language": "en",
+    "original_title": "The Man in the Iron Mask",
+    "overview": "Years have passed since the Three Musketeers, Aramis, Athos and Porthos, have fought together with their friend, D'Artagnan. But with the tyrannical King Louis using his power to wreak havoc in the kingdom while his twin brother, Philippe, remains imprisoned, the Musketeers reunite to abduct Louis and replace him with Philippe.",
+    "popularity": 11.3933,
+    "poster_path": "/tSLWIX3NzqFPWNMNX7FfeExHCRk.jpg",
+    "release_date": "1998-03-12",
+    "title": "The Man in the Iron Mask",
+    "video": false,
+    "vote_average": 6.646,
+    "vote_count": 4079
+  },
+  "request": {
+    "query": "The Man in the Iron Mask",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uhhtglfXNaTavkKtjer38qHLfVi.jpg",
+        "genre_ids": [
+          12,
+          28,
+          18
+        ],
+        "id": 9313,
+        "original_language": "en",
+        "original_title": "The Man in the Iron Mask",
+        "overview": "Years have passed since the Three Musketeers, Aramis, Athos and Porthos, have fought together with their friend, D'Artagnan. But with the tyrannical King Louis using his power to wreak havoc in the kingdom while his twin brother, Philippe, remains imprisoned, the Musketeers reunite to abduct Louis and replace him with Philippe.",
+        "popularity": 11.3933,
+        "poster_path": "/tSLWIX3NzqFPWNMNX7FfeExHCRk.jpg",
+        "release_date": "1998-03-12",
+        "title": "The Man in the Iron Mask",
+        "video": false,
+        "vote_average": 6.646,
+        "vote_count": 4079
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          12,
+          36
+        ],
+        "id": 422241,
+        "original_language": "en",
+        "original_title": "The Man in the Iron Mask",
+        "overview": "Years have passed since the Three Musketeers, Aramis, Athos and Porthos, have fought together with their friend, D'Artagnan. But with the tyrannical King Louis using his power to wreak havoc in the kingdom while his twin brother, Philippe, remains imprisoned, the Musketeers reunite to abduct Louis and replace him with Philippe.",
+        "popularity": 3.2364,
+        "poster_path": "/4TslLkfynIwGKFr69s9ElOo7HT3.jpg",
+        "release_date": "1998-02-05",
+        "title": "The Man in the Iron Mask",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:10.713835+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8WIP9kz086QRulB3au9k1wxzVjv.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 8866,
+    "original_language": "en",
+    "original_title": "The Truth About Cats & Dogs",
+    "overview": "A successful veterinarian and radio show host with low self-esteem asks her model friend to impersonate her when a handsome man wants to see her.",
+    "popularity": 10.4187,
+    "poster_path": "/iECTzpGdAMrkEeoYvuYsCxdmW2G.jpg",
+    "release_date": "1996-04-26",
+    "title": "The Truth About Cats & Dogs",
+    "video": false,
+    "vote_average": 6.068,
+    "vote_count": 340
+  },
+  "request": {
+    "query": "The Truth About Cats & Dogs",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8WIP9kz086QRulB3au9k1wxzVjv.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 8866,
+        "original_language": "en",
+        "original_title": "The Truth About Cats & Dogs",
+        "overview": "A successful veterinarian and radio show host with low self-esteem asks her model friend to impersonate her when a handsome man wants to see her.",
+        "popularity": 10.4187,
+        "poster_path": "/iECTzpGdAMrkEeoYvuYsCxdmW2G.jpg",
+        "release_date": "1996-04-26",
+        "title": "The Truth About Cats & Dogs",
+        "video": false,
+        "vote_average": 6.068,
+        "vote_count": 340
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

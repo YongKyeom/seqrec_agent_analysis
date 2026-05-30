@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:21:41.202062+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bDuosrdJBpHvNMD9pzWQcD4ldBv.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18,
+      10751
+    ],
+    "id": 27985,
+    "original_language": "en",
+    "original_title": "Far from Home: The Adventures of Yellow Dog",
+    "overview": "Teenager Angus adopts a stray dog and names him Yellow. Several days later, while travelling along the coast of British Columbia with Angus's father, John, the boy and dog become stranded when turbulent waters capsize their boat. Angus's parents relentlessly badger rescue teams. Angus, schooled by his father in wilderness survival skills, and assisted by the intelligent Yellow Dog, tries to attract rescuers.",
+    "popularity": 11.6485,
+    "poster_path": "/bHtNHOiSmfX1KlJwc9Jvc8sYcjB.jpg",
+    "release_date": "1995-01-13",
+    "title": "Far from Home: The Adventures of Yellow Dog",
+    "video": false,
+    "vote_average": 6.179,
+    "vote_count": 95
+  },
+  "request": {
+    "query": "Far From Home: The Adventures of Yellow Dog",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bDuosrdJBpHvNMD9pzWQcD4ldBv.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          10751
+        ],
+        "id": 27985,
+        "original_language": "en",
+        "original_title": "Far from Home: The Adventures of Yellow Dog",
+        "overview": "Teenager Angus adopts a stray dog and names him Yellow. Several days later, while travelling along the coast of British Columbia with Angus's father, John, the boy and dog become stranded when turbulent waters capsize their boat. Angus's parents relentlessly badger rescue teams. Angus, schooled by his father in wilderness survival skills, and assisted by the intelligent Yellow Dog, tries to attract rescuers.",
+        "popularity": 11.6485,
+        "poster_path": "/bHtNHOiSmfX1KlJwc9Jvc8sYcjB.jpg",
+        "release_date": "1995-01-13",
+        "title": "Far from Home: The Adventures of Yellow Dog",
+        "video": false,
+        "vote_average": 6.179,
+        "vote_count": 95
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

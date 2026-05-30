@@ -1,0 +1,69 @@
+{
+  "fetched_at": "2026-03-10T14:21:58.789690+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uVTEJPLof6fizkWvmhxEprut9oQ.jpg",
+    "genre_ids": [
+      35,
+      878
+    ],
+    "id": 11561,
+    "original_language": "en",
+    "original_title": "Sleeper",
+    "overview": "Miles Monroe, a clarinet-playing health food store proprietor, is revived out of cryostasis 200 years into a future world in order to help rebels fight an oppressive government regime.",
+    "popularity": 1.5717,
+    "poster_path": "/YTYSziZZP5aXt5CDvdEMwKDzme.jpg",
+    "release_date": "1973-12-17",
+    "title": "Sleeper",
+    "video": false,
+    "vote_average": 6.866,
+    "vote_count": 831
+  },
+  "request": {
+    "query": "Sleeper",
+    "year": 1973
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uVTEJPLof6fizkWvmhxEprut9oQ.jpg",
+        "genre_ids": [
+          35,
+          878
+        ],
+        "id": 11561,
+        "original_language": "en",
+        "original_title": "Sleeper",
+        "overview": "Miles Monroe, a clarinet-playing health food store proprietor, is revived out of cryostasis 200 years into a future world in order to help rebels fight an oppressive government regime.",
+        "popularity": 1.5717,
+        "poster_path": "/YTYSziZZP5aXt5CDvdEMwKDzme.jpg",
+        "release_date": "1973-12-17",
+        "title": "Sleeper",
+        "video": false,
+        "vote_average": 6.866,
+        "vote_count": 831
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 541058,
+        "original_language": "en",
+        "original_title": "The Sound Sleeper",
+        "overview": "A woman has a late night tryst with a dark turn",
+        "popularity": 0.2579,
+        "poster_path": "/mO1oLVEdNbpXAL06ODtNKb3NYKP.jpg",
+        "release_date": "1973-01-01",
+        "title": "The Sound Sleeper",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

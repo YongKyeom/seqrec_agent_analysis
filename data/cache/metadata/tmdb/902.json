@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T16:20:57.940501+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hXsy4XCCHrUk81XoRhcooyWejao.jpg",
+    "genre_ids": [
+      35,
+      80
+    ],
+    "id": 115,
+    "original_language": "en",
+    "original_title": "The Big Lebowski",
+    "overview": "Jeffrey 'The Dude' Lebowski, a Los Angeles slacker who only wants to bowl and drink White Russians, is mistaken for another Jeffrey Lebowski, a wheelchair-bound millionaire, and finds himself dragged into a strange series of events involving nihilists, adult film producers, ferrets, errant toes, and large sums of money.",
+    "popularity": 10.8635,
+    "poster_path": "/9mprbw31MGdd66LR0AQKoDMoFRv.jpg",
+    "release_date": "1998-03-06",
+    "title": "The Big Lebowski",
+    "video": false,
+    "vote_average": 7.84,
+    "vote_count": 11995
+  },
+  "request": {
+    "query": "The Big Lebowski",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hXsy4XCCHrUk81XoRhcooyWejao.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 115,
+        "original_language": "en",
+        "original_title": "The Big Lebowski",
+        "overview": "Jeffrey 'The Dude' Lebowski, a Los Angeles slacker who only wants to bowl and drink White Russians, is mistaken for another Jeffrey Lebowski, a wheelchair-bound millionaire, and finds himself dragged into a strange series of events involving nihilists, adult film producers, ferrets, errant toes, and large sums of money.",
+        "popularity": 10.8635,
+        "poster_path": "/9mprbw31MGdd66LR0AQKoDMoFRv.jpg",
+        "release_date": "1998-03-06",
+        "title": "The Big Lebowski",
+        "video": false,
+        "vote_average": 7.84,
+        "vote_count": 11995
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jhs5M161T16jSTGVw5iL6rWD4Wn.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 763400,
+        "original_language": "en",
+        "original_title": "The Making of 'The Big Lebowski'",
+        "overview": "A short documentary about the production of \"The Big Lebowski\" (1998).",
+        "popularity": 0.288,
+        "poster_path": "/rRwaCTF777WaBlrVxtuBic43oqC.jpg",
+        "release_date": "1998-10-27",
+        "title": "The Making of 'The Big Lebowski'",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

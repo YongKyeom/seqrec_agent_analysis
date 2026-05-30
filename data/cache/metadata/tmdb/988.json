@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:45.035366+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9OIONHl9OBmQLbUHaPcnNtEDvF0.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 17894,
+    "original_language": "en",
+    "original_title": "The Beautician and the Beast",
+    "overview": "A New York City beautician is mistakenly hired as the school teacher for the children of the president of a small Eastern European country.",
+    "popularity": 1.3574,
+    "poster_path": "/s2RaTrqoPvD4eYEaZCyF0zFbbpV.jpg",
+    "release_date": "1997-02-07",
+    "title": "The Beautician and the Beast",
+    "video": false,
+    "vote_average": 6.731,
+    "vote_count": 368
+  },
+  "request": {
+    "query": "The Beautician and the Beast",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9OIONHl9OBmQLbUHaPcnNtEDvF0.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 17894,
+        "original_language": "en",
+        "original_title": "The Beautician and the Beast",
+        "overview": "A New York City beautician is mistakenly hired as the school teacher for the children of the president of a small Eastern European country.",
+        "popularity": 1.3574,
+        "poster_path": "/s2RaTrqoPvD4eYEaZCyF0zFbbpV.jpg",
+        "release_date": "1997-02-07",
+        "title": "The Beautician and the Beast",
+        "video": false,
+        "vote_average": 6.731,
+        "vote_count": 368
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

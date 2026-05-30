@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T16:22:05.248050+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Snow White and the Seven Dwarfs",
+    "year": 1937
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4yWayBvwl9gHXaWrDrAslxjL7mh.jpg",
+        "genre_ids": [
+          14,
+          16,
+          10751
+        ],
+        "id": 408,
+        "original_language": "en",
+        "original_title": "Snow White and the Seven Dwarfs",
+        "overview": "A beautiful girl, Snow White, takes refuge in the forest in the house of seven dwarfs to hide from her stepmother, the wicked Queen. The Queen is jealous because she wants to be known as \"the fairest in the land,\" and Snow White's beauty surpasses her own.",
+        "popularity": 10.8943,
+        "poster_path": "/3VAHfuNb6Z7UiW12iYKANSPBl8m.jpg",
+        "release_date": "1938-01-14",
+        "title": "Snow White and the Seven Dwarfs",
+        "video": false,
+        "vote_average": 7.123,
+        "vote_count": 7910
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T14:18:05.649946+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nV6quaSNz9fY1AeIlvd631zG7vl.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 12280,
+    "original_language": "en",
+    "original_title": "The Paper",
+    "overview": "Henry Hackett is the workaholic editor of a New York City tabloid. He loves his job, but the long hours and low pay are leading to discontent. Also, publisher Bernie White faces financial straits, and has hatchet-man Alicia Clark—Henry's nemesis—impose unpopular cutbacks.",
+    "popularity": 5.1551,
+    "poster_path": "/pGPrFbucRLwVtCKCeinwAklAl0l.jpg",
+    "release_date": "1994-03-18",
+    "title": "The Paper",
+    "video": false,
+    "vote_average": 6.59,
+    "vote_count": 229
+  },
+  "request": {
+    "query": "The Paper",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nV6quaSNz9fY1AeIlvd631zG7vl.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 12280,
+        "original_language": "en",
+        "original_title": "The Paper",
+        "overview": "Henry Hackett is the workaholic editor of a New York City tabloid. He loves his job, but the long hours and low pay are leading to discontent. Also, publisher Bernie White faces financial straits, and has hatchet-man Alicia Clark—Henry's nemesis—impose unpopular cutbacks.",
+        "popularity": 5.1551,
+        "poster_path": "/pGPrFbucRLwVtCKCeinwAklAl0l.jpg",
+        "release_date": "1994-03-18",
+        "title": "The Paper",
+        "video": false,
+        "vote_average": 6.59,
+        "vote_count": 229
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/r306ZI0LYIc7ilX1aRNZ08uDg8M.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 63725,
+        "original_language": "en",
+        "original_title": "The Paperboy",
+        "overview": "A homicidal twelve-year-old paperboy becomes obsessed with a woman and her daughter next-door, and he'll do anything to make his fantasy of the \"perfect family\" come alive.",
+        "popularity": 0.6094,
+        "poster_path": "/xklwDWqhvcBTNy1gg6g1kN6WFOV.jpg",
+        "release_date": "1994-11-16",
+        "title": "The Paperboy",
+        "video": false,
+        "vote_average": 4.393,
+        "vote_count": 28
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

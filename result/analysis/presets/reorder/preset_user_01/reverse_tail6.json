@@ -1,0 +1,2054 @@
+{
+  "analysis_tags": [
+    "reorder",
+    "reverse"
+  ],
+  "attention_focus_summary": "attention 중심은 일부 유지됐지만 최종 focus는 The Celluloid Closet 쪽에서 Desperate Measures 쪽으로 이동했다. 공통 focus는 Gigi, The Adventures of Priscilla, Queen of the Desert였다.",
+  "case_id": "reverse_tail6",
+  "case_title": "최근 6편 순서 반전",
+  "compare_response": {
+    "after_recommendations": [
+      {
+        "canonical_title": "Touch of Evil",
+        "genres": [
+          "Crime",
+          "Film-Noir",
+          "Thriller"
+        ],
+        "internal_item_id": 646,
+        "movielens_movie_id": "653",
+        "overview": "A border-town bombing draws Mexican investigator Miguel Vargas into a corruption-ridden police investigation led by crooked captain Hank Quinlan, setting off a deadly struggle over power, justice, and truth.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg",
+        "rank": 1,
+        "raw_title": "Touch of Evil (1958)",
+        "release_year": 1958,
+        "score": 4.230609
+      },
+      {
+        "canonical_title": "Cold Comfort Farm",
+        "genres": [
+          "Comedy"
+        ],
+        "internal_item_id": 116,
+        "movielens_movie_id": "116",
+        "overview": "In this adaptation of the satirical British novel, Flora Poste, a plucky London society girl orphaned at age 19, finds a new home with some rough relatives, the Starkadders of Cold Comfort Farm. With a take-charge attitude and some encouragement from her mischievous friend, Mary, Flora changes the Starkadders' lives forever when she settles into their rustic estate, bringing the backward clan up to date and finding inspiration for her novel in the process.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/fkPm7MQhn3YqcRDM9qFDKNHiw7D.jpg",
+        "rank": 2,
+        "raw_title": "Cold Comfort Farm (1995)",
+        "release_year": 1995,
+        "score": 4.186683
+      },
+      {
+        "canonical_title": "Braindead",
+        "genres": [
+          "Comedy",
+          "Horror"
+        ],
+        "internal_item_id": 831,
+        "movielens_movie_id": "853",
+        "overview": "When a Sumatran rat-monkey bites Lionel Cosgrove's mother, she's transformed into a zombie and begins killing (and transforming) the entire town while Lionel races to keep things under control.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/pa39D8TQs6aNw3hiUs4jLjHVUB0.jpg",
+        "rank": 3,
+        "raw_title": "Braindead (1992)",
+        "release_year": 1992,
+        "score": 4.166568
+      },
+      {
+        "canonical_title": "Absolute Power",
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 290,
+        "movielens_movie_id": "291",
+        "overview": "A master thief coincidentally is robbing a house where a murder—in which the President of the United States is involved—occurs in front of his eyes. He is forced to run, while holding evidence that could convict the President.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/izvyt3cxlilhbYwybTOteDWqf99.jpg",
+        "rank": 4,
+        "raw_title": "Absolute Power (1997)",
+        "release_year": 1997,
+        "score": 4.161793
+      },
+      {
+        "canonical_title": "The Wizard of Oz",
+        "genres": [
+          "Adventure",
+          "Children's",
+          "Drama",
+          "Musical"
+        ],
+        "internal_item_id": 131,
+        "movielens_movie_id": "132",
+        "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/hpjssLLLrYuefDqR2iAl8wYUxy9.jpg",
+        "rank": 5,
+        "raw_title": "Wizard of Oz, The (1939)",
+        "release_year": 1939,
+        "score": 4.129052
+      },
+      {
+        "canonical_title": "GoldenEye",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Thriller"
+        ],
+        "internal_item_id": 2,
+        "movielens_movie_id": "2",
+        "overview": "When a powerful satellite system falls into the hands of Alec Trevelyan, AKA Agent 006, a former ally-turned-enemy, only James Bond can save the world from a dangerous space weapon that -- in one short pulse -- could destroy the earth! As Bond squares off against his former compatriot, he also battles Xenia Onatopp, an assassin who uses pleasure as her ultimate weapon.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
+        "rank": 6,
+        "raw_title": "GoldenEye (1995)",
+        "release_year": 1995,
+        "score": 4.088256
+      },
+      {
+        "canonical_title": "Basic Instinct",
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 158,
+        "movielens_movie_id": "159",
+        "overview": "Catherine, a novelist with an insatiable sexual appetite, becomes a prime suspect when her boyfriend is brutally murdered -- a crime she had described in her latest story.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+        "rank": 7,
+        "raw_title": "Basic Instinct (1992)",
+        "release_year": 1992,
+        "score": 4.006239
+      },
+      {
+        "canonical_title": "Eye for an Eye",
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 942,
+        "movielens_movie_id": "974",
+        "overview": "It's fire and brimstone time as grieving mother Karen McCann takes justice into her own hands when a kangaroo court in Los Angeles fails to convict Robert Doob, the monster who raped and murdered her 17-year-old daughter.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/y2lZSdJ1o0VvLegTw3ad6KFtxra.jpg",
+        "rank": 8,
+        "raw_title": "Eye for an Eye (1996)",
+        "release_year": 1996,
+        "score": 3.986363
+      },
+      {
+        "canonical_title": "Sgt. Bilko",
+        "genres": [
+          "Comedy"
+        ],
+        "internal_item_id": 105,
+        "movielens_movie_id": "105",
+        "overview": "The US army is known for churning out lean mean fighting machines intent on protecting our great nation. Sergeant Ernie Bilko is the leader of a ragtag group of the sorriest soldiers ever to enlist in the armed forces.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/q4zmVdQq35ZBj8uyxsU2RCPOQxo.jpg",
+        "rank": 9,
+        "raw_title": "Sgt. Bilko (1996)",
+        "release_year": 1996,
+        "score": 3.976148
+      },
+      {
+        "canonical_title": "Striking Distance",
+        "genres": [
+          "Action"
+        ],
+        "internal_item_id": 396,
+        "movielens_movie_id": "397",
+        "overview": "Coming from a police family, Tom Hardy ends up fighting his uncle after the murder of his father. Tom believes the killer is another cop, and goes on the record with his allegations. Demoted to water-way duty Tom, along with new partner Jo Christman, navigate the three rivers looking for clues and discovering bodies. This time the victims are women Tom knows, he must find the killer to prove his innocence.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+        "rank": 10,
+        "raw_title": "Striking Distance (1993)",
+        "release_year": 1993,
+        "score": 3.969736
+      }
+    ],
+    "agent_result": null,
+    "attentions": [
+      {
+        "item_ids": [
+          96,
+          356,
+          25,
+          598,
+          299,
+          78,
+          670,
+          46,
+          1070,
+          1072,
+          84,
+          407,
+          90,
+          1311,
+          347,
+          800,
+          381,
+          605,
+          140
+        ],
+        "source": "original",
+        "weights": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.00163,
+            0.99837,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            7e-06,
+            0.265935,
+            0.734058,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            5.8e-05,
+            0.184758,
+            0.297452,
+            0.517732,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            9.5e-05,
+            0.112509,
+            0.173966,
+            0.24873,
+            0.4647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.1e-05,
+            0.097997,
+            0.12171,
+            0.230313,
+            0.476845,
+            0.073114,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.003586,
+            0.085839,
+            0.085219,
+            0.125533,
+            0.228194,
+            0.089836,
+            0.381793,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.274126,
+            0.049866,
+            0.060102,
+            0.080664,
+            0.136123,
+            0.088201,
+            0.152062,
+            0.158856,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.011576,
+            0.043683,
+            0.057601,
+            0.062995,
+            0.131929,
+            0.047325,
+            0.210349,
+            0.160812,
+            0.273731,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            6.6e-05,
+            0.032755,
+            0.052681,
+            0.071299,
+            0.114334,
+            0.038686,
+            0.17942,
+            0.087745,
+            0.306056,
+            0.116959,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000862,
+            0.042602,
+            0.041382,
+            0.069523,
+            0.065541,
+            0.029304,
+            0.150435,
+            0.136749,
+            0.209565,
+            0.131379,
+            0.122657,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            7e-05,
+            0.018509,
+            0.030712,
+            0.042734,
+            0.113129,
+            0.026198,
+            0.140871,
+            0.059579,
+            0.190889,
+            0.11243,
+            0.127865,
+            0.137015,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.01245,
+            0.028552,
+            0.02705,
+            0.045382,
+            0.064223,
+            0.038302,
+            0.091649,
+            0.095084,
+            0.172977,
+            0.13791,
+            0.17788,
+            0.048096,
+            0.060444,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.979548,
+            0.000816,
+            0.000383,
+            0.000471,
+            0.000143,
+            0.000494,
+            0.000279,
+            0.000886,
+            0.000335,
+            0.00048,
+            0.000825,
+            4.9e-05,
+            0.001486,
+            0.013804,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.145642,
+            0.076843,
+            0.022194,
+            0.04936,
+            0.007957,
+            0.021114,
+            0.005342,
+            0.029184,
+            0.022723,
+            0.09944,
+            0.051844,
+            0.014318,
+            0.059337,
+            0.007582,
+            0.38712,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.001126,
+            0.021997,
+            0.018618,
+            0.035138,
+            0.040447,
+            0.052837,
+            0.022544,
+            0.018804,
+            0.199856,
+            0.271881,
+            0.211197,
+            0.069498,
+            0.021674,
+            0.012238,
+            0.000226,
+            0.00192,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.021188,
+            0.133664,
+            0.071855,
+            0.131693,
+            0.02784,
+            0.039482,
+            0.012478,
+            0.030251,
+            0.034359,
+            0.211286,
+            0.085834,
+            0.074373,
+            0.050157,
+            0.004948,
+            0.01701,
+            0.040748,
+            0.012836,
+            0.0,
+            0.0
+          ],
+          [
+            0.006847,
+            0.064004,
+            0.036221,
+            0.076948,
+            0.029605,
+            0.058757,
+            0.015847,
+            0.024764,
+            0.073805,
+            0.320619,
+            0.17272,
+            0.043821,
+            0.055663,
+            0.003158,
+            0.001091,
+            0.011387,
+            0.001582,
+            0.003162,
+            0.0
+          ],
+          [
+            0.072876,
+            0.015655,
+            0.00383,
+            0.009869,
+            0.001977,
+            0.006885,
+            0.001238,
+            0.005446,
+            0.006029,
+            0.026153,
+            0.020354,
+            0.002051,
+            0.020168,
+            0.001649,
+            0.128893,
+            0.297974,
+            0.131888,
+            0.206514,
+            0.040551
+          ]
+        ]
+      },
+      {
+        "item_ids": [
+          96,
+          356,
+          25,
+          598,
+          299,
+          78,
+          670,
+          46,
+          1070,
+          1072,
+          84,
+          407,
+          90,
+          140,
+          605,
+          381,
+          800,
+          347,
+          1311
+        ],
+        "source": "edited",
+        "weights": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.00163,
+            0.99837,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            7e-06,
+            0.265935,
+            0.734058,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            5.8e-05,
+            0.184758,
+            0.297452,
+            0.517732,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            9.5e-05,
+            0.112509,
+            0.173966,
+            0.24873,
+            0.4647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.1e-05,
+            0.097997,
+            0.12171,
+            0.230313,
+            0.476845,
+            0.073114,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.003586,
+            0.085839,
+            0.085219,
+            0.125533,
+            0.228194,
+            0.089836,
+            0.381793,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.274126,
+            0.049866,
+            0.060102,
+            0.080664,
+            0.136123,
+            0.088201,
+            0.152062,
+            0.158856,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.011576,
+            0.043683,
+            0.057601,
+            0.062995,
+            0.131929,
+            0.047325,
+            0.210349,
+            0.160812,
+            0.273731,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            6.6e-05,
+            0.032755,
+            0.052681,
+            0.071299,
+            0.114334,
+            0.038686,
+            0.17942,
+            0.087745,
+            0.306056,
+            0.116959,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000862,
+            0.042602,
+            0.041382,
+            0.069523,
+            0.065541,
+            0.029304,
+            0.150435,
+            0.136749,
+            0.209565,
+            0.131379,
+            0.122657,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            7e-05,
+            0.018509,
+            0.030712,
+            0.042734,
+            0.113129,
+            0.026198,
+            0.140871,
+            0.059579,
+            0.190889,
+            0.11243,
+            0.127865,
+            0.137015,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.01245,
+            0.028552,
+            0.02705,
+            0.045382,
+            0.064223,
+            0.038302,
+            0.091649,
+            0.095084,
+            0.172977,
+            0.13791,
+            0.17788,
+            0.048096,
+            0.060444,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.195367,
+            0.07765,
+            0.020162,
+            0.052583,
+            0.012842,
+            0.03638,
+            0.008905,
+            0.032155,
+            0.042717,
+            0.149846,
+            0.118593,
+            0.013324,
+            0.109594,
+            0.129882,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.001408,
+            0.046234,
+            0.031424,
+            0.065781,
+            0.035815,
+            0.053417,
+            0.022262,
+            0.021946,
+            0.09755,
+            0.330214,
+            0.190601,
+            0.058889,
+            0.043528,
+            0.000192,
+            0.000739,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.006792,
+            0.116152,
+            0.075327,
+            0.131225,
+            0.03905,
+            0.042064,
+            0.017417,
+            0.0277,
+            0.045944,
+            0.237974,
+            0.105619,
+            0.105563,
+            0.042137,
+            0.000655,
+            0.003694,
+            0.002685,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000594,
+            0.030232,
+            0.027102,
+            0.048078,
+            0.04573,
+            0.057524,
+            0.020716,
+            0.015053,
+            0.158485,
+            0.293669,
+            0.185344,
+            0.097289,
+            0.019297,
+            5.7e-05,
+            0.000233,
+            8.8e-05,
+            0.000509,
+            0.0,
+            0.0
+          ],
+          [
+            0.098696,
+            0.043842,
+            0.013377,
+            0.027001,
+            0.004101,
+            0.011499,
+            0.002255,
+            0.011828,
+            0.008536,
+            0.044224,
+            0.022488,
+            0.006968,
+            0.026221,
+            0.016479,
+            0.112207,
+            0.076008,
+            0.257115,
+            0.217155,
+            0.0
+          ],
+          [
+            0.021648,
+            2.6e-05,
+            9e-06,
+            1.3e-05,
+            1e-06,
+            8e-06,
+            2e-06,
+            1.1e-05,
+            3e-06,
+            1.2e-05,
+            1e-05,
+            1e-06,
+            2.6e-05,
+            0.023419,
+            0.103478,
+            0.105215,
+            0.097839,
+            0.646099,
+            0.00218
+          ]
+        ]
+      }
+    ],
+    "before_recommendations": [
+      {
+        "canonical_title": "Touch of Evil",
+        "genres": [
+          "Crime",
+          "Film-Noir",
+          "Thriller"
+        ],
+        "internal_item_id": 646,
+        "movielens_movie_id": "653",
+        "overview": "A border-town bombing draws Mexican investigator Miguel Vargas into a corruption-ridden police investigation led by crooked captain Hank Quinlan, setting off a deadly struggle over power, justice, and truth.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg",
+        "rank": 1,
+        "raw_title": "Touch of Evil (1958)",
+        "release_year": 1958,
+        "score": 5.262092
+      },
+      {
+        "canonical_title": "Basic Instinct",
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 158,
+        "movielens_movie_id": "159",
+        "overview": "Catherine, a novelist with an insatiable sexual appetite, becomes a prime suspect when her boyfriend is brutally murdered -- a crime she had described in her latest story.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+        "rank": 2,
+        "raw_title": "Basic Instinct (1992)",
+        "release_year": 1992,
+        "score": 5.128498
+      },
+      {
+        "canonical_title": "Three Colors: White",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 61,
+        "movielens_movie_id": "61",
+        "overview": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/fdIet3NSa27gobMbaUml66oCQNT.jpg",
+        "rank": 3,
+        "raw_title": "Three Colors: White (1994)",
+        "release_year": 1994,
+        "score": 5.042279
+      },
+      {
+        "canonical_title": "Sgt. Bilko",
+        "genres": [
+          "Comedy"
+        ],
+        "internal_item_id": 105,
+        "movielens_movie_id": "105",
+        "overview": "The US army is known for churning out lean mean fighting machines intent on protecting our great nation. Sergeant Ernie Bilko is the leader of a ragtag group of the sorriest soldiers ever to enlist in the armed forces.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/q4zmVdQq35ZBj8uyxsU2RCPOQxo.jpg",
+        "rank": 4,
+        "raw_title": "Sgt. Bilko (1996)",
+        "release_year": 1996,
+        "score": 4.848464
+      },
+      {
+        "canonical_title": "A Time to Kill",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 281,
+        "movielens_movie_id": "282",
+        "overview": "A young lawyer defends a black man accused of murdering two white men who raped his 10-year-old daughter, sparking a rebirth of the KKK.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/w8UCke112E9jrhjKcwG32kyhTx5.jpg",
+        "rank": 5,
+        "raw_title": "Time to Kill, A (1996)",
+        "release_year": 1996,
+        "score": 4.819107
+      },
+      {
+        "canonical_title": "Snow White and the Seven Dwarfs",
+        "genres": [
+          "Animation",
+          "Children's",
+          "Musical"
+        ],
+        "internal_item_id": 99,
+        "movielens_movie_id": "99",
+        "overview": null,
+        "poster_url": null,
+        "rank": 6,
+        "raw_title": "Snow White and the Seven Dwarfs (1937)",
+        "release_year": 1937,
+        "score": 4.785915
+      },
+      {
+        "canonical_title": "The Replacement Killers",
+        "genres": [
+          "Action",
+          "Thriller"
+        ],
+        "internal_item_id": 743,
+        "movielens_movie_id": "752",
+        "overview": "Hired assassin John Lee is asked by Chinatown crime boss Terence Wei to murder the young son of policeman Stan Zedkov. Lee has the boy in his sights, but his conscience gets the better of him, and he spares the child's life. Afraid that Wei will take revenge on his family in China, Lee seeks out expert forger Meg Coburn to obtain the passport he needs to get out of the country, but a band of replacement killers is soon on his trail.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/5JAVd0lYhkB2dsDtt84Qt6grNIn.jpg",
+        "rank": 7,
+        "raw_title": "Replacement Killers, The (1998)",
+        "release_year": 1998,
+        "score": 4.75724
+      },
+      {
+        "canonical_title": "GoldenEye",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Thriller"
+        ],
+        "internal_item_id": 2,
+        "movielens_movie_id": "2",
+        "overview": "When a powerful satellite system falls into the hands of Alec Trevelyan, AKA Agent 006, a former ally-turned-enemy, only James Bond can save the world from a dangerous space weapon that -- in one short pulse -- could destroy the earth! As Bond squares off against his former compatriot, he also battles Xenia Onatopp, an assassin who uses pleasure as her ultimate weapon.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
+        "rank": 8,
+        "raw_title": "GoldenEye (1995)",
+        "release_year": 1995,
+        "score": 4.720042
+      },
+      {
+        "canonical_title": "Absolute Power",
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 290,
+        "movielens_movie_id": "291",
+        "overview": "A master thief coincidentally is robbing a house where a murder—in which the President of the United States is involved—occurs in front of his eyes. He is forced to run, while holding evidence that could convict the President.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/izvyt3cxlilhbYwybTOteDWqf99.jpg",
+        "rank": 9,
+        "raw_title": "Absolute Power (1997)",
+        "release_year": 1997,
+        "score": 4.708884
+      },
+      {
+        "canonical_title": "Dolores Claiborne",
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 44,
+        "movielens_movie_id": "44",
+        "overview": null,
+        "poster_url": null,
+        "rank": 10,
+        "raw_title": "Dolores Claiborne (1994)",
+        "release_year": 1994,
+        "score": 4.684942
+      }
+    ],
+    "edited_sequence": [
+      {
+        "canonical_title": "Terminator 2: Judgment Day",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "internal_item_id": 96,
+        "movielens_movie_id": "96",
+        "overview": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+        "position": 1,
+        "poster_url": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+        "raw_title": "Terminator 2: Judgment Day (1991)",
+        "release_year": 1991
+      },
+      {
+        "canonical_title": "One Flew Over the Cuckoo's Nest",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 356,
+        "movielens_movie_id": "357",
+        "overview": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients—and an enemy to the cruel, domineering nurse who runs the ward.",
+        "position": 2,
+        "poster_url": "https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg",
+        "raw_title": "One Flew Over the Cuckoo's Nest (1975)",
+        "release_year": 1975
+      },
+      {
+        "canonical_title": "The Birdcage",
+        "genres": [
+          "Comedy"
+        ],
+        "internal_item_id": 25,
+        "movielens_movie_id": "25",
+        "overview": "A gay cabaret owner and his drag queen partner agree to put up a false heterosexual front so that their son can introduce them to his fiancée's conservative parents.",
+        "position": 3,
+        "poster_url": "https://image.tmdb.org/t/p/w500/hU2XeckncHS61TWZKDtw1BrKmOO.jpg",
+        "raw_title": "Birdcage, The (1996)",
+        "release_year": 1996
+      },
+      {
+        "canonical_title": "Rear Window",
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 598,
+        "movielens_movie_id": "603",
+        "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+        "position": 4,
+        "poster_url": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+        "raw_title": "Rear Window (1954)",
+        "release_year": 1954
+      },
+      {
+        "canonical_title": "Air Force One",
+        "genres": [
+          "Action",
+          "Thriller"
+        ],
+        "internal_item_id": 299,
+        "movielens_movie_id": "300",
+        "overview": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+        "position": 5,
+        "poster_url": "https://image.tmdb.org/t/p/w500/evO1iENjLpUnbwjnt5XK85jRYob.jpg",
+        "raw_title": "Air Force One (1997)",
+        "release_year": 1997
+      },
+      {
+        "canonical_title": "Free Willy",
+        "genres": [
+          "Adventure",
+          "Children's",
+          "Drama"
+        ],
+        "internal_item_id": 78,
+        "movielens_movie_id": "78",
+        "overview": "When maladjusted orphan Jesse vandalizes a theme park, he is placed with foster parents and must work at the park to make amends. There he meets Willy, a young Orca whale who has been separated from his family. Sensing kinship, they form a bond and, with the help of kindly whale trainer Rae Lindley, develop a routine of tricks. However, greedy park owner Dial soon catches wind of the duo and makes plans to profit from them.",
+        "position": 6,
+        "poster_url": "https://image.tmdb.org/t/p/w500/9iBgd9gi9ztWiVcYSG6zl8wDFBN.jpg",
+        "raw_title": "Free Willy (1993)",
+        "release_year": 1993
+      },
+      {
+        "canonical_title": "Volcano",
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 670,
+        "movielens_movie_id": "678",
+        "overview": "An earthquake shatters a peaceful Los Angeles morning and opens a fissure deep into the earth, causing lava to start bubbling up. As a volcano begins forming in the La Brea Tar Pits, the director of the city's emergency management service, working with a geologist, must then use every resource in the city to try and stop the volcano from consuming LA.",
+        "position": 7,
+        "poster_url": "https://image.tmdb.org/t/p/w500/5xIjktjXuro7anZ6AR58t5ZYWjQ.jpg",
+        "raw_title": "Volcano (1997)",
+        "release_year": 1997
+      },
+      {
+        "canonical_title": "Exotica",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 46,
+        "movielens_movie_id": "46",
+        "overview": "In the upscale Toronto strip club Exotica, dancer Christina is visited nightly by the obsessive Francis, a depressed tax auditor. Her ex-boyfriend, the club's MC, Eric, still jealously pines for her even as he introduces her onstage, but Eric is having his own relationship problems with the club's female owner. Thomas, a mysterious pet-shop owner, is about to become unexpectedly involved in their lives.",
+        "position": 8,
+        "poster_url": "https://image.tmdb.org/t/p/w500/pWcJdcIHjL3P6NaEJKeV6ONfAMV.jpg",
+        "raw_title": "Exotica (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "Double Happiness",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 1070,
+        "movielens_movie_id": "1111",
+        "overview": "Jade Li is a feisty, 20-something Chinese Canadian, trying to achieve that happy medium between giving in to her parent's wishes and fulfilling her own needs and desires - double happiness. Naturally, something's got to give and when love beckons in the shape of Mark, a white university student, the facade of the perfect Chinese daughter begins to slip.",
+        "position": 9,
+        "poster_url": "https://image.tmdb.org/t/p/w500/5sbnCdiFoZLe4G27ERS7wtj1lCY.jpg",
+        "raw_title": "Double Happiness (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "Mrs. Parker and the Vicious Circle",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 1072,
+        "movielens_movie_id": "1113",
+        "overview": "Dorothy Parker remembers the heyday of the Algonquin Round Table, a circle of friends whose barbed wit, like hers, was fueled by alcohol and flirted with despair.",
+        "position": 10,
+        "poster_url": "https://image.tmdb.org/t/p/w500/avTHiIim0Jm0rs4ehFLck8u3NFW.jpg",
+        "raw_title": "Mrs. Parker and the Vicious Circle (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "Robert A. Heinlein's The Puppet Masters",
+        "genres": [
+          "Horror",
+          "Sci-Fi"
+        ],
+        "internal_item_id": 84,
+        "movielens_movie_id": "84",
+        "overview": null,
+        "position": 11,
+        "poster_url": null,
+        "raw_title": "Robert A. Heinlein's The Puppet Masters (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "A Close Shave",
+        "genres": [
+          "Animation",
+          "Comedy",
+          "Thriller"
+        ],
+        "internal_item_id": 407,
+        "movielens_movie_id": "408",
+        "overview": null,
+        "position": 12,
+        "poster_url": null,
+        "raw_title": "Close Shave, A (1995)",
+        "release_year": 1995
+      },
+      {
+        "canonical_title": "So I Married an Axe Murderer",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Thriller"
+        ],
+        "internal_item_id": 90,
+        "movielens_movie_id": "90",
+        "overview": "Just after a bad breakup, Charlie MacKenzie falls for lovely butcher Harriet Michaels and introduces her to his parents. But, as voracious consumers of sensational tabloids, his parents soon come to suspect that Harriet is actually a notorious serial killer -- \"Mrs. X\" -- wanted in connection with a string of bizarre honeymoon killings. Thinking his parents foolish, Charlie proposes to Harriet. But while on his honeymoon with her, he begins to fear they were right.",
+        "position": 13,
+        "poster_url": "https://image.tmdb.org/t/p/w500/zQlpQDKDADKlgqfMs1E191ofDJU.jpg",
+        "raw_title": "So I Married an Axe Murderer (1993)",
+        "release_year": 1993
+      },
+      {
+        "canonical_title": "20,000 Leagues Under the Sea",
+        "genres": [
+          "Adventure",
+          "Children's",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "internal_item_id": 140,
+        "movielens_movie_id": "141",
+        "overview": "A ship sent to investigate a wave of mysterious sinkings encounters the advanced submarine, the Nautilus, commanded by Captain Nemo.",
+        "position": 14,
+        "poster_url": "https://image.tmdb.org/t/p/w500/heAEH85fdxEgV98LizHbQCL95iZ.jpg",
+        "raw_title": "20,000 Leagues Under the Sea (1954)",
+        "release_year": 1954
+      },
+      {
+        "canonical_title": "Gigi",
+        "genres": [
+          "Musical"
+        ],
+        "internal_item_id": 605,
+        "movielens_movie_id": "610",
+        "overview": "A home, a motorcar, servants, the latest fashions: the most eligible and most finicky bachelor in Paris offers them all to Gigi. But she, who's gone from girlish gawkishness to cultured glamour before our eyes, yearns for that wonderful something money can't buy.",
+        "position": 15,
+        "poster_url": "https://image.tmdb.org/t/p/w500/3GSuecnDr4N5ZaqTrwElSzt6eC2.jpg",
+        "raw_title": "Gigi (1958)",
+        "release_year": 1958
+      },
+      {
+        "canonical_title": "The Adventures of Priscilla, Queen of the Desert",
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "internal_item_id": 381,
+        "movielens_movie_id": "382",
+        "overview": "Two drag performers and a transgender woman travel across the desert to perform their unique style of cabaret.",
+        "position": 16,
+        "poster_url": "https://image.tmdb.org/t/p/w500/kJ7syYXEJgSBmBfSnF3Can9cK1J.jpg",
+        "raw_title": "Adventures of Priscilla, Queen of the Desert, The (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "The Celluloid Closet",
+        "genres": [
+          "Documentary"
+        ],
+        "internal_item_id": 800,
+        "movielens_movie_id": "813",
+        "overview": null,
+        "position": 17,
+        "poster_url": null,
+        "raw_title": "Celluloid Closet, The (1995)",
+        "release_year": 1995
+      },
+      {
+        "canonical_title": "Desperate Measures",
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 347,
+        "movielens_movie_id": "348",
+        "overview": "San Francisco police officer Frank Connor is in a frantic search for a compatible bone marrow donor for his gravely ill son. There's only one catch the potential donor is convicted multiple murderer Peter McCabe who sees a trip to the hospital as the perfect opportunity to get what he wants most: freedom. With McCabe's escape, the entire hospital becomes a battleground and Connor must pursue and, ironically, protect the deadly fugitive who is his son's only hope for survival.",
+        "position": 18,
+        "poster_url": "https://image.tmdb.org/t/p/w500/74ibzyjLp2dizmiua5nHn4llG0l.jpg",
+        "raw_title": "Desperate Measures (1998)",
+        "release_year": 1998
+      },
+      {
+        "canonical_title": "The Cure",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 1311,
+        "movielens_movie_id": "1468",
+        "overview": "Erik, a loner, finds a friend in Dexter, an eleven-year-old boy with AIDS. They vow to find a cure for AIDS together and save Dexter's life in an eventful summer.",
+        "position": 19,
+        "poster_url": "https://image.tmdb.org/t/p/w500/3WN1H5NzLOjhY9AP848v8WPc9uu.jpg",
+        "raw_title": "Cure, The (1995)",
+        "release_year": 1995
+      }
+    ],
+    "edited_truncated": false,
+    "genre_deltas": [
+      {
+        "after_count": 2,
+        "before_count": 2,
+        "delta": 0,
+        "genre": "Action"
+      },
+      {
+        "after_count": 2,
+        "before_count": 1,
+        "delta": 1,
+        "genre": "Adventure"
+      },
+      {
+        "after_count": 0,
+        "before_count": 1,
+        "delta": -1,
+        "genre": "Animation"
+      },
+      {
+        "after_count": 1,
+        "before_count": 1,
+        "delta": 0,
+        "genre": "Children's"
+      },
+      {
+        "after_count": 3,
+        "before_count": 1,
+        "delta": 2,
+        "genre": "Comedy"
+      },
+      {
+        "after_count": 1,
+        "before_count": 1,
+        "delta": 0,
+        "genre": "Crime"
+      },
+      {
+        "after_count": 2,
+        "before_count": 3,
+        "delta": -1,
+        "genre": "Drama"
+      },
+      {
+        "after_count": 1,
+        "before_count": 1,
+        "delta": 0,
+        "genre": "Film-Noir"
+      },
+      {
+        "after_count": 1,
+        "before_count": 0,
+        "delta": 1,
+        "genre": "Horror"
+      },
+      {
+        "after_count": 1,
+        "before_count": 1,
+        "delta": 0,
+        "genre": "Musical"
+      },
+      {
+        "after_count": 2,
+        "before_count": 2,
+        "delta": 0,
+        "genre": "Mystery"
+      },
+      {
+        "after_count": 5,
+        "before_count": 6,
+        "delta": -1,
+        "genre": "Thriller"
+      }
+    ],
+    "max_seq_len": 50,
+    "message": "preset 사례 `최근 6편 순서 반전`를 불러왔다.",
+    "mode": "preset",
+    "original_sequence": [
+      {
+        "canonical_title": "Terminator 2: Judgment Day",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "internal_item_id": 96,
+        "movielens_movie_id": "96",
+        "overview": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+        "position": 1,
+        "poster_url": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+        "raw_title": "Terminator 2: Judgment Day (1991)",
+        "release_year": 1991
+      },
+      {
+        "canonical_title": "One Flew Over the Cuckoo's Nest",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 356,
+        "movielens_movie_id": "357",
+        "overview": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients—and an enemy to the cruel, domineering nurse who runs the ward.",
+        "position": 2,
+        "poster_url": "https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg",
+        "raw_title": "One Flew Over the Cuckoo's Nest (1975)",
+        "release_year": 1975
+      },
+      {
+        "canonical_title": "The Birdcage",
+        "genres": [
+          "Comedy"
+        ],
+        "internal_item_id": 25,
+        "movielens_movie_id": "25",
+        "overview": "A gay cabaret owner and his drag queen partner agree to put up a false heterosexual front so that their son can introduce them to his fiancée's conservative parents.",
+        "position": 3,
+        "poster_url": "https://image.tmdb.org/t/p/w500/hU2XeckncHS61TWZKDtw1BrKmOO.jpg",
+        "raw_title": "Birdcage, The (1996)",
+        "release_year": 1996
+      },
+      {
+        "canonical_title": "Rear Window",
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 598,
+        "movielens_movie_id": "603",
+        "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+        "position": 4,
+        "poster_url": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+        "raw_title": "Rear Window (1954)",
+        "release_year": 1954
+      },
+      {
+        "canonical_title": "Air Force One",
+        "genres": [
+          "Action",
+          "Thriller"
+        ],
+        "internal_item_id": 299,
+        "movielens_movie_id": "300",
+        "overview": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+        "position": 5,
+        "poster_url": "https://image.tmdb.org/t/p/w500/evO1iENjLpUnbwjnt5XK85jRYob.jpg",
+        "raw_title": "Air Force One (1997)",
+        "release_year": 1997
+      },
+      {
+        "canonical_title": "Free Willy",
+        "genres": [
+          "Adventure",
+          "Children's",
+          "Drama"
+        ],
+        "internal_item_id": 78,
+        "movielens_movie_id": "78",
+        "overview": "When maladjusted orphan Jesse vandalizes a theme park, he is placed with foster parents and must work at the park to make amends. There he meets Willy, a young Orca whale who has been separated from his family. Sensing kinship, they form a bond and, with the help of kindly whale trainer Rae Lindley, develop a routine of tricks. However, greedy park owner Dial soon catches wind of the duo and makes plans to profit from them.",
+        "position": 6,
+        "poster_url": "https://image.tmdb.org/t/p/w500/9iBgd9gi9ztWiVcYSG6zl8wDFBN.jpg",
+        "raw_title": "Free Willy (1993)",
+        "release_year": 1993
+      },
+      {
+        "canonical_title": "Volcano",
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 670,
+        "movielens_movie_id": "678",
+        "overview": "An earthquake shatters a peaceful Los Angeles morning and opens a fissure deep into the earth, causing lava to start bubbling up. As a volcano begins forming in the La Brea Tar Pits, the director of the city's emergency management service, working with a geologist, must then use every resource in the city to try and stop the volcano from consuming LA.",
+        "position": 7,
+        "poster_url": "https://image.tmdb.org/t/p/w500/5xIjktjXuro7anZ6AR58t5ZYWjQ.jpg",
+        "raw_title": "Volcano (1997)",
+        "release_year": 1997
+      },
+      {
+        "canonical_title": "Exotica",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 46,
+        "movielens_movie_id": "46",
+        "overview": "In the upscale Toronto strip club Exotica, dancer Christina is visited nightly by the obsessive Francis, a depressed tax auditor. Her ex-boyfriend, the club's MC, Eric, still jealously pines for her even as he introduces her onstage, but Eric is having his own relationship problems with the club's female owner. Thomas, a mysterious pet-shop owner, is about to become unexpectedly involved in their lives.",
+        "position": 8,
+        "poster_url": "https://image.tmdb.org/t/p/w500/pWcJdcIHjL3P6NaEJKeV6ONfAMV.jpg",
+        "raw_title": "Exotica (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "Double Happiness",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 1070,
+        "movielens_movie_id": "1111",
+        "overview": "Jade Li is a feisty, 20-something Chinese Canadian, trying to achieve that happy medium between giving in to her parent's wishes and fulfilling her own needs and desires - double happiness. Naturally, something's got to give and when love beckons in the shape of Mark, a white university student, the facade of the perfect Chinese daughter begins to slip.",
+        "position": 9,
+        "poster_url": "https://image.tmdb.org/t/p/w500/5sbnCdiFoZLe4G27ERS7wtj1lCY.jpg",
+        "raw_title": "Double Happiness (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "Mrs. Parker and the Vicious Circle",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 1072,
+        "movielens_movie_id": "1113",
+        "overview": "Dorothy Parker remembers the heyday of the Algonquin Round Table, a circle of friends whose barbed wit, like hers, was fueled by alcohol and flirted with despair.",
+        "position": 10,
+        "poster_url": "https://image.tmdb.org/t/p/w500/avTHiIim0Jm0rs4ehFLck8u3NFW.jpg",
+        "raw_title": "Mrs. Parker and the Vicious Circle (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "Robert A. Heinlein's The Puppet Masters",
+        "genres": [
+          "Horror",
+          "Sci-Fi"
+        ],
+        "internal_item_id": 84,
+        "movielens_movie_id": "84",
+        "overview": null,
+        "position": 11,
+        "poster_url": null,
+        "raw_title": "Robert A. Heinlein's The Puppet Masters (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "A Close Shave",
+        "genres": [
+          "Animation",
+          "Comedy",
+          "Thriller"
+        ],
+        "internal_item_id": 407,
+        "movielens_movie_id": "408",
+        "overview": null,
+        "position": 12,
+        "poster_url": null,
+        "raw_title": "Close Shave, A (1995)",
+        "release_year": 1995
+      },
+      {
+        "canonical_title": "So I Married an Axe Murderer",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Thriller"
+        ],
+        "internal_item_id": 90,
+        "movielens_movie_id": "90",
+        "overview": "Just after a bad breakup, Charlie MacKenzie falls for lovely butcher Harriet Michaels and introduces her to his parents. But, as voracious consumers of sensational tabloids, his parents soon come to suspect that Harriet is actually a notorious serial killer -- \"Mrs. X\" -- wanted in connection with a string of bizarre honeymoon killings. Thinking his parents foolish, Charlie proposes to Harriet. But while on his honeymoon with her, he begins to fear they were right.",
+        "position": 13,
+        "poster_url": "https://image.tmdb.org/t/p/w500/zQlpQDKDADKlgqfMs1E191ofDJU.jpg",
+        "raw_title": "So I Married an Axe Murderer (1993)",
+        "release_year": 1993
+      },
+      {
+        "canonical_title": "The Cure",
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 1311,
+        "movielens_movie_id": "1468",
+        "overview": "Erik, a loner, finds a friend in Dexter, an eleven-year-old boy with AIDS. They vow to find a cure for AIDS together and save Dexter's life in an eventful summer.",
+        "position": 14,
+        "poster_url": "https://image.tmdb.org/t/p/w500/3WN1H5NzLOjhY9AP848v8WPc9uu.jpg",
+        "raw_title": "Cure, The (1995)",
+        "release_year": 1995
+      },
+      {
+        "canonical_title": "Desperate Measures",
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 347,
+        "movielens_movie_id": "348",
+        "overview": "San Francisco police officer Frank Connor is in a frantic search for a compatible bone marrow donor for his gravely ill son. There's only one catch the potential donor is convicted multiple murderer Peter McCabe who sees a trip to the hospital as the perfect opportunity to get what he wants most: freedom. With McCabe's escape, the entire hospital becomes a battleground and Connor must pursue and, ironically, protect the deadly fugitive who is his son's only hope for survival.",
+        "position": 15,
+        "poster_url": "https://image.tmdb.org/t/p/w500/74ibzyjLp2dizmiua5nHn4llG0l.jpg",
+        "raw_title": "Desperate Measures (1998)",
+        "release_year": 1998
+      },
+      {
+        "canonical_title": "The Celluloid Closet",
+        "genres": [
+          "Documentary"
+        ],
+        "internal_item_id": 800,
+        "movielens_movie_id": "813",
+        "overview": null,
+        "position": 16,
+        "poster_url": null,
+        "raw_title": "Celluloid Closet, The (1995)",
+        "release_year": 1995
+      },
+      {
+        "canonical_title": "The Adventures of Priscilla, Queen of the Desert",
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "internal_item_id": 381,
+        "movielens_movie_id": "382",
+        "overview": "Two drag performers and a transgender woman travel across the desert to perform their unique style of cabaret.",
+        "position": 17,
+        "poster_url": "https://image.tmdb.org/t/p/w500/kJ7syYXEJgSBmBfSnF3Can9cK1J.jpg",
+        "raw_title": "Adventures of Priscilla, Queen of the Desert, The (1994)",
+        "release_year": 1994
+      },
+      {
+        "canonical_title": "Gigi",
+        "genres": [
+          "Musical"
+        ],
+        "internal_item_id": 605,
+        "movielens_movie_id": "610",
+        "overview": "A home, a motorcar, servants, the latest fashions: the most eligible and most finicky bachelor in Paris offers them all to Gigi. But she, who's gone from girlish gawkishness to cultured glamour before our eyes, yearns for that wonderful something money can't buy.",
+        "position": 18,
+        "poster_url": "https://image.tmdb.org/t/p/w500/3GSuecnDr4N5ZaqTrwElSzt6eC2.jpg",
+        "raw_title": "Gigi (1958)",
+        "release_year": 1958
+      },
+      {
+        "canonical_title": "20,000 Leagues Under the Sea",
+        "genres": [
+          "Adventure",
+          "Children's",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "internal_item_id": 140,
+        "movielens_movie_id": "141",
+        "overview": "A ship sent to investigate a wave of mysterious sinkings encounters the advanced submarine, the Nautilus, commanded by Captain Nemo.",
+        "position": 19,
+        "poster_url": "https://image.tmdb.org/t/p/w500/heAEH85fdxEgV98LizHbQCL95iZ.jpg",
+        "raw_title": "20,000 Leagues Under the Sea (1954)",
+        "release_year": 1954
+      }
+    ],
+    "original_truncated": false,
+    "preset_status": "available",
+    "rank_changes": [
+      {
+        "after_rank": 1,
+        "before_rank": 1,
+        "canonical_title": "Touch of Evil",
+        "delta": 0,
+        "genres": [
+          "Crime",
+          "Film-Noir",
+          "Thriller"
+        ],
+        "internal_item_id": 646,
+        "movement": "same",
+        "movielens_movie_id": "653",
+        "overview": "A border-town bombing draws Mexican investigator Miguel Vargas into a corruption-ridden police investigation led by crooked captain Hank Quinlan, setting off a deadly struggle over power, justice, and truth.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg",
+        "raw_title": "Touch of Evil (1958)",
+        "release_year": 1958
+      },
+      {
+        "after_rank": 2,
+        "before_rank": null,
+        "canonical_title": "Cold Comfort Farm",
+        "delta": null,
+        "genres": [
+          "Comedy"
+        ],
+        "internal_item_id": 116,
+        "movement": "new",
+        "movielens_movie_id": "116",
+        "overview": "In this adaptation of the satirical British novel, Flora Poste, a plucky London society girl orphaned at age 19, finds a new home with some rough relatives, the Starkadders of Cold Comfort Farm. With a take-charge attitude and some encouragement from her mischievous friend, Mary, Flora changes the Starkadders' lives forever when she settles into their rustic estate, bringing the backward clan up to date and finding inspiration for her novel in the process.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/fkPm7MQhn3YqcRDM9qFDKNHiw7D.jpg",
+        "raw_title": "Cold Comfort Farm (1995)",
+        "release_year": 1995
+      },
+      {
+        "after_rank": 3,
+        "before_rank": null,
+        "canonical_title": "Braindead",
+        "delta": null,
+        "genres": [
+          "Comedy",
+          "Horror"
+        ],
+        "internal_item_id": 831,
+        "movement": "new",
+        "movielens_movie_id": "853",
+        "overview": "When a Sumatran rat-monkey bites Lionel Cosgrove's mother, she's transformed into a zombie and begins killing (and transforming) the entire town while Lionel races to keep things under control.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/pa39D8TQs6aNw3hiUs4jLjHVUB0.jpg",
+        "raw_title": "Braindead (1992)",
+        "release_year": 1992
+      },
+      {
+        "after_rank": 4,
+        "before_rank": 9,
+        "canonical_title": "Absolute Power",
+        "delta": 5,
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 290,
+        "movement": "up",
+        "movielens_movie_id": "291",
+        "overview": "A master thief coincidentally is robbing a house where a murder—in which the President of the United States is involved—occurs in front of his eyes. He is forced to run, while holding evidence that could convict the President.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/izvyt3cxlilhbYwybTOteDWqf99.jpg",
+        "raw_title": "Absolute Power (1997)",
+        "release_year": 1997
+      },
+      {
+        "after_rank": 5,
+        "before_rank": null,
+        "canonical_title": "The Wizard of Oz",
+        "delta": null,
+        "genres": [
+          "Adventure",
+          "Children's",
+          "Drama",
+          "Musical"
+        ],
+        "internal_item_id": 131,
+        "movement": "new",
+        "movielens_movie_id": "132",
+        "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/hpjssLLLrYuefDqR2iAl8wYUxy9.jpg",
+        "raw_title": "Wizard of Oz, The (1939)",
+        "release_year": 1939
+      },
+      {
+        "after_rank": 6,
+        "before_rank": 8,
+        "canonical_title": "GoldenEye",
+        "delta": 2,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Thriller"
+        ],
+        "internal_item_id": 2,
+        "movement": "up",
+        "movielens_movie_id": "2",
+        "overview": "When a powerful satellite system falls into the hands of Alec Trevelyan, AKA Agent 006, a former ally-turned-enemy, only James Bond can save the world from a dangerous space weapon that -- in one short pulse -- could destroy the earth! As Bond squares off against his former compatriot, he also battles Xenia Onatopp, an assassin who uses pleasure as her ultimate weapon.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
+        "raw_title": "GoldenEye (1995)",
+        "release_year": 1995
+      },
+      {
+        "after_rank": 7,
+        "before_rank": 2,
+        "canonical_title": "Basic Instinct",
+        "delta": -5,
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "internal_item_id": 158,
+        "movement": "down",
+        "movielens_movie_id": "159",
+        "overview": "Catherine, a novelist with an insatiable sexual appetite, becomes a prime suspect when her boyfriend is brutally murdered -- a crime she had described in her latest story.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+        "raw_title": "Basic Instinct (1992)",
+        "release_year": 1992
+      },
+      {
+        "after_rank": 8,
+        "before_rank": null,
+        "canonical_title": "Eye for an Eye",
+        "delta": null,
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 942,
+        "movement": "new",
+        "movielens_movie_id": "974",
+        "overview": "It's fire and brimstone time as grieving mother Karen McCann takes justice into her own hands when a kangaroo court in Los Angeles fails to convict Robert Doob, the monster who raped and murdered her 17-year-old daughter.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/y2lZSdJ1o0VvLegTw3ad6KFtxra.jpg",
+        "raw_title": "Eye for an Eye (1996)",
+        "release_year": 1996
+      },
+      {
+        "after_rank": 9,
+        "before_rank": 4,
+        "canonical_title": "Sgt. Bilko",
+        "delta": -5,
+        "genres": [
+          "Comedy"
+        ],
+        "internal_item_id": 105,
+        "movement": "down",
+        "movielens_movie_id": "105",
+        "overview": "The US army is known for churning out lean mean fighting machines intent on protecting our great nation. Sergeant Ernie Bilko is the leader of a ragtag group of the sorriest soldiers ever to enlist in the armed forces.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/q4zmVdQq35ZBj8uyxsU2RCPOQxo.jpg",
+        "raw_title": "Sgt. Bilko (1996)",
+        "release_year": 1996
+      },
+      {
+        "after_rank": 10,
+        "before_rank": null,
+        "canonical_title": "Striking Distance",
+        "delta": null,
+        "genres": [
+          "Action"
+        ],
+        "internal_item_id": 396,
+        "movement": "new",
+        "movielens_movie_id": "397",
+        "overview": "Coming from a police family, Tom Hardy ends up fighting his uncle after the murder of his father. Tom believes the killer is another cop, and goes on the record with his allegations. Demoted to water-way duty Tom, along with new partner Jo Christman, navigate the three rivers looking for clues and discovering bodies. This time the victims are women Tom knows, he must find the killer to prove his innocence.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+        "raw_title": "Striking Distance (1993)",
+        "release_year": 1993
+      },
+      {
+        "after_rank": null,
+        "before_rank": 3,
+        "canonical_title": "Three Colors: White",
+        "delta": null,
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 61,
+        "movement": "dropped",
+        "movielens_movie_id": "61",
+        "overview": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/fdIet3NSa27gobMbaUml66oCQNT.jpg",
+        "raw_title": "Three Colors: White (1994)",
+        "release_year": 1994
+      },
+      {
+        "after_rank": null,
+        "before_rank": 5,
+        "canonical_title": "A Time to Kill",
+        "delta": null,
+        "genres": [
+          "Drama"
+        ],
+        "internal_item_id": 281,
+        "movement": "dropped",
+        "movielens_movie_id": "282",
+        "overview": "A young lawyer defends a black man accused of murdering two white men who raped his 10-year-old daughter, sparking a rebirth of the KKK.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/w8UCke112E9jrhjKcwG32kyhTx5.jpg",
+        "raw_title": "Time to Kill, A (1996)",
+        "release_year": 1996
+      },
+      {
+        "after_rank": null,
+        "before_rank": 6,
+        "canonical_title": "Snow White and the Seven Dwarfs",
+        "delta": null,
+        "genres": [
+          "Animation",
+          "Children's",
+          "Musical"
+        ],
+        "internal_item_id": 99,
+        "movement": "dropped",
+        "movielens_movie_id": "99",
+        "overview": null,
+        "poster_url": null,
+        "raw_title": "Snow White and the Seven Dwarfs (1937)",
+        "release_year": 1937
+      },
+      {
+        "after_rank": null,
+        "before_rank": 7,
+        "canonical_title": "The Replacement Killers",
+        "delta": null,
+        "genres": [
+          "Action",
+          "Thriller"
+        ],
+        "internal_item_id": 743,
+        "movement": "dropped",
+        "movielens_movie_id": "752",
+        "overview": "Hired assassin John Lee is asked by Chinatown crime boss Terence Wei to murder the young son of policeman Stan Zedkov. Lee has the boy in his sights, but his conscience gets the better of him, and he spares the child's life. Afraid that Wei will take revenge on his family in China, Lee seeks out expert forger Meg Coburn to obtain the passport he needs to get out of the country, but a band of replacement killers is soon on his trail.",
+        "poster_url": "https://image.tmdb.org/t/p/w500/5JAVd0lYhkB2dsDtt84Qt6grNIn.jpg",
+        "raw_title": "Replacement Killers, The (1998)",
+        "release_year": 1998
+      },
+      {
+        "after_rank": null,
+        "before_rank": 10,
+        "canonical_title": "Dolores Claiborne",
+        "delta": null,
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "internal_item_id": 44,
+        "movement": "dropped",
+        "movielens_movie_id": "44",
+        "overview": null,
+        "poster_url": null,
+        "raw_title": "Dolores Claiborne (1994)",
+        "release_year": 1994
+      }
+    ],
+    "status": "ok"
+  },
+  "edit_description": "가장 최근 6편의 순서를 완전히 뒤집어 순서 민감도를 확인한다.",
+  "edited_length": 19,
+  "family_id": "reorder",
+  "family_label": "순서 변경 시나리오",
+  "focus_genre": null,
+  "preset_id": "reorder/preset_user_01/reverse_tail6",
+  "preset_user_id": "preset_user_01",
+  "raw_user_id": "242",
+  "sequence_length": 19,
+  "summary": "최근 6편 순서 반전: 1위 추천이 Touch of Evil에서 Touch of Evil(으)로 바뀌었고, Top-10에서 신규 5개, 이탈 5개가 발생했다.",
+  "top_score_delta_title": "Basic Instinct",
+  "top_score_delta_value": -1.1223,
+  "user_group": "short"
+}

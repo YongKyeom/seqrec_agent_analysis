@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:19:03.570423+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/y9EqhIvXtvKOFLZMSZL3jHybXvZ.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 19819,
+    "original_language": "en",
+    "original_title": "Blue Chips",
+    "overview": "Pete Bell, a college basketball coach is under a lot of pressure. His team isn't winning and he cannot attract new players. The stars of the future are secretly being paid by boosters. This practice is forbidden in the college game, but Pete is desperate and has pressures from all around.",
+    "popularity": 1.1835,
+    "poster_path": "/tO71i4Ob64tchCRBB5MoqonPKAF.jpg",
+    "release_date": "1994-02-18",
+    "title": "Blue Chips",
+    "video": false,
+    "vote_average": 6.099,
+    "vote_count": 202
+  },
+  "request": {
+    "query": "Blue Chips",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y9EqhIvXtvKOFLZMSZL3jHybXvZ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 19819,
+        "original_language": "en",
+        "original_title": "Blue Chips",
+        "overview": "Pete Bell, a college basketball coach is under a lot of pressure. His team isn't winning and he cannot attract new players. The stars of the future are secretly being paid by boosters. This practice is forbidden in the college game, but Pete is desperate and has pressures from all around.",
+        "popularity": 1.1835,
+        "poster_path": "/tO71i4Ob64tchCRBB5MoqonPKAF.jpg",
+        "release_date": "1994-02-18",
+        "title": "Blue Chips",
+        "video": false,
+        "vote_average": 6.099,
+        "vote_count": 202
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

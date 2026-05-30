@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:05.700758+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cJL4i2NrR85l8UyJ1BB2UDDC9y6.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 46797,
+    "original_language": "en",
+    "original_title": "Tom & Viv",
+    "overview": "The story of the marriage of the poet T. S. Eliot to socialite Vivienne Haigh-Wood, which had to cope with her gynaecological and emotional problems and his growing fame.",
+    "popularity": 1.2545,
+    "poster_path": "/iw4ofGbX2AbJ4p17CixwnMjuoJ0.jpg",
+    "release_date": "1994-04-15",
+    "title": "Tom & Viv",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 33
+  },
+  "request": {
+    "query": "Tom & Viv",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cJL4i2NrR85l8UyJ1BB2UDDC9y6.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 46797,
+        "original_language": "en",
+        "original_title": "Tom & Viv",
+        "overview": "The story of the marriage of the poet T. S. Eliot to socialite Vivienne Haigh-Wood, which had to cope with her gynaecological and emotional problems and his growing fame.",
+        "popularity": 1.2545,
+        "poster_path": "/iw4ofGbX2AbJ4p17CixwnMjuoJ0.jpg",
+        "release_date": "1994-04-15",
+        "title": "Tom & Viv",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 33
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

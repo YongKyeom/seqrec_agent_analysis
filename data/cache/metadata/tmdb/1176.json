@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:22.033010+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9NjCvqLUAQYfX3ksAImHdtdc1Bx.jpg",
+    "genre_ids": [
+      10752,
+      18,
+      36
+    ],
+    "id": 14905,
+    "original_language": "en",
+    "original_title": "Welcome to Sarajevo",
+    "overview": "Follow a group of international journalists into the heart of the once cosmopolitan city of Sarajevo—now a danger zone of sniper and mortar attacks where residents still live. While reporting on an American aid worker who’s trying to get children out of the country, a British correspondent decides to take an orphaned girl home to London.",
+    "popularity": 0.9037,
+    "poster_path": "/bGdDqsFCF0v9M5mB77fAF8vJMsy.jpg",
+    "release_date": "1997-05-09",
+    "title": "Welcome to Sarajevo",
+    "video": false,
+    "vote_average": 6.442,
+    "vote_count": 120
+  },
+  "request": {
+    "query": "Welcome To Sarajevo",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9NjCvqLUAQYfX3ksAImHdtdc1Bx.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          36
+        ],
+        "id": 14905,
+        "original_language": "en",
+        "original_title": "Welcome to Sarajevo",
+        "overview": "Follow a group of international journalists into the heart of the once cosmopolitan city of Sarajevo—now a danger zone of sniper and mortar attacks where residents still live. While reporting on an American aid worker who’s trying to get children out of the country, a British correspondent decides to take an orphaned girl home to London.",
+        "popularity": 0.9037,
+        "poster_path": "/bGdDqsFCF0v9M5mB77fAF8vJMsy.jpg",
+        "release_date": "1997-05-09",
+        "title": "Welcome to Sarajevo",
+        "video": false,
+        "vote_average": 6.442,
+        "vote_count": 120
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

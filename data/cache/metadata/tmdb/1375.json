@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:20:48.417674+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/WQdxfSioBfSK6fHZxkE8feciMl.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 14832,
+    "original_language": "en",
+    "original_title": "The Cement Garden",
+    "overview": "After the death of her husband, the mother of Julie, Jack, Sue and Tom begins to suffer from a mysterious illness. Aware that she is going to have to go into hospital she opens a bank account for the children, so that they can be financially self-sufficient and will be able to avoid being taken into care by the authorities. Unfortunately she also dies and Julie and Jack (the older, teenage children) decide to hide her body in the basement so that they can have free reign of their household. Soon Tom has taken to dressing as a girl whilst Sue has become increasingly reticent, confiding only to her diary, meanwhile Jack and Julie sense an attraction developing for each other. However Julie's new beau, Derek, threatens to unearth the many dark secrets within this family as he becomes increasingly suspicious of Jack.",
+    "popularity": 1.2132,
+    "poster_path": "/dnEoE3tHBStCXZx2i9qsUYkwucu.jpg",
+    "release_date": "1993-02-20",
+    "title": "The Cement Garden",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 105
+  },
+  "request": {
+    "query": "The Cement Garden",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/WQdxfSioBfSK6fHZxkE8feciMl.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 14832,
+        "original_language": "en",
+        "original_title": "The Cement Garden",
+        "overview": "After the death of her husband, the mother of Julie, Jack, Sue and Tom begins to suffer from a mysterious illness. Aware that she is going to have to go into hospital she opens a bank account for the children, so that they can be financially self-sufficient and will be able to avoid being taken into care by the authorities. Unfortunately she also dies and Julie and Jack (the older, teenage children) decide to hide her body in the basement so that they can have free reign of their household. Soon Tom has taken to dressing as a girl whilst Sue has become increasingly reticent, confiding only to her diary, meanwhile Jack and Julie sense an attraction developing for each other. However Julie's new beau, Derek, threatens to unearth the many dark secrets within this family as he becomes increasingly suspicious of Jack.",
+        "popularity": 1.2132,
+        "poster_path": "/dnEoE3tHBStCXZx2i9qsUYkwucu.jpg",
+        "release_date": "1993-02-20",
+        "title": "The Cement Garden",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 105
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

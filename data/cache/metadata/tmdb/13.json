@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:15.211749+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hSY4PYJSFW5JWeQqOs2LAzG0W8a.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 11448,
+    "original_language": "en",
+    "original_title": "Mighty Aphrodite",
+    "overview": "When Lenny and his wife, Amanda, adopt a baby, Lenny realizes that his son is a genius and becomes obsessed with finding the boy's biological mother in hopes that she will be brilliant too. But when he learns that Max's mother is Linda Ash, a kindhearted prostitute and porn star, Lenny is determined to reform her immoral lifestyle. A Greek chorus chimes in to relate the plot to Greek mythology in this quirky comedy.",
+    "popularity": 2.027,
+    "poster_path": "/ice135yQZp4iX2SgCmd90nKgS5j.jpg",
+    "release_date": "1995-09-13",
+    "title": "Mighty Aphrodite",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 731
+  },
+  "request": {
+    "query": "Mighty Aphrodite",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hSY4PYJSFW5JWeQqOs2LAzG0W8a.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 11448,
+        "original_language": "en",
+        "original_title": "Mighty Aphrodite",
+        "overview": "When Lenny and his wife, Amanda, adopt a baby, Lenny realizes that his son is a genius and becomes obsessed with finding the boy's biological mother in hopes that she will be brilliant too. But when he learns that Max's mother is Linda Ash, a kindhearted prostitute and porn star, Lenny is determined to reform her immoral lifestyle. A Greek chorus chimes in to relate the plot to Greek mythology in this quirky comedy.",
+        "popularity": 2.027,
+        "poster_path": "/ice135yQZp4iX2SgCmd90nKgS5j.jpg",
+        "release_date": "1995-09-13",
+        "title": "Mighty Aphrodite",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 731
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

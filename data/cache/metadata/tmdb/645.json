@@ -1,0 +1,34 @@
+{
+  "fetched_at": "2026-03-10T16:18:33.770666+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Paris Is Burning",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8yJg7SOv0hbuOYhFwq3FW8GajuM.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 31225,
+        "original_language": "en",
+        "original_title": "Paris Is Burning",
+        "overview": "Where does voguing come from, and what, exactly, is throwing shade? This landmark documentary provides a vibrant snapshot of the 1980s through the eyes of New York City's African American and Latinx Harlem drag-ball scene. Made over seven years, PARIS IS BURNING offers an intimate portrait of rival fashion \"houses,\" from fierce contests for trophies to house mothers offering sustenance in a world rampant with homophobia, transphobia, racism, AIDS, and poverty. Featuring legendary voguers, drag queens, and trans women — including Willi Ninja, Pepper LaBeija, Dorian Corey, and Venus Xtravaganza.",
+        "popularity": 2.6801,
+        "poster_path": "/90rCWH41mj9hjHUEy2SOHfuAOl3.jpg",
+        "release_date": "1991-03-13",
+        "title": "Paris Is Burning",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 530
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

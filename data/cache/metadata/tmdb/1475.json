@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:27.525518+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9Nll0mqi0dOTyX7rRfFV5REaqL4.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 14587,
+    "original_language": "en",
+    "original_title": "Bhaji on the Beach",
+    "overview": "A group of South Asian women try but cannot escape their problems on a day trip to a British beach resort.",
+    "popularity": 0.807,
+    "poster_path": "/jq27h7iCkqwBP3Dd9DQnWdgfGGV.jpg",
+    "release_date": "1993-09-11",
+    "title": "Bhaji on the Beach",
+    "video": false,
+    "vote_average": 5.2,
+    "vote_count": 28
+  },
+  "request": {
+    "query": "Bhaji on the Beach",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9Nll0mqi0dOTyX7rRfFV5REaqL4.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 14587,
+        "original_language": "en",
+        "original_title": "Bhaji on the Beach",
+        "overview": "A group of South Asian women try but cannot escape their problems on a day trip to a British beach resort.",
+        "popularity": 0.807,
+        "poster_path": "/jq27h7iCkqwBP3Dd9DQnWdgfGGV.jpg",
+        "release_date": "1993-09-11",
+        "title": "Bhaji on the Beach",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 28
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

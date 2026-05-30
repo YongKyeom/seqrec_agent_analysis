@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:21:10.328894+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Flower of My Secret, The (Flor de mi secreto, La)",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kbY2KsmwyFiRYtO0f9Xwd3cV9tZ.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 4307,
+        "original_language": "es",
+        "original_title": "La flor de mi secreto",
+        "overview": "Middle-aged romance author Leo writes under a pseudonym, since she despises her own work. At home, her husband, who works overseas, is distant both physically and emotionally. As she reevaluates her life and writing, Leo is led to an unexpected relationship with Ángel, a sensitive newspaper editor.",
+        "popularity": 0.7845,
+        "poster_path": "/u172NHV9SvqgVDSyRayJIPK2Brl.jpg",
+        "release_date": "1995-09-22",
+        "title": "The Flower of My Secret",
+        "video": false,
+        "vote_average": 6.779,
+        "vote_count": 253
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

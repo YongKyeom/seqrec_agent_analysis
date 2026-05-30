@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:11.793253+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wD95UmpUazo9820qnbbjRtbQ884.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1412,
+    "original_language": "en",
+    "original_title": "sex, lies, and videotape",
+    "overview": "Ann, a frustrated wife, enters into counseling due to a troubled marriage. Unbeknownst to her, her husband John has begun an affair with her sister. When John’s best friend Graham arrives, his penchant for interviewing women about their sex lives forever changes John and Ann’s rocky marriage.",
+    "popularity": 2.3072,
+    "poster_path": "/pj1uKm07svgXZDHbYE8AzRfNHcu.jpg",
+    "release_date": "1989-08-04",
+    "title": "sex, lies, and videotape",
+    "video": false,
+    "vote_average": 6.939,
+    "vote_count": 1009
+  },
+  "request": {
+    "query": "Sex, Lies, and Videotape",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wD95UmpUazo9820qnbbjRtbQ884.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 1412,
+        "original_language": "en",
+        "original_title": "sex, lies, and videotape",
+        "overview": "Ann, a frustrated wife, enters into counseling due to a troubled marriage. Unbeknownst to her, her husband John has begun an affair with her sister. When John’s best friend Graham arrives, his penchant for interviewing women about their sex lives forever changes John and Ann’s rocky marriage.",
+        "popularity": 2.3072,
+        "poster_path": "/pj1uKm07svgXZDHbYE8AzRfNHcu.jpg",
+        "release_date": "1989-08-04",
+        "title": "sex, lies, and videotape",
+        "video": false,
+        "vote_average": 6.939,
+        "vote_count": 1009
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:21.870088+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kstY6KGkOzqfgf7VMuQPDgIOhVW.jpg",
+    "genre_ids": [
+      14,
+      35,
+      10751
+    ],
+    "id": 3587,
+    "original_language": "en",
+    "original_title": "Bogus",
+    "overview": "Recently orphaned, a young boy is taken in by his godmother who is shocked to realize that she can see the boy's imaginary friend: a flamboyant, French magician named Bogus.",
+    "popularity": 2.7618,
+    "poster_path": "/unp3wg7uzIV3HikMexGQJpO0OHc.jpg",
+    "release_date": "1996-09-06",
+    "title": "Bogus",
+    "video": false,
+    "vote_average": 5.806,
+    "vote_count": 240
+  },
+  "request": {
+    "query": "Bogus",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kstY6KGkOzqfgf7VMuQPDgIOhVW.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10751
+        ],
+        "id": 3587,
+        "original_language": "en",
+        "original_title": "Bogus",
+        "overview": "Recently orphaned, a young boy is taken in by his godmother who is shocked to realize that she can see the boy's imaginary friend: a flamboyant, French magician named Bogus.",
+        "popularity": 2.7618,
+        "poster_path": "/unp3wg7uzIV3HikMexGQJpO0OHc.jpg",
+        "release_date": "1996-09-06",
+        "title": "Bogus",
+        "video": false,
+        "vote_average": 5.806,
+        "vote_count": 240
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

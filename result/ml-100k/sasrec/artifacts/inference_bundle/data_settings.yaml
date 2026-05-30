@@ -1,0 +1,30 @@
+dataset: ml-100k
+path: data/ml-100k.txt
+split:
+  strategy: ratio
+  min_interactions: 5
+  min_item_interactions: 5
+  ratio:
+  - 8
+  - 1
+  - 1
+sequence:
+  max_len: 50
+  pad_id: 0
+negative_sampling:
+  train_per_positive: 0
+  eval_candidates_valid: 0
+  eval_candidates_test: 0
+metrics:
+  topk:
+  - 10
+  - 20
+evaluation:
+  mask_seen_items: true
+loader:
+  train_batch_size: 512
+  eval_batch_size: 512
+  num_workers: 6
+early_stopping:
+  patience: 10
+  min_delta: 0.0

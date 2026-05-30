@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:22:01.477843+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4aXe78YsL7TWtoVZXO5DTnn9AAR.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "id": 27845,
+    "original_language": "en",
+    "original_title": "Trees Lounge",
+    "overview": "Tommy has lost his job, his love and his life. He lives in a small apartment above the Trees Lounge, a bar which he frequents along with a few other regulars without lives. He gets a job driving an ice cream truck and ends up getting involved with the seventeen-year-old niece of his ex-girlfriend. This gets him into serious trouble with her father.",
+    "popularity": 1.0978,
+    "poster_path": "/2DtoVhI9RkArGbzkvctGxY578QN.jpg",
+    "release_date": "1996-05-11",
+    "title": "Trees Lounge",
+    "video": false,
+    "vote_average": 6.858,
+    "vote_count": 204
+  },
+  "request": {
+    "query": "Trees Lounge",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4aXe78YsL7TWtoVZXO5DTnn9AAR.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 27845,
+        "original_language": "en",
+        "original_title": "Trees Lounge",
+        "overview": "Tommy has lost his job, his love and his life. He lives in a small apartment above the Trees Lounge, a bar which he frequents along with a few other regulars without lives. He gets a job driving an ice cream truck and ends up getting involved with the seventeen-year-old niece of his ex-girlfriend. This gets him into serious trouble with her father.",
+        "popularity": 1.0978,
+        "poster_path": "/2DtoVhI9RkArGbzkvctGxY578QN.jpg",
+        "release_date": "1996-05-11",
+        "title": "Trees Lounge",
+        "video": false,
+        "vote_average": 6.858,
+        "vote_count": 204
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:20:49.716965+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dzoLlCiMhraAfCjQuudyVLcl8Le.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 45153,
+    "original_language": "en",
+    "original_title": "Eve's Bayou",
+    "overview": "Summer heats up in rural Louisiana beside Eve’s Bayou, 1962, as the Batiste family tries to survive the secrets they’ve kept and the betrayals they’ve endured.",
+    "popularity": 2.1361,
+    "poster_path": "/33yTPcGSv7eo3FVlb7XKACHl1M8.jpg",
+    "release_date": "1997-11-07",
+    "title": "Eve's Bayou",
+    "video": false,
+    "vote_average": 6.382,
+    "vote_count": 152
+  },
+  "request": {
+    "query": "Eve's Bayou",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dzoLlCiMhraAfCjQuudyVLcl8Le.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 45153,
+        "original_language": "en",
+        "original_title": "Eve's Bayou",
+        "overview": "Summer heats up in rural Louisiana beside Eve’s Bayou, 1962, as the Batiste family tries to survive the secrets they’ve kept and the betrayals they’ve endured.",
+        "popularity": 2.1361,
+        "poster_path": "/33yTPcGSv7eo3FVlb7XKACHl1M8.jpg",
+        "release_date": "1997-11-07",
+        "title": "Eve's Bayou",
+        "video": false,
+        "vote_average": 6.382,
+        "vote_count": 152
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

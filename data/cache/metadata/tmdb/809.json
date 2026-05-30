@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T16:20:09.904270+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dmaLmrP3PYfhb8P2SWMucZCZqjk.jpg",
+    "genre_ids": [
+      28,
+      18,
+      53
+    ],
+    "id": 7007,
+    "original_language": "en",
+    "original_title": "Rising Sun",
+    "overview": "When a prostitute is found dead in a Los Angeles skyscraper occupied by a large Japanese corporation, detectives John Connor and Web Smith are called in to investigate. Although Connor has previous experience working in Japan, cultural differences make their progress difficult until a security disc showing the murder turns up. Close scrutiny proves the disc has been doctored, and the detectives realize they're dealing with a cover-up as well.",
+    "popularity": 5.7469,
+    "poster_path": "/jVWEeZ383peKxwE284AdyHqq6GH.jpg",
+    "release_date": "1993-07-30",
+    "title": "Rising Sun",
+    "video": false,
+    "vote_average": 6.137,
+    "vote_count": 819
+  },
+  "request": {
+    "query": "Rising Sun",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dmaLmrP3PYfhb8P2SWMucZCZqjk.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 7007,
+        "original_language": "en",
+        "original_title": "Rising Sun",
+        "overview": "When a prostitute is found dead in a Los Angeles skyscraper occupied by a large Japanese corporation, detectives John Connor and Web Smith are called in to investigate. Although Connor has previous experience working in Japan, cultural differences make their progress difficult until a security disc showing the murder turns up. Close scrutiny proves the disc has been doctored, and the detectives realize they're dealing with a cover-up as well.",
+        "popularity": 5.7469,
+        "poster_path": "/jVWEeZ383peKxwE284AdyHqq6GH.jpg",
+        "release_date": "1993-07-30",
+        "title": "Rising Sun",
+        "video": false,
+        "vote_average": 6.137,
+        "vote_count": 819
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 844357,
+        "original_language": "ja",
+        "original_title": "朝日を追い掛ける人",
+        "overview": "Experimental film by Shuichi Inohana.",
+        "popularity": 0.0143,
+        "poster_path": "/jawBu4j6AYwX3jxSI7gEloy9J9y.jpg",
+        "release_date": "1993-01-01",
+        "title": "The Man Chasing the Rising Sun",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

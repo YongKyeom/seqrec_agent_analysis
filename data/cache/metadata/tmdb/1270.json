@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:15.901672+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wvg3tUVZ4iv7xjBRlyyWyvzLshA.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 42580,
+    "original_language": "en",
+    "original_title": "Life with Mikey",
+    "overview": "Michael Chapman, a former child TV star, runs a struggling talent agency specilizing in child acts. When a young girl off the street puts on a real performance after he catches her picking his pocket, he may have just found the next big thing.",
+    "popularity": 2.5206,
+    "poster_path": "/dKsvF5t5xsm17HG3GJzQQGJpJzP.jpg",
+    "release_date": "1993-06-04",
+    "title": "Life with Mikey",
+    "video": false,
+    "vote_average": 5.7,
+    "vote_count": 152
+  },
+  "request": {
+    "query": "Life with Mikey",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wvg3tUVZ4iv7xjBRlyyWyvzLshA.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 42580,
+        "original_language": "en",
+        "original_title": "Life with Mikey",
+        "overview": "Michael Chapman, a former child TV star, runs a struggling talent agency specilizing in child acts. When a young girl off the street puts on a real performance after he catches her picking his pocket, he may have just found the next big thing.",
+        "popularity": 2.5206,
+        "poster_path": "/dKsvF5t5xsm17HG3GJzQQGJpJzP.jpg",
+        "release_date": "1993-06-04",
+        "title": "Life with Mikey",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 152
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

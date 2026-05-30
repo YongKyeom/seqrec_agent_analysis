@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:18:37.369001+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gzlGNZczKeBsNskj8MLGlh0fIc1.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 2074,
+    "original_language": "en",
+    "original_title": "Flirting with Disaster",
+    "overview": "Adopted as a child, new father Mel Colpin decides he cannot name his son until he knows his birth parents, and determines to make a cross-country quest to find them. Accompanied by his wife, Nancy, and an inept yet gorgeous adoption agent, Tina, he departs on an epic road trip that quickly devolves into a farce of mistaken identities, wrong turns, and overzealous and love-struck ATF agents.",
+    "popularity": 4.126,
+    "poster_path": "/yfuYLKrOcSlzydbtwdHeAWddKO7.jpg",
+    "release_date": "1996-03-22",
+    "title": "Flirting with Disaster",
+    "video": false,
+    "vote_average": 6.174,
+    "vote_count": 267
+  },
+  "request": {
+    "query": "Flirting With Disaster",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gzlGNZczKeBsNskj8MLGlh0fIc1.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 2074,
+        "original_language": "en",
+        "original_title": "Flirting with Disaster",
+        "overview": "Adopted as a child, new father Mel Colpin decides he cannot name his son until he knows his birth parents, and determines to make a cross-country quest to find them. Accompanied by his wife, Nancy, and an inept yet gorgeous adoption agent, Tina, he departs on an epic road trip that quickly devolves into a farce of mistaken identities, wrong turns, and overzealous and love-struck ATF agents.",
+        "popularity": 4.126,
+        "poster_path": "/yfuYLKrOcSlzydbtwdHeAWddKO7.jpg",
+        "release_date": "1996-03-22",
+        "title": "Flirting with Disaster",
+        "video": false,
+        "vote_average": 6.174,
+        "vote_count": 267
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

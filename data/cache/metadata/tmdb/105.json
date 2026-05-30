@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:18:31.379731+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kv6tpMykekRKAiktXJKffAIpdH8.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 9099,
+    "original_language": "en",
+    "original_title": "Sgt. Bilko",
+    "overview": "The US army is known for churning out lean mean fighting machines intent on protecting our great nation. Sergeant Ernie Bilko is the leader of a ragtag group of the sorriest soldiers ever to enlist in the armed forces.",
+    "popularity": 1.2766,
+    "poster_path": "/q4zmVdQq35ZBj8uyxsU2RCPOQxo.jpg",
+    "release_date": "1996-03-29",
+    "title": "Sgt. Bilko",
+    "video": false,
+    "vote_average": 5.883,
+    "vote_count": 381
+  },
+  "request": {
+    "query": "Sgt. Bilko",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kv6tpMykekRKAiktXJKffAIpdH8.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 9099,
+        "original_language": "en",
+        "original_title": "Sgt. Bilko",
+        "overview": "The US army is known for churning out lean mean fighting machines intent on protecting our great nation. Sergeant Ernie Bilko is the leader of a ragtag group of the sorriest soldiers ever to enlist in the armed forces.",
+        "popularity": 1.2766,
+        "poster_path": "/q4zmVdQq35ZBj8uyxsU2RCPOQxo.jpg",
+        "release_date": "1996-03-29",
+        "title": "Sgt. Bilko",
+        "video": false,
+        "vote_average": 5.883,
+        "vote_count": 381
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

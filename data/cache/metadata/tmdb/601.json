@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T16:18:08.217038+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pvn9N2S4b4AomcstFJxKHWZ6nWS.jpg",
+    "genre_ids": [
+      10752,
+      10749,
+      36,
+      18,
+      12
+    ],
+    "id": 27854,
+    "original_language": "en",
+    "original_title": "For Whom the Bell Tolls",
+    "overview": "Spain in the 1930s is the place to be for a man of action like Robert Jordan. There is a civil war going on and Jordan—who has joined up on the side that appeals most to idealists of that era—has been given a high-risk assignment up in the mountains. He awaits the right time to blow up a crucial bridge in order to halt the enemy's progress.",
+    "popularity": 6.4568,
+    "poster_path": "/uoNTHrpeOgIuWsC5Eucx5Sp483D.jpg",
+    "release_date": "1943-07-12",
+    "title": "For Whom the Bell Tolls",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 203
+  },
+  "request": {
+    "query": "For Whom the Bell Tolls",
+    "year": 1943
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pvn9N2S4b4AomcstFJxKHWZ6nWS.jpg",
+        "genre_ids": [
+          10752,
+          10749,
+          36,
+          18,
+          12
+        ],
+        "id": 27854,
+        "original_language": "en",
+        "original_title": "For Whom the Bell Tolls",
+        "overview": "Spain in the 1930s is the place to be for a man of action like Robert Jordan. There is a civil war going on and Jordan—who has joined up on the side that appeals most to idealists of that era—has been given a high-risk assignment up in the mountains. He awaits the right time to blow up a crucial bridge in order to halt the enemy's progress.",
+        "popularity": 6.4568,
+        "poster_path": "/uoNTHrpeOgIuWsC5Eucx5Sp483D.jpg",
+        "release_date": "1943-07-12",
+        "title": "For Whom the Bell Tolls",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 203
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

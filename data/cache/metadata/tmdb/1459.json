@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:21:20.648926+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mOTDLOjKiDyBrWwTVuZF4WuzsrZ.jpg",
+    "genre_ids": [
+      10402
+    ],
+    "id": 21202,
+    "original_language": "it",
+    "original_title": "Madame Butterfly",
+    "overview": "Cio-Cio-San, a young Japanese geisha, seeks to fulfill her dreams through marriage to an American naval officer. Her faith in their future is shattered by his empty vows and the loss she endures touches something deep within us all.",
+    "popularity": 0.6334,
+    "poster_path": "/vERLfSHGYzfuPnDdfn8Z2DUrEfz.jpg",
+    "release_date": "1995-11-22",
+    "title": "Madame Butterfly",
+    "video": false,
+    "vote_average": 6.4,
+    "vote_count": 9
+  },
+  "request": {
+    "query": "Madame Butterfly",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mOTDLOjKiDyBrWwTVuZF4WuzsrZ.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 21202,
+        "original_language": "it",
+        "original_title": "Madame Butterfly",
+        "overview": "Cio-Cio-San, a young Japanese geisha, seeks to fulfill her dreams through marriage to an American naval officer. Her faith in their future is shattered by his empty vows and the loss she endures touches something deep within us all.",
+        "popularity": 0.6334,
+        "poster_path": "/vERLfSHGYzfuPnDdfn8Z2DUrEfz.jpg",
+        "release_date": "1995-11-22",
+        "title": "Madame Butterfly",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 9
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

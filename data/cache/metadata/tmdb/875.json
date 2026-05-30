@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:42.800638+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uEPLII5bciHwDeJLbFjUD8KzvYx.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      53
+    ],
+    "id": 38295,
+    "original_language": "en",
+    "original_title": "She's So Lovely",
+    "overview": "After being released from a psychiatric institution, a man tries to redeem himself in the eyes of his now-ex wife from the events that led up to his incarceration.",
+    "popularity": 1.0793,
+    "poster_path": "/oZISQ7Cnmezs5NgBaL6uHUkDMFZ.jpg",
+    "release_date": "1997-08-29",
+    "title": "She's So Lovely",
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 126
+  },
+  "request": {
+    "query": "She's So Lovely",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uEPLII5bciHwDeJLbFjUD8KzvYx.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          53
+        ],
+        "id": 38295,
+        "original_language": "en",
+        "original_title": "She's So Lovely",
+        "overview": "After being released from a psychiatric institution, a man tries to redeem himself in the eyes of his now-ex wife from the events that led up to his incarceration.",
+        "popularity": 1.0793,
+        "poster_path": "/oZISQ7Cnmezs5NgBaL6uHUkDMFZ.jpg",
+        "release_date": "1997-08-29",
+        "title": "She's So Lovely",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 126
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

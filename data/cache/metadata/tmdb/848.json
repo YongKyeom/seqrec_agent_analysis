@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:20:29.888927+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mIcj44rCT7TBWGV7wjMnusBbFte.jpg",
+    "genre_ids": [
+      80,
+      18,
+      9648,
+      53
+    ],
+    "id": 1834,
+    "original_language": "en",
+    "original_title": "Murder, My Sweet",
+    "overview": "After being hired to find an ex-con's former girlfriend, Philip Marlowe is drawn into a deeply complex web of mystery and deceit.",
+    "popularity": 1.7004,
+    "poster_path": "/tbyzfN1AUKTvzh058L9ZcOpS9Vn.jpg",
+    "release_date": "1944-12-14",
+    "title": "Murder, My Sweet",
+    "video": false,
+    "vote_average": 7.26,
+    "vote_count": 254
+  },
+  "request": {
+    "query": "Murder, My Sweet",
+    "year": 1944
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mIcj44rCT7TBWGV7wjMnusBbFte.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648,
+          53
+        ],
+        "id": 1834,
+        "original_language": "en",
+        "original_title": "Murder, My Sweet",
+        "overview": "After being hired to find an ex-con's former girlfriend, Philip Marlowe is drawn into a deeply complex web of mystery and deceit.",
+        "popularity": 1.7004,
+        "poster_path": "/tbyzfN1AUKTvzh058L9ZcOpS9Vn.jpg",
+        "release_date": "1944-12-14",
+        "title": "Murder, My Sweet",
+        "video": false,
+        "vote_average": 7.26,
+        "vote_count": 254
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:38.878571+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ww9pokP6M6gp2Iu0o3sT5B7eN66.jpg",
+    "genre_ids": [
+      12,
+      18,
+      10749
+    ],
+    "id": 547,
+    "original_language": "en",
+    "original_title": "The Horse Whisperer",
+    "overview": "The mother of a severely traumatized daughter enlists the aid of a unique horse trainer to help the girl's equally injured horse.",
+    "popularity": 2.7639,
+    "poster_path": "/ptkDeHY2mRJVyNRyxb9TgyAjTYs.jpg",
+    "release_date": "1998-02-01",
+    "title": "The Horse Whisperer",
+    "video": false,
+    "vote_average": 6.893,
+    "vote_count": 1183
+  },
+  "request": {
+    "query": "The Horse Whisperer",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ww9pokP6M6gp2Iu0o3sT5B7eN66.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10749
+        ],
+        "id": 547,
+        "original_language": "en",
+        "original_title": "The Horse Whisperer",
+        "overview": "The mother of a severely traumatized daughter enlists the aid of a unique horse trainer to help the girl's equally injured horse.",
+        "popularity": 2.7639,
+        "poster_path": "/ptkDeHY2mRJVyNRyxb9TgyAjTYs.jpg",
+        "release_date": "1998-02-01",
+        "title": "The Horse Whisperer",
+        "video": false,
+        "vote_average": 6.893,
+        "vote_count": 1183
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

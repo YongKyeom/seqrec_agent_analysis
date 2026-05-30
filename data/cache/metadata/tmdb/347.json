@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:34.729073+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/17XYjWuk0chzJe3obHdGAjt3MK3.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 586,
+    "original_language": "en",
+    "original_title": "Wag the Dog",
+    "overview": "During the final weeks of a presidential race, the President is accused of sexual misconduct. To distract the public until the election, the President's adviser hires a Hollywood producer to help him stage a fake war.",
+    "popularity": 4.8365,
+    "poster_path": "/jC6cxfuhCFRHqOE7qCT6w6x31n4.jpg",
+    "release_date": "1997-12-25",
+    "title": "Wag the Dog",
+    "video": false,
+    "vote_average": 6.936,
+    "vote_count": 1036
+  },
+  "request": {
+    "query": "Wag the Dog",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/17XYjWuk0chzJe3obHdGAjt3MK3.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 586,
+        "original_language": "en",
+        "original_title": "Wag the Dog",
+        "overview": "During the final weeks of a presidential race, the President is accused of sexual misconduct. To distract the public until the election, the President's adviser hires a Hollywood producer to help him stage a fake war.",
+        "popularity": 4.8365,
+        "poster_path": "/jC6cxfuhCFRHqOE7qCT6w6x31n4.jpg",
+        "release_date": "1997-12-25",
+        "title": "Wag the Dog",
+        "video": false,
+        "vote_average": 6.936,
+        "vote_count": 1036
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:44.372441+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4nPn6EY2ZhwmwTQWkA8DoLSODMm.jpg",
+    "genre_ids": [
+      10751,
+      35
+    ],
+    "id": 20735,
+    "original_language": "en",
+    "original_title": "That Darn Cat",
+    "overview": "While making his nightly rounds in the neighborhood, Patti's pet cat D.C. finds himself the carrier of a call for help from a kidnap victim. Patti enlists skeptical law enforcement help to find the victim before it's too late.",
+    "popularity": 1.1065,
+    "poster_path": "/bH2EWFR9FOKp9fAjNgYf9eanivk.jpg",
+    "release_date": "1997-02-14",
+    "title": "That Darn Cat",
+    "video": false,
+    "vote_average": 5.0,
+    "vote_count": 97
+  },
+  "request": {
+    "query": "That Darn Cat!",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4nPn6EY2ZhwmwTQWkA8DoLSODMm.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 20735,
+        "original_language": "en",
+        "original_title": "That Darn Cat",
+        "overview": "While making his nightly rounds in the neighborhood, Patti's pet cat D.C. finds himself the carrier of a call for help from a kidnap victim. Patti enlists skeptical law enforcement help to find the victim before it's too late.",
+        "popularity": 1.1065,
+        "poster_path": "/bH2EWFR9FOKp9fAjNgYf9eanivk.jpg",
+        "release_date": "1997-02-14",
+        "title": "That Darn Cat",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 97
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

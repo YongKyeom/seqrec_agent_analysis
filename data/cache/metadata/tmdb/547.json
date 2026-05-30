@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:43.010173+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ogEZl7DzCOS6gmrby2N7MSqe2JS.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18
+    ],
+    "id": 16934,
+    "original_language": "en",
+    "original_title": "The Young Poisoner's Handbook",
+    "overview": "Graham Young is a teenage misfit living in suburban London in the 1960s. He hates his stepmother but loves chemistry, and the two impulses unite in a wicked plot to slowly poison her. After she dies, he's found guilty and sent to a psychiatric hospital, where an idealistic doctor thinks he can be cured.",
+    "popularity": 1.0608,
+    "poster_path": "/d3Lakfy0K1eRHUbay9kMeWdt7y6.jpg",
+    "release_date": "1995-01-20",
+    "title": "The Young Poisoner's Handbook",
+    "video": false,
+    "vote_average": 6.62,
+    "vote_count": 54
+  },
+  "request": {
+    "query": "The Young Poisoner's Handbook",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ogEZl7DzCOS6gmrby2N7MSqe2JS.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 16934,
+        "original_language": "en",
+        "original_title": "The Young Poisoner's Handbook",
+        "overview": "Graham Young is a teenage misfit living in suburban London in the 1960s. He hates his stepmother but loves chemistry, and the two impulses unite in a wicked plot to slowly poison her. After she dies, he's found guilty and sent to a psychiatric hospital, where an idealistic doctor thinks he can be cured.",
+        "popularity": 1.0608,
+        "poster_path": "/d3Lakfy0K1eRHUbay9kMeWdt7y6.jpg",
+        "release_date": "1995-01-20",
+        "title": "The Young Poisoner's Handbook",
+        "video": false,
+        "vote_average": 6.62,
+        "vote_count": 54
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

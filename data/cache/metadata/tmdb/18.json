@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:45.894546+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jRLhcuyTPgcaCzrTKVTVrFDWrYo.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "id": 46785,
+    "original_language": "fa",
+    "original_title": "بادکنک سفید",
+    "overview": "Several people try to take advantage of a little girl's innocence to hustle money her mom gave to her to buy a goldfish with.",
+    "popularity": 1.1058,
+    "poster_path": "/u6jrlgZZx3zSFPDPTVOYpueljgH.jpg",
+    "release_date": "1995-01-02",
+    "title": "The White Balloon",
+    "video": false,
+    "vote_average": 7.5,
+    "vote_count": 108
+  },
+  "request": {
+    "query": "The White Balloon",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jRLhcuyTPgcaCzrTKVTVrFDWrYo.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 46785,
+        "original_language": "fa",
+        "original_title": "بادکنک سفید",
+        "overview": "Several people try to take advantage of a little girl's innocence to hustle money her mom gave to her to buy a goldfish with.",
+        "popularity": 1.1058,
+        "poster_path": "/u6jrlgZZx3zSFPDPTVOYpueljgH.jpg",
+        "release_date": "1995-01-02",
+        "title": "The White Balloon",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 108
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:28.999390+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mhYQOazZVBAPtKDw3TXybDtMJgK.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 9571,
+    "original_language": "en",
+    "original_title": "Dazed and Confused",
+    "overview": "The adventures of a group of Texas teens on their last day of school in 1976, centering on student Randall Floyd, who moves easily among stoners, jocks and geeks. Floyd is a star athlete, but he also likes smoking weed, which presents a conundrum when his football coach demands he sign a \"no drugs\" pledge.",
+    "popularity": 5.2598,
+    "poster_path": "/msG9awbLhVZwv1Eh9Ge7SofMexW.jpg",
+    "release_date": "1993-09-24",
+    "title": "Dazed and Confused",
+    "video": false,
+    "vote_average": 7.314,
+    "vote_count": 2218
+  },
+  "request": {
+    "query": "Dazed and Confused",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mhYQOazZVBAPtKDw3TXybDtMJgK.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 9571,
+        "original_language": "en",
+        "original_title": "Dazed and Confused",
+        "overview": "The adventures of a group of Texas teens on their last day of school in 1976, centering on student Randall Floyd, who moves easily among stoners, jocks and geeks. Floyd is a star athlete, but he also likes smoking weed, which presents a conundrum when his football coach demands he sign a \"no drugs\" pledge.",
+        "popularity": 5.2598,
+        "poster_path": "/msG9awbLhVZwv1Eh9Ge7SofMexW.jpg",
+        "release_date": "1993-09-24",
+        "title": "Dazed and Confused",
+        "video": false,
+        "vote_average": 7.314,
+        "vote_count": 2218
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:27.195464+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2LDY0auGo25vERpruG5PV9I1OMJ.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 2021,
+    "original_language": "en",
+    "original_title": "Jack & Sarah",
+    "overview": "Jack always lands on his feet. He lands on his feet when he marries the beautiful Sarah. He lands on his feet when he buys a luxurious new home. However, when Sarah goes into labour, he takes a tumble down the stairs and lands on his head. When he comes around he discovers he is the proud father of a baby girl, but deficient in the spouse department to the tune of 1.",
+    "popularity": 0.8266,
+    "poster_path": "/yWMj1KMfnixB35qa2IZKniHF4sn.jpg",
+    "release_date": "1995-06-02",
+    "title": "Jack & Sarah",
+    "video": false,
+    "vote_average": 6.705,
+    "vote_count": 56
+  },
+  "request": {
+    "query": "Jack and Sarah",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2LDY0auGo25vERpruG5PV9I1OMJ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 2021,
+        "original_language": "en",
+        "original_title": "Jack & Sarah",
+        "overview": "Jack always lands on his feet. He lands on his feet when he marries the beautiful Sarah. He lands on his feet when he buys a luxurious new home. However, when Sarah goes into labour, he takes a tumble down the stairs and lands on his head. When he comes around he discovers he is the proud father of a baby girl, but deficient in the spouse department to the tune of 1.",
+        "popularity": 0.8266,
+        "poster_path": "/yWMj1KMfnixB35qa2IZKniHF4sn.jpg",
+        "release_date": "1995-06-02",
+        "title": "Jack & Sarah",
+        "video": false,
+        "vote_average": 6.705,
+        "vote_count": 56
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

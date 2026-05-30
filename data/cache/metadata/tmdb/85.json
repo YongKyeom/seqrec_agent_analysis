@@ -1,0 +1,150 @@
+{
+  "fetched_at": "2026-03-10T16:20:42.264553+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jRFC2W21pWAwKUqbEmvG5mVbcle.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18
+    ],
+    "id": 10872,
+    "original_language": "en",
+    "original_title": "The Ref",
+    "overview": "A cat burglar is forced to take a bickering, dysfunctional family hostage on Christmas Eve.",
+    "popularity": 7.054,
+    "poster_path": "/ym7Kx3iDmalK8kXKvVQwnFYABEV.jpg",
+    "release_date": "1994-03-09",
+    "title": "The Ref",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 368
+  },
+  "request": {
+    "query": "The Ref",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jRFC2W21pWAwKUqbEmvG5mVbcle.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 10872,
+        "original_language": "en",
+        "original_title": "The Ref",
+        "overview": "A cat burglar is forced to take a bickering, dysfunctional family hostage on Christmas Eve.",
+        "popularity": 7.054,
+        "poster_path": "/ym7Kx3iDmalK8kXKvVQwnFYABEV.jpg",
+        "release_date": "1994-03-09",
+        "title": "The Ref",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 368
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 395022,
+        "original_language": "en",
+        "original_title": "Giant Pandas: The Last Refuge",
+        "overview": "Take a fascinating trip to the world of these enchanting creatures to observe them in their natural environment.  Their work is critical now, because these well-known creatures are in dire jeopardy. The offspring of captive pandas are rare and sickly compared to those naturally raised, and scientists race to discover why before their habitats and population disappear.",
+        "popularity": 0.0071,
+        "poster_path": "/5znxHBJ3DYxOxRrbQKCkfDxKbxg.jpg",
+        "release_date": "1994-04-28",
+        "title": "Giant Pandas: The Last Refuge",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1493656,
+        "original_language": "zh",
+        "original_title": "工读生",
+        "overview": "Documentary series on the students of reform schools in Beijing. Originally edited into a six-episode TV series and later a 90-minute feature film version was made.",
+        "popularity": 0.1511,
+        "poster_path": "/nS1N7tYhVyvc84HsLzzATmMIEtJ.jpg",
+        "release_date": "1994-04-01",
+        "title": "Reform School Students",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1hP2NJ3kmN266fFusABOLmgoPmR.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 1523434,
+        "original_language": "ru",
+        "original_title": "Отражение",
+        "overview": "An animated film for adults. It’s so important to bring goodness and timeless values into the world, and not to pay attention to the distorted mirrors that reflect all that is genuine and worthy in a warped light...",
+        "popularity": 0.0,
+        "poster_path": "/fKbqF3AKsLwtu2ScDry5Urc3pMr.jpg",
+        "release_date": "1994-01-01",
+        "title": "Reflection",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          18,
+          53,
+          10770
+        ],
+        "id": 107357,
+        "original_language": "en",
+        "original_title": "The Man Who Wouldn't Die",
+        "overview": "This film concerns a writer of mystery stories who bases his villain on a criminal, played by Malcolm McDowell, who is incarcerated in prison. Escaping prison after his apparent death in a fire, the criminal plans to revenge himself on the writer (Roger Moore) for 'stealing his personality', and proceeds to carry out a set of murders based around the novels. Moore is unable to convince the authorities of the true murderer and, alerted by an avid fan (Nancy Allen) who has psychic powers, seeks to trap McDowell into giving himself away.",
+        "popularity": 2.887,
+        "poster_path": "/1s61P8bYPwwLxqBoViEuZTpVxd.jpg",
+        "release_date": "1994-04-22",
+        "title": "The Man Who Wouldn't Die",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 222371,
+        "original_language": "en",
+        "original_title": "Reflections on a Crime",
+        "overview": "Seven years ago, Regina (Mimi Rogers) was tried for the death. On the night before she becomes the first woman in over 40 years to be executed in a federal penitentiary, she befriends the lone, curious prison guard Colin Reeves (Billy Zane), who has been assigned to watch over her. By telling Regina's story through flashbacks interwoven with her present situation, the film helps us understand this woman in a unique, disturbing and sympathetic way",
+        "popularity": 3.9684,
+        "poster_path": "/5jjAjSXYL0nR3YP75yvb4fRCUPh.jpg",
+        "release_date": "1994-06-10",
+        "title": "Reflections on a Crime",
+        "video": false,
+        "vote_average": 3.857,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

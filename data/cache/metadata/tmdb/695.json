@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:03.024947+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hyG7Y6r0aQnE5ssoTyq8xSQmS25.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 28387,
+    "original_language": "en",
+    "original_title": "Kicking and Screaming",
+    "overview": "After college graduation, Grover's girlfriend Jane tells him she's moving to Prague to study writing. Grover declines to accompany her, deciding instead to move in with several friends, all of whom can't quite work up the inertia to escape their university's pull. Nobody wants to make any big decisions that would radically alter his life, yet none of them wants to end up like Chet, the professional student who tends bar and is in his tenth year of university studies.",
+    "popularity": 1.2032,
+    "poster_path": "/ynAtSpTou7snNOq32djzILw9VCA.jpg",
+    "release_date": "1995-10-06",
+    "title": "Kicking and Screaming",
+    "video": false,
+    "vote_average": 6.184,
+    "vote_count": 234
+  },
+  "request": {
+    "query": "Kicking and Screaming",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hyG7Y6r0aQnE5ssoTyq8xSQmS25.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 28387,
+        "original_language": "en",
+        "original_title": "Kicking and Screaming",
+        "overview": "After college graduation, Grover's girlfriend Jane tells him she's moving to Prague to study writing. Grover declines to accompany her, deciding instead to move in with several friends, all of whom can't quite work up the inertia to escape their university's pull. Nobody wants to make any big decisions that would radically alter his life, yet none of them wants to end up like Chet, the professional student who tends bar and is in his tenth year of university studies.",
+        "popularity": 1.2032,
+        "poster_path": "/ynAtSpTou7snNOq32djzILw9VCA.jpg",
+        "release_date": "1995-10-06",
+        "title": "Kicking and Screaming",
+        "video": false,
+        "vote_average": 6.184,
+        "vote_count": 234
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

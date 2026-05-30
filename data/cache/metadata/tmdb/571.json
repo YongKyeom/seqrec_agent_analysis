@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:57.396952+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eBA3K1Vdh1UuagOu6KMzPrxw7EU.jpg",
+    "genre_ids": [
+      35,
+      80,
+      28
+    ],
+    "id": 9409,
+    "original_language": "en",
+    "original_title": "Another Stakeout",
+    "overview": "A pair of immature detectives are joined by a pesky assistant district attorney in staking out a lakeside home where an important Mafia trial witness is believed to be heading.",
+    "popularity": 3.4617,
+    "poster_path": "/hBItFUmCrRS1mel0TM69ymBD79k.jpg",
+    "release_date": "1993-07-22",
+    "title": "Another Stakeout",
+    "video": false,
+    "vote_average": 5.457,
+    "vote_count": 244
+  },
+  "request": {
+    "query": "Another Stakeout",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eBA3K1Vdh1UuagOu6KMzPrxw7EU.jpg",
+        "genre_ids": [
+          35,
+          80,
+          28
+        ],
+        "id": 9409,
+        "original_language": "en",
+        "original_title": "Another Stakeout",
+        "overview": "A pair of immature detectives are joined by a pesky assistant district attorney in staking out a lakeside home where an important Mafia trial witness is believed to be heading.",
+        "popularity": 3.4617,
+        "poster_path": "/hBItFUmCrRS1mel0TM69ymBD79k.jpg",
+        "release_date": "1993-07-22",
+        "title": "Another Stakeout",
+        "video": false,
+        "vote_average": 5.457,
+        "vote_count": 244
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:18:51.312053+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Umbrellas of Cherbourg, The (Parapluies de Cherbourg, Les)",
+    "year": 1964
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/giScYWIfx3xJFFWGFR8vJsWg2ho.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 5967,
+        "original_language": "fr",
+        "original_title": "Les Parapluies de Cherbourg",
+        "overview": "This simple romantic tragedy begins in 1957. Guy Foucher, a 20-year-old French auto mechanic, has fallen in love with 17-year-old Geneviève Emery, an employee in her widowed mother's chic but financially embattled umbrella shop. On the evening before Guy is to leave for a two-year tour of combat in Algeria, he and Geneviève make love. She becomes pregnant and must choose between waiting for Guy's return or accepting an offer of marriage from a wealthy diamond merchant.",
+        "popularity": 4.7521,
+        "poster_path": "/tAgTf64XKK5ir7w5C7dnB53jWWG.jpg",
+        "release_date": "1964-02-19",
+        "title": "The Umbrellas of Cherbourg",
+        "video": false,
+        "vote_average": 7.39,
+        "vote_count": 865
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

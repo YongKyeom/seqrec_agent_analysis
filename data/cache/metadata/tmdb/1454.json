@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:21:19.523264+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/z431y0waKviqvo2Je426ci8z3NY.jpg",
+    "genre_ids": [
+      37,
+      10749,
+      12,
+      28
+    ],
+    "id": 22356,
+    "original_language": "en",
+    "original_title": "Angel and the Badman",
+    "overview": "Notorious shootist and womanizer Quirt Evans' horse collapses as he passes a Quaker family's home. Quirt has been wounded, and the kindly family takes him in to nurse him back to health against the advice of others. The handsome Evans quickly attracts the affections of their beautiful daughter, Penelope. He develops an affection for the family and their faith, but his troubled past follows him.",
+    "popularity": 1.4096,
+    "poster_path": "/tbnte13MT1mke828R0rKmNZ41G6.jpg",
+    "release_date": "1947-02-15",
+    "title": "Angel and the Badman",
+    "video": false,
+    "vote_average": 6.397,
+    "vote_count": 121
+  },
+  "request": {
+    "query": "Angel and the Badman",
+    "year": 1947
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z431y0waKviqvo2Je426ci8z3NY.jpg",
+        "genre_ids": [
+          37,
+          10749,
+          12,
+          28
+        ],
+        "id": 22356,
+        "original_language": "en",
+        "original_title": "Angel and the Badman",
+        "overview": "Notorious shootist and womanizer Quirt Evans' horse collapses as he passes a Quaker family's home. Quirt has been wounded, and the kindly family takes him in to nurse him back to health against the advice of others. The handsome Evans quickly attracts the affections of their beautiful daughter, Penelope. He develops an affection for the family and their faith, but his troubled past follows him.",
+        "popularity": 1.4096,
+        "poster_path": "/tbnte13MT1mke828R0rKmNZ41G6.jpg",
+        "release_date": "1947-02-15",
+        "title": "Angel and the Badman",
+        "video": false,
+        "vote_average": 6.397,
+        "vote_count": 121
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,80 @@
+"""서비스 계층이 공유하는 자료구조와 헬퍼 모음 패키지.
+
+추론 번들, metadata catalog, API contract, 근거(evidence), preset,
+런타임 경로를 한곳에서 공개한다.
+"""
+
+from src.services.common.bundle import BundleRuntime, load_bundle_runtime
+from src.services.common.catalog import CatalogStore, MovieCatalogRecord, load_catalog_store
+from src.services.common.contracts import (
+    AgentExplainItemRequest,
+    AgentExplainItemResponse,
+    AgentIntentRequest,
+    AgentIntentResponse,
+    AgentRunRequest,
+    AgentRunResponse,
+    AttentionHeatmap,
+    GatewayCompareRequest,
+    GatewayCompareResponse,
+    GatewayPresetCatalogResponse,
+    GatewayPresetResponse,
+    GatewayRankChangeItem,
+    GatewaySequenceItem,
+    GatewayTitleSearchResponse,
+    GenreDeltaItem,
+    HealthResponse,
+    InferenceCompareRequest,
+    InferenceCompareResponse,
+    InferenceRecommendationItem,
+    InferenceRecommendRequest,
+    InferenceRecommendResponse,
+    ItemRankChange,
+    RecommendationItem,
+    TitleSearchItem,
+)
+from src.services.common.evidence import AttentionVisualization, ScoreDeltaRecord, build_attention_visualization, build_score_delta_records
+from src.services.common.presets import PresetCatalogSummary, PresetStore, load_preset_store
+from src.services.common.runtime import RuntimePaths, build_runtime_paths, get_project_root, resolve_runtime_device
+
+__all__ = [
+    "AgentExplainItemRequest",
+    "AgentExplainItemResponse",
+    "AgentIntentRequest",
+    "AgentIntentResponse",
+    "AgentRunRequest",
+    "AgentRunResponse",
+    "AttentionHeatmap",
+    "AttentionVisualization",
+    "BundleRuntime",
+    "CatalogStore",
+    "GatewayCompareRequest",
+    "GatewayCompareResponse",
+    "GatewayPresetCatalogResponse",
+    "GatewayPresetResponse",
+    "GatewayRankChangeItem",
+    "GatewaySequenceItem",
+    "GatewayTitleSearchResponse",
+    "GenreDeltaItem",
+    "HealthResponse",
+    "InferenceCompareRequest",
+    "InferenceCompareResponse",
+    "InferenceRecommendRequest",
+    "InferenceRecommendResponse",
+    "InferenceRecommendationItem",
+    "ItemRankChange",
+    "MovieCatalogRecord",
+    "PresetCatalogSummary",
+    "PresetStore",
+    "RecommendationItem",
+    "RuntimePaths",
+    "ScoreDeltaRecord",
+    "TitleSearchItem",
+    "build_attention_visualization",
+    "build_runtime_paths",
+    "build_score_delta_records",
+    "get_project_root",
+    "load_bundle_runtime",
+    "load_catalog_store",
+    "load_preset_store",
+    "resolve_runtime_device",
+]

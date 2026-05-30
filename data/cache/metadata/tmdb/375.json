@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:24:52.664976+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jL3G2f8uNCFejJRlIqCzRp8Y7eV.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 10802,
+    "original_language": "en",
+    "original_title": "Showgirls",
+    "overview": "Fresh to Las Vegas with no connections, Nomi Malone takes a job as an exotic dancer. Her talents are quickly noticed by Cristal, a headlining dancer who senses an opportunity to bolster her own act. But Nomi won’t play second fiddle and soon begins her venomous path to the top, ruthlessly backstabbing anyone who gets in her way.",
+    "popularity": 6.0736,
+    "poster_path": "/o4HT3Ap5c99W4FYpdXUtTvxGgPc.jpg",
+    "release_date": "1995-09-22",
+    "title": "Showgirls",
+    "video": false,
+    "vote_average": 5.577,
+    "vote_count": 1355
+  },
+  "request": {
+    "query": "Showgirls",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jL3G2f8uNCFejJRlIqCzRp8Y7eV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 10802,
+        "original_language": "en",
+        "original_title": "Showgirls",
+        "overview": "Fresh to Las Vegas with no connections, Nomi Malone takes a job as an exotic dancer. Her talents are quickly noticed by Cristal, a headlining dancer who senses an opportunity to bolster her own act. But Nomi won’t play second fiddle and soon begins her venomous path to the top, ruthlessly backstabbing anyone who gets in her way.",
+        "popularity": 6.0736,
+        "poster_path": "/o4HT3Ap5c99W4FYpdXUtTvxGgPc.jpg",
+        "release_date": "1995-09-22",
+        "title": "Showgirls",
+        "video": false,
+        "vote_average": 5.577,
+        "vote_count": 1355
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

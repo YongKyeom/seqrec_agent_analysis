@@ -1,0 +1,189 @@
+{
+  "fetched_at": "2026-03-10T16:19:22.547616+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sK1IMe4yNH5Je1PBmcgw7aFA8HB.jpg",
+    "genre_ids": [
+      35,
+      878
+    ],
+    "id": 6280,
+    "original_language": "en",
+    "original_title": "Junior",
+    "overview": "A research scientist becomes the world's first pregnant man in order to test a drug he and a colleague have designed for expectant women. To carry out the trial, he has an embryo implant, believing that he will only carry the baby for three months – hardly expecting to face the prospect of giving birth.",
+    "popularity": 3.6044,
+    "poster_path": "/swxxtzYc60qqnFhfWMFdmx9QXvY.jpg",
+    "release_date": "1994-11-22",
+    "title": "Junior",
+    "video": false,
+    "vote_average": 5.184,
+    "vote_count": 1610
+  },
+  "request": {
+    "query": "Junior",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sK1IMe4yNH5Je1PBmcgw7aFA8HB.jpg",
+        "genre_ids": [
+          35,
+          878
+        ],
+        "id": 6280,
+        "original_language": "en",
+        "original_title": "Junior",
+        "overview": "A research scientist becomes the world's first pregnant man in order to test a drug he and a colleague have designed for expectant women. To carry out the trial, he has an embryo implant, believing that he will only carry the baby for three months – hardly expecting to face the prospect of giving birth.",
+        "popularity": 3.6044,
+        "poster_path": "/swxxtzYc60qqnFhfWMFdmx9QXvY.jpg",
+        "release_date": "1994-11-22",
+        "title": "Junior",
+        "video": false,
+        "vote_average": 5.184,
+        "vote_count": 1610
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7bDfeFS4utVf2LNN5lr2pnVgRTb.jpg",
+        "genre_ids": [
+          35,
+          12,
+          10751,
+          80
+        ],
+        "id": 11212,
+        "original_language": "en",
+        "original_title": "Baby's Day Out",
+        "overview": "Baby Bink couldn't ask for more: he has adoring (if somewhat sickly-sweet) parents, lives in a huge mansion, and he's just about to appear in the social pages of the paper. Unfortunately, not everyone in the world is as nice as Baby Bink's parents—especially the three enterprising kidnappers who pretend to be photographers from the newspaper. Successfully kidnapping Baby Bink, they have a harder time keeping hold of the rascal, who not only keeps one step ahead of them, but seems to be more than a little bit smarter than the three bumbling criminals.",
+        "popularity": 7.5282,
+        "poster_path": "/21U2jwl36hoTHsXB3fDuIQkcchu.jpg",
+        "release_date": "1994-07-01",
+        "title": "Baby's Day Out",
+        "video": false,
+        "vote_average": 6.399,
+        "vote_count": 1430
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wKSJLUgJtCMSZOIU1By8g5FSaHk.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 3034,
+        "original_language": "en",
+        "original_title": "Young Frankenstein",
+        "overview": "A young neurosurgeon inherits the castle of his grandfather, the famous Dr. Victor von Frankenstein. In the castle he finds a funny hunchback, a pretty lab assistant and the elderly housekeeper. Young Frankenstein believes that the work of his grandfather was delusional, but when he discovers the book where the mad doctor described his reanimation experiment, he suddenly changes his mind.",
+        "popularity": 9.6817,
+        "poster_path": "/3BvvVKPg9yucChlSvQtJxAbLmj9.jpg",
+        "release_date": "1974-12-15",
+        "title": "Young Frankenstein",
+        "video": false,
+        "vote_average": 7.853,
+        "vote_count": 3354
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6SFrBoiuioqljN42pbTmyRKccTp.jpg",
+        "genre_ids": [
+          16,
+          28,
+          14
+        ],
+        "id": 28609,
+        "original_language": "ja",
+        "original_title": "ドラゴンボールＺ オラの悟飯をかえせッ!!",
+        "overview": "In order to wish for immortality and avenge his father, Garlic Jr. collects the dragon balls, kidnapping Goku's son Gohan in the process. Goku, Kami, Piccolo, and Krillin unite to rescue Gohan and save the world from being sucked into a dead zone.",
+        "popularity": 3.8936,
+        "poster_path": "/ywtyEDTM2YO7qod7USNNwhrAfvA.jpg",
+        "release_date": "1989-07-15",
+        "title": "Dragon Ball Z: Dead Zone",
+        "video": false,
+        "vote_average": 6.851,
+        "vote_count": 605
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pV1Kdxjk05NfTUtfXB3ZZyD95s0.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 13203,
+        "original_language": "en",
+        "original_title": "Son in Law",
+        "overview": "Country girl Rebecca has spent most of her life on a farm in South Dakota, and, when she goes away to college in Los Angeles, Rebecca immediately feels out of place in the daunting urban setting. She is befriended by a savvy party animal named Crawl, who convinces the ambivalent Rebecca to stay in the city. When Thanksgiving break rolls around, Rebecca, no longer an innocent farm girl, invites Crawl back to South Dakota, where he pretends to be her fiancé.",
+        "popularity": 5.4568,
+        "poster_path": "/gj4afHL9bMQ18opZzMp77tlPkAq.jpg",
+        "release_date": "1993-07-02",
+        "title": "Son in Law",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 298
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rK8XY6IHadMBEZWqwCfU2sXFBeC.jpg",
+        "genre_ids": [
+          878,
+          27,
+          10749,
+          35
+        ],
+        "id": 55563,
+        "original_language": "en",
+        "original_title": "Tammy and the T-Rex",
+        "overview": "An evil scientist implants the brain of a murdered high school student into an animatronic Tyrannosaurus, who later wreaks vengeance on the bullies who killed him, and is reunited with his sweetheart.",
+        "popularity": 5.1244,
+        "poster_path": "/uT3W8PIO0NUZqaSxsgNVKoDij1e.jpg",
+        "release_date": "1994-12-28",
+        "title": "Tammy and the T-Rex",
+        "video": false,
+        "vote_average": 5.074,
+        "vote_count": 175
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 172418,
+        "original_language": "ja",
+        "original_title": "キャプテン翼 最強の敵！オランダユース",
+        "overview": "Trapped in a losing streak against Holland, Team Japan is at its lowest point, with Hyuga injured and desperate for a win. Management tries to convince the abroad Wakabayashi and Tsubasa to come to Holland and take the team on, but what will become of our beloved players when both of the most powerful former members decline to return?",
+        "popularity": 3.2285,
+        "poster_path": "/guIoz0TElP6udn9YajiW3ciuL8s.jpg",
+        "release_date": "1994-11-14",
+        "title": "Captain Tsubasa Movie 05: The Most Powerful Opponent! Holland Youth",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 35
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qFI9KvwobyqsdEeRXBX2OffMLPZ.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 44664,
+        "original_language": "en",
+        "original_title": "Reckless Kelly",
+        "overview": "A satirical take on a modern day Ned Kelly who is forced to Hollywood in order to make enough money to save his family's land. As it goes against his belief, he cannot simply rob banks for his own benefit (all money goes to the poor). Ned is forced to find another way to come up with the $1 million required to save his family island.",
+        "popularity": 1.9546,
+        "poster_path": "/ufTt0YqzlZvNjht4YVEqzXWtaXK.jpg",
+        "release_date": "1993-04-08",
+        "title": "Reckless Kelly",
+        "video": false,
+        "vote_average": 4.364,
+        "vote_count": 33
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

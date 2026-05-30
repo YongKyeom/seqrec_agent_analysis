@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:15.733816+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jXZ2tyJl44yKvh22I6ooQwU5rFM.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 164,
+    "original_language": "en",
+    "original_title": "Breakfast at Tiffany's",
+    "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
+    "popularity": 5.9304,
+    "poster_path": "/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+    "release_date": "1961-10-06",
+    "title": "Breakfast at Tiffany's",
+    "video": false,
+    "vote_average": 7.625,
+    "vote_count": 4436
+  },
+  "request": {
+    "query": "Breakfast at Tiffany's",
+    "year": 1961
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jXZ2tyJl44yKvh22I6ooQwU5rFM.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 164,
+        "original_language": "en",
+        "original_title": "Breakfast at Tiffany's",
+        "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
+        "popularity": 5.9304,
+        "poster_path": "/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+        "release_date": "1961-10-06",
+        "title": "Breakfast at Tiffany's",
+        "video": false,
+        "vote_average": 7.625,
+        "vote_count": 4436
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

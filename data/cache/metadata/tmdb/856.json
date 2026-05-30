@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:33.197819+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xOeGBXInQnwV9BGlneL8r65nL3q.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 339,
+    "original_language": "en",
+    "original_title": "Night on Earth",
+    "overview": "A quintet of cabbies in five cities and their remarkable fares on the same eventful night.",
+    "popularity": 3.7201,
+    "poster_path": "/ktejUHCo6c8DekpOtR3uSb6oDXr.jpg",
+    "release_date": "1991-12-12",
+    "title": "Night on Earth",
+    "video": false,
+    "vote_average": 7.524,
+    "vote_count": 1023
+  },
+  "request": {
+    "query": "Night on Earth",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xOeGBXInQnwV9BGlneL8r65nL3q.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 339,
+        "original_language": "en",
+        "original_title": "Night on Earth",
+        "overview": "A quintet of cabbies in five cities and their remarkable fares on the same eventful night.",
+        "popularity": 3.7201,
+        "poster_path": "/ktejUHCo6c8DekpOtR3uSb6oDXr.jpg",
+        "release_date": "1991-12-12",
+        "title": "Night on Earth",
+        "video": false,
+        "vote_average": 7.524,
+        "vote_count": 1023
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

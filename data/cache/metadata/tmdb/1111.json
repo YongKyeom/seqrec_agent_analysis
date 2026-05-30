@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:45.187349+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/o48Dkq4ImR7Infhp8KWmX8kEVH4.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 60855,
+    "original_language": "en",
+    "original_title": "Double Happiness",
+    "overview": "Jade Li is a feisty, 20-something Chinese Canadian, trying to achieve that happy medium between giving in to her parent's wishes and fulfilling her own needs and desires - double happiness. Naturally, something's got to give and when love beckons in the shape of Mark, a white university student, the facade of the perfect Chinese daughter begins to slip.",
+    "popularity": 0.9385,
+    "poster_path": "/5sbnCdiFoZLe4G27ERS7wtj1lCY.jpg",
+    "release_date": "1994-09-07",
+    "title": "Double Happiness",
+    "video": false,
+    "vote_average": 6.25,
+    "vote_count": 18
+  },
+  "request": {
+    "query": "Double Happiness",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o48Dkq4ImR7Infhp8KWmX8kEVH4.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 60855,
+        "original_language": "en",
+        "original_title": "Double Happiness",
+        "overview": "Jade Li is a feisty, 20-something Chinese Canadian, trying to achieve that happy medium between giving in to her parent's wishes and fulfilling her own needs and desires - double happiness. Naturally, something's got to give and when love beckons in the shape of Mark, a white university student, the facade of the perfect Chinese daughter begins to slip.",
+        "popularity": 0.9385,
+        "poster_path": "/5sbnCdiFoZLe4G27ERS7wtj1lCY.jpg",
+        "release_date": "1994-09-07",
+        "title": "Double Happiness",
+        "video": false,
+        "vote_average": 6.25,
+        "vote_count": 18
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

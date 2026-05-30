@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:24:49.305956+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Nadja",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oS9pCcAOq5Jn9myvjM8KaJuBHz6.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 34574,
+        "original_language": "en",
+        "original_title": "Nadja",
+        "overview": "In a contemporary New York City, members of a dysfunctional family of vampires are trying to come to terms with each other, in the wake of their father's death. Meanwhile, they are being hunted by Dr. Van Helsing and his hapless nephew. As in all good vampire movies, forces of love are pitted against forces of destruction.",
+        "popularity": 1.1666,
+        "poster_path": "/9ioGtd3mWTRkB8zyTG9ilrDqDcU.jpg",
+        "release_date": "1995-09-01",
+        "title": "Nadja",
+        "video": false,
+        "vote_average": 5.526,
+        "vote_count": 57
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

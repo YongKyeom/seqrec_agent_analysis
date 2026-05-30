@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:34.200891+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gvaeY5kz3wHrMU6xLdnybziwYXw.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 184,
+    "original_language": "en",
+    "original_title": "Jackie Brown",
+    "overview": "Jackie Brown is a flight attendant who gets caught in the middle of smuggling cash into the country for her gunrunner boss. When the cops try to use Jackie to get to her boss, she hatches a plan — with help from a bail bondsman — to keep the money for herself.",
+    "popularity": 6.2564,
+    "poster_path": "/rOUx7qg4KmEh1juEDwqzbDSL1Nr.jpg",
+    "release_date": "1997-12-25",
+    "title": "Jackie Brown",
+    "video": false,
+    "vote_average": 7.358,
+    "vote_count": 6839
+  },
+  "request": {
+    "query": "Jackie Brown",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gvaeY5kz3wHrMU6xLdnybziwYXw.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 184,
+        "original_language": "en",
+        "original_title": "Jackie Brown",
+        "overview": "Jackie Brown is a flight attendant who gets caught in the middle of smuggling cash into the country for her gunrunner boss. When the cops try to use Jackie to get to her boss, she hatches a plan — with help from a bail bondsman — to keep the money for herself.",
+        "popularity": 6.2564,
+        "poster_path": "/rOUx7qg4KmEh1juEDwqzbDSL1Nr.jpg",
+        "release_date": "1997-12-25",
+        "title": "Jackie Brown",
+        "video": false,
+        "vote_average": 7.358,
+        "vote_count": 6839
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

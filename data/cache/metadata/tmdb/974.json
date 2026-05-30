@@ -1,0 +1,189 @@
+{
+  "fetched_at": "2026-03-10T16:21:37.490636+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lOiIE1MS7q756PYHYiAw6glruxZ.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "id": 17182,
+    "original_language": "en",
+    "original_title": "Eye for an Eye",
+    "overview": "It's fire and brimstone time as grieving mother Karen McCann takes justice into her own hands when a kangaroo court in Los Angeles fails to convict Robert Doob, the monster who raped and murdered her 17-year-old daughter.",
+    "popularity": 2.8933,
+    "poster_path": "/y2lZSdJ1o0VvLegTw3ad6KFtxra.jpg",
+    "release_date": "1996-01-12",
+    "title": "Eye for an Eye",
+    "video": false,
+    "vote_average": 6.21,
+    "vote_count": 452
+  },
+  "request": {
+    "query": "Eye for an Eye",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lOiIE1MS7q756PYHYiAw6glruxZ.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 17182,
+        "original_language": "en",
+        "original_title": "Eye for an Eye",
+        "overview": "It's fire and brimstone time as grieving mother Karen McCann takes justice into her own hands when a kangaroo court in Los Angeles fails to convict Robert Doob, the monster who raped and murdered her 17-year-old daughter.",
+        "popularity": 2.8933,
+        "poster_path": "/y2lZSdJ1o0VvLegTw3ad6KFtxra.jpg",
+        "release_date": "1996-01-12",
+        "title": "Eye for an Eye",
+        "video": false,
+        "vote_average": 6.21,
+        "vote_count": 452
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sHYK8PIgkt4rKW2Jx3rwVTd3NwL.jpg",
+        "genre_ids": [
+          16,
+          28,
+          53
+        ],
+        "id": 77674,
+        "original_language": "ja",
+        "original_title": "MIDNIGHT EYE　ゴクウ",
+        "overview": "Tokyo, 2014: a city balancing on the razor's edge between financial prosperity and seismic destruction. It is a place where the lights are bright, the stakes are high, and where the threat of imminent destruction breeds crime like a disease. But for Gokuu Furinji, ex-cop and super-powered private detective, crime is money...",
+        "popularity": 2.7147,
+        "poster_path": "/4LdpUqDcOZu9o503BRrU3LKeEEO.jpg",
+        "release_date": "1989-01-27",
+        "title": "Goku: Midnight Eye",
+        "video": false,
+        "vote_average": 6.151,
+        "vote_count": 43
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/frFr4k4u6ot4hCuzbdvfnCLQqnS.jpg",
+        "genre_ids": [
+          36,
+          18
+        ],
+        "id": 438265,
+        "original_language": "pt",
+        "original_title": "Os Olhos da Ásia",
+        "overview": "Nakaura of Julian (Julião Nakaura), a priest of the Society of Jesus, was one of four young ambassadors sent to Rome by the Jesuits in 1538, as proof that Japan had converted to Christianity. Fifty years after the mission, which so fascinated European royalty, Julian was forced again to prove his faith, only this time before a Shogun, who wanted to force him to abandon his religion. Julian resists, as does Miguel Chijiwa, a fellow at the embassy to Rome, who become a martyr. Betrayed by Cristóvão Ferreira, who cannot bear the torture, Julian suffers an inglorious death ... or maybe not. All the while, a woman wants to discover her past...",
+        "popularity": 0.4426,
+        "poster_path": "/1QqqbLQUGStV2AA5pP2pE76zVw2.jpg",
+        "release_date": "1997-04-11",
+        "title": "The Eyes of Asia",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          80,
+          27
+        ],
+        "id": 69601,
+        "original_language": "pt",
+        "original_title": "Olhos de Vampa",
+        "overview": "A beautiful woman is found dead, with a peach in her mouth, a bite in her butt and without blood in the body. When other women are found dead in the same modus-operandi, the police gives the nickname of \"Vampa\" to serial killer. Detective Leôncio is assigned to investigate the murder together with fetishist photographer Oscar. Without any lead, they decide to follow a sexy and popular night-club dancer on the streets of São Paulo, trying to identify possible suspects.",
+        "popularity": 0.2337,
+        "poster_path": null,
+        "release_date": "1996-08-01",
+        "title": "Vampire Eyes",
+        "video": false,
+        "vote_average": 1.833,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ebgfmMQ5gUlxBSYjqj1ClRtlxgV.jpg",
+        "genre_ids": [
+          53,
+          28,
+          16
+        ],
+        "id": 160778,
+        "original_language": "ja",
+        "original_title": "MIDNIGHT EYE　ゴクウII",
+        "overview": "Goku, the lone wolf private detective is back, contracted by Yoshiko, a mysterious, beautiful and very afraid woman, to find and save her brother, Ryu. Will Goku be able to protect Yoshiko from her step father's soldiers long enough to find her brother? Meanwhile Ryu, the unfortunate subject of a military experiment gone bad, leaves a trail of bodies behind him and has no intention of being found or saved by anyone. Will Goku have to kill the man he is supposed to save? Will even his omniscient cybernetic eye and sceptre be enough to help him defeat this indestructible killing machine?",
+        "popularity": 0.5908,
+        "poster_path": "/mVglNxYtCJNjjylFs3tzs2B70Eh.jpg",
+        "release_date": "1989-12-22",
+        "title": "Goku II: Midnight Eye",
+        "video": false,
+        "vote_average": 6.738,
+        "vote_count": 21
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 240248,
+        "original_language": "ja",
+        "original_title": "目を閉じて抱いて",
+        "overview": "Tenderly played Japanese love triangle between a man, his girlfriend and a transvestite hooker",
+        "popularity": 4.5504,
+        "poster_path": "/qoWhKbxaxg9b1xWq8XnAXkan8ip.jpg",
+        "release_date": "1996-07-13",
+        "title": "Close Your Eyes and Hold Me",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zIhRBALzBeqp2Du4LuERlwHWcOM.jpg",
+        "genre_ids": [
+          18,
+          28,
+          35
+        ],
+        "id": 263162,
+        "original_language": "he",
+        "original_title": "לנגד עיניים מערביות",
+        "overview": "The winner of the 1995 Jerusalem Film Festival, this political thriller centers on a young hero who returns to Israel from Berlin to ostensibly attend the funeral of his father, a convicted Russian spy. Instead he learns that the death was a ruse and that he is to be the bait in an elaborate scheme to catch his father, who has just escaped from prison. When the son learns the truth, he enters the desert to search for his father. He is assisted by a beautiful young actress. They are constantly followed by a pair of determined cops.",
+        "popularity": 0.0893,
+        "poster_path": "/iXlOhdul0IgqNVh8yCPncpo1hnV.jpg",
+        "release_date": "1996-01-02",
+        "title": "Under Western Eyes",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mX1NKbLKb7AhdMsqCZnTetVGibc.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 800775,
+        "original_language": "en",
+        "original_title": "Mis med de blå øjne",
+        "overview": "Misse the cat is searching for the country of the many mice. He meets five green-eyed cats. They think that Misse is strange with his blue eyes.",
+        "popularity": 0.0338,
+        "poster_path": "/teo7eVmwSqlYNVW9O21gnUPexH5.jpg",
+        "release_date": "1996-01-05",
+        "title": "Pussycat with the Blue Eyes",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

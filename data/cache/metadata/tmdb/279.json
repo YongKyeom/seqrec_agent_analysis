@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:23:49.570776+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Once Upon a Time... When We Were Colored",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jWgp2Ai4jwRPhYlCnctMDMWzO6e.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 146599,
+        "original_language": "en",
+        "original_title": "Once Upon a Time... When We Were Colored",
+        "overview": "A narrator tells the story of his childhood years in a tightly knit Afro-American community in the deep south under racial segregation.",
+        "popularity": 7.9301,
+        "poster_path": "/2qeQStLy1wiqDFa1Dnm02f5UacO.jpg",
+        "release_date": "1996-01-26",
+        "title": "Once Upon a Time... When We Were Colored",
+        "video": false,
+        "vote_average": 3.6,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

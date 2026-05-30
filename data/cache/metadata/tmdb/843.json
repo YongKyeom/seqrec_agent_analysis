@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:27.240972+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zophxMqVXw2yiuJJyjC4RHn1bnw.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      14
+    ],
+    "id": 15944,
+    "original_language": "en",
+    "original_title": "The Shaggy Dog",
+    "overview": "Through an ancient spell, a boy changes into a sheepdog and back again. It seems to happen at inopportune times and the spell can only be broken by an act of bravery....",
+    "popularity": 0.984,
+    "poster_path": "/x0fTvnnRIZNyTne2BrcS8I5X20e.jpg",
+    "release_date": "1959-03-19",
+    "title": "The Shaggy Dog",
+    "video": false,
+    "vote_average": 6.221,
+    "vote_count": 95
+  },
+  "request": {
+    "query": "The Shaggy Dog",
+    "year": 1959
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zophxMqVXw2yiuJJyjC4RHn1bnw.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 15944,
+        "original_language": "en",
+        "original_title": "The Shaggy Dog",
+        "overview": "Through an ancient spell, a boy changes into a sheepdog and back again. It seems to happen at inopportune times and the spell can only be broken by an act of bravery....",
+        "popularity": 0.984,
+        "poster_path": "/x0fTvnnRIZNyTne2BrcS8I5X20e.jpg",
+        "release_date": "1959-03-19",
+        "title": "The Shaggy Dog",
+        "video": false,
+        "vote_average": 6.221,
+        "vote_count": 95
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

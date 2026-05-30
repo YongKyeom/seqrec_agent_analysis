@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:26.363861+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2gY7KFsEWAqj6oDajd51lZxGueY.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10751
+    ],
+    "id": 52856,
+    "original_language": "en",
+    "original_title": "Unstrung Heroes",
+    "overview": "Steven Lidz, unhappy with his home life since his mother became sick, moves in with his two eccentric uncles. As Steven grows closer to his uncles, he learns how to cope with his emotions and to value his own uniqueness.",
+    "popularity": 1.0514,
+    "poster_path": "/twnqc80AL55WYnCVz4nMGEGcL7.jpg",
+    "release_date": "1995-09-15",
+    "title": "Unstrung Heroes",
+    "video": false,
+    "vote_average": 6.032,
+    "vote_count": 31
+  },
+  "request": {
+    "query": "Unstrung Heroes",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2gY7KFsEWAqj6oDajd51lZxGueY.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 52856,
+        "original_language": "en",
+        "original_title": "Unstrung Heroes",
+        "overview": "Steven Lidz, unhappy with his home life since his mother became sick, moves in with his two eccentric uncles. As Steven grows closer to his uncles, he learns how to cope with his emotions and to value his own uniqueness.",
+        "popularity": 1.0514,
+        "poster_path": "/twnqc80AL55WYnCVz4nMGEGcL7.jpg",
+        "release_date": "1995-09-15",
+        "title": "Unstrung Heroes",
+        "video": false,
+        "vote_average": 6.032,
+        "vote_count": 31
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

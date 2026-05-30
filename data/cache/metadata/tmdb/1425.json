@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:08.507535+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4OA6xrToD64FaeUcEdKeoysz6Mw.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10402
+    ],
+    "id": 106143,
+    "original_language": "en",
+    "original_title": "I'll Do Anything",
+    "overview": "Matt Hobbs is a talented but unsuccessful actor. When estranged (and strange) ex-wife Beth dumps their daughter Jeannie on Matt, father and daughter have a lot of adjusting to do. His budding relationship with attractive production assistant Cathy Breslow is made complicated, while the precocious child is overly accustomed to getting her own way. Matt eventually faces the choice of family vs career in a particularly difficult way.",
+    "popularity": 0.8366,
+    "poster_path": "/q7CFDCUNfuOxZssINLGkPE9m2l1.jpg",
+    "release_date": "1994-02-04",
+    "title": "I'll Do Anything",
+    "video": false,
+    "vote_average": 5.5,
+    "vote_count": 55
+  },
+  "request": {
+    "query": "I'll Do Anything",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4OA6xrToD64FaeUcEdKeoysz6Mw.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 106143,
+        "original_language": "en",
+        "original_title": "I'll Do Anything",
+        "overview": "Matt Hobbs is a talented but unsuccessful actor. When estranged (and strange) ex-wife Beth dumps their daughter Jeannie on Matt, father and daughter have a lot of adjusting to do. His budding relationship with attractive production assistant Cathy Breslow is made complicated, while the precocious child is overly accustomed to getting her own way. Matt eventually faces the choice of family vs career in a particularly difficult way.",
+        "popularity": 0.8366,
+        "poster_path": "/q7CFDCUNfuOxZssINLGkPE9m2l1.jpg",
+        "release_date": "1994-02-04",
+        "title": "I'll Do Anything",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 55
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

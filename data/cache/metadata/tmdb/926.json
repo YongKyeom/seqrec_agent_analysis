@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:09.781665+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/waytOOLxw9IDbo0hNKZLk1z4lzI.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 9101,
+    "original_language": "en",
+    "original_title": "Down Periscope",
+    "overview": "Maverick Navy Lieutenant Commander Tom Dodge will never be a textbook officer, but he's a brilliant seaman who's always wanted to command a nuclear submarine — he's been given one last chance to clean up his record. Unfortunately, Admiral Graham, his nemesis, would rather sink the fleet than give Dodge his own boat. So, Graham stacks the deck against him and assigns Dodge to the Stingray, a diesel-powered WW2 submarine that can barely keep afloat. To make matters worse, Dodge's crew is a collection of maladjusted, mistake-prone misfits. Then, he's tagged the \"enemy\" in a crucial war game, and ordered to take on the U.S. Navy's best.",
+    "popularity": 4.5439,
+    "poster_path": "/brleKcHsirTw7lFqcgUMOfgL2nl.jpg",
+    "release_date": "1996-03-01",
+    "title": "Down Periscope",
+    "video": false,
+    "vote_average": 6.385,
+    "vote_count": 511
+  },
+  "request": {
+    "query": "Down Periscope",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/waytOOLxw9IDbo0hNKZLk1z4lzI.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 9101,
+        "original_language": "en",
+        "original_title": "Down Periscope",
+        "overview": "Maverick Navy Lieutenant Commander Tom Dodge will never be a textbook officer, but he's a brilliant seaman who's always wanted to command a nuclear submarine — he's been given one last chance to clean up his record. Unfortunately, Admiral Graham, his nemesis, would rather sink the fleet than give Dodge his own boat. So, Graham stacks the deck against him and assigns Dodge to the Stingray, a diesel-powered WW2 submarine that can barely keep afloat. To make matters worse, Dodge's crew is a collection of maladjusted, mistake-prone misfits. Then, he's tagged the \"enemy\" in a crucial war game, and ordered to take on the U.S. Navy's best.",
+        "popularity": 4.5439,
+        "poster_path": "/brleKcHsirTw7lFqcgUMOfgL2nl.jpg",
+        "release_date": "1996-03-01",
+        "title": "Down Periscope",
+        "video": false,
+        "vote_average": 6.385,
+        "vote_count": 511
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:00.774249+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ttBydD0SynC0TMkW3AcnmsySkLp.jpg",
+    "genre_ids": [
+      10749,
+      14,
+      35
+    ],
+    "id": 137,
+    "original_language": "en",
+    "original_title": "Groundhog Day",
+    "overview": "A cynical TV weatherman, along with his idealistic producer and his sardonic cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over.",
+    "popularity": 10.7957,
+    "poster_path": "/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+    "release_date": "1993-02-11",
+    "title": "Groundhog Day",
+    "video": false,
+    "vote_average": 7.625,
+    "vote_count": 8728
+  },
+  "request": {
+    "query": "Groundhog Day",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ttBydD0SynC0TMkW3AcnmsySkLp.jpg",
+        "genre_ids": [
+          10749,
+          14,
+          35
+        ],
+        "id": 137,
+        "original_language": "en",
+        "original_title": "Groundhog Day",
+        "overview": "A cynical TV weatherman, along with his idealistic producer and his sardonic cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over.",
+        "popularity": 10.7957,
+        "poster_path": "/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+        "release_date": "1993-02-11",
+        "title": "Groundhog Day",
+        "video": false,
+        "vote_average": 7.625,
+        "vote_count": 8728
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

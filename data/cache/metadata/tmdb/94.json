@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:35.885445+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 771,
+    "original_language": "en",
+    "original_title": "Home Alone",
+    "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+    "popularity": 0.9542,
+    "poster_path": "/i5We88HdO9Nsrv8xLyo4toNsLUM.jpg",
+    "release_date": "1990-11-16",
+    "title": "Home Alone",
+    "video": false,
+    "vote_average": 7.461,
+    "vote_count": 12341
+  },
+  "request": {
+    "query": "Home Alone",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 771,
+        "original_language": "en",
+        "original_title": "Home Alone",
+        "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+        "popularity": 0.9542,
+        "poster_path": "/i5We88HdO9Nsrv8xLyo4toNsLUM.jpg",
+        "release_date": "1990-11-16",
+        "title": "Home Alone",
+        "video": false,
+        "vote_average": 7.461,
+        "vote_count": 12341
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:46.688033+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mcI5QGUNncahaDqsIJKmoPuGywY.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 9560,
+    "original_language": "en",
+    "original_title": "A Walk in the Clouds",
+    "overview": "World War II vet Paul Sutton falls for a pregnant and unwed woman who persuades him -- during their first encounter -- to pose as her husband so she can face her family.",
+    "popularity": 2.2965,
+    "poster_path": "/xencQzZnUWDRAOUydjf9PWet8Ae.jpg",
+    "release_date": "1995-05-27",
+    "title": "A Walk in the Clouds",
+    "video": false,
+    "vote_average": 7.357,
+    "vote_count": 1104
+  },
+  "request": {
+    "query": "A Walk in the Clouds",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mcI5QGUNncahaDqsIJKmoPuGywY.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 9560,
+        "original_language": "en",
+        "original_title": "A Walk in the Clouds",
+        "overview": "World War II vet Paul Sutton falls for a pregnant and unwed woman who persuades him -- during their first encounter -- to pose as her husband so she can face her family.",
+        "popularity": 2.2965,
+        "poster_path": "/xencQzZnUWDRAOUydjf9PWet8Ae.jpg",
+        "release_date": "1995-05-27",
+        "title": "A Walk in the Clouds",
+        "video": false,
+        "vote_average": 7.357,
+        "vote_count": 1104
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:12.338632+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zDtIIaPdcRvZnvpD1qnI8v4nHOR.jpg",
+    "genre_ids": [
+      9648,
+      80,
+      18
+    ],
+    "id": 8197,
+    "original_language": "en",
+    "original_title": "Midnight in the Garden of Good and Evil",
+    "overview": "A visiting city reporter's assignment suddenly revolves around the murder trial of a local millionaire, whom he befriends.",
+    "popularity": 2.5652,
+    "poster_path": "/cXS5o6RIp8m1epBm5I7cX49bfFd.jpg",
+    "release_date": "1997-11-21",
+    "title": "Midnight in the Garden of Good and Evil",
+    "video": false,
+    "vote_average": 6.357,
+    "vote_count": 616
+  },
+  "request": {
+    "query": "Midnight in the Garden of Good and Evil",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zDtIIaPdcRvZnvpD1qnI8v4nHOR.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          18
+        ],
+        "id": 8197,
+        "original_language": "en",
+        "original_title": "Midnight in the Garden of Good and Evil",
+        "overview": "A visiting city reporter's assignment suddenly revolves around the murder trial of a local millionaire, whom he befriends.",
+        "popularity": 2.5652,
+        "poster_path": "/cXS5o6RIp8m1epBm5I7cX49bfFd.jpg",
+        "release_date": "1997-11-21",
+        "title": "Midnight in the Garden of Good and Evil",
+        "video": false,
+        "vote_average": 6.357,
+        "vote_count": 616
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

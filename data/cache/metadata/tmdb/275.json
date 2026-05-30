@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:47.319655+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cFnyfWHL6HjOOVal6lp8e5gqibK.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 4584,
+    "original_language": "en",
+    "original_title": "Sense and Sensibility",
+    "overview": "The Dashwood sisters, sensible Elinor and passionate Marianne, learn that their prospects of marriage seem doomed by their family's sudden loss of fortune. After Henry Dashwood dies unexpectedly, his estate must pass on by law to his son. These circumstances leave Mr. Dashwood's wife and daughters without a home and with barely enough money to live on. As Elinor and Marianne struggle to find romantic fulfillment in a society obsessed with financial and social status, they must learn to mix sense with sensibility in their dealings with both money and men.",
+    "popularity": 8.0011,
+    "poster_path": "/cBK2yL3HqhFvIVd7lLtazWlRZPR.jpg",
+    "release_date": "1995-12-13",
+    "title": "Sense and Sensibility",
+    "video": false,
+    "vote_average": 7.422,
+    "vote_count": 1812
+  },
+  "request": {
+    "query": "Sense and Sensibility",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cFnyfWHL6HjOOVal6lp8e5gqibK.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 4584,
+        "original_language": "en",
+        "original_title": "Sense and Sensibility",
+        "overview": "The Dashwood sisters, sensible Elinor and passionate Marianne, learn that their prospects of marriage seem doomed by their family's sudden loss of fortune. After Henry Dashwood dies unexpectedly, his estate must pass on by law to his son. These circumstances leave Mr. Dashwood's wife and daughters without a home and with barely enough money to live on. As Elinor and Marianne struggle to find romantic fulfillment in a society obsessed with financial and social status, they must learn to mix sense with sensibility in their dealings with both money and men.",
+        "popularity": 8.0011,
+        "poster_path": "/cBK2yL3HqhFvIVd7lLtazWlRZPR.jpg",
+        "release_date": "1995-12-13",
+        "title": "Sense and Sensibility",
+        "video": false,
+        "vote_average": 7.422,
+        "vote_count": 1812
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

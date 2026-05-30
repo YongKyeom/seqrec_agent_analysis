@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:36.104475+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5vuQnRJURp6rZoEEnhW0HC7DBQc.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      18
+    ],
+    "id": 3109,
+    "original_language": "en",
+    "original_title": "The Quiet Man",
+    "overview": "An American man returns to the village of his birth in Ireland, where he finds love and conflict.",
+    "popularity": 7.3042,
+    "poster_path": "/u3B1hVKHE56yBRoxF3Nk9uxHdYN.jpg",
+    "release_date": "1952-07-21",
+    "title": "The Quiet Man",
+    "video": false,
+    "vote_average": 7.315,
+    "vote_count": 596
+  },
+  "request": {
+    "query": "The Quiet Man",
+    "year": 1952
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5vuQnRJURp6rZoEEnhW0HC7DBQc.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 3109,
+        "original_language": "en",
+        "original_title": "The Quiet Man",
+        "overview": "An American man returns to the village of his birth in Ireland, where he finds love and conflict.",
+        "popularity": 7.3042,
+        "poster_path": "/u3B1hVKHE56yBRoxF3Nk9uxHdYN.jpg",
+        "release_date": "1952-07-21",
+        "title": "The Quiet Man",
+        "video": false,
+        "vote_average": 7.315,
+        "vote_count": 596
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

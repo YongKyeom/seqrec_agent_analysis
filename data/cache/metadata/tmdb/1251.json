@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:05.630437+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hMBNK9oU0lWxrtMkasryx9JynwN.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "id": 105763,
+    "original_language": "ka",
+    "original_title": "შეყვარებული კულინარის 1001 რეცეპტი",
+    "overview": "The story of Pascal Ichak, a larger-than-life French traveller, bon vivant, and chef, who falls in love with Georgia and a Georgian princess in the early 1920s. All is well until the arrival of the Red Army of the Caucasus, as the Soviet revolution that has swept Russian comes to Georgia. Told as a flashback from the present, as a French-Georgian man whose mother was Pascal's lover translates his memoirs for Pascal's niece.",
+    "popularity": 1.0503,
+    "poster_path": "/f7DjoYUwHgzDUPK96bahLBxdkKr.jpg",
+    "release_date": "1996-06-06",
+    "title": "A Chef in Love",
+    "video": false,
+    "vote_average": 4.5,
+    "vote_count": 15
+  },
+  "request": {
+    "query": "A Chef in Love",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hMBNK9oU0lWxrtMkasryx9JynwN.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 105763,
+        "original_language": "ka",
+        "original_title": "შეყვარებული კულინარის 1001 რეცეპტი",
+        "overview": "The story of Pascal Ichak, a larger-than-life French traveller, bon vivant, and chef, who falls in love with Georgia and a Georgian princess in the early 1920s. All is well until the arrival of the Red Army of the Caucasus, as the Soviet revolution that has swept Russian comes to Georgia. Told as a flashback from the present, as a French-Georgian man whose mother was Pascal's lover translates his memoirs for Pascal's niece.",
+        "popularity": 1.0503,
+        "poster_path": "/f7DjoYUwHgzDUPK96bahLBxdkKr.jpg",
+        "release_date": "1996-06-06",
+        "title": "A Chef in Love",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 15
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

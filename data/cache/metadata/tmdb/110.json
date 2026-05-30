@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:19:04.620055+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zPpB979cGcFKNIzW5ohiG6WEf7s.jpg",
+    "genre_ids": [
+      28,
+      12,
+      35,
+      10751
+    ],
+    "id": 27281,
+    "original_language": "en",
+    "original_title": "Operation Dumbo Drop",
+    "overview": "Five Green Berets stationed in Vietnam in 1968 grudgingly undertake the mission of a lifetime -- to secretly transport an 8,000-pound elephant through 200 miles of rough jungle terrain. High jinks prevail when Capt. Sam Cahill promises the Montagnard villagers of Dak Nhe that he'll replace their prized elephant in time for an important ritual. But for Capt. T.C. Doyle, the mission becomes a jumbo-sized headache!",
+    "popularity": 4.2668,
+    "poster_path": "/qIJlpbMCKg9O1C7gaiyDFaUWf9b.jpg",
+    "release_date": "1995-07-28",
+    "title": "Operation Dumbo Drop",
+    "video": false,
+    "vote_average": 5.204,
+    "vote_count": 189
+  },
+  "request": {
+    "query": "Operation Dumbo Drop",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zPpB979cGcFKNIzW5ohiG6WEf7s.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          10751
+        ],
+        "id": 27281,
+        "original_language": "en",
+        "original_title": "Operation Dumbo Drop",
+        "overview": "Five Green Berets stationed in Vietnam in 1968 grudgingly undertake the mission of a lifetime -- to secretly transport an 8,000-pound elephant through 200 miles of rough jungle terrain. High jinks prevail when Capt. Sam Cahill promises the Montagnard villagers of Dak Nhe that he'll replace their prized elephant in time for an important ritual. But for Capt. T.C. Doyle, the mission becomes a jumbo-sized headache!",
+        "popularity": 4.2668,
+        "poster_path": "/qIJlpbMCKg9O1C7gaiyDFaUWf9b.jpg",
+        "release_date": "1995-07-28",
+        "title": "Operation Dumbo Drop",
+        "video": false,
+        "vote_average": 5.204,
+        "vote_count": 189
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

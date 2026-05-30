@@ -1,0 +1,69 @@
+{
+  "fetched_at": "2026-03-10T14:23:54.184899+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AkzMPGRG6mtn6XllsoIDB8xDkgR.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 11159,
+    "original_language": "en",
+    "original_title": "Secrets & Lies",
+    "overview": "After her adoptive mother dies, Hortense, a successful black optometrist, seeks out her birth mother. She's shocked when her research leads her to Cynthia, a working class white woman.",
+    "popularity": 5.6026,
+    "poster_path": "/zQBuRQ3hrLhkEsXcxteUxuxLrvs.jpg",
+    "release_date": "1996-05-24",
+    "title": "Secrets & Lies",
+    "video": false,
+    "vote_average": 7.573,
+    "vote_count": 713
+  },
+  "request": {
+    "query": "Secrets & Lies",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AkzMPGRG6mtn6XllsoIDB8xDkgR.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 11159,
+        "original_language": "en",
+        "original_title": "Secrets & Lies",
+        "overview": "After her adoptive mother dies, Hortense, a successful black optometrist, seeks out her birth mother. She's shocked when her research leads her to Cynthia, a working class white woman.",
+        "popularity": 5.6026,
+        "poster_path": "/zQBuRQ3hrLhkEsXcxteUxuxLrvs.jpg",
+        "release_date": "1996-05-24",
+        "title": "Secrets & Lies",
+        "video": false,
+        "vote_average": 7.573,
+        "vote_count": 713
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 268299,
+        "original_language": "sr",
+        "original_title": "Geto - Tajni život grada",
+        "overview": "Belgrade in the 1990s seen through the eyes of Goran Čavajda 'Čavke', the late drummer of Serbian rock band \"Electric Orgasm\". Under dictatorship of Slobodan Milošević, his city became one of the worst places to live in Europe, while the country suffered highest inflation rate in its history, accompanied by mass poverty and political isolation. Documentary follows Čavke walking through the Belgrade streets where total chaos and decline of moral values rule. He finds his only shelter underground, where his friends - musicians and artists - live and work invisibly.",
+        "popularity": 0.4224,
+        "poster_path": "/xAtX0ENnvzSrPpmNF5IyQdoFXRf.jpg",
+        "release_date": "1996-01-01",
+        "title": "Ghetto - The Secret Life of the City",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

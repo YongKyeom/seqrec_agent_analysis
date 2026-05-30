@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:25:22.682394+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "William Shakespeare's Romeo and Juliet",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m0miV65ZZIp13TNHJSRUF6vmCos.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 454,
+        "original_language": "en",
+        "original_title": "Romeo + Juliet",
+        "overview": "In director Baz Luhrmann's contemporary take on William Shakespeare's classic tragedy, the Montagues and Capulets have moved their ongoing feud to the sweltering suburb of Verona Beach, where Romeo and Juliet fall in love and secretly wed. Though the film is visually modern, the bard's dialogue remains.",
+        "popularity": 10.8104,
+        "poster_path": "/eLf4jclPijOqfEp6bDAmezRFxk5.jpg",
+        "release_date": "1996-11-01",
+        "title": "Romeo + Juliet",
+        "video": false,
+        "vote_average": 6.783,
+        "vote_count": 5274
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:24.206147+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1Uh8yuXlFcMDpVHWZJidjanT06e.jpg",
+    "genre_ids": [
+      28,
+      80,
+      10749
+    ],
+    "id": 319,
+    "original_language": "en",
+    "original_title": "True Romance",
+    "overview": "Clarence marries hooker Alabama, steals cocaine from her pimp, and tries to sell it in Hollywood, while the owners of the coke try to reclaim it.",
+    "popularity": 5.1938,
+    "poster_path": "/39lXk6ud6KiJgGbbWI2PUKS7y2.jpg",
+    "release_date": "1993-09-09",
+    "title": "True Romance",
+    "video": false,
+    "vote_average": 7.533,
+    "vote_count": 2997
+  },
+  "request": {
+    "query": "True Romance",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Uh8yuXlFcMDpVHWZJidjanT06e.jpg",
+        "genre_ids": [
+          28,
+          80,
+          10749
+        ],
+        "id": 319,
+        "original_language": "en",
+        "original_title": "True Romance",
+        "overview": "Clarence marries hooker Alabama, steals cocaine from her pimp, and tries to sell it in Hollywood, while the owners of the coke try to reclaim it.",
+        "popularity": 5.1938,
+        "poster_path": "/39lXk6ud6KiJgGbbWI2PUKS7y2.jpg",
+        "release_date": "1993-09-09",
+        "title": "True Romance",
+        "video": false,
+        "vote_average": 7.533,
+        "vote_count": 2997
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

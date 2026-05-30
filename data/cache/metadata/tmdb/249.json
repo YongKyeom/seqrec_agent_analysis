@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:30.239387+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wSm5McaHSAyOx4gGRYdlDHzj00y.jpg",
+    "genre_ids": [
+      878,
+      35,
+      80
+    ],
+    "id": 816,
+    "original_language": "en",
+    "original_title": "Austin Powers: International Man of Mystery",
+    "overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+    "popularity": 8.7657,
+    "poster_path": "/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
+    "release_date": "1997-05-02",
+    "title": "Austin Powers: International Man of Mystery",
+    "video": false,
+    "vote_average": 6.59,
+    "vote_count": 3718
+  },
+  "request": {
+    "query": "Austin Powers: International Man of Mystery",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wSm5McaHSAyOx4gGRYdlDHzj00y.jpg",
+        "genre_ids": [
+          878,
+          35,
+          80
+        ],
+        "id": 816,
+        "original_language": "en",
+        "original_title": "Austin Powers: International Man of Mystery",
+        "overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+        "popularity": 8.7657,
+        "poster_path": "/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
+        "release_date": "1997-05-02",
+        "title": "Austin Powers: International Man of Mystery",
+        "video": false,
+        "vote_average": 6.59,
+        "vote_count": 3718
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

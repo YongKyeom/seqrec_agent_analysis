@@ -1,0 +1,115 @@
+{
+  "fetched_at": "2026-03-10T14:23:52.959714+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/skTeEE3kZZG0w7sdMt51ZMW1ZaH.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749,
+      10770
+    ],
+    "id": 12254,
+    "original_language": "en",
+    "original_title": "Emma",
+    "overview": "Emma Woodhouse is a congenial young lady who delights in meddling in other people’s affairs. She is perpetually trying to unite men and women who are utterly wrong for each other. Despite her interest in romance, Emma is clueless about her own feelings, and her relationship with gentle Mr. Knightley.",
+    "popularity": 2.0689,
+    "poster_path": "/d6ksCUWYOaweyvGLi1JILYvIybN.jpg",
+    "release_date": "1996-10-02",
+    "title": "Emma",
+    "video": false,
+    "vote_average": 6.585,
+    "vote_count": 135
+  },
+  "request": {
+    "query": "Emma",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/skTeEE3kZZG0w7sdMt51ZMW1ZaH.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749,
+          10770
+        ],
+        "id": 12254,
+        "original_language": "en",
+        "original_title": "Emma",
+        "overview": "Emma Woodhouse is a congenial young lady who delights in meddling in other people’s affairs. She is perpetually trying to unite men and women who are utterly wrong for each other. Despite her interest in romance, Emma is clueless about her own feelings, and her relationship with gentle Mr. Knightley.",
+        "popularity": 2.0689,
+        "poster_path": "/d6ksCUWYOaweyvGLi1JILYvIybN.jpg",
+        "release_date": "1996-10-02",
+        "title": "Emma",
+        "video": false,
+        "vote_average": 6.585,
+        "vote_count": 135
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eBQc24VRzNXz3gFMrvdSvwd6Ire.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 3573,
+        "original_language": "en",
+        "original_title": "Emma",
+        "overview": "Emma Woodhouse is a congenial young lady who delights in meddling in other people’s affairs. She is perpetually trying to unite men and women who are utterly wrong for each other. Despite her interest in romance, Emma is clueless about her own feelings, and her relationship with gentle Mr. Knightley.",
+        "popularity": 7.3446,
+        "poster_path": "/fM5goQ6c3uq3hzNJj3ZAFfTFkX9.jpg",
+        "release_date": "1996-08-02",
+        "title": "Emma",
+        "video": false,
+        "vote_average": 6.608,
+        "vote_count": 659
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kknvcAiA7X2u3kn6RH0T6gtLjkB.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 299113,
+        "original_language": "en",
+        "original_title": "Le parfum d'Emmanuelle",
+        "overview": "Emmanuelle withdraws into a temple in Tibet, where she wants to find to her true self. She's given a mystic substance which will give her youth and allow her to enter the souls of other women. Now she sets out and searches her true love Mario from 20 years ago. When he sees young Emmanuelle, he doesn't believe it's really her, but she retells all the juicy details of her past to prove it to him.",
+        "popularity": 0.7789,
+        "poster_path": "/3ajzdsV9MU9LxAtcVpyuRKUXJJ9.jpg",
+        "release_date": "1993-06-06",
+        "title": "Emmanuelle's Perfume",
+        "video": false,
+        "vote_average": 4.4,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2cKEqd35xSk5w2UIbkqbbFXEBM.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 66442,
+        "original_language": "fr",
+        "original_title": "Les derniers jours d'Emmanuel Kant",
+        "overview": "A brief, fictionalized time period in the life of Professor Kant. The story is set in his hometown, Konigsberg, chronicling his last few years prior to his death in 1804 at the age of 79.",
+        "popularity": 0.6678,
+        "poster_path": "/hWAg8VYgNnyFYPcRNZytrlTCbRk.jpg",
+        "release_date": "1996-03-27",
+        "title": "The Last Days of Immanuel Kant",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

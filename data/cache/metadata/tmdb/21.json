@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:23:05.815663+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3RfNxQhvseerf9dNlo1dmL09RLr.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      12
+    ],
+    "id": 10874,
+    "original_language": "en",
+    "original_title": "Muppet Treasure Island",
+    "overview": "After telling the story of Flint's last journey to young Jim Hawkins, Billy Bones has a heart attack and dies just as Jim and his friends are attacked by pirates. The gang escapes into the town where they hire out a boat and crew to find the hidden treasure, which was revealed by Bones before he died. On their voyage across the seas, they soon find out that not everyone on board can be trusted.",
+    "popularity": 2.6274,
+    "poster_path": "/k4KW2CUkzDKaCy4H4cS02cO8gvV.jpg",
+    "release_date": "1996-02-16",
+    "title": "Muppet Treasure Island",
+    "video": false,
+    "vote_average": 6.692,
+    "vote_count": 453
+  },
+  "request": {
+    "query": "Muppet Treasure Island",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3RfNxQhvseerf9dNlo1dmL09RLr.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          12
+        ],
+        "id": 10874,
+        "original_language": "en",
+        "original_title": "Muppet Treasure Island",
+        "overview": "After telling the story of Flint's last journey to young Jim Hawkins, Billy Bones has a heart attack and dies just as Jim and his friends are attacked by pirates. The gang escapes into the town where they hire out a boat and crew to find the hidden treasure, which was revealed by Bones before he died. On their voyage across the seas, they soon find out that not everyone on board can be trusted.",
+        "popularity": 2.6274,
+        "poster_path": "/k4KW2CUkzDKaCy4H4cS02cO8gvV.jpg",
+        "release_date": "1996-02-16",
+        "title": "Muppet Treasure Island",
+        "video": false,
+        "vote_average": 6.692,
+        "vote_count": 453
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ooyDvAkcSClKFrkoknNB5MBbaBB.jpg",
+        "genre_ids": [
+          10751,
+          10402
+        ],
+        "id": 698609,
+        "original_language": "en",
+        "original_title": "Muppet Sing Alongs: Treasure Island",
+        "overview": "Muppet Sing Alongs: Muppet Treasure Island is a 1996 video produced just before the release of the feature film Muppet Treasure Island. Kermit is joined by Polly Lobster, Clueless Morgan, Mad Monty and the other pirates from Muppet Treasure Island in this half hour of pirate songs.",
+        "popularity": 0.3861,
+        "poster_path": "/ifGLSfxgl08jXFItoxZgviC1QXi.jpg",
+        "release_date": "1996-02-14",
+        "title": "Muppet Sing Alongs: Treasure Island",
+        "video": true,
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:30.048808+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AsXHPS2U58MDAkoEJUT7Vlxndfu.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 783,
+    "original_language": "en",
+    "original_title": "Gandhi",
+    "overview": "In the early years of the 20th century, Mohandas K. Gandhi, a British-trained lawyer, forsakes all worldly possessions to take up the cause of Indian independence. Faced with armed resistance from the British government, Gandhi adopts a policy of 'passive resistance', endeavouring to win freedom for his people without resorting to bloodshed.",
+    "popularity": 4.5525,
+    "poster_path": "/rOXftt7SluxskrFrvU7qFJa5zeN.jpg",
+    "release_date": "1982-12-01",
+    "title": "Gandhi",
+    "video": false,
+    "vote_average": 7.561,
+    "vote_count": 2473
+  },
+  "request": {
+    "query": "Gandhi",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AsXHPS2U58MDAkoEJUT7Vlxndfu.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 783,
+        "original_language": "en",
+        "original_title": "Gandhi",
+        "overview": "In the early years of the 20th century, Mohandas K. Gandhi, a British-trained lawyer, forsakes all worldly possessions to take up the cause of Indian independence. Faced with armed resistance from the British government, Gandhi adopts a policy of 'passive resistance', endeavouring to win freedom for his people without resorting to bloodshed.",
+        "popularity": 4.5525,
+        "poster_path": "/rOXftt7SluxskrFrvU7qFJa5zeN.jpg",
+        "release_date": "1982-12-01",
+        "title": "Gandhi",
+        "video": false,
+        "vote_average": 7.561,
+        "vote_count": 2473
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

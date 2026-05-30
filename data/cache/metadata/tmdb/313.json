@@ -1,0 +1,179 @@
+{
+  "fetched_at": "2026-03-10T14:24:13.027536+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xnHVX37XZEp33hhCbYlQFq7ux1J.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 597,
+    "original_language": "en",
+    "original_title": "Titanic",
+    "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+    "popularity": 28.473,
+    "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "release_date": "1997-12-18",
+    "title": "Titanic",
+    "video": false,
+    "vote_average": 7.903,
+    "vote_count": 26868
+  },
+  "request": {
+    "query": "Titanic",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xnHVX37XZEp33hhCbYlQFq7ux1J.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 597,
+        "original_language": "en",
+        "original_title": "Titanic",
+        "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+        "popularity": 28.473,
+        "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+        "release_date": "1997-12-18",
+        "title": "Titanic",
+        "video": false,
+        "vote_average": 7.903,
+        "vote_count": 26868
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/djFWCethTNYz5WPqIso6IVXTtFU.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 115872,
+        "original_language": "fr",
+        "original_title": "La femme de chambre du Titanic",
+        "overview": "Horty, a French foundry worker, wins a contest and is sent to see the sailing of the Titanic. In England, Marie, saying she is a chambermaid on the Titanic and cannot get a room, asks to share his room. They do, chastely; when he awakens, she is gone, but he sees her at the sailing and gets a photo of her. When he returns home, he suspects that his wife Zoe has been sleeping with Simeon, the foundry owner. Horty goes to the bar, where his friends get him drunk and he starts telling an erotic fantasy of what happened with him and Marie, drawing a larger audience each night.",
+        "popularity": 0.9465,
+        "poster_path": "/p4frEECepz84DjgB7clmwBOXldE.jpg",
+        "release_date": "1997-10-10",
+        "title": "The Chambermaid on the Titanic",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 33
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 157775,
+        "original_language": "en",
+        "original_title": "Titanic: Anatomy of a Disaster",
+        "overview": "\"Titanic - Anatomy of a Disaster\" is an original Discovery Channel production that looks into not only the history but the mystery surrounding the sinking of Britain's most luxurious passenger liner.  This investigation, narrated by Martin Sheen, shows a research and recovery expedition that uses science to piece together the final hours of the Titanic: Discovery Channel has assembled a unique investigative team of oceanologists, marine engineers, archaeologists, microbiologists, metallurgists, engineers, writers, historians and movie makers to uncover the truth about one of history's greatest disasters.",
+        "popularity": 0.9569,
+        "poster_path": "/eQqBduq5MDqJ0FoJYQuVqKg37he.jpg",
+        "release_date": "1997-01-07",
+        "title": "Titanic: Anatomy of a Disaster",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 185082,
+        "original_language": "en",
+        "original_title": "Titanic: Untold Stories",
+        "overview": "The gripping personal accounts of the people and the tragedy.  In never-before-seen footage, we journey with historian Charles Haas, as he descends into the depths of the North Atlantic and guides us on a tour of the RMS Titanic.  While recounting tales of triumph and struggle, we see among the many sites the doors where all passengers would have entered, peer through the porthole of a first class cabin, see the davits where the too few lifeboats hung and pause by the mail room where the postal workers heroically died.  This unique footage coupled with letters, old stills, artifacts and new recreations tells the amazing human stories of this famous ship as never before.",
+        "popularity": 0.1767,
+        "poster_path": "/hkgB5OvwjggPNekDfT9dllQonLA.jpg",
+        "release_date": "1997-01-01",
+        "title": "Titanic: Untold Stories",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f2sAH8d6xAfRyYH85U3CktbLO3c.jpg",
+        "genre_ids": [
+          10770,
+          99
+        ],
+        "id": 367700,
+        "original_language": "en",
+        "original_title": "Titanic's Lost Sister",
+        "overview": "An account of Dr. Robert D. Ballard's exploration of the wreck of the Britannic in September 1995. Britannic, the sister-ship of the Titanic, was sunk after a mysterious explosion while serving as a hospital ship during World War One. Ballard sets out to relocate the wreck and attempts to prove once and for all whether it was a German mine or torpedo which inflicted the fatal damage.",
+        "popularity": 0.2936,
+        "poster_path": "/rgEcu1Q0fEtsjMCiX4quMP1rDAW.jpg",
+        "release_date": "1996-05-05",
+        "title": "Titanic's Lost Sister",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5xwpamPDOyvvcQlCZCbjoxpvJxD.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1152991,
+        "original_language": "en",
+        "original_title": "Titanic: The Exhibition",
+        "overview": "Titanic the Exhibition Film focuses on the Titanic artifacts that have been pulled from the ocean floor and from the Titanic's wreck and it captures the events from the dreadful night of April 15, 1912.",
+        "popularity": 0.0495,
+        "poster_path": "/ppVok22nAChVUKdZBejgwX6RnIG.jpg",
+        "release_date": "1997-11-10",
+        "title": "Titanic: The Exhibition",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1247789,
+        "original_language": "en",
+        "original_title": "Last Hours of the Titanic",
+        "overview": "After years of painstaking research, Dr. Robert Ballard finally located the ill-fated R.M.S. Titanic, nearly two-and-one-half miles down the icy Atlantic. Here in this short documentary he covers Titanic's dramatic end and enduring legend, slow sinking into the ocean taking over three hours on a clear night and the people onboard who really made the story. Produced by National Geographic Television, 1997",
+        "popularity": 0.0,
+        "poster_path": "/aXES8uCqYodTUL00Jtx7eNTL9xi.jpg",
+        "release_date": "1997-01-01",
+        "title": "Last Hours of the Titanic",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1638622,
+        "original_language": "en",
+        "original_title": "The \"Unsinkable\" Titanic",
+        "overview": "A documentary on the sinking of the Titanic, featuring rare archive footage and interviews with survivors, as well as expert historian Don Lynch.",
+        "popularity": 0.0764,
+        "poster_path": "/cR0uCSXhZdn8RvIa9rrB1Hnswxn.jpg",
+        "release_date": "1997-01-01",
+        "title": "The \"Unsinkable\" Titanic",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

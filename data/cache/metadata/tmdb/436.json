@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:32.215184+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4js6VLf6qHWUbW42BpXiQKPBP7t.jpg",
+    "genre_ids": [
+      35,
+      27
+    ],
+    "id": 814,
+    "original_language": "en",
+    "original_title": "An American Werewolf in London",
+    "overview": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins experiencing disturbing changes to his body and mind.",
+    "popularity": 7.5189,
+    "poster_path": "/hVEqUASJmCQaolkKFEySCHZ8uKG.jpg",
+    "release_date": "1981-08-21",
+    "title": "An American Werewolf in London",
+    "video": false,
+    "vote_average": 7.393,
+    "vote_count": 2653
+  },
+  "request": {
+    "query": "An American Werewolf in London",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4js6VLf6qHWUbW42BpXiQKPBP7t.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 814,
+        "original_language": "en",
+        "original_title": "An American Werewolf in London",
+        "overview": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins experiencing disturbing changes to his body and mind.",
+        "popularity": 7.5189,
+        "poster_path": "/hVEqUASJmCQaolkKFEySCHZ8uKG.jpg",
+        "release_date": "1981-08-21",
+        "title": "An American Werewolf in London",
+        "video": false,
+        "vote_average": 7.393,
+        "vote_count": 2653
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

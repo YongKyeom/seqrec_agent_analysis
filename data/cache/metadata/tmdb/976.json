@@ -1,0 +1,245 @@
+{
+  "fetched_at": "2026-03-10T16:21:38.585688+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vuYYs28DH51wM9UAdJNcnvy14LS.jpg",
+    "genre_ids": [
+      28,
+      12,
+      878,
+      53
+    ],
+    "id": 29621,
+    "original_language": "en",
+    "original_title": "Solo",
+    "overview": "An android fighting-machine is charged with destroying a small brigade of rebels in a Latin American war who are fighting to maintain their freedom and protect their village. Contrary to his programming, Peebles decides to stay and assist the rebels in their plight. Having gained this information, his \"creators\" develop a more powerful android to try and defeat him.",
+    "popularity": 1.5495,
+    "poster_path": "/9qqdpyYVnU5zY5KsTKCIp5gpZoV.jpg",
+    "release_date": "1996-08-23",
+    "title": "Solo",
+    "video": false,
+    "vote_average": 4.813,
+    "vote_count": 83
+  },
+  "request": {
+    "query": "Solo",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vuYYs28DH51wM9UAdJNcnvy14LS.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878,
+          53
+        ],
+        "id": 29621,
+        "original_language": "en",
+        "original_title": "Solo",
+        "overview": "An android fighting-machine is charged with destroying a small brigade of rebels in a Latin American war who are fighting to maintain their freedom and protect their village. Contrary to his programming, Peebles decides to stay and assist the rebels in their plight. Having gained this information, his \"creators\" develop a more powerful android to try and defeat him.",
+        "popularity": 1.5495,
+        "poster_path": "/9qqdpyYVnU5zY5KsTKCIp5gpZoV.jpg",
+        "release_date": "1996-08-23",
+        "title": "Solo",
+        "video": false,
+        "vote_average": 4.813,
+        "vote_count": 83
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1008819,
+        "original_language": "ml",
+        "original_title": "കിംഗ് സോളമൻ",
+        "overview": "An orphan who's a thief by profession gets hired by a rich family to act like their son.",
+        "popularity": 5.4647,
+        "poster_path": "/jcMi6lOi9D6I5A97Cen40uQOA80.jpg",
+        "release_date": "1996-02-15",
+        "title": "King Solomon",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lSJGAWY61bFIeuojSesX0gRId2F.jpg",
+        "genre_ids": [
+          80,
+          28,
+          18,
+          53
+        ],
+        "id": 42422,
+        "original_language": "it",
+        "original_title": "Palermo Milano - Solo andata",
+        "overview": "A mob accountant accepts to be witness for the prosecution at a trial involving Mafia higher-ups. Seven cops are tasked with escorting him and his family alive from Sicily to the courtroom in the North, but it won't be easy.",
+        "popularity": 0.3899,
+        "poster_path": "/yNO633xy2uVrrDWtZVNv7bjz58t.jpg",
+        "release_date": "1996-02-02",
+        "title": "Palermo – Milan One Way",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 136
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          14,
+          35
+        ],
+        "id": 433588,
+        "original_language": "es",
+        "original_title": "Sólo se muere dos veces",
+        "overview": "",
+        "popularity": 0.4874,
+        "poster_path": "/qZuj7zGWC8mq6Mit31EBu0zU2tb.jpg",
+        "release_date": "1996-03-10",
+        "title": "Sólo se muere dos veces",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 312812,
+        "original_language": "en",
+        "original_title": "The Magick of Solomon: Lemegeton Secrets Revealed",
+        "overview": "Anthropologist and Ceremonial Magician, Poke Runyon explains and demonstrates the authentic techniques of ancient Ritual Magick. Learn how to invoke Angels and evoke Spirits to visible appearance. Stand in the Magick Circle with Masters of the Art as they conjure the Spirits of Bael and Astaroth (Baal and Astarte) to visible appearance in the Dark Mirror upon Solomon's Triangle.",
+        "popularity": 0.071,
+        "poster_path": "/mfpnS2a3JM6wrY0eHwpjd0ueJgl.jpg",
+        "release_date": "2010-03-30",
+        "title": "The Magick of Solomon: Lemegeton Secrets Revealed",
+        "video": false,
+        "vote_average": 3.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 76,
+        "original_language": "en",
+        "original_title": "Before Sunrise",
+        "overview": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+        "popularity": 12.0769,
+        "poster_path": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+        "release_date": "1995-01-27",
+        "title": "Before Sunrise",
+        "video": false,
+        "vote_average": 7.971,
+        "vote_count": 4583
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/86oQVETSSnSL6QTtSZQ2gz8E53U.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 28351,
+        "original_language": "en",
+        "original_title": "Blonde Heaven",
+        "overview": "A coven of vampires operates out of a modeling/escort agency known as Blonde Heaven. Angie came from Oklahoma to find her way into the movie business, but is followed by her boyfriend Kyle. Head vamp Illyana takes a liking to Angie and convinces her to do escort work for the agency, but has other recruiting plans for her as well. While the vampires do their sleazy work around LA (and Angie gets in over her head), Kyle and a vampire hunter team up to try and stop the fiends.",
+        "popularity": 0.4915,
+        "poster_path": "/TetM4YVkG7Q5vxoU3HoSTYQEmk.jpg",
+        "release_date": "1995-10-28",
+        "title": "Blonde Heaven",
+        "video": false,
+        "vote_average": 3.158,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/l8g9VAYVZ0LcvbNk0nZ3iLRnVXz.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 18451,
+        "original_language": "en",
+        "original_title": "The Whole Wide World",
+        "overview": "In 1930s Texas, pulp fiction master Robert E. Howard is introduced to Novalyne Price, a teacher with aspirations of becoming an author herself, and they begin a unique relationship filled with conversation and imagination. Although the possibility exists for romance, Howard's obsession with his work and dedication to his sick mother leads Price to look elsewhere for love, leaving Howard feeling betrayed and alone.",
+        "popularity": 3.0561,
+        "poster_path": "/ajMk4ueXcOCbxwJjJecltiGhYrn.jpg",
+        "release_date": "1996-09-08",
+        "title": "The Whole Wide World",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 50
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gWLEQEFElvjpQX0IXJRmAOa4xha.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 55058,
+        "original_language": "en",
+        "original_title": "Love Is All There Is",
+        "overview": "The Malacicis, a hard-working Italian family recently immigrated from Florence, open a fancy restaurant in the Bronx, N.Y., drawing the ire of another clan. Mike and Sadie Capomezzo, equally hard-working Sicilian caterers from the area, find they cannot stand Piero  and Maria Malacici. But things get complicated when the Malacicis' daughter, Gina, and the Capomezzos' son, Rosario, fall in love.",
+        "popularity": 0.8416,
+        "poster_path": "/tXaewq2LMjTJmZLTuKEM6LJhBo2.jpg",
+        "release_date": "1996-05-10",
+        "title": "Love Is All There Is",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 446761,
+        "original_language": "en",
+        "original_title": "Her Last Chance",
+        "overview": "Drug adict teen gets out of rehab only to be accused of her boyfriend's death.",
+        "popularity": 5.8668,
+        "poster_path": "/8Gz9n4qbHbCES9AXAe9zV0I8cze.jpg",
+        "release_date": "1996-04-08",
+        "title": "Her Last Chance",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/s4UyS9uVZftAQ4tVO4d6CkjfSYM.jpg",
+        "genre_ids": [
+          10770,
+          18
+        ],
+        "id": 260462,
+        "original_language": "en",
+        "original_title": "For Love Alone: The Ivana Trump Story",
+        "overview": "Follows the triumphs and tragedies of Katrinka Kovár, a young Czechoslovakian ski prodigy who discovers high-society splendor in the arms of a wealthy American businessman. When lust turns to lies, Katrinka - long haunted by a burning secret from her past - sets out to find the love she left behind.",
+        "popularity": 5.3065,
+        "poster_path": "/uUBW7nrXMFru8rhV4B1aWmpqQ77.jpg",
+        "release_date": "1996-01-07",
+        "title": "For Love Alone: The Ivana Trump Story",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 11
+  },
+  "status": "matched"
+}

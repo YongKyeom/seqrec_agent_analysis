@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:27:07.047865+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/q0Q4X4JfxnAu9Qf6NTIX3wXOXHd.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 9057,
+    "original_language": "en",
+    "original_title": "Terminal Velocity",
+    "overview": "A maverick skydiver and a former KGB agent team up to stop the Russian mafia from stealing gold.",
+    "popularity": 5.6752,
+    "poster_path": "/r6H0J7uu9n6D6p5HoJz7jMD90eI.jpg",
+    "release_date": "1994-09-23",
+    "title": "Terminal Velocity",
+    "video": true,
+    "vote_average": 5.3,
+    "vote_count": 283
+  },
+  "request": {
+    "query": "Terminal Velocity",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q0Q4X4JfxnAu9Qf6NTIX3wXOXHd.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 9057,
+        "original_language": "en",
+        "original_title": "Terminal Velocity",
+        "overview": "A maverick skydiver and a former KGB agent team up to stop the Russian mafia from stealing gold.",
+        "popularity": 5.6752,
+        "poster_path": "/r6H0J7uu9n6D6p5HoJz7jMD90eI.jpg",
+        "release_date": "1994-09-23",
+        "title": "Terminal Velocity",
+        "video": true,
+        "vote_average": 5.3,
+        "vote_count": 283
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

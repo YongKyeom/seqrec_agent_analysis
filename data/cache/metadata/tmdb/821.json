@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:16.366130+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2peKSpj2WqR5QxHqS1xzrwkRfNd.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "id": 40001,
+    "original_language": "en",
+    "original_title": "Mrs. Winterbourne",
+    "overview": "Connie Doyle is eighteen, pregnant and alone. She accidentally ends up on a train where she meets Hugh Winterbourne and his wife pregnant Patricia. The train wrecks and she wakes up in the hospital to find out that it's been assumed that she's Patricia. Hugh's mother takes her in and she falls in love with Hugh's brother Bill. Just when she thinks everything is going her way, her ex-boyfriend shows up.",
+    "popularity": 7.8475,
+    "poster_path": "/ppHqVo9uAFZYMvRm9x0XUtnyQPR.jpg",
+    "release_date": "1996-04-19",
+    "title": "Mrs. Winterbourne",
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 221
+  },
+  "request": {
+    "query": "Mrs. Winterbourne",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2peKSpj2WqR5QxHqS1xzrwkRfNd.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 40001,
+        "original_language": "en",
+        "original_title": "Mrs. Winterbourne",
+        "overview": "Connie Doyle is eighteen, pregnant and alone. She accidentally ends up on a train where she meets Hugh Winterbourne and his wife pregnant Patricia. The train wrecks and she wakes up in the hospital to find out that it's been assumed that she's Patricia. Hugh's mother takes her in and she falls in love with Hugh's brother Bill. Just when she thinks everything is going her way, her ex-boyfriend shows up.",
+        "popularity": 7.8475,
+        "poster_path": "/ppHqVo9uAFZYMvRm9x0XUtnyQPR.jpg",
+        "release_date": "1996-04-19",
+        "title": "Mrs. Winterbourne",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 221
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,152 @@
+{
+  "fetched_at": "2026-03-10T14:19:45.475160+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sYpmWBe1IO7Fxthtw3UmlzQEylK.jpg",
+    "genre_ids": [
+      28,
+      12,
+      80,
+      53
+    ],
+    "id": 9691,
+    "original_language": "en",
+    "original_title": "Assassins",
+    "overview": "Assassin Robert Rath arrives at a funeral to kill a prominent mobster, only to witness a rival hired gun complete the job for him -- with grisly results. Horrified by the murder of innocent bystanders, Rath decides to take one last job and then return to civilian life. But finding his way out of the world of contract killing grows ever more dangerous as Rath falls for his female target and becomes a marked man himself.",
+    "popularity": 8.1049,
+    "poster_path": "/wPmZYnaQpxwoHmwNwVhZ2IY0UbF.jpg",
+    "release_date": "1995-10-06",
+    "title": "Assassins",
+    "video": false,
+    "vote_average": 6.491,
+    "vote_count": 1677
+  },
+  "request": {
+    "query": "Assassins",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sYpmWBe1IO7Fxthtw3UmlzQEylK.jpg",
+        "genre_ids": [
+          28,
+          12,
+          80,
+          53
+        ],
+        "id": 9691,
+        "original_language": "en",
+        "original_title": "Assassins",
+        "overview": "Assassin Robert Rath arrives at a funeral to kill a prominent mobster, only to witness a rival hired gun complete the job for him -- with grisly results. Horrified by the murder of innocent bystanders, Rath decides to take one last job and then return to civilian life. But finding his way out of the world of contract killing grows ever more dangerous as Rath falls for his female target and becomes a marked man himself.",
+        "popularity": 8.1049,
+        "poster_path": "/wPmZYnaQpxwoHmwNwVhZ2IY0UbF.jpg",
+        "release_date": "1995-10-06",
+        "title": "Assassins",
+        "video": false,
+        "vote_average": 6.491,
+        "vote_count": 1677
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 453769,
+        "original_language": "cn",
+        "original_title": "黃飛鴻之八大天王",
+        "overview": "First in a series of made for TV films:  Burnt by the seeds of hatred and grudge against Wong Fei Hung, Prince Shing recruited eight magnificent fighters, nicknamed The Eight Demi-god Fighters' to challenge Hung. The ky man, Priest Geing-fax was the ex-disciple of Shaolin Temple. He had learnt the highest level of Shaolin Kung-fu \"Bone Marrow Revitalization Mehod\" in which made him become invulnerable. Out of his griev-ances towards Shaolin, he sweared to eliminate all its adherents, especially Hung. Never and ever had Hung met such a formidable man before, however, he still accepted this lethal duel in the name of Po Chi Lam despiting the fact that he was really at the death's door.",
+        "popularity": 6.0854,
+        "poster_path": "/aho04RpSXWWYD2DYAOCvM44Ov2G.jpg",
+        "release_date": "1995-08-26",
+        "title": "Wong Fei Hung Series : The Eight Assassins",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rFaK0Z9YJ3MpBEU17cY9eYGuTPT.jpg",
+        "genre_ids": [
+          28,
+          18,
+          36
+        ],
+        "id": 1151010,
+        "original_language": "ja",
+        "original_title": "家光謀殺",
+        "overview": "A vicious plot that would change the course of Japanese history is set in motion when assassins conspire to kill Iemitsu, the third shogun of the Tokugawa dynasty. Things heats up as Iemitsu plans a journey across Japan where assassins lie in wait. Working with elder statesman Okubo Hikozaemon is Musashi Miyamoto who wants to unravel the mystery of who is behind this plot and things heat up further when some of them are the greatest swordsmen in the land!",
+        "popularity": 2.3984,
+        "poster_path": "/lBZ7LA2lfMJxu4Iyr9yvobZ9mGW.jpg",
+        "release_date": "1995-07-11",
+        "title": "Assassin's Target: Iemitsu",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 619879,
+        "original_language": "ar",
+        "original_title": "إغتيال فاتن توفيق",
+        "overview": "Faten Tawfiq TV presenter. Her husband, the businessman, is killed by the instructions of some corrupt officials in the field of importation. Faten seeks to uncover these corrupt people, coincidentally meets Ali Hawara, an archive officer at an open-minded company, with documents in his hand condemning these bad guys. Faten filmed a ring with an official and faced with these documents. The video and documents suddenly disappear. Faten and Ali get the video and documents again. The bandits chase them to prevent Faten from reaching the television building for the radio station and is assassinated.",
+        "popularity": 3.5881,
+        "poster_path": "/xPDAosAl45msSANzsdycU269llm.jpg",
+        "release_date": "1995-11-06",
+        "title": "The Assassination of Faten Tawfik",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 349190,
+        "original_language": "uk",
+        "original_title": "Атентат: Осіннє вбивство в Мюнхені",
+        "overview": "The film covers the period from 1947, when UPA troops broke with fights abroad, and to autumn of 1959, when in Munich KGB agent Bohdan Stashynskyi killed Stepan Bandera.",
+        "popularity": 0.095,
+        "poster_path": "/eBJtnf9jLsgguTXaNnFfThwYAAM.jpg",
+        "release_date": "1995-10-14",
+        "title": "Assassination: An October Murder in Munich",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 952584,
+        "original_language": "ru",
+        "original_title": "Убийство императора. Версии",
+        "overview": "The documentary tells about the Romanov family. It discusses versions about the possible salvation of the imperial family, tells about impostors who consider themselves descendants of Nicholas II, and the film also touches on the fate of the regicides.",
+        "popularity": 0.0214,
+        "poster_path": "/6bRIXq4Srhh0VKSK3Ywwq65hooM.jpg",
+        "release_date": "1995-03-10",
+        "title": "The Assassination of the Emperor. Versions",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

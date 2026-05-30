@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:37.219081+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gSsiZrjjgN1MDVpeBUjDzFlZzPu.jpg",
+    "genre_ids": [
+      80,
+      9648,
+      53
+    ],
+    "id": 30949,
+    "original_language": "en",
+    "original_title": "Palmetto",
+    "overview": "After being released from prison on a bum charge, Harry Barber is out for payback to regain his lost two years. He's hired by Mrs. Malroux to fake the kidnapping of her stepdaughter (the daughter of a dying millionaire). He discovers that he is being set up on multiple levels and will soon face a longer sentence if he doesn't prove the truth.",
+    "popularity": 1.0908,
+    "poster_path": "/3R8At5ll1ZyCJT7FWbLmCjVqFlp.jpg",
+    "release_date": "1998-02-20",
+    "title": "Palmetto",
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 131
+  },
+  "request": {
+    "query": "Palmetto",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gSsiZrjjgN1MDVpeBUjDzFlZzPu.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53
+        ],
+        "id": 30949,
+        "original_language": "en",
+        "original_title": "Palmetto",
+        "overview": "After being released from prison on a bum charge, Harry Barber is out for payback to regain his lost two years. He's hired by Mrs. Malroux to fake the kidnapping of her stepdaughter (the daughter of a dying millionaire). He discovers that he is being set up on multiple levels and will soon face a longer sentence if he doesn't prove the truth.",
+        "popularity": 1.0908,
+        "poster_path": "/3R8At5ll1ZyCJT7FWbLmCjVqFlp.jpg",
+        "release_date": "1998-02-20",
+        "title": "Palmetto",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 131
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:21.942556+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ELsTifJ2lu4vsMhoHeZ5EnncHw.jpg",
+    "genre_ids": [
+      35,
+      14,
+      878
+    ],
+    "id": 75,
+    "original_language": "en",
+    "original_title": "Mars Attacks!",
+    "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation.",
+    "popularity": 11.9416,
+    "poster_path": "/hll4O5vSAfnZDb6JbnP06GPtz7b.jpg",
+    "release_date": "1996-12-13",
+    "title": "Mars Attacks!",
+    "video": false,
+    "vote_average": 6.415,
+    "vote_count": 5797
+  },
+  "request": {
+    "query": "Mars Attacks!",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ELsTifJ2lu4vsMhoHeZ5EnncHw.jpg",
+        "genre_ids": [
+          35,
+          14,
+          878
+        ],
+        "id": 75,
+        "original_language": "en",
+        "original_title": "Mars Attacks!",
+        "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation.",
+        "popularity": 11.9416,
+        "poster_path": "/hll4O5vSAfnZDb6JbnP06GPtz7b.jpg",
+        "release_date": "1996-12-13",
+        "title": "Mars Attacks!",
+        "video": false,
+        "vote_average": 6.415,
+        "vote_count": 5797
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

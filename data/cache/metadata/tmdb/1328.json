@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:20:41.079070+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uMbWBCbBpbJhs5eLNhWS4PegtPr.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 90148,
+    "original_language": "en",
+    "original_title": "Of Love and Shadows",
+    "overview": "Irene is a magazine editor living under the shadow of the Pinochet dictatorship in Chile. Francisco is a handsome photographer and he comes to Irene for a job. As a sympathizer with the underground resistance movement, Francisco opens her eyes and her heart to the atrocities being committed by the state.",
+    "popularity": 7.9745,
+    "poster_path": "/aJuOamSPeB3GBJXhLnwPCcietyG.jpg",
+    "release_date": "1994-05-10",
+    "title": "Of Love and Shadows",
+    "video": false,
+    "vote_average": 5.268,
+    "vote_count": 99
+  },
+  "request": {
+    "query": "Of Love and Shadows",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uMbWBCbBpbJhs5eLNhWS4PegtPr.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 90148,
+        "original_language": "en",
+        "original_title": "Of Love and Shadows",
+        "overview": "Irene is a magazine editor living under the shadow of the Pinochet dictatorship in Chile. Francisco is a handsome photographer and he comes to Irene for a job. As a sympathizer with the underground resistance movement, Francisco opens her eyes and her heart to the atrocities being committed by the state.",
+        "popularity": 7.9745,
+        "poster_path": "/aJuOamSPeB3GBJXhLnwPCcietyG.jpg",
+        "release_date": "1994-05-10",
+        "title": "Of Love and Shadows",
+        "video": false,
+        "vote_average": 5.268,
+        "vote_count": 99
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

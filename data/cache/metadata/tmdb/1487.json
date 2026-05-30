@@ -1,0 +1,37 @@
+{
+  "fetched_at": "2026-03-10T14:21:30.917338+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Even Cowgirls Get the Blues",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bR54Rc8r3voUdxX5RkzBOpQGtFc.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749,
+          37
+        ],
+        "id": 34444,
+        "original_language": "en",
+        "original_title": "Even Cowgirls Get the Blues",
+        "overview": "A girl born with enormous thumbs in the repressive era of the 1950s learns to turn her quirks into assets.",
+        "popularity": 2.8592,
+        "poster_path": "/20x8nm0nPXkYv04COAHFA2AHyAl.jpg",
+        "release_date": "1994-05-13",
+        "title": "Even Cowgirls Get the Blues",
+        "video": false,
+        "vote_average": 4.354,
+        "vote_count": 137
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

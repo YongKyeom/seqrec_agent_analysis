@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:24:43.680245+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/71DtMxDy6W936jBkNVWAGvxYFCo.jpg",
+    "genre_ids": [
+      10402,
+      28,
+      35,
+      80
+    ],
+    "id": 11568,
+    "original_language": "en",
+    "original_title": "Blues Brothers 2000",
+    "overview": "Finally released from prison, Elwood Blues is once again enlisted by Sister Mary Stigmata in her latest crusade to raise funds for a children's hospital. Hitting the road to re-unite the band and win the big prize at the New Orleans Battle of the Bands, Elwood is pursued cross-country by the cops.",
+    "popularity": 2.2209,
+    "poster_path": "/nCoY8UK2x4DWpICipL40Hg4cDmO.jpg",
+    "release_date": "1998-02-06",
+    "title": "Blues Brothers 2000",
+    "video": false,
+    "vote_average": 5.281,
+    "vote_count": 726
+  },
+  "request": {
+    "query": "Blues Brothers 2000",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/71DtMxDy6W936jBkNVWAGvxYFCo.jpg",
+        "genre_ids": [
+          10402,
+          28,
+          35,
+          80
+        ],
+        "id": 11568,
+        "original_language": "en",
+        "original_title": "Blues Brothers 2000",
+        "overview": "Finally released from prison, Elwood Blues is once again enlisted by Sister Mary Stigmata in her latest crusade to raise funds for a children's hospital. Hitting the road to re-unite the band and win the big prize at the New Orleans Battle of the Bands, Elwood is pursued cross-country by the cops.",
+        "popularity": 2.2209,
+        "poster_path": "/nCoY8UK2x4DWpICipL40Hg4cDmO.jpg",
+        "release_date": "1998-02-06",
+        "title": "Blues Brothers 2000",
+        "video": false,
+        "vote_average": 5.281,
+        "vote_count": 726
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

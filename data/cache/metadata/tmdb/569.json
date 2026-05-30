@@ -1,0 +1,328 @@
+{
+  "fetched_at": "2026-03-10T14:26:56.248208+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dAFKnTzyOBbZyRCAb33F632ctva.jpg",
+    "genre_ids": [
+      27,
+      18,
+      10749
+    ],
+    "id": 10395,
+    "original_language": "en",
+    "original_title": "Wolf",
+    "overview": "An aging publisher becomes a demon wolf and, with this newfound youthful vigor, fights to keep his job.",
+    "popularity": 2.7975,
+    "poster_path": "/5TprU55U2zjAMCwr2jQra3zj1zu.jpg",
+    "release_date": "1994-06-17",
+    "title": "Wolf",
+    "video": false,
+    "vote_average": 6.128,
+    "vote_count": 991
+  },
+  "request": {
+    "query": "Wolf",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dAFKnTzyOBbZyRCAb33F632ctva.jpg",
+        "genre_ids": [
+          27,
+          18,
+          10749
+        ],
+        "id": 10395,
+        "original_language": "en",
+        "original_title": "Wolf",
+        "overview": "An aging publisher becomes a demon wolf and, with this newfound youthful vigor, fights to keep his job.",
+        "popularity": 2.7975,
+        "poster_path": "/5TprU55U2zjAMCwr2jQra3zj1zu.jpg",
+        "release_date": "1994-06-17",
+        "title": "Wolf",
+        "video": false,
+        "vote_average": 6.128,
+        "vote_count": 991
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oGsYNbEwml5rv39T4b6mTdc8TeP.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 355115,
+        "original_language": "de",
+        "original_title": "Im weißen Rößl am Wolfgangsee",
+        "overview": "",
+        "popularity": 1.9358,
+        "poster_path": "/wpnponFTXq13YjaEWwt5dHU7pLV.jpg",
+        "release_date": "1994-10-04",
+        "title": "The White Horse Inn in St. Wolfgang",
+        "video": false,
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 1355168,
+        "original_language": "mn",
+        "original_title": "Хөгшин чоно ульсан нь",
+        "overview": "Chuluudai young man from a poor village, who has just married, fulfills the wishes of his beautiful wife and buys a horse for two years. the story unfolds by throwing off both horses. When the men of the Chuludai region, whose livestock and valuable horses were slaughtered by wolves, are placed in the wolf's den, an unbalanced battle between humans and wolves will begin. told.",
+        "popularity": 0.0256,
+        "poster_path": null,
+        "release_date": "1994-01-27",
+        "title": "The old Wolf Howled",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1623224,
+        "original_language": "ja",
+        "original_title": "誘惑の珊瑚礁 PART1 狼少年トオル第3弾",
+        "overview": "Gay gravure video.",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "The Coral Reef of Temptation Part 1: Wolf Boy Tooru Part 3",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/syo8e0MKOFJjjOnYyxO6oRb0hyl.jpg",
+        "genre_ids": [
+          12,
+          10751
+        ],
+        "id": 43643,
+        "original_language": "en",
+        "original_title": "White Fang 2: Myth of the White Wolf",
+        "overview": "A boy and his dog, White Fang, must try to save the noble Haida tribe from evil white men in turn-of-the-century Alaska.",
+        "popularity": 1.252,
+        "poster_path": "/lZbgwbGutOF9goEyxeHmyLBDZII.jpg",
+        "release_date": "1994-04-15",
+        "title": "White Fang 2: Myth of the White Wolf",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 142
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7B7VCYbh5VMVkZzQiTbN5OQPPqf.jpg",
+        "genre_ids": [
+          12,
+          10770
+        ],
+        "id": 267314,
+        "original_language": "en",
+        "original_title": "The Sea Wolf",
+        "overview": "Jack London's brutal Wolf Larson brings a shipwrecked aristocrat and a con woman aboard his doomed ship, the Ghost.",
+        "popularity": 0.8496,
+        "poster_path": "/5zTInlGnnfSm9m1Xnnh3DBm01v9.jpg",
+        "release_date": "1993-04-18",
+        "title": "The Sea Wolf",
+        "video": false,
+        "vote_average": 6.265,
+        "vote_count": 17
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          12
+        ],
+        "id": 301407,
+        "original_language": "en",
+        "original_title": "Eye of the Wolf",
+        "overview": "Set in 1912, Canada. A government zoologist fights to save the life of a wolf dog that attacked his master's killer.",
+        "popularity": 0.5584,
+        "poster_path": "/2sQSIU0rFdvj5e0i0wOBSMvUkst.jpg",
+        "release_date": "1994-01-01",
+        "title": "Eye of the Wolf",
+        "video": false,
+        "vote_average": 9.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          36
+        ],
+        "id": 479565,
+        "original_language": "de",
+        "original_title": "Wolfgang A. Mozart",
+        "overview": "When rumors spread about a \"child prodigy\" among the Mozarts in Salzburg, the archbishop orders an investigation in which the seven-year-old Wolfgang has to demonstrate his talent before a committee of scholars. Soon afterwards, Leopold Mozart and his son are traveling all over Europe to play for patrons and admirers. The new Archbishop of Salzburg, Count Colloredo, is not very enthusiastic about Mozart and dismisses him. Mozart marries Constanze Weber, settles in Vienna and has his first successes, earning him commissions and the goodwill of Josef II. In the last years of his life, his situation worsens; Mozart runs into financial difficulties and health problems, but still works incessantly.",
+        "popularity": 0.7249,
+        "poster_path": "/yz2NfGxZNEAjjjoHNXHTQHaPopp.jpg",
+        "release_date": "1991-12-01",
+        "title": "Wolfgang A. Mozart",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          10402
+        ],
+        "id": 161100,
+        "original_language": "en",
+        "original_title": "Peter and the Wolf: A Prokofiev Fantasy",
+        "overview": "A delightful DVD of Prokofiev's universally beloved and popular \"musical tale,\" brought to life by human actors in a fairytale world inhabited by Muppet-like characters. Pop star Sting (The Police) lends his voice to a Sting puppet for the witty, enlightening commentary that guides the viewer through this charming suite.",
+        "popularity": 0.5335,
+        "poster_path": "/6j2YyKZSvzYnjbQtL3AosdD31Gc.jpg",
+        "release_date": "1993-12-26",
+        "title": "Peter and the Wolf: A Prokofiev Fantasy",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10770,
+          14
+        ],
+        "id": 1001971,
+        "original_language": "en",
+        "original_title": "Woman of the Wolf",
+        "overview": "This fairy-tale-like drama, based on a 1904 short story by American poet and feminist author Renée Vivien, tells two opposing versions of the same narrative: one told verbally by Pierre Lenoir, a male narrator at a Victorian dinner party; the other told visually through the behavior of  an unnamed woman who meets him on a fantasy cargo boat. The intercutting of the two stories creates a tension between the different world views of the woman and the man.",
+        "popularity": 0.298,
+        "poster_path": "/fQs5JHbiGSUn1nile7fsH3bxbAS.jpg",
+        "release_date": "1994-01-01",
+        "title": "Woman of the Wolf",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1244303,
+        "original_language": "hu",
+        "original_title": "Priváthorvát és Wolframbarát",
+        "overview": "A Fiatal Magyar Filmkeszitok Studio-Quality Pictures production.",
+        "popularity": 0.0495,
+        "poster_path": null,
+        "release_date": "1994-02-08",
+        "title": "Priváthorvát és Wolframbarát",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1517727,
+        "original_language": "en",
+        "original_title": "Air Hockey: Rise of the Young Wolf",
+        "overview": "At the 1991 USAA (United States Air-Table-Hockey Association) Nationals, Tim \"Young Wolf\" Weissman faces a serious challenge as he attempts to continue his dominance in competitive air hockey.",
+        "popularity": 0.0071,
+        "poster_path": "/cAVDG7n0zsr4CkzriEMOvMgkw4g.jpg",
+        "release_date": "1994-12-31",
+        "title": "Air Hockey: Rise of the Young Wolf",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 938702,
+        "original_language": "ru",
+        "original_title": "Wolfmachine",
+        "overview": "A man intent on tinkering with two kinds of lasso.",
+        "popularity": 0.0343,
+        "poster_path": "/8LOIErdu6t0pEEi3c9CZyQbfMn1.jpg",
+        "release_date": "1988-01-01",
+        "title": "Wolfmachine",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ywWva4trKw7f3wtbz81Fe3FnrtC.jpg",
+        "genre_ids": [
+          12,
+          18,
+          37
+        ],
+        "id": 581,
+        "original_language": "en",
+        "original_title": "Dances with Wolves",
+        "overview": "Wounded Civil War soldier John Dunbar tries to commit suicide—and becomes a hero instead. As a reward, he's assigned to his dream post, a remote junction on the Western frontier, and soon makes unlikely friends with the local Sioux tribe.",
+        "popularity": 8.1526,
+        "poster_path": "/hw0ZEHAaTqTxSXGVwUFX7uvanSA.jpg",
+        "release_date": "1990-03-30",
+        "title": "Dances with Wolves",
+        "video": false,
+        "vote_average": 7.832,
+        "vote_count": 4607
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1DcKVybwLpvnybtZ3Du8RTOu4MK.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          10751
+        ],
+        "id": 12227,
+        "original_language": "en",
+        "original_title": "White Fang",
+        "overview": "Jack London's classic adventure story about the friendship developed between a Yukon gold hunter and the mixed dog-wolf he rescues from the hands of a man who mistreats him.",
+        "popularity": 6.3266,
+        "poster_path": "/27wg0rVZW8hX7nWeHCwTf9DygGc.jpg",
+        "release_date": "1991-01-18",
+        "title": "White Fang",
+        "video": false,
+        "vote_average": 6.747,
+        "vote_count": 651
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 1285389,
+        "original_language": "sv",
+        "original_title": "I'm a Gigolo",
+        "overview": "Rikard Wolff performs his show \"I'm a Gigolo\" from Cirkus in Stockholm.",
+        "popularity": 0.1572,
+        "poster_path": "/nsubbW3hrd7CrHfoR6xTA0HZfL0.jpg",
+        "release_date": "1994-11-07",
+        "title": "I'm a Gigolo",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 16
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:42.061085+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/j1Q9PSiRxpUZPtzislzEsyDgRCy.jpg",
+    "genre_ids": [
+      10402,
+      18
+    ],
+    "id": 8428,
+    "original_language": "en",
+    "original_title": "Pump Up the Volume",
+    "overview": "Mark Hunter, a lonely high school student, uses his shortwave radio to moonlight as the popular pirate DJ \"Hard Harry.\" When his show gets blamed for a teen committing suicide, the students clash with high school faculty and the authorities.",
+    "popularity": 8.8531,
+    "poster_path": "/s1SyKrARJG2R7FyS4zkNdaekLAW.jpg",
+    "release_date": "1990-08-22",
+    "title": "Pump Up the Volume",
+    "video": false,
+    "vote_average": 7.046,
+    "vote_count": 394
+  },
+  "request": {
+    "query": "Pump Up the Volume",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j1Q9PSiRxpUZPtzislzEsyDgRCy.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 8428,
+        "original_language": "en",
+        "original_title": "Pump Up the Volume",
+        "overview": "Mark Hunter, a lonely high school student, uses his shortwave radio to moonlight as the popular pirate DJ \"Hard Harry.\" When his show gets blamed for a teen committing suicide, the students clash with high school faculty and the authorities.",
+        "popularity": 8.8531,
+        "poster_path": "/s1SyKrARJG2R7FyS4zkNdaekLAW.jpg",
+        "release_date": "1990-08-22",
+        "title": "Pump Up the Volume",
+        "video": false,
+        "vote_average": 7.046,
+        "vote_count": 394
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

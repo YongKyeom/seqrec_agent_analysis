@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:19.340209+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4snl08qYXCUti8JBD2qeCV5kktX.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 11472,
+    "original_language": "en",
+    "original_title": "Nine Months",
+    "overview": "When he finds out his longtime girlfriend is pregnant, a commitment-phobe realizes he might have to change his lifestyle for better or much, much worse.",
+    "popularity": 5.6795,
+    "poster_path": "/y3VwPenHpiuIGb0fhgyt7PXZKLB.jpg",
+    "release_date": "1995-07-12",
+    "title": "Nine Months",
+    "video": false,
+    "vote_average": 5.708,
+    "vote_count": 695
+  },
+  "request": {
+    "query": "Nine Months",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4snl08qYXCUti8JBD2qeCV5kktX.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 11472,
+        "original_language": "en",
+        "original_title": "Nine Months",
+        "overview": "When he finds out his longtime girlfriend is pregnant, a commitment-phobe realizes he might have to change his lifestyle for better or much, much worse.",
+        "popularity": 5.6795,
+        "poster_path": "/y3VwPenHpiuIGb0fhgyt7PXZKLB.jpg",
+        "release_date": "1995-07-12",
+        "title": "Nine Months",
+        "video": false,
+        "vote_average": 5.708,
+        "vote_count": 695
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

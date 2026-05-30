@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:47.382856+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5jlN3G7ymVDNxDeA4SjElIslZv7.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "id": 44705,
+    "original_language": "en",
+    "original_title": "Twelfth Night",
+    "overview": "Shakespeare's comedy of gender confusion, in which a girl disguises herself as a man to be near the count she adores, only to be pursued by the woman he loves.",
+    "popularity": 2.557,
+    "poster_path": "/uMvHIh50LqWJxUK26eYWV10epdq.jpg",
+    "release_date": "1996-10-25",
+    "title": "Twelfth Night",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 93
+  },
+  "request": {
+    "query": "Twelfth Night",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5jlN3G7ymVDNxDeA4SjElIslZv7.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 44705,
+        "original_language": "en",
+        "original_title": "Twelfth Night",
+        "overview": "Shakespeare's comedy of gender confusion, in which a girl disguises herself as a man to be near the count she adores, only to be pursued by the woman he loves.",
+        "popularity": 2.557,
+        "poster_path": "/uMvHIh50LqWJxUK26eYWV10epdq.jpg",
+        "release_date": "1996-10-25",
+        "title": "Twelfth Night",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 93
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

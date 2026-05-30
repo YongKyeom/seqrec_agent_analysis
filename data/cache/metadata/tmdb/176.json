@@ -1,0 +1,92 @@
+{
+  "fetched_at": "2026-03-10T14:22:43.070866+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+    "genre_ids": [
+      28,
+      53,
+      878
+    ],
+    "id": 679,
+    "original_language": "en",
+    "original_title": "Aliens",
+    "overview": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+    "popularity": 14.9264,
+    "poster_path": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+    "release_date": "1986-07-18",
+    "title": "Aliens",
+    "video": false,
+    "vote_average": 7.957,
+    "vote_count": 10651
+  },
+  "request": {
+    "query": "Aliens",
+    "year": 1986
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+        "genre_ids": [
+          28,
+          53,
+          878
+        ],
+        "id": 679,
+        "original_language": "en",
+        "original_title": "Aliens",
+        "overview": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+        "popularity": 14.9264,
+        "poster_path": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+        "release_date": "1986-07-18",
+        "title": "Aliens",
+        "video": false,
+        "vote_average": 7.957,
+        "vote_count": 10651
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 471511,
+        "original_language": "en",
+        "original_title": "Aliens, Dragons, Monsters & Me",
+        "overview": "Documentary about the life and work of Ray Harryhausen.",
+        "popularity": 0.2089,
+        "poster_path": "/yV1tLv7kJxZRRZY9qaAEaQ1QoFv.jpg",
+        "release_date": "1983-01-01",
+        "title": "Aliens, Dragons, Monsters & Me",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sKcdPHvsGCNdDOD7LJdOibZuvUQ.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 14510,
+        "original_language": "en",
+        "original_title": "From Beyond",
+        "overview": "The Resonator, a powerful machine that can control the sixth sense, has killed its creator and sent his associate into an insane asylum. When a psychiatrist becomes determined to continue the experiment, she unwittingly opens the door to a hostile parallel universe.",
+        "popularity": 7.7798,
+        "poster_path": "/zwmyxaKzIRLD4iUqZAQW940omdm.jpg",
+        "release_date": "1986-10-24",
+        "title": "From Beyond",
+        "video": false,
+        "vote_average": 6.505,
+        "vote_count": 641
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

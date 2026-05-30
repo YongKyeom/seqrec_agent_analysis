@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:21:07.803198+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "My Crazy Life (Mi vida loca)",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vIGWegxzGfymD9sQBnw9HBINY3l.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 32325,
+        "original_language": "en",
+        "original_title": "Mi Vida Loca",
+        "overview": "Mousie and Sad Girl are childhood best friends in a contemporary Los Angeles poor Hispanic neighborhood. But when Sad Girl becomes pregnant by Mousie's boyfriend, a drug dealer named Ernesto, the two become bitter enemies. While their dispute escalates towards violence, the violence of the world around them soon also impacts their lives.",
+        "popularity": 0.9162,
+        "poster_path": "/gtKIaHUqkNqdgVnMFosyVJXvKMC.jpg",
+        "release_date": "1994-06-08",
+        "title": "Mi Vida Loca",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 35
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:20:57.587093+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8513UQR6ZYUUT3fKJgaoFQu4EEU.jpg",
+    "genre_ids": [
+      10749,
+      18,
+      35,
+      36
+    ],
+    "id": 28628,
+    "original_language": "en",
+    "original_title": "Stonewall",
+    "overview": "A group of gay friends try to live with dignity and self-respect while events build to the opening battle in the major gay rights movement.",
+    "popularity": 0.9954,
+    "poster_path": "/pCkn7r7V9UFmtuREaKmaoI5OeeT.jpg",
+    "release_date": "1995-12-26",
+    "title": "Stonewall",
+    "video": false,
+    "vote_average": 5.7,
+    "vote_count": 27
+  },
+  "request": {
+    "query": "Stonewall",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8513UQR6ZYUUT3fKJgaoFQu4EEU.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35,
+          36
+        ],
+        "id": 28628,
+        "original_language": "en",
+        "original_title": "Stonewall",
+        "overview": "A group of gay friends try to live with dignity and self-respect while events build to the opening battle in the major gay rights movement.",
+        "popularity": 0.9954,
+        "poster_path": "/pCkn7r7V9UFmtuREaKmaoI5OeeT.jpg",
+        "release_date": "1995-12-26",
+        "title": "Stonewall",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 27
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

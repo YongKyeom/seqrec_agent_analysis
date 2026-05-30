@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:38.105386+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nByMcYBhChTs2TF9fEFcTSsjme5.jpg",
+    "genre_ids": [
+      27,
+      878,
+      9648
+    ],
+    "id": 8413,
+    "original_language": "en",
+    "original_title": "Event Horizon",
+    "overview": "In 2047, a group of astronauts are sent to investigate and salvage the starship Event Horizon which disappeared mysteriously seven years before on its maiden voyage. However, it soon becomes evident that something sinister resides in its corridors.",
+    "popularity": 11.5023,
+    "poster_path": "/qfluaDXv0cIdLwgQWzNB2piHL2q.jpg",
+    "release_date": "1997-08-15",
+    "title": "Event Horizon",
+    "video": false,
+    "vote_average": 6.571,
+    "vote_count": 3190
+  },
+  "request": {
+    "query": "Event Horizon",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nByMcYBhChTs2TF9fEFcTSsjme5.jpg",
+        "genre_ids": [
+          27,
+          878,
+          9648
+        ],
+        "id": 8413,
+        "original_language": "en",
+        "original_title": "Event Horizon",
+        "overview": "In 2047, a group of astronauts are sent to investigate and salvage the starship Event Horizon which disappeared mysteriously seven years before on its maiden voyage. However, it soon becomes evident that something sinister resides in its corridors.",
+        "popularity": 11.5023,
+        "poster_path": "/qfluaDXv0cIdLwgQWzNB2piHL2q.jpg",
+        "release_date": "1997-08-15",
+        "title": "Event Horizon",
+        "video": false,
+        "vote_average": 6.571,
+        "vote_count": 3190
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

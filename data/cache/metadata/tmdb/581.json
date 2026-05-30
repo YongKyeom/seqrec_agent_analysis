@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:27:03.863378+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mSYuqQE8MXwzz3CqtuEIR2cyUfm.jpg",
+    "genre_ids": [
+      53,
+      80
+    ],
+    "id": 10909,
+    "original_language": "en",
+    "original_title": "Kalifornia",
+    "overview": "A journalist duo go on a tour of serial killer murder sites with two companions, unaware that one of them is a serial killer himself.",
+    "popularity": 1.9002,
+    "poster_path": "/aXyA3UvVaXBoX2zq9zH7NcK5rKT.jpg",
+    "release_date": "1993-06-24",
+    "title": "Kalifornia",
+    "video": false,
+    "vote_average": 6.582,
+    "vote_count": 850
+  },
+  "request": {
+    "query": "Kalifornia",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mSYuqQE8MXwzz3CqtuEIR2cyUfm.jpg",
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 10909,
+        "original_language": "en",
+        "original_title": "Kalifornia",
+        "overview": "A journalist duo go on a tour of serial killer murder sites with two companions, unaware that one of them is a serial killer himself.",
+        "popularity": 1.9002,
+        "poster_path": "/aXyA3UvVaXBoX2zq9zH7NcK5rKT.jpg",
+        "release_date": "1993-06-24",
+        "title": "Kalifornia",
+        "video": false,
+        "vote_average": 6.582,
+        "vote_count": 850
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

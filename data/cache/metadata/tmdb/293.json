@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:59.600985+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eSICWLHrkeydx7DGcCH0gLhVGIa.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 9366,
+    "original_language": "en",
+    "original_title": "Donnie Brasco",
+    "overview": "An FBI undercover agent infiltrates the mob and identifies more with the mafia life at the expense of his regular one.",
+    "popularity": 7.8046,
+    "poster_path": "/xtKLvpOfARi1XVm8u2FTdhY5Piq.jpg",
+    "release_date": "1997-02-27",
+    "title": "Donnie Brasco",
+    "video": false,
+    "vote_average": 7.539,
+    "vote_count": 4778
+  },
+  "request": {
+    "query": "Donnie Brasco",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eSICWLHrkeydx7DGcCH0gLhVGIa.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 9366,
+        "original_language": "en",
+        "original_title": "Donnie Brasco",
+        "overview": "An FBI undercover agent infiltrates the mob and identifies more with the mafia life at the expense of his regular one.",
+        "popularity": 7.8046,
+        "poster_path": "/xtKLvpOfARi1XVm8u2FTdhY5Piq.jpg",
+        "release_date": "1997-02-27",
+        "title": "Donnie Brasco",
+        "video": false,
+        "vote_average": 7.539,
+        "vote_count": 4778
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

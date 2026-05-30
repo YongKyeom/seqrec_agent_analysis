@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:48.491397+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zabeClnzpQldGd3TaUpqiufMBwT.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 41843,
+    "original_language": "en",
+    "original_title": "Surviving Picasso",
+    "overview": "The passionate Merchant-Ivory drama tells the story of Francoise Gilot, the only lover of Pablo Picasso who was strong enough to withstand his ferocious cruelty and move on with her life.",
+    "popularity": 2.3662,
+    "poster_path": "/olcQOdg54uBYDUkZbgw2FFTBaZI.jpg",
+    "release_date": "1996-09-04",
+    "title": "Surviving Picasso",
+    "video": false,
+    "vote_average": 5.8,
+    "vote_count": 104
+  },
+  "request": {
+    "query": "Surviving Picasso",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zabeClnzpQldGd3TaUpqiufMBwT.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 41843,
+        "original_language": "en",
+        "original_title": "Surviving Picasso",
+        "overview": "The passionate Merchant-Ivory drama tells the story of Francoise Gilot, the only lover of Pablo Picasso who was strong enough to withstand his ferocious cruelty and move on with her life.",
+        "popularity": 2.3662,
+        "poster_path": "/olcQOdg54uBYDUkZbgw2FFTBaZI.jpg",
+        "release_date": "1996-09-04",
+        "title": "Surviving Picasso",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 104
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

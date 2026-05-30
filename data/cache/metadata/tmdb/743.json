@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:31.910442+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/c0OnUa4nmLdbM63CZZtyehjCaQ2.jpg",
+    "genre_ids": [
+      28,
+      14,
+      53
+    ],
+    "id": 10546,
+    "original_language": "en",
+    "original_title": "The Crow: City of Angels",
+    "overview": "A murder victim is brought back to life by a mysterious crow. With the help of a beautiful woman, he exacts revenge on his killers – only to realize his enemy has discovered the one weakness that can destroy him forever.",
+    "popularity": 1.3997,
+    "poster_path": "/ppOoLiO2JY0BJQdixs08xrQuAA6.jpg",
+    "release_date": "1996-08-29",
+    "title": "The Crow: City of Angels",
+    "video": false,
+    "vote_average": 5.499,
+    "vote_count": 592
+  },
+  "request": {
+    "query": "The Crow: City of Angels",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c0OnUa4nmLdbM63CZZtyehjCaQ2.jpg",
+        "genre_ids": [
+          28,
+          14,
+          53
+        ],
+        "id": 10546,
+        "original_language": "en",
+        "original_title": "The Crow: City of Angels",
+        "overview": "A murder victim is brought back to life by a mysterious crow. With the help of a beautiful woman, he exacts revenge on his killers – only to realize his enemy has discovered the one weakness that can destroy him forever.",
+        "popularity": 1.3997,
+        "poster_path": "/ppOoLiO2JY0BJQdixs08xrQuAA6.jpg",
+        "release_date": "1996-08-29",
+        "title": "The Crow: City of Angels",
+        "video": false,
+        "vote_average": 5.499,
+        "vote_count": 592
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

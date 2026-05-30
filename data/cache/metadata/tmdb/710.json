@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:12.952425+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iztQyzQRWeBmpxGvvxpPC3gB8Gi.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 13667,
+    "original_language": "en",
+    "original_title": "Better Off Dead...",
+    "overview": "High school student Lane Meyer sinks into suicidal depression when his girlfriend dumps him for jock Roy Stalin, the high school ski racing champion. Meanwhile, he has to deal with his eccentric family, a tenacious paperboy and an obnoxious neighbor whose mother is hosting a beautiful French exchange student named Monique.",
+    "popularity": 7.801,
+    "poster_path": "/pHmbSkpxdB7jXozrovEfacArtW0.jpg",
+    "release_date": "1985-08-23",
+    "title": "Better Off Dead...",
+    "video": false,
+    "vote_average": 6.576,
+    "vote_count": 539
+  },
+  "request": {
+    "query": "Better Off Dead...",
+    "year": 1985
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iztQyzQRWeBmpxGvvxpPC3gB8Gi.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 13667,
+        "original_language": "en",
+        "original_title": "Better Off Dead...",
+        "overview": "High school student Lane Meyer sinks into suicidal depression when his girlfriend dumps him for jock Roy Stalin, the high school ski racing champion. Meanwhile, he has to deal with his eccentric family, a tenacious paperboy and an obnoxious neighbor whose mother is hosting a beautiful French exchange student named Monique.",
+        "popularity": 7.801,
+        "poster_path": "/pHmbSkpxdB7jXozrovEfacArtW0.jpg",
+        "release_date": "1985-08-23",
+        "title": "Better Off Dead...",
+        "video": false,
+        "vote_average": 6.576,
+        "vote_count": 539
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,76 @@
+{
+  "fetched_at": "2026-03-10T14:25:20.015409+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/puJKgNcWaGgMk5VHanSSomUTpmw.jpg",
+    "genre_ids": [
+      10751,
+      14,
+      16,
+      10749
+    ],
+    "id": 11224,
+    "original_language": "en",
+    "original_title": "Cinderella",
+    "overview": "Cinderella has faith her dreams of a better life will come true. With help from her loyal mice friends and a wave of her Fairy Godmother's wand, Cinderella's rags are magically turned into a glorious gown and off she goes to the Royal Ball. But when the clock strikes midnight, the spell is broken, leaving a single glass slipper... the only key to the ultimate fairy-tale ending!",
+    "popularity": 11.8243,
+    "poster_path": "/4nssBcQUBadCTBjrAkX46mVEKts.jpg",
+    "release_date": "1950-02-22",
+    "title": "Cinderella",
+    "video": false,
+    "vote_average": 7.044,
+    "vote_count": 7072
+  },
+  "request": {
+    "query": "Cinderella",
+    "year": 1950
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/puJKgNcWaGgMk5VHanSSomUTpmw.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          16,
+          10749
+        ],
+        "id": 11224,
+        "original_language": "en",
+        "original_title": "Cinderella",
+        "overview": "Cinderella has faith her dreams of a better life will come true. With help from her loyal mice friends and a wave of her Fairy Godmother's wand, Cinderella's rags are magically turned into a glorious gown and off she goes to the Royal Ball. But when the clock strikes midnight, the spell is broken, leaving a single glass slipper... the only key to the ultimate fairy-tale ending!",
+        "popularity": 11.8243,
+        "poster_path": "/4nssBcQUBadCTBjrAkX46mVEKts.jpg",
+        "release_date": "1950-02-22",
+        "title": "Cinderella",
+        "video": false,
+        "vote_average": 7.044,
+        "vote_count": 7072
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9cinZCCImvBSisedlVj9Be6zedx.jpg",
+        "genre_ids": [
+          10402,
+          35
+        ],
+        "id": 271114,
+        "original_language": "en",
+        "original_title": "Cinderella Jones",
+        "overview": "Judy Jones can claim inheritance only if she marries a genius.",
+        "popularity": 0.5998,
+        "poster_path": "/b35lKedIJXvUr2j9GdmOrA8j19v.jpg",
+        "release_date": "1946-03-09",
+        "title": "Cinderella Jones",
+        "video": false,
+        "vote_average": 2.75,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

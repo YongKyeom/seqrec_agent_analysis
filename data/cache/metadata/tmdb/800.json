@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:04.553652+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uofxTi1d3IIAdRdyzKl5se5PGf1.jpg",
+    "genre_ids": [
+      27,
+      9648
+    ],
+    "id": 2654,
+    "original_language": "en",
+    "original_title": "In the Mouth of Madness",
+    "overview": "An insurance investigator visits a small town while looking into the strange disappearance of a popular horror novelist. He soon finds that the impact of the author’s books is far more than inspirational.",
+    "popularity": 3.8254,
+    "poster_path": "/msh4tEUzbnEqlHcFOUH4O0Zti8r.jpg",
+    "release_date": "1995-02-03",
+    "title": "In the Mouth of Madness",
+    "video": false,
+    "vote_average": 7.211,
+    "vote_count": 1857
+  },
+  "request": {
+    "query": "In the Mouth of Madness",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uofxTi1d3IIAdRdyzKl5se5PGf1.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 2654,
+        "original_language": "en",
+        "original_title": "In the Mouth of Madness",
+        "overview": "An insurance investigator visits a small town while looking into the strange disappearance of a popular horror novelist. He soon finds that the impact of the author’s books is far more than inspirational.",
+        "popularity": 3.8254,
+        "poster_path": "/msh4tEUzbnEqlHcFOUH4O0Zti8r.jpg",
+        "release_date": "1995-02-03",
+        "title": "In the Mouth of Madness",
+        "video": false,
+        "vote_average": 7.211,
+        "vote_count": 1857
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:33.746469+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pDSSSx5ipRMvFwVfhgGGUTxeOsi.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "id": 23114,
+    "original_language": "en",
+    "original_title": "Little Lord Fauntleroy",
+    "overview": "An American boy turns out to be the heir of a wealthy British earl. He is sent to live with the irritable and unsentimental aristocrat, his grandfather.",
+    "popularity": 1.7755,
+    "poster_path": "/tH2RxIEugTQ5SwfiOfLhPcnopP8.jpg",
+    "release_date": "1936-03-06",
+    "title": "Little Lord Fauntleroy",
+    "video": false,
+    "vote_average": 6.742,
+    "vote_count": 60
+  },
+  "request": {
+    "query": "Little Lord Fauntleroy",
+    "year": 1936
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pDSSSx5ipRMvFwVfhgGGUTxeOsi.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 23114,
+        "original_language": "en",
+        "original_title": "Little Lord Fauntleroy",
+        "overview": "An American boy turns out to be the heir of a wealthy British earl. He is sent to live with the irritable and unsentimental aristocrat, his grandfather.",
+        "popularity": 1.7755,
+        "poster_path": "/tH2RxIEugTQ5SwfiOfLhPcnopP8.jpg",
+        "release_date": "1936-03-06",
+        "title": "Little Lord Fauntleroy",
+        "video": false,
+        "vote_average": 6.742,
+        "vote_count": 60
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

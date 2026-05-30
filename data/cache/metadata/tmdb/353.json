@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:24:38.343357+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/adLEtxJpjwrHuwCHnRmSfkkjJ6Q.jpg",
+    "genre_ids": [
+      12,
+      28,
+      27,
+      878
+    ],
+    "id": 9457,
+    "original_language": "en",
+    "original_title": "Deep Rising",
+    "overview": "A group of heavily armed hijackers board a luxury ocean liner in the South Pacific Ocean to loot it, only to do battle with a series of large-sized, tentacled, man-eating sea creatures who have taken over the ship first.",
+    "popularity": 9.8369,
+    "poster_path": "/A1nOnrAlG3EbOvzgZt2ya11OmjQ.jpg",
+    "release_date": "1998-01-30",
+    "title": "Deep Rising",
+    "video": false,
+    "vote_average": 6.153,
+    "vote_count": 795
+  },
+  "request": {
+    "query": "Deep Rising",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/adLEtxJpjwrHuwCHnRmSfkkjJ6Q.jpg",
+        "genre_ids": [
+          12,
+          28,
+          27,
+          878
+        ],
+        "id": 9457,
+        "original_language": "en",
+        "original_title": "Deep Rising",
+        "overview": "A group of heavily armed hijackers board a luxury ocean liner in the South Pacific Ocean to loot it, only to do battle with a series of large-sized, tentacled, man-eating sea creatures who have taken over the ship first.",
+        "popularity": 9.8369,
+        "poster_path": "/A1nOnrAlG3EbOvzgZt2ya11OmjQ.jpg",
+        "release_date": "1998-01-30",
+        "title": "Deep Rising",
+        "video": false,
+        "vote_average": 6.153,
+        "vote_count": 795
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

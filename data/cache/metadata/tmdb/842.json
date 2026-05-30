@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:26.693009+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/daAGNEXy8VC0VXWG1QZCrZhUqKJ.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10751
+    ],
+    "id": 31102,
+    "original_language": "en",
+    "original_title": "Pollyanna",
+    "overview": "A young girl comes to an embittered town and confronts its attitude with her determination to see the best in life.",
+    "popularity": 1.9376,
+    "poster_path": "/9lWkRXg35SjUZXLr10ez8DERvRv.jpg",
+    "release_date": "1960-05-19",
+    "title": "Pollyanna",
+    "video": false,
+    "vote_average": 6.952,
+    "vote_count": 207
+  },
+  "request": {
+    "query": "Pollyanna",
+    "year": 1960
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/daAGNEXy8VC0VXWG1QZCrZhUqKJ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 31102,
+        "original_language": "en",
+        "original_title": "Pollyanna",
+        "overview": "A young girl comes to an embittered town and confronts its attitude with her determination to see the best in life.",
+        "popularity": 1.9376,
+        "poster_path": "/9lWkRXg35SjUZXLr10ez8DERvRv.jpg",
+        "release_date": "1960-05-19",
+        "title": "Pollyanna",
+        "video": false,
+        "vote_average": 6.952,
+        "vote_count": 207
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

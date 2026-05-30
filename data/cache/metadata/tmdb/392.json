@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:02.724636+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eq5mrlYcu142Z8io1bdVPwGxx34.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 10502,
+    "original_language": "en",
+    "original_title": "The Man Without a Face",
+    "overview": "Justin McLeod is a former teacher who lives as a recluse on the edge of town after his face is disfigured from an automobile accident ten years earlier, in which a boy was incinerated--and for which he was convicted of involuntary manslaughter. Also suspected of being a paedophile, he is befriended by Chuck, causing the town's suspicions and hostility to be ignited.",
+    "popularity": 8.9876,
+    "poster_path": "/9dmH2jc6jwlZo90JQTFOx4XaBWt.jpg",
+    "release_date": "1993-08-25",
+    "title": "The Man Without a Face",
+    "video": false,
+    "vote_average": 6.549,
+    "vote_count": 549
+  },
+  "request": {
+    "query": "The Man Without a Face",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eq5mrlYcu142Z8io1bdVPwGxx34.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 10502,
+        "original_language": "en",
+        "original_title": "The Man Without a Face",
+        "overview": "Justin McLeod is a former teacher who lives as a recluse on the edge of town after his face is disfigured from an automobile accident ten years earlier, in which a boy was incinerated--and for which he was convicted of involuntary manslaughter. Also suspected of being a paedophile, he is befriended by Chuck, causing the town's suspicions and hostility to be ignited.",
+        "popularity": 8.9876,
+        "poster_path": "/9dmH2jc6jwlZo90JQTFOx4XaBWt.jpg",
+        "release_date": "1993-08-25",
+        "title": "The Man Without a Face",
+        "video": false,
+        "vote_average": 6.549,
+        "vote_count": 549
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

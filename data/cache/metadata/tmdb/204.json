@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:23:01.985682+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+    "genre_ids": [
+      12,
+      35,
+      878
+    ],
+    "id": 105,
+    "original_language": "en",
+    "original_title": "Back to the Future",
+    "overview": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to history by rekindling his parents' romance and - with the help of his eccentric inventor friend Doc Brown - return to 1985.",
+    "popularity": 18.5143,
+    "poster_path": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+    "release_date": "1985-07-03",
+    "title": "Back to the Future",
+    "video": false,
+    "vote_average": 8.324,
+    "vote_count": 21466
+  },
+  "request": {
+    "query": "Back to the Future",
+    "year": 1985
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+        "genre_ids": [
+          12,
+          35,
+          878
+        ],
+        "id": 105,
+        "original_language": "en",
+        "original_title": "Back to the Future",
+        "overview": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to history by rekindling his parents' romance and - with the help of his eccentric inventor friend Doc Brown - return to 1985.",
+        "popularity": 18.5143,
+        "poster_path": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+        "release_date": "1985-07-03",
+        "title": "Back to the Future",
+        "video": false,
+        "vote_average": 8.324,
+        "vote_count": 21466
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/d7Aax0fvHLM0Gq8Kpm1Kec6518v.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 294145,
+        "original_language": "en",
+        "original_title": "Looking Back to the Future: Raymond Loewy, Industrial Designer",
+        "overview": "",
+        "popularity": 0.0143,
+        "poster_path": "/xFuQfuPgvMgc6x17lRGK49CmPpP.jpg",
+        "release_date": "1985-01-01",
+        "title": "Looking Back to the Future: Raymond Loewy, Industrial Designer",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

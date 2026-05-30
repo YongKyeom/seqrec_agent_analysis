@@ -1,0 +1,77 @@
+{
+  "fetched_at": "2026-03-10T16:21:22.089833+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lNmIAX1IuPIEPMHhLBEm4wmhYX0.jpg",
+    "genre_ids": [
+      12,
+      16,
+      18,
+      10751
+    ],
+    "id": 10948,
+    "original_language": "en",
+    "original_title": "The Fox and the Hound",
+    "overview": "When a feisty little fox named Tod is adopted into a farm family, he quickly becomes friends with a fun and adorable hound puppy named Copper. Life is full of hilarious adventures until Copper is expected to take on his role as a hunting dog -- and the object of his search is his best friend!",
+    "popularity": 8.2396,
+    "poster_path": "/aC3k6XBaYnulGSkK8263ABjU3Md.jpg",
+    "release_date": "1981-07-10",
+    "title": "The Fox and the Hound",
+    "video": false,
+    "vote_average": 7.137,
+    "vote_count": 3435
+  },
+  "request": {
+    "query": "The Fox and the Hound",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lNmIAX1IuPIEPMHhLBEm4wmhYX0.jpg",
+        "genre_ids": [
+          12,
+          16,
+          18,
+          10751
+        ],
+        "id": 10948,
+        "original_language": "en",
+        "original_title": "The Fox and the Hound",
+        "overview": "When a feisty little fox named Tod is adopted into a farm family, he quickly becomes friends with a fun and adorable hound puppy named Copper. Life is full of hilarious adventures until Copper is expected to take on his role as a hunting dog -- and the object of his search is his best friend!",
+        "popularity": 8.2396,
+        "poster_path": "/aC3k6XBaYnulGSkK8263ABjU3Md.jpg",
+        "release_date": "1981-07-10",
+        "title": "The Fox and the Hound",
+        "video": false,
+        "vote_average": 7.137,
+        "vote_count": 3435
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          16,
+          35
+        ],
+        "id": 639541,
+        "original_language": "en",
+        "original_title": "The Fox and the Hound: A Lesson in Caution",
+        "overview": "The important lesson that warnings should not be ignored is stressed in this film.",
+        "popularity": 7.1937,
+        "poster_path": "/rmoKGLOMJJ9Nv8MxgeIkBEty2dE.jpg",
+        "release_date": "1981-09-01",
+        "title": "The Fox and the Hound: A Lesson in Caution",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

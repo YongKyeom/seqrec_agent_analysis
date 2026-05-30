@@ -1,0 +1,165 @@
+{
+  "fetched_at": "2026-03-10T14:26:55.605705+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lywmuPU5Hr1Mnpb9UGeDbILmkTx.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 1637,
+    "original_language": "en",
+    "original_title": "Speed",
+    "overview": "Tensions run high when a crazed bomber rigs a Los Angeles bus with a device that will kill everyone on board if the vehicle's speed dips below fifty miles per hour.",
+    "popularity": 10.2462,
+    "poster_path": "/82PkCE4R95KhHICUDF7G4Ly2z3l.jpg",
+    "release_date": "1994-06-09",
+    "title": "Speed",
+    "video": false,
+    "vote_average": 7.146,
+    "vote_count": 6729
+  },
+  "request": {
+    "query": "Speed",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lywmuPU5Hr1Mnpb9UGeDbILmkTx.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 1637,
+        "original_language": "en",
+        "original_title": "Speed",
+        "overview": "Tensions run high when a crazed bomber rigs a Los Angeles bus with a device that will kill everyone on board if the vehicle's speed dips below fifty miles per hour.",
+        "popularity": 10.2462,
+        "poster_path": "/82PkCE4R95KhHICUDF7G4Ly2z3l.jpg",
+        "release_date": "1994-06-09",
+        "title": "Speed",
+        "video": false,
+        "vote_average": 7.146,
+        "vote_count": 6729
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tEOZUKLupVQWF4KPOMjzs9r62DP.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1022327,
+        "original_language": "en",
+        "original_title": "Blue Angels: Around the World at the Speed of Sound",
+        "overview": "Experience the thrill, precision and aerial artistry of the Blue Angels. Host Dennis Quaid opens the cockpit on the legendary squadron as they take off on their first European tour in 20 years.",
+        "popularity": 0.3831,
+        "poster_path": "/vA6WzGbxaqd0xRpD0tJCdusRVh.jpg",
+        "release_date": "1994-01-01",
+        "title": "Blue Angels: Around the World at the Speed of Sound",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          878,
+          53
+        ],
+        "id": 1437166,
+        "original_language": "en",
+        "original_title": "Aliens: Ride at the Speed of Fright",
+        "overview": "The pre-movie for the interactive theme park ride in which Colonial Marine called Hyer has just returned back to his ship, the New Jersey, having narrowly escaped an Alien encounter on the mining colony Takaia 3. The marines return to rescue the injured and survive the alien attack.",
+        "popularity": 0.3986,
+        "poster_path": "/AmvghEtbJiDfGkl5rw9IYlR2jtv.jpg",
+        "release_date": "1994-05-27",
+        "title": "Aliens: Ride at the Speed of Fright",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10770,
+          99
+        ],
+        "id": 1034726,
+        "original_language": "en",
+        "original_title": "The Making of 'Speed'",
+        "overview": "TV-special from HBO with an inside look at the making of the \"Speed\" film, hosted by Dennis Hopper. Features interviews and out-takes from the set.",
+        "popularity": 0.1626,
+        "poster_path": "/h6wVZA7CTQjHIm1DfTHiBClK3an.jpg",
+        "release_date": "1994-06-01",
+        "title": "The Making of 'Speed'",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 372760,
+        "original_language": "en",
+        "original_title": "Speed Racer: Welcome to the World of Vic Chesnutt",
+        "overview": "A portrait of Athens, Georgia singer-songwriter Vic Chesnutt.",
+        "popularity": 0.1617,
+        "poster_path": "/2SBppIZ75NcSdJopFRdVAusVCDt.jpg",
+        "release_date": "1994-01-19",
+        "title": "Speed Racer: Welcome to the World of Vic Chesnutt",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 586051,
+        "original_language": "en",
+        "original_title": "The Need for Speed, Bicycle Messengers in New York",
+        "overview": "The film follows a group of hard core New York Bicycle Messengers as they brave the elements and face dangerous traffic situations in order to make their deliveries on time, in this action packed documentary",
+        "popularity": 0.0662,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "The Need for Speed, Bicycle Messengers in New York",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fj9cMcdfP0IMwo8AnEWZ5bJj9qk.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 1481,
+        "original_language": "en",
+        "original_title": "Metal Skin",
+        "overview": "Psycho Joe loves one thing: fast cars! When he gets a job at a local supermarket, Joe meets fellow \"petrol head\" Dazey, who quickly becomes his idol and best friend. Soon after, Joe falls for Savina, a goth girl who practices black magic. But Savina has already fallen for Dazey and will do anything to get him -- including using Joe's feelings for her. In true Shakespearean fashion, this trio race down the road to tragedy.",
+        "popularity": 0.489,
+        "poster_path": "/1rPtJZbFIusaA8Ieg3MnJgzJv3U.jpg",
+        "release_date": "1994-02-21",
+        "title": "Metal Skin",
+        "video": false,
+        "vote_average": 5.438,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "status": "matched"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-03-10T14:22:09.144883+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Monty Python and the Holy Grail",
+    "year": 1974
+  },
+  "response": {
+    "page": 1,
+    "results": [],
+    "total_pages": 1,
+    "total_results": 0
+  },
+  "status": "no_match"
+}

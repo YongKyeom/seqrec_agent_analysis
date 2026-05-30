@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:22.303951+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sMiMYF7sf8h6s8R0a3r1bO1Y3Wk.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 36196,
+    "original_language": "en",
+    "original_title": "Party Girl",
+    "overview": "Although Mary has little income, she still finds ways to spend her nights at clubs. After being arrested for throwing an illegal rave, she asks her aunt Judy for bail money. Judy then finds Mary a job at her library so that Mary can repay her. Initially, Mary finds the job as a clerk boring and stifling, and prefers to get to know a street food vendor whom she likes. However, Mary must refocus her life once she loses her job and apartment.",
+    "popularity": 1.3871,
+    "poster_path": "/cfGEUftQVjvJHTTc3OKbzfsBamT.jpg",
+    "release_date": "1995-06-09",
+    "title": "Party Girl",
+    "video": false,
+    "vote_average": 6.401,
+    "vote_count": 91
+  },
+  "request": {
+    "query": "Party Girl",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sMiMYF7sf8h6s8R0a3r1bO1Y3Wk.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 36196,
+        "original_language": "en",
+        "original_title": "Party Girl",
+        "overview": "Although Mary has little income, she still finds ways to spend her nights at clubs. After being arrested for throwing an illegal rave, she asks her aunt Judy for bail money. Judy then finds Mary a job at her library so that Mary can repay her. Initially, Mary finds the job as a clerk boring and stifling, and prefers to get to know a street food vendor whom she likes. However, Mary must refocus her life once she loses her job and apartment.",
+        "popularity": 1.3871,
+        "poster_path": "/cfGEUftQVjvJHTTc3OKbzfsBamT.jpg",
+        "release_date": "1995-06-09",
+        "title": "Party Girl",
+        "video": false,
+        "vote_average": 6.401,
+        "vote_count": 91
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

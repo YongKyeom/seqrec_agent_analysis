@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:15.578621+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lCugQmmEoUc5Z3U7IlBXNYjrtJi.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 9089,
+    "original_language": "en",
+    "original_title": "Home for the Holidays",
+    "overview": "After losing her job, making out with her soon-to-be former boss, and finding out that her daughter plans to spend Thanksgiving with her boyfriend, Claudia Larson faces spending the holiday with her unhinged family.",
+    "popularity": 2.8983,
+    "poster_path": "/3zqlKdOttWyExzopVxglz50Vjxq.jpg",
+    "release_date": "1995-11-02",
+    "title": "Home for the Holidays",
+    "video": false,
+    "vote_average": 6.242,
+    "vote_count": 190
+  },
+  "request": {
+    "query": "Home for the Holidays",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lCugQmmEoUc5Z3U7IlBXNYjrtJi.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 9089,
+        "original_language": "en",
+        "original_title": "Home for the Holidays",
+        "overview": "After losing her job, making out with her soon-to-be former boss, and finding out that her daughter plans to spend Thanksgiving with her boyfriend, Claudia Larson faces spending the holiday with her unhinged family.",
+        "popularity": 2.8983,
+        "poster_path": "/3zqlKdOttWyExzopVxglz50Vjxq.jpg",
+        "release_date": "1995-11-02",
+        "title": "Home for the Holidays",
+        "video": false,
+        "vote_average": 6.242,
+        "vote_count": 190
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

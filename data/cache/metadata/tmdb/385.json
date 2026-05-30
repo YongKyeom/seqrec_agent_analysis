@@ -1,0 +1,90 @@
+{
+  "fetched_at": "2026-03-10T14:24:58.484197+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jRZ3joUcg8YDCQYl4Tog5xhY6wk.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 36955,
+    "original_language": "en",
+    "original_title": "True Lies",
+    "overview": "A fearless, globe-trotting, terrorist-battling secret agent has his life turned upside down when he discovers his wife might be having an affair with a used car salesman while terrorists smuggle nuclear war heads into the United States.",
+    "popularity": 13.3952,
+    "poster_path": "/pweFTnzzTfGK68woSVkiTgjLzWm.jpg",
+    "release_date": "1994-07-15",
+    "title": "True Lies",
+    "video": false,
+    "vote_average": 7.086,
+    "vote_count": 4476
+  },
+  "request": {
+    "query": "True Lies",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jRZ3joUcg8YDCQYl4Tog5xhY6wk.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 36955,
+        "original_language": "en",
+        "original_title": "True Lies",
+        "overview": "A fearless, globe-trotting, terrorist-battling secret agent has his life turned upside down when he discovers his wife might be having an affair with a used car salesman while terrorists smuggle nuclear war heads into the United States.",
+        "popularity": 13.3952,
+        "poster_path": "/pweFTnzzTfGK68woSVkiTgjLzWm.jpg",
+        "release_date": "1994-07-15",
+        "title": "True Lies",
+        "video": false,
+        "vote_average": 7.086,
+        "vote_count": 4476
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tCVN1Su06Bas9kCqkj1CChhGrtU.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 265144,
+        "original_language": "it",
+        "original_title": "La vera vita di Antonio H.",
+        "overview": "This film depicts a series of landmark events in the life of hapless thespian Antonio Hutter (Alessandro Haber), the unfortunate fictional alter-ego of legendary actor Alessandro Haber. This surreal faux-biography begins with Hutter's birth in Bologna, Italy, and his early life in the Middle East and follows him through the highs and lows of his acting career, using a combination of interviews with real-life colleagues, archival footage and improvised scenes along the way.",
+        "popularity": 17.5895,
+        "poster_path": "/v4E3fuGT4eMB4BZscoAhLPYaGUF.jpg",
+        "release_date": "1994-09-02",
+        "title": "The True Life of Antonio H.",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/r0Wg8lLFgVQPQYWnOsnVqxUYvlE.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 360735,
+        "original_language": "en",
+        "original_title": "Remembrance of Things Fast: True Stories Visual Lies",
+        "overview": "Remembrance of Things Fast represents the culmination of Maybury's work in video, which has developed alongside the technology itself. Starring Tilda Swinton and Rupert Everett in lead roles, the tape confronts the conventions of world television and satellite broadcast, drawing on the fragmentary nature of the medium and the cliches of the three minute attention span. At the same time, it replaces bland mainstream images with darker, more satirical observations and studies. The environment is surreal, a virtual reality television land of landscapes and imaginary cities, enhanced by Marvin Black's dark, dense soundtrack. It is a cyberspace where the impossible is all too possible. Within this parallel world, a series of archetypes act, observe and comment, informed by a strong sexual sensibility. '..a mesmerising, sometimes hysterically funny, cinematic bricolage with a strong sexual and mostly gay sensibility'. - Cordelia Swann",
+        "popularity": 9.3239,
+        "poster_path": "/a4KfcLTtNIT9fbjjH0cU7bg5kW.jpg",
+        "release_date": "1994-05-01",
+        "title": "Remembrance of Things Fast: True Stories Visual Lies",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

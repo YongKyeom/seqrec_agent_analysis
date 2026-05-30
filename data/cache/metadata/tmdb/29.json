@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:23:57.974653+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/snlu32RmjldF9b068UURJg8sQtn.jpg",
+    "genre_ids": [
+      28,
+      80,
+      14
+    ],
+    "id": 414,
+    "original_language": "en",
+    "original_title": "Batman Forever",
+    "overview": "Batman faces off against two foes: the schizophrenic, horribly scarred former District Attorney Harvey Dent, aka Two-Face, and the Riddler, a disgruntled ex-Wayne Enterprises inventor seeking revenge against his former employer by unleashing his brain-sucking weapon on Gotham City's residents. As the caped crusader also copes with tortured memories of his parents' murder, he has a new romance, with psychologist Chase Meridian.",
+    "popularity": 9.8231,
+    "poster_path": "/i0fJS8M5UKoETjjJ0zwUiKaR8tr.jpg",
+    "release_date": "1995-06-16",
+    "title": "Batman Forever",
+    "video": false,
+    "vote_average": 5.453,
+    "vote_count": 5512
+  },
+  "request": {
+    "query": "Batman Forever",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/snlu32RmjldF9b068UURJg8sQtn.jpg",
+        "genre_ids": [
+          28,
+          80,
+          14
+        ],
+        "id": 414,
+        "original_language": "en",
+        "original_title": "Batman Forever",
+        "overview": "Batman faces off against two foes: the schizophrenic, horribly scarred former District Attorney Harvey Dent, aka Two-Face, and the Riddler, a disgruntled ex-Wayne Enterprises inventor seeking revenge against his former employer by unleashing his brain-sucking weapon on Gotham City's residents. As the caped crusader also copes with tortured memories of his parents' murder, he has a new romance, with psychologist Chase Meridian.",
+        "popularity": 9.8231,
+        "poster_path": "/i0fJS8M5UKoETjjJ0zwUiKaR8tr.jpg",
+        "release_date": "1995-06-16",
+        "title": "Batman Forever",
+        "video": false,
+        "vote_average": 5.453,
+        "vote_count": 5512
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2W1uWG6kz42fiPPMKR3llt8tlca.jpg",
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 294656,
+        "original_language": "en",
+        "original_title": "Riddle Me This: Why Is Batman Forever?",
+        "overview": "How a new director and cast created a new version of Gotham's classic good and bad guys.",
+        "popularity": 0.9659,
+        "poster_path": "/y3S1f7LuJd6UmndmyVFJ1NVaBwn.jpg",
+        "release_date": "1995-06-14",
+        "title": "Riddle Me This: Why Is Batman Forever?",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

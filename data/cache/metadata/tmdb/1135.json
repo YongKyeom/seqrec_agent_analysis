@@ -1,0 +1,147 @@
+{
+  "fetched_at": "2026-03-10T14:18:58.609162+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kGlEhkmFaGUvhBvLvhhq9i9OOXX.jpg",
+    "genre_ids": [
+      10402,
+      18,
+      36
+    ],
+    "id": 10537,
+    "original_language": "en",
+    "original_title": "The Doors",
+    "overview": "The story of the famous and influential 1960s rock band and its lead singer and composer, Jim Morrison.",
+    "popularity": 5.7573,
+    "poster_path": "/x1LM3dzGuG6xOz0aT2e71o11vhu.jpg",
+    "release_date": "1991-03-01",
+    "title": "The Doors",
+    "video": false,
+    "vote_average": 7.105,
+    "vote_count": 1567
+  },
+  "request": {
+    "query": "The Doors",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kGlEhkmFaGUvhBvLvhhq9i9OOXX.jpg",
+        "genre_ids": [
+          10402,
+          18,
+          36
+        ],
+        "id": 10537,
+        "original_language": "en",
+        "original_title": "The Doors",
+        "overview": "The story of the famous and influential 1960s rock band and its lead singer and composer, Jim Morrison.",
+        "popularity": 5.7573,
+        "poster_path": "/x1LM3dzGuG6xOz0aT2e71o11vhu.jpg",
+        "release_date": "1991-03-01",
+        "title": "The Doors",
+        "video": false,
+        "vote_average": 7.105,
+        "vote_count": 1567
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 282262,
+        "original_language": "en",
+        "original_title": "The Doors - The Soft Parade",
+        "overview": "This historical music video features as its centrepiece The Doors' last televised appearance, aired on PBS in 1969.",
+        "popularity": 0.1519,
+        "poster_path": "/pADXgCShNnM8HFjOU4t9HgLBetQ.jpg",
+        "release_date": "1991-09-12",
+        "title": "The Doors - The Soft Parade",
+        "video": true,
+        "vote_average": 8.2,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oU8usorrjKIECrsOqljkFmnTWnU.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 55716,
+        "original_language": "en",
+        "original_title": "The Doors: Live in Europe 1968",
+        "overview": "Filmed during their 1968 European tour, The Doors are captured in performances in London, Stockholm, Frankfurt, and Amsterdam. Paul Kantner and Grace Slick of Jefferson Airplane, who shared the bill with The Doors on this tour, narrate this compilation.",
+        "popularity": 1.1825,
+        "poster_path": "/sAh6FM98hFFkHOIC4IHC4j1FmUo.jpg",
+        "release_date": "1991-07-01",
+        "title": "The Doors: Live in Europe 1968",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7750THD8ryYj5nIMx3IPIIzy0eR.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 39422,
+        "original_language": "fr",
+        "original_title": "À gauche en sortant de l’ascenseur",
+        "overview": "Yan is a successful artist. One day he is waiting for his date Florence to turn up at his apartment. As the doorbell rings, he finds another young woman in underwear on his doorstep: his neighbor Eva! She tells him she locked herself out of her apartment and insists that he helps her. Whilst Yan is trying to enter Eva's apartment via their adjoining balcony, his phone rings. It is Florence, and she is not impressed when a female voice answers the phone. At this point, Eva's rabidly jealous boyfriend Boris returns home. Seeing Yan in his apartment, he deduces that Eva has been having an affair behind his back. Florence then turns up and Yan tries in vain to explain the situation. By chance, Florence's husband suddenly puts in an appearance. After that, it all starts to get a bit complicated.",
+        "popularity": 1.225,
+        "poster_path": "/f545ywREytB7X4NtksT6w7p0zvJ.jpg",
+        "release_date": "1988-08-31",
+        "title": "Door on the Left as You Leave the Elevator",
+        "video": false,
+        "vote_average": 6.154,
+        "vote_count": 91
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sUgURafKGmVFP07qPas4kRqrAgb.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 28798,
+        "original_language": "it",
+        "original_title": "Le porte del silenzio",
+        "overview": "Successful businessman Melvin Dovereux is caught in a traffic jam caused by a funeral procession. Soon he is haunted by visions of a hearse chasing him and a woman in a sports car. Could the funeral procession actually be for him?",
+        "popularity": 0.2463,
+        "poster_path": "/eD2fMlTXq5jPQ4NOMOuupMeWG34.jpg",
+        "release_date": "1991-12-01",
+        "title": "Door Into Silence",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 26
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 426237,
+        "original_language": "de",
+        "original_title": "Hinter verschlossenen Türen",
+        "overview": "Berlin, an old apartment building between the S-Bahn and the street. Seventeen people live there. The old photographer Kempinski, shrouded in his memories. Hannelore, dreaming of distant lands, temporarily sharing her apartment with her lovesick niece. Bona, who occasionally drinks a beer with his roommate and teaches French in the kitchen. The two teenage sisters with their newly in love mom. The medieval caretaker couple and the young couple whose daughter Paula would rather sit in the stairwell than go to school. On the face of it, they all have nothing in common apart from their home address. The film tells in microscopically accurate, realistic visual language and on changing levels of the common everyday life of small people.",
+        "popularity": 0.3009,
+        "poster_path": null,
+        "release_date": "1991-10-10",
+        "title": "Behind Locked Doors",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:24:02.360922+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tsSWHgaFlzzkp3o976juBZbmcs2.jpg",
+    "genre_ids": [
+      28,
+      80,
+      878
+    ],
+    "id": 754,
+    "original_language": "en",
+    "original_title": "Face/Off",
+    "overview": "In order to foil a terrorist plot, an FBI agent undergoes facial transplant surgery and assumes the identity of a criminal mastermind. The plan turns sour when the criminal wakes up prematurely and seeks revenge.",
+    "popularity": 8.6967,
+    "poster_path": "/69Xzn8UdPbVnmqSChKz2RTpoNfB.jpg",
+    "release_date": "1997-06-27",
+    "title": "Face/Off",
+    "video": false,
+    "vote_average": 7.052,
+    "vote_count": 5787
+  },
+  "request": {
+    "query": "Face/Off",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tsSWHgaFlzzkp3o976juBZbmcs2.jpg",
+        "genre_ids": [
+          28,
+          80,
+          878
+        ],
+        "id": 754,
+        "original_language": "en",
+        "original_title": "Face/Off",
+        "overview": "In order to foil a terrorist plot, an FBI agent undergoes facial transplant surgery and assumes the identity of a criminal mastermind. The plan turns sour when the criminal wakes up prematurely and seeks revenge.",
+        "popularity": 8.6967,
+        "poster_path": "/69Xzn8UdPbVnmqSChKz2RTpoNfB.jpg",
+        "release_date": "1997-06-27",
+        "title": "Face/Off",
+        "video": false,
+        "vote_average": 7.052,
+        "vote_count": 5787
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nsyifihyTs7dB8fZtyMSy5GfUNc.jpg",
+        "genre_ids": [
+          16,
+          28,
+          35
+        ],
+        "id": 59091,
+        "original_language": "en",
+        "original_title": "Mighty Ducks the Movie: The First Face-Off",
+        "overview": "A direct-to-video feature film, Mighty Ducks the Movie: The First Face-Off, was released in 1997. It comprises three episodes of the animated series edited into one continuous movie: The First Face-Off parts I and II, and Duck Hard.",
+        "popularity": 10.3389,
+        "poster_path": "/m1MDt22FV7BAuIa8XJsRb3OALbR.jpg",
+        "release_date": "1997-04-08",
+        "title": "Mighty Ducks the Movie: The First Face-Off",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 16
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

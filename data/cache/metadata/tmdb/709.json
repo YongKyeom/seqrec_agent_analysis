@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:12.368537+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5gPUA8ABoBK4D1GUkL1NXTSS8Wq.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 10409,
+    "original_language": "en",
+    "original_title": "Strictly Ballroom",
+    "overview": "Brave new steps put Scott's career in jeopardy. With a new partner and determination, can he still succeed?",
+    "popularity": 2.3055,
+    "poster_path": "/f6vs4DQGuNpLuA5Z7k69uuKpbVG.jpg",
+    "release_date": "1992-08-20",
+    "title": "Strictly Ballroom",
+    "video": false,
+    "vote_average": 6.573,
+    "vote_count": 372
+  },
+  "request": {
+    "query": "Strictly Ballroom",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5gPUA8ABoBK4D1GUkL1NXTSS8Wq.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 10409,
+        "original_language": "en",
+        "original_title": "Strictly Ballroom",
+        "overview": "Brave new steps put Scott's career in jeopardy. With a new partner and determination, can he still succeed?",
+        "popularity": 2.3055,
+        "poster_path": "/f6vs4DQGuNpLuA5Z7k69uuKpbVG.jpg",
+        "release_date": "1992-08-20",
+        "title": "Strictly Ballroom",
+        "video": false,
+        "vote_average": 6.573,
+        "vote_count": 372
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

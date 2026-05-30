@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:48.473436+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iUUpKunmBN5l8goObADBaFHnxQ8.jpg",
+    "genre_ids": [
+      28,
+      80,
+      53
+    ],
+    "id": 6,
+    "original_language": "en",
+    "original_title": "Judgment Night",
+    "overview": "Four young friends, while taking a shortcut en route to a local boxing match, witness a brutal murder which leaves them running for their lives.",
+    "popularity": 3.3445,
+    "poster_path": "/3rvvpS9YPM5HB2f4HYiNiJVtdam.jpg",
+    "release_date": "1993-10-15",
+    "title": "Judgment Night",
+    "video": false,
+    "vote_average": 6.462,
+    "vote_count": 367
+  },
+  "request": {
+    "query": "Judgment Night",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iUUpKunmBN5l8goObADBaFHnxQ8.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 6,
+        "original_language": "en",
+        "original_title": "Judgment Night",
+        "overview": "Four young friends, while taking a shortcut en route to a local boxing match, witness a brutal murder which leaves them running for their lives.",
+        "popularity": 3.3445,
+        "poster_path": "/3rvvpS9YPM5HB2f4HYiNiJVtdam.jpg",
+        "release_date": "1993-10-15",
+        "title": "Judgment Night",
+        "video": false,
+        "vote_average": 6.462,
+        "vote_count": 367
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

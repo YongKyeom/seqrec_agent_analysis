@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:26.470967+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lTrHk6DznYoAGr7biPkdIbb4WGo.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 12121,
+    "original_language": "en",
+    "original_title": "Made in America",
+    "overview": "A young black woman discovers that her father was a sperm donor, and if that wasn't bad enough, he's white.",
+    "popularity": 2.6652,
+    "poster_path": "/1NLhOZN4AcTSvEPMI3HCjTVSfvy.jpg",
+    "release_date": "1993-01-06",
+    "title": "Made in America",
+    "video": false,
+    "vote_average": 5.5,
+    "vote_count": 385
+  },
+  "request": {
+    "query": "Made in America",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lTrHk6DznYoAGr7biPkdIbb4WGo.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 12121,
+        "original_language": "en",
+        "original_title": "Made in America",
+        "overview": "A young black woman discovers that her father was a sperm donor, and if that wasn't bad enough, he's white.",
+        "popularity": 2.6652,
+        "poster_path": "/1NLhOZN4AcTSvEPMI3HCjTVSfvy.jpg",
+        "release_date": "1993-01-06",
+        "title": "Made in America",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 385
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:28.715662+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lm4hH9Wz5bHtuby0g8eDxHScuWk.jpg",
+    "genre_ids": [
+      14,
+      35,
+      18
+    ],
+    "id": 58372,
+    "original_language": "en",
+    "original_title": "Reckless",
+    "overview": "On Christmas Eve, a relentlessly cheerful woman escapes from the killers hired by her husband, and embarks on a series of strange encounters.",
+    "popularity": 1.1177,
+    "poster_path": "/edNTtl2UuKcU8vXEaYgu76vISXw.jpg",
+    "release_date": "1995-11-17",
+    "title": "Reckless",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 8
+  },
+  "request": {
+    "query": "Reckless",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lm4hH9Wz5bHtuby0g8eDxHScuWk.jpg",
+        "genre_ids": [
+          14,
+          35,
+          18
+        ],
+        "id": 58372,
+        "original_language": "en",
+        "original_title": "Reckless",
+        "overview": "On Christmas Eve, a relentlessly cheerful woman escapes from the killers hired by her husband, and embarks on a series of strange encounters.",
+        "popularity": 1.1177,
+        "poster_path": "/edNTtl2UuKcU8vXEaYgu76vISXw.jpg",
+        "release_date": "1995-11-17",
+        "title": "Reckless",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

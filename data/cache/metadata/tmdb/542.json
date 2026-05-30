@@ -1,0 +1,175 @@
+{
+  "fetched_at": "2026-03-10T14:26:39.870325+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9YAVIwBcBrLXeukg2dgMGfYB1uu.jpg",
+    "genre_ids": [
+      12,
+      16,
+      10751,
+      10749
+    ],
+    "id": 10530,
+    "original_language": "en",
+    "original_title": "Pocahontas",
+    "overview": "Pocahontas, daughter of a Native American tribe chief, falls in love with an English soldier as colonists invade 17th century Virginia.",
+    "popularity": 10.2978,
+    "poster_path": "/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg",
+    "release_date": "1995-06-16",
+    "title": "Pocahontas",
+    "video": false,
+    "vote_average": 6.91,
+    "vote_count": 6013
+  },
+  "request": {
+    "query": "Pocahontas",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9YAVIwBcBrLXeukg2dgMGfYB1uu.jpg",
+        "genre_ids": [
+          12,
+          16,
+          10751,
+          10749
+        ],
+        "id": 10530,
+        "original_language": "en",
+        "original_title": "Pocahontas",
+        "overview": "Pocahontas, daughter of a Native American tribe chief, falls in love with an English soldier as colonists invade 17th century Virginia.",
+        "popularity": 10.2978,
+        "poster_path": "/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg",
+        "release_date": "1995-06-16",
+        "title": "Pocahontas",
+        "video": false,
+        "vote_average": 6.91,
+        "vote_count": 6013
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/Kshl0R5JipeWJkPQkw3I7UpGZ6.jpg",
+        "genre_ids": [
+          12,
+          16,
+          10751
+        ],
+        "id": 246109,
+        "original_language": "en",
+        "original_title": "Pocahontas",
+        "overview": "History comes alive in this exciting animated tale of a great American heroine, an inspiring story packed with lots of action and surprises that make the pas a magical adventure for all your children. The daughter of the great chief, Powhattan, Pocahotas is a brave Indian Princess whose kindness brings about peace between her tribe and the English settlers led by handsome Captain John Smith.",
+        "popularity": 0.7057,
+        "poster_path": "/KnZAJw4bJoKT06CVlrzTuyqIK7.jpg",
+        "release_date": "1994-10-19",
+        "title": "Pocahontas",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 21
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gkkegKK76LxRrKZH0IMhjXhDsXL.jpg",
+        "genre_ids": [
+          12,
+          16,
+          36
+        ],
+        "id": 580316,
+        "original_language": "de",
+        "original_title": "Pocahontas",
+        "overview": "Roaming around with her best friend Wabuu, the curious and cheeky raccoon, Pocahontas, the beautiful chieftain daughter discovers a ship with a lot of strangers on the shore. \"These White people will bring much woe to our people\" predicts the chieftain. And actually, the gold-greedy captain of the ship starts a war on the Indians.\r Will Pocahontas succeed in preventing the inevitable fight and to save their people?",
+        "popularity": 0.228,
+        "poster_path": "/fN8WEHbXhRJ4bEDxm21V9hw7Jns.jpg",
+        "release_date": "1995-01-01",
+        "title": "Pocahontas",
+        "video": false,
+        "vote_average": 3.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zuyurJcgpsjM2WUD3lVCgXdB4qA.jpg",
+        "genre_ids": [
+          10402,
+          10751,
+          16
+        ],
+        "id": 55346,
+        "original_language": "en",
+        "original_title": "Pocahontas",
+        "overview": "Pocahontas' journey to the land of the settlers is softened with the help of comic sidekicks White Eagle and Fluffy Wing. Along with an upbeat soundtrack, the story showcases the American Indian girl's union with John Smith.",
+        "popularity": 0.7039,
+        "poster_path": "/hHecQ6qvs4G6XPgeMH62ONEy4f.jpg",
+        "release_date": "1995-07-19",
+        "title": "Pocahontas",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 17
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uoRriEVC0iH19vnOLTXf75dkZDZ.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 333323,
+        "original_language": "en",
+        "original_title": "Pocahontas",
+        "overview": "Set in Colonial America, Pocahontas has become a story of historical value known and loved internationally, among children of all ages. The film tells the story of the first English settlers in Virginia and the Native Americans who lived there.  It highlights the very different values of the two civilisations and particularly their attitude and respect for the land. It's a culture shock story and, on a personal level, a love story",
+        "popularity": 0.2641,
+        "poster_path": "/wpwFGXyvNAWrM6LCHUb2VUgkopw.jpg",
+        "release_date": "1995-10-16",
+        "title": "Pocahontas",
+        "video": false,
+        "vote_average": 7.6,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qWxUiT8QaqjyfU6YzopYNmvaa2B.jpg",
+        "genre_ids": [
+          10749,
+          10751,
+          12
+        ],
+        "id": 82711,
+        "original_language": "en",
+        "original_title": "Pocahontas: The Legend",
+        "overview": "Englishmen come to explore and settle the new world. There they find natives who are curious about their \"firesticks\" and strange customs.",
+        "popularity": 0.7241,
+        "poster_path": "/dm6g9xku4PCyu5Cz8BZv4A3k9Ei.jpg",
+        "release_date": "1995-06-01",
+        "title": "Pocahontas: The Legend",
+        "video": false,
+        "vote_average": 5.853,
+        "vote_count": 17
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          35,
+          10751
+        ],
+        "id": 367698,
+        "original_language": "en",
+        "original_title": "Pocahontas: The Girl Who Lived in Two Worlds",
+        "overview": "",
+        "popularity": 0.2639,
+        "poster_path": "/q5HGi7QK6zgSt4mLCAjMJ2pFPLd.jpg",
+        "release_date": "1995-12-01",
+        "title": "Pocahontas: The Girl Who Lived in Two Worlds",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:39.121154+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vZHao0jyNzTY29sr4TLR2tSDTUV.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      878
+    ],
+    "id": 12538,
+    "original_language": "en",
+    "original_title": "Senseless",
+    "overview": "A student gets his senses enhanced by an experimental drug. But abuse is not an option.",
+    "popularity": 2.1049,
+    "poster_path": "/rqy7OFHWy1NMjmgjyI8XYcl0VU5.jpg",
+    "release_date": "1998-02-20",
+    "title": "Senseless",
+    "video": false,
+    "vote_average": 6.181,
+    "vote_count": 393
+  },
+  "request": {
+    "query": "Senseless",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vZHao0jyNzTY29sr4TLR2tSDTUV.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          878
+        ],
+        "id": 12538,
+        "original_language": "en",
+        "original_title": "Senseless",
+        "overview": "A student gets his senses enhanced by an experimental drug. But abuse is not an option.",
+        "popularity": 2.1049,
+        "poster_path": "/rqy7OFHWy1NMjmgjyI8XYcl0VU5.jpg",
+        "release_date": "1998-02-20",
+        "title": "Senseless",
+        "video": false,
+        "vote_average": 6.181,
+        "vote_count": 393
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:51.211654+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/f6bYn4s7fa24XVzUvvkbezc81aw.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 6217,
+    "original_language": "en",
+    "original_title": "Cat People",
+    "overview": "After years of separation, Irena Gallier and her minister brother, Paul, reunite in New Orleans. When zoologists capture a wild panther, Irena is drawn to the cat – and zoo curator Oliver to her. Soon, Paul will have to reveal the family secret: that when sexually aroused, they revert into predatory jungle cats.",
+    "popularity": 4.8871,
+    "poster_path": "/nYcQnkbTD4LDmp11HCReQuUoMKD.jpg",
+    "release_date": "1982-04-02",
+    "title": "Cat People",
+    "video": false,
+    "vote_average": 6.029,
+    "vote_count": 558
+  },
+  "request": {
+    "query": "Cat People",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f6bYn4s7fa24XVzUvvkbezc81aw.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 6217,
+        "original_language": "en",
+        "original_title": "Cat People",
+        "overview": "After years of separation, Irena Gallier and her minister brother, Paul, reunite in New Orleans. When zoologists capture a wild panther, Irena is drawn to the cat – and zoo curator Oliver to her. Soon, Paul will have to reveal the family secret: that when sexually aroused, they revert into predatory jungle cats.",
+        "popularity": 4.8871,
+        "poster_path": "/nYcQnkbTD4LDmp11HCReQuUoMKD.jpg",
+        "release_date": "1982-04-02",
+        "title": "Cat People",
+        "video": false,
+        "vote_average": 6.029,
+        "vote_count": 558
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

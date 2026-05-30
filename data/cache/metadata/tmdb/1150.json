@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:06.775334+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fTt5XqCMc4o8v25Xc3YuWhuPZqM.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 46063,
+    "original_language": "en",
+    "original_title": "Last Dance",
+    "overview": "Upon taking a new job, young lawyer Rick Hayes is assigned to the clemency case of Cindy Liggett, a woman convicted of first degree murder and sentenced to death. As Hayes investigates the background for her case, the two begin to form a deep friendship, while all the while the date for her execution draws nearer.",
+    "popularity": 0.9822,
+    "poster_path": "/hsMe9TYfPs1VfpZs9xVLZBVGcES.jpg",
+    "release_date": "1996-05-02",
+    "title": "Last Dance",
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 102
+  },
+  "request": {
+    "query": "Last Dance",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fTt5XqCMc4o8v25Xc3YuWhuPZqM.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 46063,
+        "original_language": "en",
+        "original_title": "Last Dance",
+        "overview": "Upon taking a new job, young lawyer Rick Hayes is assigned to the clemency case of Cindy Liggett, a woman convicted of first degree murder and sentenced to death. As Hayes investigates the background for her case, the two begin to form a deep friendship, while all the while the date for her execution draws nearer.",
+        "popularity": 0.9822,
+        "poster_path": "/hsMe9TYfPs1VfpZs9xVLZBVGcES.jpg",
+        "release_date": "1996-05-02",
+        "title": "Last Dance",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 102
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

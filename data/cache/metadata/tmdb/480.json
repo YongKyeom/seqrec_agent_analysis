@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:59.216808+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
+    "genre_ids": [
+      53,
+      12
+    ],
+    "id": 213,
+    "original_language": "en",
+    "original_title": "North by Northwest",
+    "overview": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase.",
+    "popularity": 5.5373,
+    "poster_path": "/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+    "release_date": "1959-08-06",
+    "title": "North by Northwest",
+    "video": false,
+    "vote_average": 7.966,
+    "vote_count": 4445
+  },
+  "request": {
+    "query": "North by Northwest",
+    "year": 1959
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
+        "genre_ids": [
+          53,
+          12
+        ],
+        "id": 213,
+        "original_language": "en",
+        "original_title": "North by Northwest",
+        "overview": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase.",
+        "popularity": 5.5373,
+        "poster_path": "/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+        "release_date": "1959-08-06",
+        "title": "North by Northwest",
+        "video": false,
+        "vote_average": 7.966,
+        "vote_count": 4445
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:05.189194+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8GKe3okbcxaTMDkLumJJuv3wOGC.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 49805,
+    "original_language": "en",
+    "original_title": "The Browning Version",
+    "overview": "Andrew Crocker-Harris is an embittered and disliked teacher of Greek and Latin at a British prep school. After nearly 20 years of service, he is being forced to retire for 'health reasons', and perhaps may not even be given a pension. The boys regard him as a Hitler, with some justification. His unfaithful wife Laura tries to hurt him in any way she can. Andrew must come to terms with his failed life and at least regain his own self-esteem.",
+    "popularity": 0.7526,
+    "poster_path": "/8My9Wnzu1zasVVzGdDj5y2dItuM.jpg",
+    "release_date": "1994-06-08",
+    "title": "The Browning Version",
+    "video": false,
+    "vote_average": 6.4,
+    "vote_count": 57
+  },
+  "request": {
+    "query": "The Browning Version",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8GKe3okbcxaTMDkLumJJuv3wOGC.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 49805,
+        "original_language": "en",
+        "original_title": "The Browning Version",
+        "overview": "Andrew Crocker-Harris is an embittered and disliked teacher of Greek and Latin at a British prep school. After nearly 20 years of service, he is being forced to retire for 'health reasons', and perhaps may not even be given a pension. The boys regard him as a Hitler, with some justification. His unfaithful wife Laura tries to hurt him in any way she can. Andrew must come to terms with his failed life and at least regain his own self-esteem.",
+        "popularity": 0.7526,
+        "poster_path": "/8My9Wnzu1zasVVzGdDj5y2dItuM.jpg",
+        "release_date": "1994-06-08",
+        "title": "The Browning Version",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 57
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

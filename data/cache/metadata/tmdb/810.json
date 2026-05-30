@@ -1,0 +1,245 @@
+{
+  "fetched_at": "2026-03-10T16:20:10.410583+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/j3CMtQbRS4bBAuRuoTBpnPAaHSj.jpg",
+    "genre_ids": [
+      14,
+      28,
+      80
+    ],
+    "id": 8850,
+    "original_language": "en",
+    "original_title": "The Shadow",
+    "overview": "Based on the 1930s comic strip, The Shadow is put up against his archenemy Shiwan Khan, who plans to take over the world by holding a city to ransom using an atom bomb. Using his powers of invisibility and \"the power to cloud men's minds\", The Shadow comes blazing to the rescue with explosive results.",
+    "popularity": 13.065,
+    "poster_path": "/xAbFJH3vQYZvUyzzGAtG4OLy492.jpg",
+    "release_date": "1994-07-01",
+    "title": "The Shadow",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 555
+  },
+  "request": {
+    "query": "The Shadow",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j3CMtQbRS4bBAuRuoTBpnPAaHSj.jpg",
+        "genre_ids": [
+          14,
+          28,
+          80
+        ],
+        "id": 8850,
+        "original_language": "en",
+        "original_title": "The Shadow",
+        "overview": "Based on the 1930s comic strip, The Shadow is put up against his archenemy Shiwan Khan, who plans to take over the world by holding a city to ransom using an atom bomb. Using his powers of invisibility and \"the power to cloud men's minds\", The Shadow comes blazing to the rescue with explosive results.",
+        "popularity": 13.065,
+        "poster_path": "/xAbFJH3vQYZvUyzzGAtG4OLy492.jpg",
+        "release_date": "1994-07-01",
+        "title": "The Shadow",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 555
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 600793,
+        "original_language": "fi",
+        "original_title": "Mies varjossa",
+        "overview": "",
+        "popularity": 0.0802,
+        "poster_path": "/aGxxPb9uQ7MEOUgEZu1HYV4xcXi.jpg",
+        "release_date": "1994-03-06",
+        "title": "Man in the Shadows",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          14
+        ],
+        "id": 755858,
+        "original_language": "ru",
+        "original_title": "Алангасарлэн вужерез",
+        "overview": "Based on the Udmurt myths, legends and legends.  Shamans and knights, sorceresses and artisans of the past centuries are the characters of this ancient legend about love, hatred,and loyalty to the land of their ancestors. The plot is based on the legend of Danube, the son of  White Swan, who once came to the ancient Udmurts from the skies in order to understand those living on Earth.",
+        "popularity": 2.0474,
+        "poster_path": "/1VrVIrL2CF5OrJG4rywbVv0dwhH.jpg",
+        "release_date": "1994-10-21",
+        "title": "The Shadow of Alangasar",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 520624,
+        "original_language": "ar",
+        "original_title": "نور وظلال",
+        "overview": "Trained as an electrician, Nazih Shahbandar became fascinated with the technology behind film production and was one of the pioneers of cinema production in the 1930s and 1940s. In 1947, he set up a studio fitted with film equipment that was almost entirely of his own fabrication. He wrote scripts, built sets, and innovated new methods of sound recording and transmission. As an enthusiastic inventor, he produced and directed the first Syrian film with sound. His dream was to film and screen a 3D film. An ode to cinema, this documentary is a portrait of Shahbandar.",
+        "popularity": 0.0505,
+        "poster_path": "/6YzxugyxGVwfUClkf3kO0wjSjLk.jpg",
+        "release_date": "1994-04-25",
+        "title": "Light and Shadows, the Last of the Pioneers: Nazih Shahbandar",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9XxepHsP8y0Fg8aS1MqIdotWt5D.jpg",
+        "genre_ids": [],
+        "id": 937219,
+        "original_language": "ja",
+        "original_title": "木陰にて・・・",
+        "overview": "A recording of a girl (Nozomi Horikawa) playing with \"Shironeko\" on a sunny day.  \"Kuroneko\" appears. A private cinema with kittens and trees swaying in the wind in the park in early summer.",
+        "popularity": 0.0306,
+        "poster_path": "/qwBGhWVUZa8FnbojwmyicA3hOmd.jpg",
+        "release_date": "1994-08-27",
+        "title": "In The Shadow Of A Tree",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          28,
+          12,
+          14
+        ],
+        "id": 1228504,
+        "original_language": "en",
+        "original_title": "Double Dragon: The Shield of Shadow Khan",
+        "overview": "Two brothers are separated at birth. Billy is raised by an elderly martial arts master known as the Oldest Dragon, and his brother Jimmy is raised by the evil Shadow Master as his second-in-command, the Shadow Boss. As a result, the Lee brothers oppose each other as adults; but when Jimmy is betrayed by the Shadow Master, he renounces his evil ways and joins his brother as a Dragon Warrior in a futile search for their father, John Lee.",
+        "popularity": 0.1332,
+        "poster_path": "/nAp7yy4GH5TpKzzVzZaRB4e3phH.jpg",
+        "release_date": "1994-11-11",
+        "title": "Double Dragon: The Shield of Shadow Khan",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mCaNk5AVxlaJ2wPmPqnTV4tZMsZ.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          14,
+          878
+        ],
+        "id": 707467,
+        "original_language": "en",
+        "original_title": "The Boy with Two Shadows",
+        "overview": "A little boy takes great care of his shadow. He is so careful with it that a witch notices him. She gets the boy to look after her shadow while she goes away on holiday. Minding a witch's shadow turns out to be more complicated than the boy ever imagined.",
+        "popularity": 0.0382,
+        "poster_path": "/isoZIKbjc6PpHxJ9foavRRXnGrj.jpg",
+        "release_date": "1994-01-01",
+        "title": "The Boy with Two Shadows",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27
+        ],
+        "id": 1213318,
+        "original_language": "tl",
+        "original_title": "Anino",
+        "overview": "A family of siblings moves into their new apartment but little did they know of a tragedy that occurred within its walls.",
+        "popularity": 0.1411,
+        "poster_path": "/blhsB0wIMHBUY0WVHsMrvBB44Lg.jpg",
+        "release_date": "1994-12-25",
+        "title": "Shadow",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wb4C5uCPAl3mpzR4WhWqWixSkBs.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 203958,
+        "original_language": "es",
+        "original_title": "Una sombra ya pronto serás",
+        "overview": "This film follows the exploits of a middle aged man as he wanders through Argentina. It is set in the early '80s following the end of Argentina's long military dictatorship and is based on a 1990 novel by Osvaldo Soriano. Only recently returned from European exile, with no family and friends to welcome him home, \"the engineer\" travels the lonely southern Pampas of Argentina on the way to a job. He is periodically joined by other strange wanderers such as Nadia, the gun slinging psychic, Lem, a strange travelling millionaire, Barante, the hobo, and Coluccini, a bankrupt circus owner who involves \"the engineer\" in a rigged card game..",
+        "popularity": 0.4422,
+        "poster_path": "/lxHm7zIMnHTRbtu75sskVnvLgCX.jpg",
+        "release_date": "1994-05-05",
+        "title": "A Shadow You Soon Will Be",
+        "video": false,
+        "vote_average": 3.938,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xMvkxbv13YkLPf5P1dYXJLXFnsB.jpg",
+        "genre_ids": [
+          53,
+          18,
+          10770
+        ],
+        "id": 319807,
+        "original_language": "en",
+        "original_title": "Shadows of Desire",
+        "overview": "A woman is torn between her love for a gentle man, and her secret passion for his dangerous brother.",
+        "popularity": 0.8006,
+        "poster_path": "/gPg0Gfz4prHcA4xCXbBt7Qu1A4M.jpg",
+        "release_date": "1994-09-20",
+        "title": "Shadows of Desire",
+        "video": false,
+        "vote_average": 1.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/AtwCUHplhgV00C9xpFMqtv60bKO.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 18631,
+        "original_language": "en",
+        "original_title": "Beyond the Law",
+        "overview": "Dan Saxon is an undercover cop who infiltrates a biker gang to nail the scum behind a drug-smuggling operation. In order to maintain the trust of the gang's leader, he must commit ever more dangerous and heinous crimes. Just how far 'beyond the law' will Saxon go?",
+        "popularity": 5.7756,
+        "poster_path": "/vzlSfPrQDExlb8y8TAfjiYuk3hN.jpg",
+        "release_date": "1993-04-22",
+        "title": "Beyond the Law",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 167
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 11
+  },
+  "status": "matched"
+}

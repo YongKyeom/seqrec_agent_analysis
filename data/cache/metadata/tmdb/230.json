@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:18.541391+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2LiU13aDAWpU2mX25JdacTzBnyr.jpg",
+    "genre_ids": [
+      878,
+      12
+    ],
+    "id": 168,
+    "original_language": "en",
+    "original_title": "Star Trek IV: The Voyage Home",
+    "overview": "When a huge alien probe enters the galaxy and begins to vaporize Earth's oceans, Kirk and his crew must travel back in time in order to bring back whales and save the planet.",
+    "popularity": 4.8945,
+    "poster_path": "/xY5TzGXJOB3L9rhZ1MbbPyVlW5J.jpg",
+    "release_date": "1986-11-26",
+    "title": "Star Trek IV: The Voyage Home",
+    "video": false,
+    "vote_average": 7.169,
+    "vote_count": 1621
+  },
+  "request": {
+    "query": "Star Trek IV: The Voyage Home",
+    "year": 1986
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2LiU13aDAWpU2mX25JdacTzBnyr.jpg",
+        "genre_ids": [
+          878,
+          12
+        ],
+        "id": 168,
+        "original_language": "en",
+        "original_title": "Star Trek IV: The Voyage Home",
+        "overview": "When a huge alien probe enters the galaxy and begins to vaporize Earth's oceans, Kirk and his crew must travel back in time in order to bring back whales and save the planet.",
+        "popularity": 4.8945,
+        "poster_path": "/xY5TzGXJOB3L9rhZ1MbbPyVlW5J.jpg",
+        "release_date": "1986-11-26",
+        "title": "Star Trek IV: The Voyage Home",
+        "video": false,
+        "vote_average": 7.169,
+        "vote_count": 1621
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

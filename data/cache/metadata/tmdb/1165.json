@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:19:14.933783+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tYGxW8kkZD8sCOIDi5je9Vk2Wjx.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 36929,
+    "original_language": "en",
+    "original_title": "Big Bully",
+    "overview": "A writer returns to his hometown where he faces the childhood nemesis whose life he ultimately ruined, only the bully wants to relive their painful past by torturing him once again.",
+    "popularity": 1.4627,
+    "poster_path": "/dws3JR4Yi325Tz33XnuXEB6XjGr.jpg",
+    "release_date": "1996-01-26",
+    "title": "Big Bully",
+    "video": false,
+    "vote_average": 4.59,
+    "vote_count": 78
+  },
+  "request": {
+    "query": "Big Bully",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tYGxW8kkZD8sCOIDi5je9Vk2Wjx.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 36929,
+        "original_language": "en",
+        "original_title": "Big Bully",
+        "overview": "A writer returns to his hometown where he faces the childhood nemesis whose life he ultimately ruined, only the bully wants to relive their painful past by torturing him once again.",
+        "popularity": 1.4627,
+        "poster_path": "/dws3JR4Yi325Tz33XnuXEB6XjGr.jpg",
+        "release_date": "1996-01-26",
+        "title": "Big Bully",
+        "video": false,
+        "vote_average": 4.59,
+        "vote_count": 78
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

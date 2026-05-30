@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:43.567547+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/buQbUKiV7fn0vX1mwH6D0Uvvv2t.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "id": 10531,
+    "original_language": "en",
+    "original_title": "Death and the Maiden",
+    "overview": "A political activist is convinced that her guest is a man who once tortured her for the government.",
+    "popularity": 1.293,
+    "poster_path": "/yrGpwavZwfprhjVRHMHc165q22u.jpg",
+    "release_date": "1994-05-04",
+    "title": "Death and the Maiden",
+    "video": false,
+    "vote_average": 7.065,
+    "vote_count": 549
+  },
+  "request": {
+    "query": "Death and the Maiden",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/buQbUKiV7fn0vX1mwH6D0Uvvv2t.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 10531,
+        "original_language": "en",
+        "original_title": "Death and the Maiden",
+        "overview": "A political activist is convinced that her guest is a man who once tortured her for the government.",
+        "popularity": 1.293,
+        "poster_path": "/yrGpwavZwfprhjVRHMHc165q22u.jpg",
+        "release_date": "1994-05-04",
+        "title": "Death and the Maiden",
+        "video": false,
+        "vote_average": 7.065,
+        "vote_count": 549
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

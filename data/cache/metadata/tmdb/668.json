@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:47.933003+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Blood Beach",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c0Ss6YF6HQiQChrtdKCRRMXBmlp.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 37843,
+        "original_language": "en",
+        "original_title": "Blood Beach",
+        "overview": "Something or someone is attacking people one by one on the beach. Some of them are mutilated, but most of them are sucked into the sand, disappearing without a trace. What is the creature responsible? Where does it live, and where did it come from? And is there any chance of it reproducing? Meanwhile, David Huffman and Mariana Hill are once-almost-married old friends, reunited over the death of her mother on the beach, and searching for clues in the abandoned buildings where they used to play when they were young.",
+        "popularity": 4.4756,
+        "poster_path": "/3BfSQmwTm8LGv2KZKcDJnFuBbIC.jpg",
+        "release_date": "1980-09-01",
+        "title": "Blood Beach",
+        "video": false,
+        "vote_average": 4.892,
+        "vote_count": 83
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9NZVtsa2QnZHgdh7iOd4mc8CgmA.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 40368,
+        "original_language": "en",
+        "original_title": "Nightmare",
+        "overview": "A drug-treated schizophrenic plagued by horrible nightmares is released from the hospital and goes on a killing spree.",
+        "popularity": 7.6036,
+        "poster_path": "/OFysFt0EIXHW89iv38VURpKpKW.jpg",
+        "release_date": "1981-10-23",
+        "title": "Nightmare",
+        "video": false,
+        "vote_average": 5.554,
+        "vote_count": 120
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

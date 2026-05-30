@@ -1,0 +1,91 @@
+{
+  "fetched_at": "2026-03-10T14:27:02.840376+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mTJHunR5Fr62OsPcTrPrw3YWTAS.jpg",
+    "genre_ids": [
+      35,
+      80
+    ],
+    "id": 26141,
+    "original_language": "en",
+    "original_title": "Fatal Instinct",
+    "overview": "Ned Ravine is a police officer and lawyer who occasionally defends the delinquents he arrests. He crosses paths with seductive Lola Cain during an assignment and promptly begins an affair with her. Meanwhile, Ned's wife, Lana, is deep in an affair of her own. Lana and her lover are planning to murder Ned in an elaborate fashion so they can collect on his triple indemnity life insurance policy.",
+    "popularity": 8.0265,
+    "poster_path": "/syewFnehGbbya5BdxoHLzrcm5Ne.jpg",
+    "release_date": "1993-10-29",
+    "title": "Fatal Instinct",
+    "video": false,
+    "vote_average": 5.463,
+    "vote_count": 161
+  },
+  "request": {
+    "query": "Fatal Instinct",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mTJHunR5Fr62OsPcTrPrw3YWTAS.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 26141,
+        "original_language": "en",
+        "original_title": "Fatal Instinct",
+        "overview": "Ned Ravine is a police officer and lawyer who occasionally defends the delinquents he arrests. He crosses paths with seductive Lola Cain during an assignment and promptly begins an affair with her. Meanwhile, Ned's wife, Lana, is deep in an affair of her own. Lana and her lover are planning to murder Ned in an elaborate fashion so they can collect on his triple indemnity life insurance policy.",
+        "popularity": 8.0265,
+        "poster_path": "/syewFnehGbbya5BdxoHLzrcm5Ne.jpg",
+        "release_date": "1993-10-29",
+        "title": "Fatal Instinct",
+        "video": false,
+        "vote_average": 5.463,
+        "vote_count": 161
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9OvUTijN2TEbwvxkgiDAjlwkGEQ.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 91534,
+        "original_language": "en",
+        "original_title": "Fatal Instinct",
+        "overview": "A homicide detective (Michael Madsen) falls for a resort owner (Laura Johnson) suspected of slaying a playboy developer.",
+        "popularity": 0.5844,
+        "poster_path": "/82HA5CmfmJLaBry4DpT5D4UiFNR.jpg",
+        "release_date": "1992-09-09",
+        "title": "To Kill For",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7FRraud59N3s10bbf9bfYjvwx3v.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 402,
+        "original_language": "en",
+        "original_title": "Basic Instinct",
+        "overview": "Catherine, a novelist with an insatiable sexual appetite, becomes a prime suspect when her boyfriend is brutally murdered -- a crime she had described in her latest story.",
+        "popularity": 9.9085,
+        "poster_path": "/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+        "release_date": "1992-03-20",
+        "title": "Basic Instinct",
+        "video": false,
+        "vote_average": 6.935,
+        "vote_count": 4290
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

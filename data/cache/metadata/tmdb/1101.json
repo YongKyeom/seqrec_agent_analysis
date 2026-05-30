@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:40.219624+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/e9L5dpi41k3YkbavwgOGXnQGCe1.jpg",
+    "genre_ids": [
+      9648,
+      18,
+      35
+    ],
+    "id": 23210,
+    "original_language": "en",
+    "original_title": "Six Degrees of Separation",
+    "overview": "The story of a young, gay, black, con artist who, posing as the son of Sidney Poitier, cunningly maneuvers his way into the lives of a white, upper-class New York family.",
+    "popularity": 1.5841,
+    "poster_path": "/bROsFCnsHr0e09M7VA0aCcNF432.jpg",
+    "release_date": "1993-12-08",
+    "title": "Six Degrees of Separation",
+    "video": false,
+    "vote_average": 6.429,
+    "vote_count": 356
+  },
+  "request": {
+    "query": "Six Degrees of Separation",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e9L5dpi41k3YkbavwgOGXnQGCe1.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          35
+        ],
+        "id": 23210,
+        "original_language": "en",
+        "original_title": "Six Degrees of Separation",
+        "overview": "The story of a young, gay, black, con artist who, posing as the son of Sidney Poitier, cunningly maneuvers his way into the lives of a white, upper-class New York family.",
+        "popularity": 1.5841,
+        "poster_path": "/bROsFCnsHr0e09M7VA0aCcNF432.jpg",
+        "release_date": "1993-12-08",
+        "title": "Six Degrees of Separation",
+        "video": false,
+        "vote_average": 6.429,
+        "vote_count": 356
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

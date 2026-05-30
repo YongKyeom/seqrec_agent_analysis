@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:17.778045+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Crumb",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1mlfORlfu2PtZnlEB3gMKqJy7Qp.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 26564,
+        "original_language": "en",
+        "original_title": "Crumb",
+        "overview": "This movie chronicles the life and times of R. Crumb. Robert Crumb is the cartoonist/artist who drew Keep On Truckin', Fritz the Cat, and played a major pioneering role in the genesis of underground comix. Through interviews with his mother, two brothers, wife, ex-wife and ex-girlfriends, as well as selections from his vast quantity of graphic art, we are treated to a darkly comic ride through one man's subconscious mind.",
+        "popularity": 0.6418,
+        "poster_path": "/9ocTHdBCJdwJ65Tubg3lYlfMxEY.jpg",
+        "release_date": "1995-04-28",
+        "title": "Crumb",
+        "video": false,
+        "vote_average": 7.504,
+        "vote_count": 275
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tYdEt2735UNRTsoW1rZQYgAvf4r.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 71845,
+        "original_language": "da",
+        "original_title": "Krummerne 3 - fars gode idé",
+        "overview": "The Krunborg family has new problems: a freshly painted house that won't dry, a tent with holes and a car that won't go anywhere and much much more.",
+        "popularity": 1.0234,
+        "poster_path": "/5SOis8uVlSuHkGpavIoSMNlH1m8.jpg",
+        "release_date": "1994-12-25",
+        "title": "The Crumbs 3: Dad's Bright Idea",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

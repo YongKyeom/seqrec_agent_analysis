@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:42.705541+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/m4nj31M92zxZJxtjjOyZIYenTzQ.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "id": 4916,
+    "original_language": "en",
+    "original_title": "Guilty as Sin",
+    "overview": "Before a criminal lawyer knows what has happened, she is forced to defend a wife killer she knows is guilty.",
+    "popularity": 0.816,
+    "poster_path": "/a5b53cYM23bUA7OyoNyDtIJ38kc.jpg",
+    "release_date": "1993-06-04",
+    "title": "Guilty as Sin",
+    "video": false,
+    "vote_average": 5.7,
+    "vote_count": 143
+  },
+  "request": {
+    "query": "Guilty as Sin",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m4nj31M92zxZJxtjjOyZIYenTzQ.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 4916,
+        "original_language": "en",
+        "original_title": "Guilty as Sin",
+        "overview": "Before a criminal lawyer knows what has happened, she is forced to defend a wife killer she knows is guilty.",
+        "popularity": 0.816,
+        "poster_path": "/a5b53cYM23bUA7OyoNyDtIJ38kc.jpg",
+        "release_date": "1993-06-04",
+        "title": "Guilty as Sin",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 143
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

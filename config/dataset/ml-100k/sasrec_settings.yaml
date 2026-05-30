@@ -1,0 +1,24 @@
+model:
+  name: sasrec
+  loader_type: sequence
+  loss_type: full_ce  # bce, full_ce
+  full_negative_sampling: true
+  hidden_units: 128
+  num_heads: 1
+  num_layers: 2
+  dropout: 0.1
+  l2_emb: 0.0
+  scale_embedding: true
+  norm_first: true
+optimization:
+  optimizer: adam
+  lr: 0.001
+  betas:
+    - 0.9
+    - 0.98
+  eps: 1.0e-08
+  weight_decay: 0.0
+  max_grad_norm: 5.0
+  num_epochs: 100
+scheduler:
+  name: none

@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:26:14.507924+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rd6IEzxIx3I066DeXPg4K861f4D.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 21711,
+    "original_language": "en",
+    "original_title": "The Candidate",
+    "overview": "Bill McKay is a candidate for the U.S. Senate from California. He has no hope of winning, so he is willing to tweak the establishment.",
+    "popularity": 4.1805,
+    "poster_path": "/6zcDSOe1akUXsc2Q1APfchKcVaI.jpg",
+    "release_date": "1972-06-29",
+    "title": "The Candidate",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 181
+  },
+  "request": {
+    "query": "The Candidate",
+    "year": 1972
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rd6IEzxIx3I066DeXPg4K861f4D.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 21711,
+        "original_language": "en",
+        "original_title": "The Candidate",
+        "overview": "Bill McKay is a candidate for the U.S. Senate from California. He has no hope of winning, so he is willing to tweak the establishment.",
+        "popularity": 4.1805,
+        "poster_path": "/6zcDSOe1akUXsc2Q1APfchKcVaI.jpg",
+        "release_date": "1972-06-29",
+        "title": "The Candidate",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 181
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1088328,
+        "original_language": "is",
+        "original_title": "Framboðsflokkur",
+        "overview": "For want of a satisfactory political party, a group of young people parodically form their own candidate party. This film follows their campaign until election day.",
+        "popularity": 0.0431,
+        "poster_path": null,
+        "release_date": "1972-01-01",
+        "title": "Candidate Party",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

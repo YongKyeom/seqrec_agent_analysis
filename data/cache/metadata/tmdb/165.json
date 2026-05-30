@@ -1,0 +1,69 @@
+{
+  "fetched_at": "2026-03-10T14:22:07.511196+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qNBxyt60hnzBRSHo1uRkRU34fYE.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 4480,
+    "original_language": "fr",
+    "original_title": "Jean de Florette",
+    "overview": "In a rural French village, an old man and his only remaining relative cast their covetous eyes on an adjoining vacant property. They need its spring water for growing their flowers, and are dismayed to hear that the man who has inherited it is moving in. They block up the spring and watch as their new neighbour tries to keep his crops watered from wells far afield through the hot summer. Though they see his desperate efforts are breaking his health and his wife and daughter's hearts, they think only of getting the water.",
+    "popularity": 0.9821,
+    "poster_path": "/atjyDRdOnOi2S28X3mNtJ7CQmFj.jpg",
+    "release_date": "1986-08-27",
+    "title": "Jean de Florette",
+    "video": false,
+    "vote_average": 7.693,
+    "vote_count": 604
+  },
+  "request": {
+    "query": "Jean de Florette",
+    "year": 1986
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qNBxyt60hnzBRSHo1uRkRU34fYE.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 4480,
+        "original_language": "fr",
+        "original_title": "Jean de Florette",
+        "overview": "In a rural French village, an old man and his only remaining relative cast their covetous eyes on an adjoining vacant property. They need its spring water for growing their flowers, and are dismayed to hear that the man who has inherited it is moving in. They block up the spring and watch as their new neighbour tries to keep his crops watered from wells far afield through the hot summer. Though they see his desperate efforts are breaking his health and his wife and daughter's hearts, they think only of getting the water.",
+        "popularity": 0.9821,
+        "poster_path": "/atjyDRdOnOi2S28X3mNtJ7CQmFj.jpg",
+        "release_date": "1986-08-27",
+        "title": "Jean de Florette",
+        "video": false,
+        "vote_average": 7.693,
+        "vote_count": 604
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3ejcvnHxMFfCbnFi736cXi1ChH1.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 4481,
+        "original_language": "fr",
+        "original_title": "Manon des sources",
+        "overview": "In this, the sequel to Jean de Florette, Manon has grown into a beautiful young shepherdess living in the idyllic Provencal countryside. She plots vengeance on the men who greedily conspired to acquire her father's land years earlier.",
+        "popularity": 5.2976,
+        "poster_path": "/1qpu6Zc1PSDL3UbDNIZJ6YuhJDW.jpg",
+        "release_date": "1986-11-19",
+        "title": "Manon of the Spring",
+        "video": false,
+        "vote_average": 7.58,
+        "vote_count": 557
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

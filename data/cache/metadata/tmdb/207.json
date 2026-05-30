@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:23:03.599765+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bvpYJgsC5jcMJd43HRHXUQw7j5O.jpg",
+    "genre_ids": [
+      18,
+      35,
+      36,
+      10749
+    ],
+    "id": 11673,
+    "original_language": "fr",
+    "original_title": "Cyrano de Bergerac",
+    "overview": "Famed swordsman and poet Cyrano de Bergerac is in love with his cousin Roxane. He has never expressed his love for her as he his large nose undermines his self-confidence. Then he finds a way to express his love to her, indirectly.",
+    "popularity": 1.4157,
+    "poster_path": "/80XJ5UkGuYTKDuALeG03BLk1OT1.jpg",
+    "release_date": "1990-03-28",
+    "title": "Cyrano de Bergerac",
+    "video": false,
+    "vote_average": 7.32,
+    "vote_count": 817
+  },
+  "request": {
+    "query": "Cyrano de Bergerac",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bvpYJgsC5jcMJd43HRHXUQw7j5O.jpg",
+        "genre_ids": [
+          18,
+          35,
+          36,
+          10749
+        ],
+        "id": 11673,
+        "original_language": "fr",
+        "original_title": "Cyrano de Bergerac",
+        "overview": "Famed swordsman and poet Cyrano de Bergerac is in love with his cousin Roxane. He has never expressed his love for her as he his large nose undermines his self-confidence. Then he finds a way to express his love to her, indirectly.",
+        "popularity": 1.4157,
+        "poster_path": "/80XJ5UkGuYTKDuALeG03BLk1OT1.jpg",
+        "release_date": "1990-03-28",
+        "title": "Cyrano de Bergerac",
+        "video": false,
+        "vote_average": 7.32,
+        "vote_count": 817
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/einxtkjPUTNo8eqmqLPJL71UVWQ.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 822740,
+        "original_language": "fr",
+        "original_title": "Cyrano de Bergerac",
+        "overview": "Cyrano de Bergerac is in love with his young cousin, Roxane, but does not dare to confess his love to her. It must be said that Cyrano's prominent nasal appendage attracts him constant mockery, which often forces him to defend his honor with weapons. When Roxane reveals to him that she loves the handsome Christian, a cadet of Gascony like Cyrano, the latter undertakes to take him under his protection. But the young man is cruelly lacking in spirit. It is therefore Cyrano who writes love letters to Roxane in her name, in which he expresses the ardent flame he also feels for his cousin. He even helps Christian to marry his beloved in secret. It is only years later and after having been the victim of an attack that Cyrano, on the verge of death, will finally declare his passion for her.",
+        "popularity": 0.2452,
+        "poster_path": "/aa5X9HvCwtZorEOhZDp6sK7jYmN.jpg",
+        "release_date": "1990-01-01",
+        "title": "Cyrano de Bergerac",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

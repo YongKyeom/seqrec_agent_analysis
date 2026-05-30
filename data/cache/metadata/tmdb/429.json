@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:27.998648+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qwZRvb0DJ5IwDoRuKDRCBuHWzkw.jpg",
+    "genre_ids": [
+      878,
+      53,
+      18
+    ],
+    "id": 828,
+    "original_language": "en",
+    "original_title": "The Day the Earth Stood Still",
+    "overview": "An alien and a robot land on Earth after World War II and tell mankind to be peaceful or face destruction.",
+    "popularity": 3.5665,
+    "poster_path": "/eslDNzf0LF1m9GsgUXlmyfTcC6Y.jpg",
+    "release_date": "1951-09-18",
+    "title": "The Day the Earth Stood Still",
+    "video": false,
+    "vote_average": 7.45,
+    "vote_count": 1211
+  },
+  "request": {
+    "query": "The Day the Earth Stood Still",
+    "year": 1951
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qwZRvb0DJ5IwDoRuKDRCBuHWzkw.jpg",
+        "genre_ids": [
+          878,
+          53,
+          18
+        ],
+        "id": 828,
+        "original_language": "en",
+        "original_title": "The Day the Earth Stood Still",
+        "overview": "An alien and a robot land on Earth after World War II and tell mankind to be peaceful or face destruction.",
+        "popularity": 3.5665,
+        "poster_path": "/eslDNzf0LF1m9GsgUXlmyfTcC6Y.jpg",
+        "release_date": "1951-09-18",
+        "title": "The Day the Earth Stood Still",
+        "video": false,
+        "vote_average": 7.45,
+        "vote_count": 1211
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

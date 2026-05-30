@@ -1,0 +1,39 @@
+{
+  "fetched_at": "2026-03-10T14:25:44.188522+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Jackie Chan's First Strike",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gYLSKuxOOmUGu0fZvErHz2FkZGl.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          80,
+          18,
+          53
+        ],
+        "id": 9404,
+        "original_language": "cn",
+        "original_title": "警察故事4之簡單任務",
+        "overview": "Hong Kong cop Chan Ka-Kui returns, working with Interpol to track down and arrest an illegal weapons dealer. Chan later realizes that things are not as simple as they appear and soon finds himself to be a pawn of an organization posing as Russian intelligence.",
+        "popularity": 3.0883,
+        "poster_path": "/bRHbteT4IORJOXY0Qrnb4FPXRS0.jpg",
+        "release_date": "1996-02-10",
+        "title": "Police Story 4: First Strike",
+        "video": false,
+        "vote_average": 6.478,
+        "vote_count": 521
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

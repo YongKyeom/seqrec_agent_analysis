@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:38.396589+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lCczq2kw7PzHgwpwGfuXAK946lm.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 9407,
+    "original_language": "en",
+    "original_title": "Red Corner",
+    "overview": "An American attorney on business in China, ends up wrongfully on trial for murder and his only key to innocence is a female defense lawyer from the country.",
+    "popularity": 3.9182,
+    "poster_path": "/xsIbKOO1CacqTagyJmEGGf4kOnn.jpg",
+    "release_date": "1997-10-30",
+    "title": "Red Corner",
+    "video": false,
+    "vote_average": 6.341,
+    "vote_count": 396
+  },
+  "request": {
+    "query": "Red Corner",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lCczq2kw7PzHgwpwGfuXAK946lm.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 9407,
+        "original_language": "en",
+        "original_title": "Red Corner",
+        "overview": "An American attorney on business in China, ends up wrongfully on trial for murder and his only key to innocence is a female defense lawyer from the country.",
+        "popularity": 3.9182,
+        "poster_path": "/xsIbKOO1CacqTagyJmEGGf4kOnn.jpg",
+        "release_date": "1997-10-30",
+        "title": "Red Corner",
+        "video": false,
+        "vote_average": 6.341,
+        "vote_count": 396
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

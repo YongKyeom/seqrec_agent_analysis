@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:11.487354+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/i2WrfAiK3o5NjqdM7XZKTrwil6m.jpg",
+    "genre_ids": [
+      28,
+      18,
+      53
+    ],
+    "id": 18555,
+    "original_language": "en",
+    "original_title": "Foxfire",
+    "overview": "The story of five teenage girls who form an unlikely bond after beating up a teacher who has sexually harassed them. They build a solid friendship but their wild ways begin to get out of control.",
+    "popularity": 1.6871,
+    "poster_path": "/ywrSScJT43HerqWPlMu8nigLFzg.jpg",
+    "release_date": "1996-08-23",
+    "title": "Foxfire",
+    "video": false,
+    "vote_average": 5.976,
+    "vote_count": 146
+  },
+  "request": {
+    "query": "Foxfire",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i2WrfAiK3o5NjqdM7XZKTrwil6m.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 18555,
+        "original_language": "en",
+        "original_title": "Foxfire",
+        "overview": "The story of five teenage girls who form an unlikely bond after beating up a teacher who has sexually harassed them. They build a solid friendship but their wild ways begin to get out of control.",
+        "popularity": 1.6871,
+        "poster_path": "/ywrSScJT43HerqWPlMu8nigLFzg.jpg",
+        "release_date": "1996-08-23",
+        "title": "Foxfire",
+        "video": false,
+        "vote_average": 5.976,
+        "vote_count": 146
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:23:44.575829+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wOLTJxfv98miIQcn0oNXq9fIgXM.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80,
+      53
+    ],
+    "id": 9737,
+    "original_language": "en",
+    "original_title": "Bad Boys",
+    "overview": "Marcus Burnett is a henpecked family man. Mike Lowrey is a footloose and fancy free ladies' man. Both Miami policemen, they have 72 hours to reclaim a consignment of drugs stolen from under their station's nose. To complicate matters, in order to get the assistance of the sole witness to a murder, they have to pretend to be each other.",
+    "popularity": 8.9202,
+    "poster_path": "/x1ygBecKHfXX4M2kRhmFKWfWbJc.jpg",
+    "release_date": "1995-04-07",
+    "title": "Bad Boys",
+    "video": false,
+    "vote_average": 6.828,
+    "vote_count": 6839
+  },
+  "request": {
+    "query": "Bad Boys",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wOLTJxfv98miIQcn0oNXq9fIgXM.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80,
+          53
+        ],
+        "id": 9737,
+        "original_language": "en",
+        "original_title": "Bad Boys",
+        "overview": "Marcus Burnett is a henpecked family man. Mike Lowrey is a footloose and fancy free ladies' man. Both Miami policemen, they have 72 hours to reclaim a consignment of drugs stolen from under their station's nose. To complicate matters, in order to get the assistance of the sole witness to a murder, they have to pretend to be each other.",
+        "popularity": 8.9202,
+        "poster_path": "/x1ygBecKHfXX4M2kRhmFKWfWbJc.jpg",
+        "release_date": "1995-04-07",
+        "title": "Bad Boys",
+        "video": false,
+        "vote_average": 6.828,
+        "vote_count": 6839
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 288031,
+        "original_language": "en",
+        "original_title": "Bad Boys Ball",
+        "overview": "This spectacular presentation of the legendary British live sex show (The Bad Boys Ball) features legendary American superstar Kris Lord, the ever-popular muscle-God Tom Katt, Falcon fave Jeff Hammond, and bodybuilder Rev Sutton strutting their stuff live onstage at London’s Love Muscle gay nightclub. Bad Boy's Ball mixes the live show with rare, behind the scenes interviews that create a revealing expose of these gorgeous talents. The highlight of the show is the unprecedented Kris Lord, whose fantasy finale is set in a Roman Orgy, featuring stunning toga clad gods!",
+        "popularity": 0.1593,
+        "poster_path": "/tgrvmYXKG0wJnSilOoXfun3rP37.jpg",
+        "release_date": "1995-03-02",
+        "title": "Bad Boys Ball",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

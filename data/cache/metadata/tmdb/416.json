@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:18.763159+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bFj82z1rOIEmsin3jbdGzkeBDpv.jpg",
+    "genre_ids": [
+      12,
+      18,
+      10751,
+      37
+    ],
+    "id": 22660,
+    "original_language": "en",
+    "original_title": "Old Yeller",
+    "overview": "Young Travis Coates is left to take care of the family ranch with his mother and younger brother while his father goes off on a cattle drive in the 1860s. When a yellow mongrel comes for an uninvited stay with the family, Travis reluctantly adopts the dog.",
+    "popularity": 9.2926,
+    "poster_path": "/Xe7AB0ffhGPSdBZ4qJ9AKJfllL.jpg",
+    "release_date": "1957-12-25",
+    "title": "Old Yeller",
+    "video": false,
+    "vote_average": 6.898,
+    "vote_count": 294
+  },
+  "request": {
+    "query": "Old Yeller",
+    "year": 1957
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bFj82z1rOIEmsin3jbdGzkeBDpv.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10751,
+          37
+        ],
+        "id": 22660,
+        "original_language": "en",
+        "original_title": "Old Yeller",
+        "overview": "Young Travis Coates is left to take care of the family ranch with his mother and younger brother while his father goes off on a cattle drive in the 1860s. When a yellow mongrel comes for an uninvited stay with the family, Travis reluctantly adopts the dog.",
+        "popularity": 9.2926,
+        "poster_path": "/Xe7AB0ffhGPSdBZ4qJ9AKJfllL.jpg",
+        "release_date": "1957-12-25",
+        "title": "Old Yeller",
+        "video": false,
+        "vote_average": 6.898,
+        "vote_count": 294
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

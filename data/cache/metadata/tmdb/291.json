@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:58.507531+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cLftTzGw40BlLw8IggKSWDjKOQo.jpg",
+    "genre_ids": [
+      80,
+      18,
+      28
+    ],
+    "id": 66,
+    "original_language": "en",
+    "original_title": "Absolute Power",
+    "overview": "A master thief coincidentally is robbing a house where a murder—in which the President of the United States is involved—occurs in front of his eyes. He is forced to run, while holding evidence that could convict the President.",
+    "popularity": 8.7913,
+    "poster_path": "/izvyt3cxlilhbYwybTOteDWqf99.jpg",
+    "release_date": "1997-02-14",
+    "title": "Absolute Power",
+    "video": false,
+    "vote_average": 6.663,
+    "vote_count": 1208
+  },
+  "request": {
+    "query": "Absolute Power",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cLftTzGw40BlLw8IggKSWDjKOQo.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 66,
+        "original_language": "en",
+        "original_title": "Absolute Power",
+        "overview": "A master thief coincidentally is robbing a house where a murder—in which the President of the United States is involved—occurs in front of his eyes. He is forced to run, while holding evidence that could convict the President.",
+        "popularity": 8.7913,
+        "poster_path": "/izvyt3cxlilhbYwybTOteDWqf99.jpg",
+        "release_date": "1997-02-14",
+        "title": "Absolute Power",
+        "video": false,
+        "vote_average": 6.663,
+        "vote_count": 1208
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

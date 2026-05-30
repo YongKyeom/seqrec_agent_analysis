@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:01.934610+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "id": 524,
+    "original_language": "en",
+    "original_title": "Casino",
+    "overview": "In Las Vegas, two best friends--a casino executive and a Mafia enforcer--compete for a gambling empire and a fast-living, fast-loving socialite.",
+    "popularity": 12.549,
+    "poster_path": "/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+    "release_date": "1995-11-22",
+    "title": "Casino",
+    "video": false,
+    "vote_average": 7.991,
+    "vote_count": 6415
+  },
+  "request": {
+    "query": "Casino",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 524,
+        "original_language": "en",
+        "original_title": "Casino",
+        "overview": "In Las Vegas, two best friends--a casino executive and a Mafia enforcer--compete for a gambling empire and a fast-living, fast-loving socialite.",
+        "popularity": 12.549,
+        "poster_path": "/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+        "release_date": "1995-11-22",
+        "title": "Casino",
+        "video": false,
+        "vote_average": 7.991,
+        "vote_count": 6415
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:05.593592+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4IRHnS9Ljvb4tGI2SGaSiQikcaE.jpg",
+    "genre_ids": [
+      28,
+      53,
+      80
+    ],
+    "id": 2019,
+    "original_language": "en",
+    "original_title": "Hard Target",
+    "overview": "When a woman's father goes missing, she enlists a local to aid in her search.  The pair soon discover that her father has died at the hands of a wealthy sportsman who hunts homeless men as a form of recreation.",
+    "popularity": 7.5702,
+    "poster_path": "/mXCM7pmUFUGp7QzSmare3RITe6n.jpg",
+    "release_date": "1993-04-27",
+    "title": "Hard Target",
+    "video": false,
+    "vote_average": 6.481,
+    "vote_count": 1311
+  },
+  "request": {
+    "query": "Hard Target",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4IRHnS9Ljvb4tGI2SGaSiQikcaE.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 2019,
+        "original_language": "en",
+        "original_title": "Hard Target",
+        "overview": "When a woman's father goes missing, she enlists a local to aid in her search.  The pair soon discover that her father has died at the hands of a wealthy sportsman who hunts homeless men as a form of recreation.",
+        "popularity": 7.5702,
+        "poster_path": "/mXCM7pmUFUGp7QzSmare3RITe6n.jpg",
+        "release_date": "1993-04-27",
+        "title": "Hard Target",
+        "video": false,
+        "vote_average": 6.481,
+        "vote_count": 1311
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

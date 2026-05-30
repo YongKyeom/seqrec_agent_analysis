@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:26:20.061085+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ogKegWajhtkFUmDbCqsa2rJLwbn.jpg",
+    "genre_ids": [
+      18,
+      37,
+      10749,
+      10752,
+      28
+    ],
+    "id": 4476,
+    "original_language": "en",
+    "original_title": "Legends of the Fall",
+    "overview": "In early 20th-century Montana, Col. William Ludlow lives on a ranch in the wilderness with his sons, Alfred, Tristan, and Samuel. Eventually, the unconventional but close-knit family are bound by loyalty, tested by war, and torn apart by love, as told over the course of several decades in this epic saga.",
+    "popularity": 9.7497,
+    "poster_path": "/t1KPGlW0UGd0m515LPQmk2F4nu1.jpg",
+    "release_date": "1994-12-23",
+    "title": "Legends of the Fall",
+    "video": false,
+    "vote_average": 7.38,
+    "vote_count": 2802
+  },
+  "request": {
+    "query": "Legends of the Fall",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ogKegWajhtkFUmDbCqsa2rJLwbn.jpg",
+        "genre_ids": [
+          18,
+          37,
+          10749,
+          10752,
+          28
+        ],
+        "id": 4476,
+        "original_language": "en",
+        "original_title": "Legends of the Fall",
+        "overview": "In early 20th-century Montana, Col. William Ludlow lives on a ranch in the wilderness with his sons, Alfred, Tristan, and Samuel. Eventually, the unconventional but close-knit family are bound by loyalty, tested by war, and torn apart by love, as told over the course of several decades in this epic saga.",
+        "popularity": 9.7497,
+        "poster_path": "/t1KPGlW0UGd0m515LPQmk2F4nu1.jpg",
+        "release_date": "1994-12-23",
+        "title": "Legends of the Fall",
+        "video": false,
+        "vote_average": 7.38,
+        "vote_count": 2802
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

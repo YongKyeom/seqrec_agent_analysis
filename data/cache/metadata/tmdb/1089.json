@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:32.453047+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wmwEjQpqNXEIadsQoqWUS1pVVBi.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 1639,
+    "original_language": "en",
+    "original_title": "Speed 2: Cruise Control",
+    "overview": "A disgruntled former employee hijacks the Seabourn Legend cruise liner. Set on a fixed course, without any means of communication and at the mercy of the hijacker, it's up to the one cop on vacation, and his soon to be fiancé (hopefully) Annie, to regain control of it before it kills the passengers and causes an environmental disaster. Insurmountable and daunting tasks await them on their  perilous journey throughout the ship trying to fend off the hijacker and save the passengers.",
+    "popularity": 3.5582,
+    "poster_path": "/gnK1ocpwUTj24zAktzomOJsD2bu.jpg",
+    "release_date": "1997-06-13",
+    "title": "Speed 2: Cruise Control",
+    "video": false,
+    "vote_average": 4.618,
+    "vote_count": 1771
+  },
+  "request": {
+    "query": "Speed 2: Cruise Control",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wmwEjQpqNXEIadsQoqWUS1pVVBi.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 1639,
+        "original_language": "en",
+        "original_title": "Speed 2: Cruise Control",
+        "overview": "A disgruntled former employee hijacks the Seabourn Legend cruise liner. Set on a fixed course, without any means of communication and at the mercy of the hijacker, it's up to the one cop on vacation, and his soon to be fiancé (hopefully) Annie, to regain control of it before it kills the passengers and causes an environmental disaster. Insurmountable and daunting tasks await them on their  perilous journey throughout the ship trying to fend off the hijacker and save the passengers.",
+        "popularity": 3.5582,
+        "poster_path": "/gnK1ocpwUTj24zAktzomOJsD2bu.jpg",
+        "release_date": "1997-06-13",
+        "title": "Speed 2: Cruise Control",
+        "video": false,
+        "vote_average": 4.618,
+        "vote_count": 1771
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:21.556546+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
+    "genre_ids": [
+      53,
+      9648
+    ],
+    "id": 1092,
+    "original_language": "en",
+    "original_title": "The Third Man",
+    "overview": "In postwar Vienna, Austria, Holly Martins, a writer of pulp Westerns, arrives penniless as a guest of his childhood chum Harry Lime, only to learn he has died. Martins develops a conspiracy theory after learning of a \"third man\" present at the time of Harry's death, running into interference from British officer Major Calloway, and falling head-over-heels for Harry's grief-stricken lover, Anna.",
+    "popularity": 4.9617,
+    "poster_path": "/rO2Fq0AZZx9obs52KJdx4mRE8p5.jpg",
+    "release_date": "1949-08-31",
+    "title": "The Third Man",
+    "video": false,
+    "vote_average": 7.904,
+    "vote_count": 2059
+  },
+  "request": {
+    "query": "The Third Man",
+    "year": 1949
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 1092,
+        "original_language": "en",
+        "original_title": "The Third Man",
+        "overview": "In postwar Vienna, Austria, Holly Martins, a writer of pulp Westerns, arrives penniless as a guest of his childhood chum Harry Lime, only to learn he has died. Martins develops a conspiracy theory after learning of a \"third man\" present at the time of Harry's death, running into interference from British officer Major Calloway, and falling head-over-heels for Harry's grief-stricken lover, Anna.",
+        "popularity": 4.9617,
+        "poster_path": "/rO2Fq0AZZx9obs52KJdx4mRE8p5.jpg",
+        "release_date": "1949-08-31",
+        "title": "The Third Man",
+        "video": false,
+        "vote_average": 7.904,
+        "vote_count": 2059
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

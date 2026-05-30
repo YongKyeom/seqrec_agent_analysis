@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:26:00.594548+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pYeiEm55NySzK9ksKlQGlFQNapz.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 14275,
+    "original_language": "en",
+    "original_title": "Hoop Dreams",
+    "overview": "Every school day, African-American teenagers William Gates and Arthur Agee travel 90 minutes each way from inner-city Chicago to St. Joseph High School in Westchester, Illinois, a predominately white suburban school well-known for the excellence of its basketball program. Gates and Agee dream of NBA stardom, and with the support of their close-knit families, they battle the social and physical obstacles that stand in their way. This acclaimed documentary was shot over the course of five years.",
+    "popularity": 1.6743,
+    "poster_path": "/gLzHl2XBtVwycl8DxdOXRHPm8G3.jpg",
+    "release_date": "1994-09-12",
+    "title": "Hoop Dreams",
+    "video": false,
+    "vote_average": 7.577,
+    "vote_count": 326
+  },
+  "request": {
+    "query": "Hoop Dreams",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pYeiEm55NySzK9ksKlQGlFQNapz.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 14275,
+        "original_language": "en",
+        "original_title": "Hoop Dreams",
+        "overview": "Every school day, African-American teenagers William Gates and Arthur Agee travel 90 minutes each way from inner-city Chicago to St. Joseph High School in Westchester, Illinois, a predominately white suburban school well-known for the excellence of its basketball program. Gates and Agee dream of NBA stardom, and with the support of their close-knit families, they battle the social and physical obstacles that stand in their way. This acclaimed documentary was shot over the course of five years.",
+        "popularity": 1.6743,
+        "poster_path": "/gLzHl2XBtVwycl8DxdOXRHPm8G3.jpg",
+        "release_date": "1994-09-12",
+        "title": "Hoop Dreams",
+        "video": false,
+        "vote_average": 7.577,
+        "vote_count": 326
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

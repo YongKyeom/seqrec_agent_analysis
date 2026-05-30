@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:21:44.488845+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pkL5Irj4WYU27jziUSgwl1d7d0D.jpg",
+    "genre_ids": [
+      28,
+      53,
+      80
+    ],
+    "id": 34314,
+    "original_language": "en",
+    "original_title": "Turbulence",
+    "overview": "On a flight transporting dangerous convicts, murderer Ryan Weaver manages to break free and cause complete chaos throughout the plane. As various people on board fall victim to Weaver, it is ultimately down to flight attendant Teri Halloran to keep the aircraft from crashing, with on-ground support from an air traffic controller. While Halloran struggles to pilot the plane, Weaver continues to terrorize the surviving members of the crew.",
+    "popularity": 1.414,
+    "poster_path": "/gnsxWkxWHPXMOAzXvS7aKMSKP0N.jpg",
+    "release_date": "1997-01-09",
+    "title": "Turbulence",
+    "video": false,
+    "vote_average": 5.37,
+    "vote_count": 270
+  },
+  "request": {
+    "query": "Turbulence",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pkL5Irj4WYU27jziUSgwl1d7d0D.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 34314,
+        "original_language": "en",
+        "original_title": "Turbulence",
+        "overview": "On a flight transporting dangerous convicts, murderer Ryan Weaver manages to break free and cause complete chaos throughout the plane. As various people on board fall victim to Weaver, it is ultimately down to flight attendant Teri Halloran to keep the aircraft from crashing, with on-ground support from an air traffic controller. While Halloran struggles to pilot the plane, Weaver continues to terrorize the surviving members of the crew.",
+        "popularity": 1.414,
+        "poster_path": "/gnsxWkxWHPXMOAzXvS7aKMSKP0N.jpg",
+        "release_date": "1997-01-09",
+        "title": "Turbulence",
+        "video": false,
+        "vote_average": 5.37,
+        "vote_count": 270
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 399447,
+        "original_language": "en",
+        "original_title": "Turbulence",
+        "overview": "Venture across the threshold of perception--and into a stunning, cyber-generated \"museum of unnatural history.\" From award-winning computer animation visionary Jon McCormack, \"Turbulence\" plunges your senses into a hallucinatory alternate dimension of luminous spaces, incredible \"creatures\" and haunting beauty. The resulting cascade of ever-shifting imagery propels you on an exhilarating journey into a realm of pure, audio-visual fantasy, where computer animated silicon \"life\" evolves right before your eyes! Also includes two animated shorts ENS and TISA.",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1997-05-06",
+        "title": "Turbulence",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

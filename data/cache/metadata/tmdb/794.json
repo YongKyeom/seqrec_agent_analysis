@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:01.371656+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rHqIKBrvmRTExmi7XN31OjRSPKT.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 10660,
+    "original_language": "en",
+    "original_title": "It Could Happen to You",
+    "overview": "Charlie Lang is a simple, kindhearted New York City cop. When he realizes he has no money to tip waitress Yvonne Biasi, Lang offers her half the winnings of his lottery ticket. Amazingly, the ticket happens to be a winner, in the sum of $4 million. True to his word, Lang proceeds to share the prize money with Biasi, which infuriates his greedy wife, Muriel. Not content with the arrangement, Muriel begins scheming to take all the money.",
+    "popularity": 5.1147,
+    "poster_path": "/6UOaeLDOdwwTMQtbl5YL6EGjqy0.jpg",
+    "release_date": "1994-07-16",
+    "title": "It Could Happen to You",
+    "video": false,
+    "vote_average": 6.714,
+    "vote_count": 900
+  },
+  "request": {
+    "query": "It Could Happen to You",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rHqIKBrvmRTExmi7XN31OjRSPKT.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 10660,
+        "original_language": "en",
+        "original_title": "It Could Happen to You",
+        "overview": "Charlie Lang is a simple, kindhearted New York City cop. When he realizes he has no money to tip waitress Yvonne Biasi, Lang offers her half the winnings of his lottery ticket. Amazingly, the ticket happens to be a winner, in the sum of $4 million. True to his word, Lang proceeds to share the prize money with Biasi, which infuriates his greedy wife, Muriel. Not content with the arrangement, Muriel begins scheming to take all the money.",
+        "popularity": 5.1147,
+        "poster_path": "/6UOaeLDOdwwTMQtbl5YL6EGjqy0.jpg",
+        "release_date": "1994-07-16",
+        "title": "It Could Happen to You",
+        "video": false,
+        "vote_average": 6.714,
+        "vote_count": 900
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:08.743579+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hVvW015x8cD2X0KthGovw27EpF2.jpg",
+    "genre_ids": [
+      10402,
+      10749,
+      35
+    ],
+    "id": 2769,
+    "original_language": "en",
+    "original_title": "An American in Paris",
+    "overview": "Jerry Mulligan is an exuberant American expatriate in Paris trying to make a reputation as a painter. His friend Adam is a struggling concert pianist who's a long time associate of a famous French singer, Henri Baurel. A lonely society woman, Milo Roberts, takes Jerry under her wing and supports him, but is interested in more than his art.",
+    "popularity": 2.5441,
+    "poster_path": "/lyDXkvG53ldz6Cf7dbjJl7TaoP5.jpg",
+    "release_date": "1951-09-26",
+    "title": "An American in Paris",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 635
+  },
+  "request": {
+    "query": "An American in Paris",
+    "year": 1951
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hVvW015x8cD2X0KthGovw27EpF2.jpg",
+        "genre_ids": [
+          10402,
+          10749,
+          35
+        ],
+        "id": 2769,
+        "original_language": "en",
+        "original_title": "An American in Paris",
+        "overview": "Jerry Mulligan is an exuberant American expatriate in Paris trying to make a reputation as a painter. His friend Adam is a struggling concert pianist who's a long time associate of a famous French singer, Henri Baurel. A lonely society woman, Milo Roberts, takes Jerry under her wing and supports him, but is interested in more than his art.",
+        "popularity": 2.5441,
+        "poster_path": "/lyDXkvG53ldz6Cf7dbjJl7TaoP5.jpg",
+        "release_date": "1951-09-26",
+        "title": "An American in Paris",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 635
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

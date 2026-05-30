@@ -1,0 +1,163 @@
+{
+  "fetched_at": "2026-03-10T16:20:12.004146+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/agkZziO4ZPAsVfKUrJD68lys08P.jpg",
+    "genre_ids": [
+      14,
+      18,
+      35,
+      10751
+    ],
+    "id": 9598,
+    "original_language": "en",
+    "original_title": "Babe",
+    "overview": "Babe is a little pig who doesn't quite know his place in the world. With a bunch of odd friends, like Ferdinand the duck who thinks he is a rooster and Fly the dog he calls mum, Babe realises that he has the makings to become the greatest sheep pig of all time, and Farmer Hoggett knows it. With the help of the sheep dogs, Babe learns that a pig can be anything that he wants to be.",
+    "popularity": 4.9185,
+    "poster_path": "/zKuQMtnbVTz9DsOnOJmlW71v4qH.jpg",
+    "release_date": "1995-07-18",
+    "title": "Babe",
+    "video": false,
+    "vote_average": 6.262,
+    "vote_count": 3076
+  },
+  "request": {
+    "query": "Babe",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/agkZziO4ZPAsVfKUrJD68lys08P.jpg",
+        "genre_ids": [
+          14,
+          18,
+          35,
+          10751
+        ],
+        "id": 9598,
+        "original_language": "en",
+        "original_title": "Babe",
+        "overview": "Babe is a little pig who doesn't quite know his place in the world. With a bunch of odd friends, like Ferdinand the duck who thinks he is a rooster and Fly the dog he calls mum, Babe realises that he has the makings to become the greatest sheep pig of all time, and Farmer Hoggett knows it. With the help of the sheep dogs, Babe learns that a pig can be anything that he wants to be.",
+        "popularity": 4.9185,
+        "poster_path": "/zKuQMtnbVTz9DsOnOJmlW71v4qH.jpg",
+        "release_date": "1995-07-18",
+        "title": "Babe",
+        "video": false,
+        "vote_average": 6.262,
+        "vote_count": 3076
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iFl8eN4vWcMNNozmJk8E7cLgeT9.jpg",
+        "genre_ids": [
+          18,
+          36,
+          35
+        ],
+        "id": 11832,
+        "original_language": "da",
+        "original_title": "Babettes gæstebud",
+        "overview": "A French housekeeper with a mysterious past brings quiet revolution in the form of one exquisite meal to a circle of starkly pious villagers in late 19th century Denmark.",
+        "popularity": 2.2879,
+        "poster_path": "/3ibptSbnAHd0SUBnOKapNZQBpCl.jpg",
+        "release_date": "1987-08-11",
+        "title": "Babette's Feast",
+        "video": false,
+        "vote_average": 7.205,
+        "vote_count": 437
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 813572,
+        "original_language": "en",
+        "original_title": "Dear Babe",
+        "overview": "Filmmaker Rosanne Ehrlich unearths hundreds of letters her father wrote her mother while he was away from home, fighting in WWII, and shares them in this documentary that blends narration with, archival footage.",
+        "popularity": 0.0613,
+        "poster_path": null,
+        "release_date": "1995-09-29",
+        "title": "Dear Babe",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gv3oT1AA4MKW4FZqY2bxPC9nBp0.jpg",
+        "genre_ids": [
+          878
+        ],
+        "id": 49595,
+        "original_language": "en",
+        "original_title": "Beach Babes 2: Cave Girl Island",
+        "overview": "The Beach Babes are back... and better than ever! Attempting to return to their home planet, Xena, once again, crash lands the T-Bird ship - this time on a primitive island full of naughty nubile natives. Chased by rampaging dinosaurs and pursued by the evil megalomaniac, James T. Renford II, and his wise-cracking sidekick, Gund, the stranded space sirens have the island rockin'. In an effort to help out the hot heroines, one of the girl's pumped-up playmates rewires Renford's computers which accidentally sets off a chain reaction that will cause the island to explode in an ultimate cosmic climax!",
+        "popularity": 0.6145,
+        "poster_path": "/g43FQI73aX8PcUslyilVZsmiXmn.jpg",
+        "release_date": "1995-12-02",
+        "title": "Beach Babes 2: Cave Girl Island",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1626218,
+        "original_language": "en",
+        "original_title": "Busty Babes",
+        "overview": "Meet Devin DeRay up close and nude! Once again, Napali Video brings you a bevy of slim, full-breasted beauties in the \"Bust Entertainment\" money can buy! This time, the sensational Devin DeRay headlines our top-heavy cast. Here is the fantasy girl we have all dreamed about!",
+        "popularity": 0.0256,
+        "poster_path": "/kZdMVk6EM6j31BS4rpruZheIRy1.jpg",
+        "release_date": "1995-01-01",
+        "title": "Busty Babes",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1568556,
+        "original_language": "en",
+        "original_title": "Babes, Bikes & Beyond",
+        "overview": "babes, bikes & beyond",
+        "popularity": 0.2425,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Babes, Bikes & Beyond",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1303806,
+        "original_language": "en",
+        "original_title": "Electric Blue Special: Hottest Asian Babes 5",
+        "overview": "Electric Blue's Hottest Asian Babes, Volume 5",
+        "popularity": 0.0545,
+        "poster_path": "/szQnP6CC8RNEcNYZ1DTGfXIR0vc.jpg",
+        "release_date": "1995-01-01",
+        "title": "Electric Blue Special: Hottest Asian Babes 5",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "status": "matched"
+}

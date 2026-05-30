@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:52.979509+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nbvREKIjX16mwNZtFqAoQTTHPnQ.jpg",
+    "genre_ids": [
+      35,
+      9648,
+      80
+    ],
+    "id": 3049,
+    "original_language": "en",
+    "original_title": "Ace Ventura: Pet Detective",
+    "overview": "He's Ace Ventura: Pet Detective. The Ace is on the case to find the Miami Dolphins' missing mascot and quarterback Dan Marino. He goes eyeball to eyeball with a man-eating shark, stakes out the Miami Dolphins and woos and wows the ladies. Whether he's undercover, under fire or underwater, he always gets his man… or beast!",
+    "popularity": 12.5547,
+    "poster_path": "/pqiRuETmuSybfnVZ7qyeoXhQyN1.jpg",
+    "release_date": "1994-02-04",
+    "title": "Ace Ventura: Pet Detective",
+    "video": false,
+    "vote_average": 6.573,
+    "vote_count": 6264
+  },
+  "request": {
+    "query": "Ace Ventura: Pet Detective",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nbvREKIjX16mwNZtFqAoQTTHPnQ.jpg",
+        "genre_ids": [
+          35,
+          9648,
+          80
+        ],
+        "id": 3049,
+        "original_language": "en",
+        "original_title": "Ace Ventura: Pet Detective",
+        "overview": "He's Ace Ventura: Pet Detective. The Ace is on the case to find the Miami Dolphins' missing mascot and quarterback Dan Marino. He goes eyeball to eyeball with a man-eating shark, stakes out the Miami Dolphins and woos and wows the ladies. Whether he's undercover, under fire or underwater, he always gets his man… or beast!",
+        "popularity": 12.5547,
+        "poster_path": "/pqiRuETmuSybfnVZ7qyeoXhQyN1.jpg",
+        "release_date": "1994-02-04",
+        "title": "Ace Ventura: Pet Detective",
+        "video": false,
+        "vote_average": 6.573,
+        "vote_count": 6264
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

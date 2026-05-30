@@ -1,0 +1,107 @@
+{
+  "fetched_at": "2026-03-10T14:26:34.318572+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9hbzM2xI6y4qhvtnC3YLxsoayBb.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 31465,
+    "original_language": "en",
+    "original_title": "Traveller",
+    "overview": "A young man, Pat, visits the clan of gypsy-like grifters (Irish Travellers) in rural North Carolina from whom he is descended. He is at first rejected, but cousin Bokky takes him on as an apprentice. Pat learns the game while Bokky falls in love and desires a different life.",
+    "popularity": 0.6282,
+    "poster_path": "/sgRravjx1m3guWa9otsizIbEJXx.jpg",
+    "release_date": "1997-04-18",
+    "title": "Traveller",
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 36
+  },
+  "request": {
+    "query": "Traveller",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9hbzM2xI6y4qhvtnC3YLxsoayBb.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 31465,
+        "original_language": "en",
+        "original_title": "Traveller",
+        "overview": "A young man, Pat, visits the clan of gypsy-like grifters (Irish Travellers) in rural North Carolina from whom he is descended. He is at first rejected, but cousin Bokky takes him on as an apprentice. Pat learns the game while Bokky falls in love and desires a different life.",
+        "popularity": 0.6282,
+        "poster_path": "/sgRravjx1m3guWa9otsizIbEJXx.jpg",
+        "release_date": "1997-04-18",
+        "title": "Traveller",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 36
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 476297,
+        "original_language": "fa",
+        "original_title": "مسافر جنوب",
+        "overview": "In this upbeat Iranian drama, Reza, a selfless boy, sacrifices his vacation to look after an elderly woman he met while aboard an overnight trainride to Tehran. The poor lady is upset for someone has stolen her jewels and money. The boy feels protective and insists that he help her to the Tehran airport. While there, the woman has a small heart attack and is taken to the hospital. Meanwhile Reza, who discovers that the aunt he was supposed to visit and vacation with has left without him, ends up spending the night in the hospital. The next day, Reza roams the city in search of enough money to help his new friend afford her operation.",
+        "popularity": 0.0362,
+        "poster_path": "/k9fSdB3fUyOAbuynELuqM4GG1LS.jpg",
+        "release_date": "1997-12-31",
+        "title": "The Traveler from the South",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bgoeWIDk4Grlyyt7pdty56Uz8TJ.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 28978,
+        "original_language": "en",
+        "original_title": "The Circus",
+        "overview": "Charlie, a wandering tramp, becomes a circus handyman - soon the star of the show - and falls in love with the circus owner's stepdaughter.",
+        "popularity": 2.0004,
+        "poster_path": "/3FywbVq2qGqbYHPCy2NJcOf0gmp.jpg",
+        "release_date": "1928-01-06",
+        "title": "The Circus",
+        "video": false,
+        "vote_average": 7.938,
+        "vote_count": 876
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/j7hiy5Qm5OTqwma5Q9T36pDJqHQ.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 1061249,
+        "original_language": "en",
+        "original_title": "El Caminante",
+        "overview": "The inhabitants of a Spanish village gather for the visit of a death defying tightrope walker. He comes with his own attractive aura of danger and drama, and the crowd are not disappointed. Animated in a sketchy style on paper, this film powerfully uses the graphic freedom of this technique to select and embellish, to swoop and wander around the village. Austere sound effects and an Albeniz guitar piece are used to heighten this charmingly modest drama in which ordinary things – a hammer driving a nail, a flock of birds wheeling in the sky – are given their due.",
+        "popularity": 0.0461,
+        "poster_path": "/vD8Ag1dEKdBiGokD6isiaLUJtKw.jpg",
+        "release_date": "1997-01-01",
+        "title": "El Caminante",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

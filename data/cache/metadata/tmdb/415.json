@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:18.243246+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iRAYVV9JGz7aDNa5wXL5pkw4JrE.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      37
+    ],
+    "id": 18660,
+    "original_language": "en",
+    "original_title": "The Apple Dumpling Gang",
+    "overview": "A roving bachelor gets saddled with three children and a wealth of trouble when the youngsters stumble upon a huge gold nugget. They join forces with two bumbling outlaws to fend off the greedy townspeople and soon find themselves facing a surly gang of sharpshooters.",
+    "popularity": 0.9243,
+    "poster_path": "/cSbRtW2rSpz6AxS4BwtunpFHma.jpg",
+    "release_date": "1975-07-01",
+    "title": "The Apple Dumpling Gang",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 129
+  },
+  "request": {
+    "query": "The Apple Dumpling Gang",
+    "year": 1975
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iRAYVV9JGz7aDNa5wXL5pkw4JrE.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          37
+        ],
+        "id": 18660,
+        "original_language": "en",
+        "original_title": "The Apple Dumpling Gang",
+        "overview": "A roving bachelor gets saddled with three children and a wealth of trouble when the youngsters stumble upon a huge gold nugget. They join forces with two bumbling outlaws to fend off the greedy townspeople and soon find themselves facing a surly gang of sharpshooters.",
+        "popularity": 0.9243,
+        "poster_path": "/cSbRtW2rSpz6AxS4BwtunpFHma.jpg",
+        "release_date": "1975-07-01",
+        "title": "The Apple Dumpling Gang",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 129
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

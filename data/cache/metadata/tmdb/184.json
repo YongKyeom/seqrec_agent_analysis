@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:22:48.042530+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Army of Darkness",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5RPXs9g0sZ9Woo4pNLxdXdge7tc.jpg",
+        "genre_ids": [
+          14,
+          27,
+          35
+        ],
+        "id": 766,
+        "original_language": "en",
+        "original_title": "Army of Darkness",
+        "overview": "Ash, a handsome, shotgun-toting, chainsaw-armed department store clerk, is time warped backwards into England's Dark Ages, where he romances a beauty and faces legions of the undead.",
+        "popularity": 4.9468,
+        "poster_path": "/xsgTuAtR2zSH8Umg3jWZcZjlDpe.jpg",
+        "release_date": "1992-10-31",
+        "title": "Army of Darkness",
+        "video": false,
+        "vote_average": 7.26,
+        "vote_count": 3450
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:22:06.268214+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iWoQUcMpEZlq5yAALb08LtACr9.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 14289,
+    "original_language": "en",
+    "original_title": "Fire Down Below",
+    "overview": "When an EPA representative is murdered in a small Appalachian community, EPA undercover agent Jack Taggart is sent in—posing as a handyman working with a Christian relief agency—to determine what happened.",
+    "popularity": 5.7447,
+    "poster_path": "/nflONy2WMEui7uCGCAtkD1r9vnl.jpg",
+    "release_date": "1997-09-05",
+    "title": "Fire Down Below",
+    "video": false,
+    "vote_average": 5.755,
+    "vote_count": 387
+  },
+  "request": {
+    "query": "Fire Down Below",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iWoQUcMpEZlq5yAALb08LtACr9.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 14289,
+        "original_language": "en",
+        "original_title": "Fire Down Below",
+        "overview": "When an EPA representative is murdered in a small Appalachian community, EPA undercover agent Jack Taggart is sent in—posing as a handyman working with a Christian relief agency—to determine what happened.",
+        "popularity": 5.7447,
+        "poster_path": "/nflONy2WMEui7uCGCAtkD1r9vnl.jpg",
+        "release_date": "1997-09-05",
+        "title": "Fire Down Below",
+        "video": false,
+        "vote_average": 5.755,
+        "vote_count": 387
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

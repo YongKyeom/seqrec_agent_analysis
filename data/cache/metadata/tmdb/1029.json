@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:22:07.316548+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8zO4AoxU7pzH8PRjDl1phWwLuVm.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 19326,
+    "original_language": "en",
+    "original_title": "Jury Duty",
+    "overview": "When jobless Tommy Collins discovers that sequestered jurors earn free room and board as well as $5-a-day, he gets himself assigned to a jury in a murder trial. Once there, he does everything he can to prolong the trial and deliberations and make the sequestration more comfortable for himself.",
+    "popularity": 2.8237,
+    "poster_path": "/DbKQDPqBE4kCaePj4CHu6r3ZAb.jpg",
+    "release_date": "1995-04-12",
+    "title": "Jury Duty",
+    "video": false,
+    "vote_average": 4.35,
+    "vote_count": 127
+  },
+  "request": {
+    "query": "Jury Duty",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8zO4AoxU7pzH8PRjDl1phWwLuVm.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 19326,
+        "original_language": "en",
+        "original_title": "Jury Duty",
+        "overview": "When jobless Tommy Collins discovers that sequestered jurors earn free room and board as well as $5-a-day, he gets himself assigned to a jury in a murder trial. Once there, he does everything he can to prolong the trial and deliberations and make the sequestration more comfortable for himself.",
+        "popularity": 2.8237,
+        "poster_path": "/DbKQDPqBE4kCaePj4CHu6r3ZAb.jpg",
+        "release_date": "1995-04-12",
+        "title": "Jury Duty",
+        "video": false,
+        "vote_average": 4.35,
+        "vote_count": 127
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

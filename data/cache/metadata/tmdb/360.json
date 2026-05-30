@@ -1,0 +1,70 @@
+{
+  "fetched_at": "2026-03-10T14:24:42.088666+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      99
+    ],
+    "id": 251481,
+    "original_language": "en",
+    "original_title": "Wonderland",
+    "overview": "Welcome to Levittown, New York - America's first cookie-cutter community. From wife-swapping to bomb shelters, to flag burning, Wonderland takes a hilarious and unforgettable look at life in a town where thousands of identical-looking houses were assigned to their residents in alphabetical order.",
+    "popularity": 0.3728,
+    "poster_path": "/5J88upbkt7xKMwjRCi7plEpfLSR.jpg",
+    "release_date": "1997-10-17",
+    "title": "Wonderland",
+    "video": false,
+    "vote_average": 7.5,
+    "vote_count": 2
+  },
+  "request": {
+    "query": "Wonderland",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 251481,
+        "original_language": "en",
+        "original_title": "Wonderland",
+        "overview": "Welcome to Levittown, New York - America's first cookie-cutter community. From wife-swapping to bomb shelters, to flag burning, Wonderland takes a hilarious and unforgettable look at life in a town where thousands of identical-looking houses were assigned to their residents in alphabetical order.",
+        "popularity": 0.3728,
+        "poster_path": "/5J88upbkt7xKMwjRCi7plEpfLSR.jpg",
+        "release_date": "1997-10-17",
+        "title": "Wonderland",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 864171,
+        "original_language": "ja",
+        "original_title": "不思議の国のゲイたち",
+        "overview": "Kiyomi Ito, an actress who has appeared in and been involved with many gay movies, Keiko Sorbonne, a manga artist who is charismatic and popular in the subculture world and has published many books about gay stories, and Kyoko Godai, a successful screenwriter who has written many screenplays for gay movies, have taken up the megaphone for this unique omnibus gay movie! The film features a wide variety of characters, including beautiful boys, fat men, and old men, as only an omnibus can!",
+        "popularity": 5.7649,
+        "poster_path": "/pbKSN0A3gOQp7C5SoLZqTDIU6SF.jpg",
+        "release_date": "1997-03-07",
+        "title": "Gays in Wonderland",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

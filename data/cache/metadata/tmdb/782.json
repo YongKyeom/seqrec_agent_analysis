@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:55.122654+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eixQk0rpDH3vYamqWw4Bvu3Y635.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 47504,
+    "original_language": "en",
+    "original_title": "Little Odessa",
+    "overview": "Long separated from his family, hitman Joshua returns to Brighton Beach for a contract killing for the Russian Mafia. His abusive father, Arkady, banned him from returning after Joshua committed his first murder. He takes up residence in a hotel, and soon everyone knows he has returned. He goes home to visit his dying mother, Irina, and prepares for the assassination, getting drawn back into the criminal community he left behind.",
+    "popularity": 1.236,
+    "poster_path": "/80zDn3oanRMWDSDX1cPKZVIi8OO.jpg",
+    "release_date": "1994-10-28",
+    "title": "Little Odessa",
+    "video": false,
+    "vote_average": 6.413,
+    "vote_count": 230
+  },
+  "request": {
+    "query": "Little Odessa",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eixQk0rpDH3vYamqWw4Bvu3Y635.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 47504,
+        "original_language": "en",
+        "original_title": "Little Odessa",
+        "overview": "Long separated from his family, hitman Joshua returns to Brighton Beach for a contract killing for the Russian Mafia. His abusive father, Arkady, banned him from returning after Joshua committed his first murder. He takes up residence in a hotel, and soon everyone knows he has returned. He goes home to visit his dying mother, Irina, and prepares for the assassination, getting drawn back into the criminal community he left behind.",
+        "popularity": 1.236,
+        "poster_path": "/80zDn3oanRMWDSDX1cPKZVIi8OO.jpg",
+        "release_date": "1994-10-28",
+        "title": "Little Odessa",
+        "video": false,
+        "vote_average": 6.413,
+        "vote_count": 230
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

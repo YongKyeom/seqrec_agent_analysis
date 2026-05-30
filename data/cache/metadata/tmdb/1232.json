@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:55.167727+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tIj48gA5trtzHv5onQd5HpC5pmS.jpg",
+    "genre_ids": [
+      10402,
+      99
+    ],
+    "id": 10174,
+    "original_language": "en",
+    "original_title": "Madonna: Truth or Dare",
+    "overview": "From the rains of Japan, through threats of arrest for 'public indecency' in Canada, and a birthday tribute to her father in Detroit, this documentary follows Madonna on her 1990 'Blond Ambition' concert tour. Filmed in black and white, with the concert pieces in glittering MTV color, it is an intimate look at the work of the icon, from a prayer circle before each performance to bed games with the dance troupe afterwards.",
+    "popularity": 1.1095,
+    "poster_path": "/kJHCqwDgS9MEhdChIkGn7QAUoyL.jpg",
+    "release_date": "1991-05-10",
+    "title": "Madonna: Truth or Dare",
+    "video": false,
+    "vote_average": 6.22,
+    "vote_count": 164
+  },
+  "request": {
+    "query": "Madonna: Truth or Dare",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tIj48gA5trtzHv5onQd5HpC5pmS.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 10174,
+        "original_language": "en",
+        "original_title": "Madonna: Truth or Dare",
+        "overview": "From the rains of Japan, through threats of arrest for 'public indecency' in Canada, and a birthday tribute to her father in Detroit, this documentary follows Madonna on her 1990 'Blond Ambition' concert tour. Filmed in black and white, with the concert pieces in glittering MTV color, it is an intimate look at the work of the icon, from a prayer circle before each performance to bed games with the dance troupe afterwards.",
+        "popularity": 1.1095,
+        "poster_path": "/kJHCqwDgS9MEhdChIkGn7QAUoyL.jpg",
+        "release_date": "1991-05-10",
+        "title": "Madonna: Truth or Dare",
+        "video": false,
+        "vote_average": 6.22,
+        "vote_count": 164
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

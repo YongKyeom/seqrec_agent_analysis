@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:36.406019+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jM486vasW37coo58V7siUPEZKco.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      10752
+    ],
+    "id": 38251,
+    "original_language": "it",
+    "original_title": "Mediterraneo",
+    "overview": "Greek Sea, World War II. An Italian ship leaves a handful of soldiers in a little island; their mission is to spot enemy ships and to hold the island in case of attack. The village of the island seems abandoned and there isn't a single enemy in sight, so the soldiers begin to relax a little. Things change when their ship is hit and destroyed by the enemy, and the soldiers find themselves abandoned there.",
+    "popularity": 1.0478,
+    "poster_path": "/omFU47TZSR7xAAZcDHKM48SmVwe.jpg",
+    "release_date": "1991-02-02",
+    "title": "Mediterraneo",
+    "video": false,
+    "vote_average": 7.622,
+    "vote_count": 1051
+  },
+  "request": {
+    "query": "Mediterraneo",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jM486vasW37coo58V7siUPEZKco.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          10752
+        ],
+        "id": 38251,
+        "original_language": "it",
+        "original_title": "Mediterraneo",
+        "overview": "Greek Sea, World War II. An Italian ship leaves a handful of soldiers in a little island; their mission is to spot enemy ships and to hold the island in case of attack. The village of the island seems abandoned and there isn't a single enemy in sight, so the soldiers begin to relax a little. Things change when their ship is hit and destroyed by the enemy, and the soldiers find themselves abandoned there.",
+        "popularity": 1.0478,
+        "poster_path": "/omFU47TZSR7xAAZcDHKM48SmVwe.jpg",
+        "release_date": "1991-02-02",
+        "title": "Mediterraneo",
+        "video": false,
+        "vote_average": 7.622,
+        "vote_count": 1051
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

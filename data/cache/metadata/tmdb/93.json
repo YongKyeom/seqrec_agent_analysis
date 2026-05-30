@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:21:30.070634+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Welcome to the Dollhouse",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cmD7smdQnflmpthFDjSArI2jKZF.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 11446,
+        "original_language": "en",
+        "original_title": "Welcome to the Dollhouse",
+        "overview": "An unattractive 7th grader struggles to cope with suburban life as the middle child with inattentive parents and bullies at school.",
+        "popularity": 1.0001,
+        "poster_path": "/fsMMOVto87pvUQyozOF9CaT9aMR.jpg",
+        "release_date": "1996-03-22",
+        "title": "Welcome to the Dollhouse",
+        "video": false,
+        "vote_average": 7.065,
+        "vote_count": 492
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

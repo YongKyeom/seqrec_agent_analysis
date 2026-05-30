@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-03-10T16:21:31.646503+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Some Folks Call It a Sling Blade",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [],
+    "total_pages": 1,
+    "total_results": 0
+  },
+  "status": "no_match"
+}

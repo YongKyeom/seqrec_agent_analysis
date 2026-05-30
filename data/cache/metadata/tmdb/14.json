@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:21:51.633348+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Postino, Il",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/32pvxFiXNo2TdNpBiuHN8k2Mr4K.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 11010,
+        "original_language": "it",
+        "original_title": "Il postino",
+        "overview": "Simple Italian postman learns to love poetry while delivering mail to a famous poet; he uses this to woo local beauty Beatrice.",
+        "popularity": 1.1061,
+        "poster_path": "/cUaCpjVDefYShKyLmkcDsiPaBHn.jpg",
+        "release_date": "1994-09-22",
+        "title": "The Postman",
+        "video": false,
+        "vote_average": 7.918,
+        "vote_count": 1200
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nd6CVurZnDebDXYOuWI5eNjnFLb.jpg",
+        "genre_ids": [
+          80,
+          10749,
+          18,
+          53
+        ],
+        "id": 11027,
+        "original_language": "en",
+        "original_title": "The Postman Always Rings Twice",
+        "overview": "The sensuous wife of a lunch wagon proprietor and a rootless drifter begin a sordidly steamy affair and conspire to murder her Greek husband.",
+        "popularity": 1.8266,
+        "poster_path": "/k52pPgVOHPwjIyMdvNZZi3Z7zFR.jpg",
+        "release_date": "1981-03-20",
+        "title": "The Postman Always Rings Twice",
+        "video": false,
+        "vote_average": 6.495,
+        "vote_count": 548
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

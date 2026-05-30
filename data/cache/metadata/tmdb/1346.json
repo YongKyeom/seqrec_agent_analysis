@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:20:45.149330+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Dingo",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4YZmydPOQrF8D1oRVbRclEmwXAe.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751
+        ],
+        "id": 883720,
+        "original_language": "fr",
+        "original_title": "Dingo aux jeux olympiques",
+        "overview": "A French TV special detailing the history of the Olympic Games through Disney's most athletic oddball, Goofy, with clips from classic shorts interspersed.",
+        "popularity": 0.3208,
+        "poster_path": "/9StVB5XXizi2fIF2tWK5mCVyiFw.jpg",
+        "release_date": "1992-02-01",
+        "title": "Goofy at the Olympic Games",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 368995,
+        "original_language": "en",
+        "original_title": "Oondamooroo: A Profile of Ernie Dingo",
+        "overview": "Documentary on Australian actor Ernie Dingo. As an actor, Ernie Dingo has played many parts, but many people see his major achievement as being a role model for other Aborigines. This film traces the life of the WA actor from his birth in a corrugated iron shed on Bullado station to early childhood in Mullewa, and his high school years in Geraldton to the beginning of his acting career.",
+        "popularity": 0.1624,
+        "poster_path": "/q85AFubOyksagRyfr2S9RyVaS6Q.jpg",
+        "release_date": "1992-11-01",
+        "title": "Oondamooroo",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4FY9t34ZluYoVc9Q6uL82aqu6qB.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          35
+        ],
+        "id": 26988,
+        "original_language": "en",
+        "original_title": "Goof Troop Christmas",
+        "overview": "Big-hearted Goofy tries to go all out to give Max a great Christmas but as usual catastrophe follows Goofy's intentions. Excellent Christmas message of Family, Friends and Love conveyed.",
+        "popularity": 0.5505,
+        "poster_path": "/bj1AK4JLOjOveMZe6KcIyIYx7m9.jpg",
+        "release_date": "1992-12-05",
+        "title": "Goof Troop Christmas",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "no_match"
+}

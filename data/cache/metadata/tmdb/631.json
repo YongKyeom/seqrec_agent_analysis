@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:18:26.181427+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k4ZrvqTWADP1nzgXNSKDNk4xOEB.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 11386,
+    "original_language": "en",
+    "original_title": "The Crying Game",
+    "overview": "Irish Republican Army member Fergus forms an unexpected bond with Jody, a kidnapped British soldier in his custody, despite the warnings of fellow IRA members Jude and Maguire. Jody makes Fergus promise he'll visit his girlfriend, Dil, in London, and when Fergus flees to the city, he seeks her out. Hounded by his former IRA colleagues, he finds himself increasingly drawn to the enigmatic, and surprising, Dil.",
+    "popularity": 2.2785,
+    "poster_path": "/ynEfiiwS0dosbPjzGqBLo7FXMlD.jpg",
+    "release_date": "1992-09-02",
+    "title": "The Crying Game",
+    "video": false,
+    "vote_average": 6.846,
+    "vote_count": 834
+  },
+  "request": {
+    "query": "The Crying Game",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k4ZrvqTWADP1nzgXNSKDNk4xOEB.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 11386,
+        "original_language": "en",
+        "original_title": "The Crying Game",
+        "overview": "Irish Republican Army member Fergus forms an unexpected bond with Jody, a kidnapped British soldier in his custody, despite the warnings of fellow IRA members Jude and Maguire. Jody makes Fergus promise he'll visit his girlfriend, Dil, in London, and when Fergus flees to the city, he seeks her out. Hounded by his former IRA colleagues, he finds himself increasingly drawn to the enigmatic, and surprising, Dil.",
+        "popularity": 2.2785,
+        "poster_path": "/ynEfiiwS0dosbPjzGqBLo7FXMlD.jpg",
+        "release_date": "1992-09-02",
+        "title": "The Crying Game",
+        "video": false,
+        "vote_average": 6.846,
+        "vote_count": 834
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 1214190,
+        "original_language": "en",
+        "original_title": "The Crying Game",
+        "overview": "Roy Brush has aspirations to be a great footballer and this seems likely when he scores for England in the European Cup Final. To add to this he becomes a national hero, having seemingly saved a young lad from drowning. But Roy has a secret - he is gay - and the editor of the scurrilous 'Scum' tabloid is making it his business to out him. However, with the help of his manager, Roy can triumph at an inspirational climactic football match, where his tears touch the heart of the nation - and pundit Jimmy Twizzle gets very high on mushroom tea.",
+        "popularity": 0.599,
+        "poster_path": "/pegssPtKKvk2tOOE2XfH8wY13lU.jpg",
+        "release_date": "1992-05-05",
+        "title": "The Crying Game",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

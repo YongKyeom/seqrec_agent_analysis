@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:53.761494+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bMYcQ5l9AxLSgXwP8ImqqqtYKkN.jpg",
+    "genre_ids": [
+      878,
+      27,
+      18
+    ],
+    "id": 17991,
+    "original_language": "ja",
+    "original_title": "鉄男II BODY HAMMER",
+    "overview": "A Japanese salaryman finds his body transforming into a weapon through sheer rage after his son is kidnapped by a gang of violent thugs.",
+    "popularity": 1.0336,
+    "poster_path": "/w2We4S0SmRP72BKpvtOfyu9cF6H.jpg",
+    "release_date": "1992-10-03",
+    "title": "Tetsuo II: Body Hammer",
+    "video": false,
+    "vote_average": 6.2,
+    "vote_count": 132
+  },
+  "request": {
+    "query": "Tetsuo II: Body Hammer",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bMYcQ5l9AxLSgXwP8ImqqqtYKkN.jpg",
+        "genre_ids": [
+          878,
+          27,
+          18
+        ],
+        "id": 17991,
+        "original_language": "ja",
+        "original_title": "鉄男II BODY HAMMER",
+        "overview": "A Japanese salaryman finds his body transforming into a weapon through sheer rage after his son is kidnapped by a gang of violent thugs.",
+        "popularity": 1.0336,
+        "poster_path": "/w2We4S0SmRP72BKpvtOfyu9cF6H.jpg",
+        "release_date": "1992-10-03",
+        "title": "Tetsuo II: Body Hammer",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 132
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

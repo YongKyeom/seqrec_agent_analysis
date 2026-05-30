@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:20:06.196515+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Contempt (Mépris, Le)",
+    "year": 1963
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qBpRJrbaofPzb9pwgi5LiuNDLmM.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 266,
+        "original_language": "fr",
+        "original_title": "Le Mépris",
+        "overview": "A philistine in the art film business, Jeremy Prokosch is a producer unhappy with the work of his director. Prokosch has hired Fritz Lang to direct an adaptation of \"The Odyssey,\" but when it seems that the legendary filmmaker is making a picture destined to bomb at the box office, he brings in a screenwriter to energize the script. The professional intersects with the personal when a rift develops between the writer and his wife.",
+        "popularity": 9.1117,
+        "poster_path": "/kNElbRcp4Qz6wmJ9kH5vdY004Hq.jpg",
+        "release_date": "1963-10-29",
+        "title": "Contempt",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 939
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:01.677783+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nT6udCjGaYih9VUZQU7xnwX99RK.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 8583,
+    "original_language": "en",
+    "original_title": "Dangerous Beauty",
+    "overview": "Veronica is brilliant, gifted and beautiful, but the handsome aristocrat she loves, Marco Venier, cannot marry her because she is penniless and of questionable family. So Veronica's mother, Paola, teaches her to become a courtesan, one of the exotic companions favored by the richest and most powerful Venetian men. Veronica courageously uses her charms to change destiny -- and to give herself a chance at true love.",
+    "popularity": 5.7272,
+    "poster_path": "/7uHX8qIr8VYPwdpVv4TCjXcVxDo.jpg",
+    "release_date": "1998-02-20",
+    "title": "Dangerous Beauty",
+    "video": false,
+    "vote_average": 7.033,
+    "vote_count": 291
+  },
+  "request": {
+    "query": "Dangerous Beauty",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nT6udCjGaYih9VUZQU7xnwX99RK.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 8583,
+        "original_language": "en",
+        "original_title": "Dangerous Beauty",
+        "overview": "Veronica is brilliant, gifted and beautiful, but the handsome aristocrat she loves, Marco Venier, cannot marry her because she is penniless and of questionable family. So Veronica's mother, Paola, teaches her to become a courtesan, one of the exotic companions favored by the richest and most powerful Venetian men. Veronica courageously uses her charms to change destiny -- and to give herself a chance at true love.",
+        "popularity": 5.7272,
+        "poster_path": "/7uHX8qIr8VYPwdpVv4TCjXcVxDo.jpg",
+        "release_date": "1998-02-20",
+        "title": "Dangerous Beauty",
+        "video": false,
+        "vote_average": 7.033,
+        "vote_count": 291
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

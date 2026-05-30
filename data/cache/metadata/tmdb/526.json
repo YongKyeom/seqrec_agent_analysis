@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:26:29.551783+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sU3gFo7Gn67zjtKXIvzJ4omcUbH.jpg",
+    "genre_ids": [
+      36,
+      18,
+      12
+    ],
+    "id": 665,
+    "original_language": "en",
+    "original_title": "Ben-Hur",
+    "overview": "In 26 AD, Judah Ben-Hur, a Jew in ancient Judea, opposes the occupying Roman empire.  Falsely accused by a Roman childhood friend-turned-overlord of trying to kill the Roman governor, he is put into slavery and his mother and sister are taken away as prisoners.",
+    "popularity": 8.7806,
+    "poster_path": "/m4WQ1dBIrEIHZNCoAjdpxwSKWyH.jpg",
+    "release_date": "1959-11-18",
+    "title": "Ben-Hur",
+    "video": false,
+    "vote_average": 7.879,
+    "vote_count": 3063
+  },
+  "request": {
+    "query": "Ben-Hur",
+    "year": 1959
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sU3gFo7Gn67zjtKXIvzJ4omcUbH.jpg",
+        "genre_ids": [
+          36,
+          18,
+          12
+        ],
+        "id": 665,
+        "original_language": "en",
+        "original_title": "Ben-Hur",
+        "overview": "In 26 AD, Judah Ben-Hur, a Jew in ancient Judea, opposes the occupying Roman empire.  Falsely accused by a Roman childhood friend-turned-overlord of trying to kill the Roman governor, he is put into slavery and his mother and sister are taken away as prisoners.",
+        "popularity": 8.7806,
+        "poster_path": "/m4WQ1dBIrEIHZNCoAjdpxwSKWyH.jpg",
+        "release_date": "1959-11-18",
+        "title": "Ben-Hur",
+        "video": false,
+        "vote_average": 7.879,
+        "vote_count": 3063
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1454831,
+        "original_language": "en",
+        "original_title": "Ben-Hurry",
+        "overview": "Ben-Hurry (1959) dir. Richard Fontaine  Apollo Films/Zenith Pictures/R.A. Enterprises  made at AMG Studios (Bob Mizer's Athletic Model Guild)  starring: Alan Parker, Bruce Reed and Joe Leitel  \"A comedy about three movie extras and the troubles each one gets into on the movie set of a six million dollar movie production.\"  via: Richard Fontaine's Days of Greek Gods (2011)  The Bob Mizer Foundation film archive:  https://www.posingstrap.tv/videos/ra34-dvd21  http://www.bobmizer.org/",
+        "popularity": 0.0286,
+        "poster_path": null,
+        "release_date": "1959-01-01",
+        "title": "Ben-Hurry",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

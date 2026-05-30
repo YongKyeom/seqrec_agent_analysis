@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:19:49.890749+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qGW0LutVJfqEkBGooJj3w9ngLV8.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10751,
+      10749
+    ],
+    "id": 25969,
+    "original_language": "en",
+    "original_title": "Angus",
+    "overview": "Angus is a large, pathetic 14-year-old whose thoughts are most often filled with the image of only one girl, Melissa Lefevre. Angus is shy and thinks that he has no chance of ever 'getting' her. Being especially uncool, he is incredibly surprised (along with the rest of the school) that he is chosen to dance with her at the Winter Ball. The only one not surprised is the cool kid who set him up to fail, but Angus' best friend is going to help him win the heart of Melissa by developing a new look for him",
+    "popularity": 3.7993,
+    "poster_path": "/x1Py4TB8Y0Wx9IZ62derpSDqwjd.jpg",
+    "release_date": "1995-09-15",
+    "title": "Angus",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 95
+  },
+  "request": {
+    "query": "Angus",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qGW0LutVJfqEkBGooJj3w9ngLV8.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751,
+          10749
+        ],
+        "id": 25969,
+        "original_language": "en",
+        "original_title": "Angus",
+        "overview": "Angus is a large, pathetic 14-year-old whose thoughts are most often filled with the image of only one girl, Melissa Lefevre. Angus is shy and thinks that he has no chance of ever 'getting' her. Being especially uncool, he is incredibly surprised (along with the rest of the school) that he is chosen to dance with her at the Winter Ball. The only one not surprised is the cool kid who set him up to fail, but Angus' best friend is going to help him win the heart of Melissa by developing a new look for him",
+        "popularity": 3.7993,
+        "poster_path": "/x1Py4TB8Y0Wx9IZ62derpSDqwjd.jpg",
+        "release_date": "1995-09-15",
+        "title": "Angus",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 95
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1009195,
+        "original_language": "en",
+        "original_title": "Angus Mustang",
+        "overview": "A short trip around, like a poem or a nostalgia for what you never had or knew anything about. We pick up speed around the equator. ANGUS MUSTANG is paralleling different travels, the physicality of travel pointed to, most clearly in the soundtrack and the pacing of the film, with the referees of travel's many orphans springing through the implied history.",
+        "popularity": 0.0071,
+        "poster_path": null,
+        "release_date": "1995-09-15",
+        "title": "Angus Mustang",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

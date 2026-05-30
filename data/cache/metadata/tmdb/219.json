@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:23:10.642950+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nzSjTiecdosBfwMGAdpt9CxltCI.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 377,
+    "original_language": "en",
+    "original_title": "A Nightmare on Elm Street",
+    "overview": "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop's daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers' children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise a plan to lure the monster out of the realm of nightmares and into the real world...",
+    "popularity": 9.823,
+    "poster_path": "/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg",
+    "release_date": "1984-11-09",
+    "title": "A Nightmare on Elm Street",
+    "video": false,
+    "vote_average": 7.342,
+    "vote_count": 5624
+  },
+  "request": {
+    "query": "A Nightmare on Elm Street",
+    "year": 1984
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nzSjTiecdosBfwMGAdpt9CxltCI.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 377,
+        "original_language": "en",
+        "original_title": "A Nightmare on Elm Street",
+        "overview": "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop's daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers' children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise a plan to lure the monster out of the realm of nightmares and into the real world...",
+        "popularity": 9.823,
+        "poster_path": "/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg",
+        "release_date": "1984-11-09",
+        "title": "A Nightmare on Elm Street",
+        "video": false,
+        "vote_average": 7.342,
+        "vote_count": 5624
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:44.887618+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9OM746UZPI8PJxafovfNgR7IlVK.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 10324,
+    "original_language": "en",
+    "original_title": "If Lucy Fell",
+    "overview": "Joe and Lucy are roommates and best friends. Lucy, whose love life is embarrassingly dull, convinces Joe, who is infatuated with a neighbor he's never met, that if they don't have stable romances within a month, they must jump off the Brooklyn Bridge.",
+    "popularity": 1.2827,
+    "poster_path": "/l3Bwmjdon6JBDzJUA3ZSdMZZ7lI.jpg",
+    "release_date": "1996-03-08",
+    "title": "If Lucy Fell",
+    "video": false,
+    "vote_average": 5.3,
+    "vote_count": 59
+  },
+  "request": {
+    "query": "If Lucy Fell",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9OM746UZPI8PJxafovfNgR7IlVK.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 10324,
+        "original_language": "en",
+        "original_title": "If Lucy Fell",
+        "overview": "Joe and Lucy are roommates and best friends. Lucy, whose love life is embarrassingly dull, convinces Joe, who is infatuated with a neighbor he's never met, that if they don't have stable romances within a month, they must jump off the Brooklyn Bridge.",
+        "popularity": 1.2827,
+        "poster_path": "/l3Bwmjdon6JBDzJUA3ZSdMZZ7lI.jpg",
+        "release_date": "1996-03-08",
+        "title": "If Lucy Fell",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 59
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

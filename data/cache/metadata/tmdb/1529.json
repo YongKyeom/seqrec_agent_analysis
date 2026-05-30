@@ -1,0 +1,112 @@
+{
+  "fetched_at": "2026-03-10T14:21:39.651911+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2nerKhF40OzjnGGOyzHcsAw8T53.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10752
+    ],
+    "id": 11902,
+    "original_language": "sr",
+    "original_title": "Подземље",
+    "overview": "A group of Serbian socialists prepares for the war in a surreal underground filled by parties, tragedies, love and hate.",
+    "popularity": 3.7811,
+    "poster_path": "/h8N6y13t4VusrDdH5PzTkwvBvgN.jpg",
+    "release_date": "1995-05-13",
+    "title": "Underground",
+    "video": false,
+    "vote_average": 7.728,
+    "vote_count": 760
+  },
+  "request": {
+    "query": "Underground",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2nerKhF40OzjnGGOyzHcsAw8T53.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10752
+        ],
+        "id": 11902,
+        "original_language": "sr",
+        "original_title": "Подземље",
+        "overview": "A group of Serbian socialists prepares for the war in a surreal underground filled by parties, tragedies, love and hate.",
+        "popularity": 3.7811,
+        "poster_path": "/h8N6y13t4VusrDdH5PzTkwvBvgN.jpg",
+        "release_date": "1995-05-13",
+        "title": "Underground",
+        "video": false,
+        "vote_average": 7.728,
+        "vote_count": 760
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mnVD5GuEzAkq6EOjsbyFzvQrtIp.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53,
+          27
+        ],
+        "id": 182065,
+        "original_language": "ja",
+        "original_title": "毒婦　プワゾン・ボディ",
+        "overview": "A female photographer seduces men to kill them for her pleasure.",
+        "popularity": 1.3418,
+        "poster_path": "/8QlBdEp1ouWWyXwU8tswLjRVumd.jpg",
+        "release_date": "1995-03-24",
+        "title": "Lady Poison: Beasts of the Underground",
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tDkXrKY7KnkcR4G7qqcR1Uc6iDo.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 106603,
+        "original_language": "en",
+        "original_title": "Notes from Underground",
+        "overview": "Adapted from Dostoevsky's novella, Henry Czerny plays the narrator, Underground Man. Filled with self-hatred, he keeps a video diary where he discusses his own shortcomings and what he thinks is wrong in contemporary society. His bitterness spills over at a dinner party attended by his old college friends, an occasion which sends him running to a nearby brothel, where he meets Liza (Lee), a young prostitute.",
+        "popularity": 0.5719,
+        "poster_path": "/hsIsNGLElvJNUSi33hqD7CdVhFx.jpg",
+        "release_date": "1995-09-12",
+        "title": "Notes from Underground",
+        "video": false,
+        "vote_average": 4.591,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 82155,
+        "original_language": "en",
+        "original_title": "Hell Bento: Uncovering the Japanese Underground",
+        "overview": "An exploration of underground Japanese counter-culture including the Yakuza, the nationalists, the gay and lesbian community, the bikers and the homeless.",
+        "popularity": 1.5684,
+        "poster_path": "/a6tNKvUk4Djm7XFSfuQ506kplkc.jpg",
+        "release_date": "1995-12-12",
+        "title": "Hell Bento: Uncovering the Japanese Underground",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

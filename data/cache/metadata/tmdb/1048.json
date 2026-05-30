@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:08.275685+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4zXhWqspo9EqAMxIkMWrENfIDQe.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 11363,
+    "original_language": "en",
+    "original_title": "She's the One",
+    "overview": "Mickey, a free-spirited New York cabbie, and Francis, a materialistic Wall Street stockbroker, are extremely competitive and confused about women as a result of their father's influence. They disagree on everything, but they have one thing in common: Mickey's ex-fiance Heather is Francis's secret love. Although both brothers are already married, Heather triggers their longtime sibling rivalry.",
+    "popularity": 1.5007,
+    "poster_path": "/wNd6qM8Qa8tLFOiUOiEivh0qBkH.jpg",
+    "release_date": "1996-08-26",
+    "title": "She's the One",
+    "video": false,
+    "vote_average": 5.447,
+    "vote_count": 263
+  },
+  "request": {
+    "query": "She's the One",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4zXhWqspo9EqAMxIkMWrENfIDQe.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 11363,
+        "original_language": "en",
+        "original_title": "She's the One",
+        "overview": "Mickey, a free-spirited New York cabbie, and Francis, a materialistic Wall Street stockbroker, are extremely competitive and confused about women as a result of their father's influence. They disagree on everything, but they have one thing in common: Mickey's ex-fiance Heather is Francis's secret love. Although both brothers are already married, Heather triggers their longtime sibling rivalry.",
+        "popularity": 1.5007,
+        "poster_path": "/wNd6qM8Qa8tLFOiUOiEivh0qBkH.jpg",
+        "release_date": "1996-08-26",
+        "title": "She's the One",
+        "video": false,
+        "vote_average": 5.447,
+        "vote_count": 263
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

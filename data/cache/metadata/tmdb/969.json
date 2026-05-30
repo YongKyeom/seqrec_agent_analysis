@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:34.823805+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gzPi7DXzl0eYzZwfxibzx4hi8tH.jpg",
+    "genre_ids": [
+      10751,
+      16,
+      10402
+    ],
+    "id": 81310,
+    "original_language": "en",
+    "original_title": "Winnie the Pooh and the Blustery Day",
+    "overview": "Winnie the Pooh and his friends experience high winds, heavy rains, and a flood in Hundred Acre Wood.",
+    "popularity": 3.4159,
+    "poster_path": "/5kNFx8GW0zgtLDkhfNBOMMVmJTX.jpg",
+    "release_date": "1968-12-20",
+    "title": "Winnie the Pooh and the Blustery Day",
+    "video": false,
+    "vote_average": 7.282,
+    "vote_count": 110
+  },
+  "request": {
+    "query": "Winnie the Pooh and the Blustery Day",
+    "year": 1968
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gzPi7DXzl0eYzZwfxibzx4hi8tH.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          10402
+        ],
+        "id": 81310,
+        "original_language": "en",
+        "original_title": "Winnie the Pooh and the Blustery Day",
+        "overview": "Winnie the Pooh and his friends experience high winds, heavy rains, and a flood in Hundred Acre Wood.",
+        "popularity": 3.4159,
+        "poster_path": "/5kNFx8GW0zgtLDkhfNBOMMVmJTX.jpg",
+        "release_date": "1968-12-20",
+        "title": "Winnie the Pooh and the Blustery Day",
+        "video": false,
+        "vote_average": 7.282,
+        "vote_count": 110
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,70 @@
+{
+  "fetched_at": "2026-03-10T14:24:15.564634+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1GZVHgJUcVyytQRJ533GpMavAcL.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 7984,
+    "original_language": "en",
+    "original_title": "In the Name of the Father",
+    "overview": "A small-time Belfast thief, Gerry Conlon, is wrongly convicted of an IRA bombing in London, along with his father and friends, and spends 15 years in prison fighting to prove his innocence.",
+    "popularity": 3.8742,
+    "poster_path": "/3NcIkKxaO2SmRVsG1v50XhtmL0f.jpg",
+    "release_date": "1993-12-27",
+    "title": "In the Name of the Father",
+    "video": false,
+    "vote_average": 7.89,
+    "vote_count": 1925
+  },
+  "request": {
+    "query": "In the Name of the Father",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1GZVHgJUcVyytQRJ533GpMavAcL.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 7984,
+        "original_language": "en",
+        "original_title": "In the Name of the Father",
+        "overview": "A small-time Belfast thief, Gerry Conlon, is wrongly convicted of an IRA bombing in London, along with his father and friends, and spends 15 years in prison fighting to prove his innocence.",
+        "popularity": 3.8742,
+        "poster_path": "/3NcIkKxaO2SmRVsG1v50XhtmL0f.jpg",
+        "release_date": "1993-12-27",
+        "title": "In the Name of the Father",
+        "video": false,
+        "vote_average": 7.89,
+        "vote_count": 1925
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gk3KKi7omR7KPLUv8K6p7npOwXx.jpg",
+        "genre_ids": [
+          12,
+          28
+        ],
+        "id": 411375,
+        "original_language": "tr",
+        "original_title": "Vatan Sağolsun",
+        "overview": "Three Turkish commandos infiltrate Cyprus in an attempt to stop the EOKA destroying Turkish villages and killing Turks in Greece",
+        "popularity": 4.1892,
+        "poster_path": "/b6ZdltwIK4Nj4DIygdcvQ0Pania.jpg",
+        "release_date": "1993-01-01",
+        "title": "Operation Code Name: Long Live The Fatherland!",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T16:19:54.044382+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jlUTfePS1XRyMpgZvjFvDk7yEi0.jpg",
+    "genre_ids": [
+      18,
+      9648,
+      53
+    ],
+    "id": 37233,
+    "original_language": "en",
+    "original_title": "The Firm",
+    "overview": "Mitch McDeere is a young man with a promising future in Law. About to sit his Bar exam, he is approached by 'The Firm' and made an offer he doesn't refuse. Seduced by the money and gifts showered on him, he is totally oblivious to the more sinister side of his company. Then, two Associates are murdered. The FBI contact him, asking him for information and suddenly his life is ruined. He has a choice - work with the FBI, or stay with the Firm. Either way he will lose his life as he knows it. Mitch figures the only way out is to follow his own plan...",
+    "popularity": 10.9652,
+    "poster_path": "/kFexXCzidkm4LwlgZqxsJsDQB5v.jpg",
+    "release_date": "1993-06-30",
+    "title": "The Firm",
+    "video": false,
+    "vote_average": 6.735,
+    "vote_count": 2253
+  },
+  "request": {
+    "query": "The Firm",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jlUTfePS1XRyMpgZvjFvDk7yEi0.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 37233,
+        "original_language": "en",
+        "original_title": "The Firm",
+        "overview": "Mitch McDeere is a young man with a promising future in Law. About to sit his Bar exam, he is approached by 'The Firm' and made an offer he doesn't refuse. Seduced by the money and gifts showered on him, he is totally oblivious to the more sinister side of his company. Then, two Associates are murdered. The FBI contact him, asking him for information and suddenly his life is ruined. He has a choice - work with the FBI, or stay with the Firm. Either way he will lose his life as he knows it. Mitch figures the only way out is to follow his own plan...",
+        "popularity": 10.9652,
+        "poster_path": "/kFexXCzidkm4LwlgZqxsJsDQB5v.jpg",
+        "release_date": "1993-06-30",
+        "title": "The Firm",
+        "video": false,
+        "vote_average": 6.735,
+        "vote_count": 2253
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1431356,
+        "original_language": "en",
+        "original_title": "How Do We Know What Home Looks Like? The Unité d’Habitation of Le Corbusier at Firminy, France",
+        "overview": "Shot in Firminy-Vert, a Le Corbusier Unité, or housing project, in south-central France, this work traces the building’s history through an engagement with the lives of its residents and traces of its past. Called “Le Corbu” after its renowned architect, the complex was built after his death. Here is the space for an unspoken text about architecture and the warring interpretations of Le Corbusier’s idea of what might constitute a human, humane, humanizing space.",
+        "popularity": 0.0256,
+        "poster_path": "/cAgyCdu7sIpmSt1EJv2A01p8ugW.jpg",
+        "release_date": "1993-02-08",
+        "title": "How Do We Know What Home Looks Like? The Unité d’Habitation of Le Corbusier at Firminy, France",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

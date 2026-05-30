@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:22:56.235624+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lIY8ZTp6OJTAMfiorDGsPsJ5LT.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      35
+    ],
+    "id": 37247,
+    "original_language": "en",
+    "original_title": "The Graduate",
+    "overview": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
+    "popularity": 12.3119,
+    "poster_path": "/z1Z1tZMR66RxcNeHbwoEhYeqOlP.jpg",
+    "release_date": "1967-12-21",
+    "title": "The Graduate",
+    "video": false,
+    "vote_average": 7.632,
+    "vote_count": 3623
+  },
+  "request": {
+    "query": "The Graduate",
+    "year": 1967
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lIY8ZTp6OJTAMfiorDGsPsJ5LT.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          35
+        ],
+        "id": 37247,
+        "original_language": "en",
+        "original_title": "The Graduate",
+        "overview": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
+        "popularity": 12.3119,
+        "poster_path": "/z1Z1tZMR66RxcNeHbwoEhYeqOlP.jpg",
+        "release_date": "1967-12-21",
+        "title": "The Graduate",
+        "video": false,
+        "vote_average": 7.632,
+        "vote_count": 3623
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

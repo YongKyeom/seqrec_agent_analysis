@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:14.457935+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dfkE2LppPbJ1qUzi3tdND5iuMFp.jpg",
+    "genre_ids": [
+      35,
+      80
+    ],
+    "id": 10607,
+    "original_language": "en",
+    "original_title": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+    "overview": "When Ashtray moves to South Central L.A. to live with his father (who appears to be the same age he is) and grandmother (who likes to talk tough and smoke reefer), he falls in with his gang-banging cousin Loc Dog, who along with the requisite pistols and Uzi carries a thermo-nuclear warhead for self-defense. Will Ashtray be able to keep living the straight life?",
+    "popularity": 11.9768,
+    "poster_path": "/HZQBF7JDd2e9p4rPSbSHuWHaCC.jpg",
+    "release_date": "1996-01-12",
+    "title": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+    "video": false,
+    "vote_average": 7.014,
+    "vote_count": 1458
+  },
+  "request": {
+    "query": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dfkE2LppPbJ1qUzi3tdND5iuMFp.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 10607,
+        "original_language": "en",
+        "original_title": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+        "overview": "When Ashtray moves to South Central L.A. to live with his father (who appears to be the same age he is) and grandmother (who likes to talk tough and smoke reefer), he falls in with his gang-banging cousin Loc Dog, who along with the requisite pistols and Uzi carries a thermo-nuclear warhead for self-defense. Will Ashtray be able to keep living the straight life?",
+        "popularity": 11.9768,
+        "poster_path": "/HZQBF7JDd2e9p4rPSbSHuWHaCC.jpg",
+        "release_date": "1996-01-12",
+        "title": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+        "video": false,
+        "vote_average": 7.014,
+        "vote_count": 1458
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

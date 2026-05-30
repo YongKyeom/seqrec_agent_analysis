@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:20.303406+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AoFo9HeJU7jiHAUNawpwhs3zQbd.jpg",
+    "genre_ids": [
+      37,
+      28,
+      12
+    ],
+    "id": 11967,
+    "original_language": "en",
+    "original_title": "Young Guns",
+    "overview": "A group of young gunmen, led by Billy the Kid, become deputies to avenge the murder of the rancher who became their benefactor. But when Billy takes their authority too far, they become the hunted.",
+    "popularity": 7.1097,
+    "poster_path": "/3AgCq7xY1rHRAAn0iVcnNr2OWL.jpg",
+    "release_date": "1988-08-12",
+    "title": "Young Guns",
+    "video": false,
+    "vote_average": 6.669,
+    "vote_count": 1010
+  },
+  "request": {
+    "query": "Young Guns",
+    "year": 1988
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AoFo9HeJU7jiHAUNawpwhs3zQbd.jpg",
+        "genre_ids": [
+          37,
+          28,
+          12
+        ],
+        "id": 11967,
+        "original_language": "en",
+        "original_title": "Young Guns",
+        "overview": "A group of young gunmen, led by Billy the Kid, become deputies to avenge the murder of the rancher who became their benefactor. But when Billy takes their authority too far, they become the hunted.",
+        "popularity": 7.1097,
+        "poster_path": "/3AgCq7xY1rHRAAn0iVcnNr2OWL.jpg",
+        "release_date": "1988-08-12",
+        "title": "Young Guns",
+        "video": false,
+        "vote_average": 6.669,
+        "vote_count": 1010
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:19.715400+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pkZyudy6PLofZUQhNhoPH49Qxah.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "id": 11306,
+    "original_language": "en",
+    "original_title": "Extreme Measures",
+    "overview": "Guy Luthan, a British doctor working at a hospital in New York, starts making unwelcome enquiries when the body of a man who died in his emergency room disappears. After the trail leads Luthan to the door of an eminent surgeon at the hospital, Luthan soon finds himself in extreme danger people who want the hospital's secret to remain undiscovered.",
+    "popularity": 2.3039,
+    "poster_path": "/uowP2Nw2mLpQni1vtbUb1LUSiP0.jpg",
+    "release_date": "1996-09-27",
+    "title": "Extreme Measures",
+    "video": false,
+    "vote_average": 5.986,
+    "vote_count": 347
+  },
+  "request": {
+    "query": "Extreme Measures",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pkZyudy6PLofZUQhNhoPH49Qxah.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 11306,
+        "original_language": "en",
+        "original_title": "Extreme Measures",
+        "overview": "Guy Luthan, a British doctor working at a hospital in New York, starts making unwelcome enquiries when the body of a man who died in his emergency room disappears. After the trail leads Luthan to the door of an eminent surgeon at the hospital, Luthan soon finds himself in extreme danger people who want the hospital's secret to remain undiscovered.",
+        "popularity": 2.3039,
+        "poster_path": "/uowP2Nw2mLpQni1vtbUb1LUSiP0.jpg",
+        "release_date": "1996-09-27",
+        "title": "Extreme Measures",
+        "video": false,
+        "vote_average": 5.986,
+        "vote_count": 347
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

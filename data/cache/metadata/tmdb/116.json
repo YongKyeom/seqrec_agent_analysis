@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:43.845246+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/h5D0kYyT6oyzxOU3LRNeSgAABCZ.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 32513,
+    "original_language": "en",
+    "original_title": "Cold Comfort Farm",
+    "overview": "In this adaptation of the satirical British novel, Flora Poste, a plucky London society girl orphaned at age 19, finds a new home with some rough relatives, the Starkadders of Cold Comfort Farm. With a take-charge attitude and some encouragement from her mischievous friend, Mary, Flora changes the Starkadders' lives forever when she settles into their rustic estate, bringing the backward clan up to date and finding inspiration for her novel in the process.",
+    "popularity": 1.9168,
+    "poster_path": "/fkPm7MQhn3YqcRDM9qFDKNHiw7D.jpg",
+    "release_date": "1995-01-01",
+    "title": "Cold Comfort Farm",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 78
+  },
+  "request": {
+    "query": "Cold Comfort Farm",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h5D0kYyT6oyzxOU3LRNeSgAABCZ.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 32513,
+        "original_language": "en",
+        "original_title": "Cold Comfort Farm",
+        "overview": "In this adaptation of the satirical British novel, Flora Poste, a plucky London society girl orphaned at age 19, finds a new home with some rough relatives, the Starkadders of Cold Comfort Farm. With a take-charge attitude and some encouragement from her mischievous friend, Mary, Flora changes the Starkadders' lives forever when she settles into their rustic estate, bringing the backward clan up to date and finding inspiration for her novel in the process.",
+        "popularity": 1.9168,
+        "poster_path": "/fkPm7MQhn3YqcRDM9qFDKNHiw7D.jpg",
+        "release_date": "1995-01-01",
+        "title": "Cold Comfort Farm",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 78
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

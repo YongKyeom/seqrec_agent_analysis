@@ -1,0 +1,108 @@
+{
+  "fetched_at": "2026-03-10T14:19:17.572558+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rg0E4KETgFagjmoaucTnYDeWNVk.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 13815,
+    "original_language": "en",
+    "original_title": "Fresh",
+    "overview": "Death and violence anger twelve year old drug courier Fresh, who sets his rival employers against each other.",
+    "popularity": 2.138,
+    "poster_path": "/uXRIIUzjDZZdWR2cUzPJ9eAqaHv.jpg",
+    "release_date": "1994-06-15",
+    "title": "Fresh",
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 227
+  },
+  "request": {
+    "query": "Fresh",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rg0E4KETgFagjmoaucTnYDeWNVk.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 13815,
+        "original_language": "en",
+        "original_title": "Fresh",
+        "overview": "Death and violence anger twelve year old drug courier Fresh, who sets his rival employers against each other.",
+        "popularity": 2.138,
+        "poster_path": "/uXRIIUzjDZZdWR2cUzPJ9eAqaHv.jpg",
+        "release_date": "1994-06-15",
+        "title": "Fresh",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 227
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 586646,
+        "original_language": "fr",
+        "original_title": "Un certain goût d'herbe fraîche",
+        "overview": "",
+        "popularity": 0.0214,
+        "poster_path": "/6brjnMdklo4TMT9calt4urHiDnS.jpg",
+        "release_date": "1994-01-01",
+        "title": "The Taste of Fresh Grass",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7cfziDv73jWcynU8x7Cd3ZSY725.jpg",
+        "genre_ids": [
+          878,
+          18
+        ],
+        "id": 375914,
+        "original_language": "en",
+        "original_title": "Fresh Kill",
+        "overview": "Shareen and Claire, a lesbian couple living on Staten Island, find themselves ensnared in a vast conspiracy involving a ghost ship of nuclear refuse, ominous television commercials, and deadly cat food.",
+        "popularity": 0.9005,
+        "poster_path": "/8O2UYcYGU61DgyzdHNM8kIJ5eK3.jpg",
+        "release_date": "1996-01-12",
+        "title": "Fresh Kill",
+        "video": false,
+        "vote_average": 5.267,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1234965,
+        "original_language": "en",
+        "original_title": "Frosh: Nine Months in a Freshman Dorm",
+        "overview": "A documentary chronicling the lives of various freshman inhabitants of Trancos Hall, a co-ed dorm on the campus of Stanford University.",
+        "popularity": 0.0545,
+        "poster_path": null,
+        "release_date": "1994-10-05",
+        "title": "Frosh: Nine Months in a Freshman Dorm",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

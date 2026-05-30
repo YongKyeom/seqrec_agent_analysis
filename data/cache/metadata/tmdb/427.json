@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:26.680006+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zP6pqpSRRiOCjjC5oWKZKkHqoSB.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 595,
+    "original_language": "en",
+    "original_title": "To Kill a Mockingbird",
+    "overview": "Scout Finch, 6, and her older brother Jem live in sleepy Maycomb, Alabama, spending much of their time with their friend Dill and spying on their reclusive and mysterious neighbor, Boo Radley. When Atticus, their widowed father and a respected lawyer, defends a black man named Tom Robinson against fabricated rape charges, the trial and tangent events expose the children to evils of racism and stereotyping.",
+    "popularity": 5.0526,
+    "poster_path": "/gZycFUMLx2110dzK3nBNai7gfpM.jpg",
+    "release_date": "1962-12-20",
+    "title": "To Kill a Mockingbird",
+    "video": false,
+    "vote_average": 7.994,
+    "vote_count": 2815
+  },
+  "request": {
+    "query": "To Kill a Mockingbird",
+    "year": 1962
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zP6pqpSRRiOCjjC5oWKZKkHqoSB.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 595,
+        "original_language": "en",
+        "original_title": "To Kill a Mockingbird",
+        "overview": "Scout Finch, 6, and her older brother Jem live in sleepy Maycomb, Alabama, spending much of their time with their friend Dill and spying on their reclusive and mysterious neighbor, Boo Radley. When Atticus, their widowed father and a respected lawyer, defends a black man named Tom Robinson against fabricated rape charges, the trial and tangent events expose the children to evils of racism and stereotyping.",
+        "popularity": 5.0526,
+        "poster_path": "/gZycFUMLx2110dzK3nBNai7gfpM.jpg",
+        "release_date": "1962-12-20",
+        "title": "To Kill a Mockingbird",
+        "video": false,
+        "vote_average": 7.994,
+        "vote_count": 2815
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

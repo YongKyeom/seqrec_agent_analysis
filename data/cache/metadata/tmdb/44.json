@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-03-10T14:25:34.952981+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Dolores Claiborne",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [],
+    "total_pages": 1,
+    "total_results": 0
+  },
+  "status": "no_match"
+}

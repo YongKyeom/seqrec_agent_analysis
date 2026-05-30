@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:26:22.910121+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Boot, Das",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zGgIlpKE2xP18bhCGsnn79vh80j.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 387,
+        "original_language": "de",
+        "original_title": "Das Boot",
+        "overview": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted. The crew tries to survive below the surface, while stretching both the boat and themselves to their limits.",
+        "popularity": 7.3405,
+        "poster_path": "/u8FhQPncOAkwcei2OI9orPWhV6K.jpg",
+        "release_date": "1981-09-17",
+        "title": "Das Boot",
+        "video": false,
+        "vote_average": 8.083,
+        "vote_count": 2459
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 875386,
+        "original_language": "de",
+        "original_title": "Die Feindfahrt von U 96",
+        "overview": "Comprehensive classic piece that looks at the process of creating the movie, told with a strong, well-constructed narrative that plays almost as a movie itself, a detailed retelling of how the movie was made and the dedication to authenticity that's evident right down to the finest little details on the ship. After a narrator sets the scene for various segments from the film, the piece takes its time to take a closer look at all of the elements that are necessary to create the movie and the challenges of shooting such a labor- and authenticity-intensive picture.",
+        "popularity": 0.2198,
+        "poster_path": "/uzLlxk7j51kWdyd4ycWVD8JEgSD.jpg",
+        "release_date": "1981-09-20",
+        "title": "Das Boot: Behind The Scenes",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4HbWh5F6EpaTJo85AD4K6JVIhoc.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 42140,
+        "original_language": "de",
+        "original_title": "Das Boot ist voll",
+        "overview": "During World War II, Switzerland severely limited refugees: \"Our boat is full.\" A train from Germany halts briefly in an isolated corner of Switzerland. Six people jump off seeking asylum: four Jews, a French child, and a German soldier. They seek temporary refuge with a couple who run a village inn. They pose as a family: the deserter as husband, Judith as his wife, an old man from Vienna as her father, his granddaughter and the French lad, whom they beg to keep silent, as their children. Judith's teenage brother poses as a soldier. The fabrication unravels through chance and the local constable's exact investigation. Whom will the Swiss allow to stay? Who gets deported?",
+        "popularity": 1.4563,
+        "poster_path": "/ohOOHH4O3Uu5qj7QVuOQAmWYkCk.jpg",
+        "release_date": "1981-01-15",
+        "title": "The Boat Is Full",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 14
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "no_match"
+}

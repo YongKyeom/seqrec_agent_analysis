@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:51.769225+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yIWtX0ulnAUrbd12F9foRzHaT1M.jpg",
+    "genre_ids": [
+      12,
+      53,
+      18
+    ],
+    "id": 8987,
+    "original_language": "en",
+    "original_title": "The River Wild",
+    "overview": "Gail and Tom Hartman are struggling to stay together and decide to take a white-water rafting holiday adventure in Montana for their son Roarke's 10th birthday, only to meet up with a pair of mysterious men whose desperation grows, turning their vacation into a nightmare.",
+    "popularity": 3.1609,
+    "poster_path": "/wVgQ2T63ThjIsY4R0qoHXjyllql.jpg",
+    "release_date": "1994-09-30",
+    "title": "The River Wild",
+    "video": false,
+    "vote_average": 6.452,
+    "vote_count": 942
+  },
+  "request": {
+    "query": "The River Wild",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yIWtX0ulnAUrbd12F9foRzHaT1M.jpg",
+        "genre_ids": [
+          12,
+          53,
+          18
+        ],
+        "id": 8987,
+        "original_language": "en",
+        "original_title": "The River Wild",
+        "overview": "Gail and Tom Hartman are struggling to stay together and decide to take a white-water rafting holiday adventure in Montana for their son Roarke's 10th birthday, only to meet up with a pair of mysterious men whose desperation grows, turning their vacation into a nightmare.",
+        "popularity": 3.1609,
+        "poster_path": "/wVgQ2T63ThjIsY4R0qoHXjyllql.jpg",
+        "release_date": "1994-09-30",
+        "title": "The River Wild",
+        "video": false,
+        "vote_average": 6.452,
+        "vote_count": 942
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

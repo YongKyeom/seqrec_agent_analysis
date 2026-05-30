@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:46.843502+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uLe08DokjJDRxhZJmQsAk4vtDjE.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18
+    ],
+    "id": 47502,
+    "original_language": "en",
+    "original_title": "Faithful",
+    "overview": "A depressed housewife whose husband is having an affair contemplates suicide, but changes her mind when she faces death by a killer hired to do her in.",
+    "popularity": 2.1035,
+    "poster_path": "/dU1FhsiCDeXC7QlPycJo4swoLTF.jpg",
+    "release_date": "1996-04-03",
+    "title": "Faithful",
+    "video": false,
+    "vote_average": 5.2,
+    "vote_count": 28
+  },
+  "request": {
+    "query": "Faithful",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uLe08DokjJDRxhZJmQsAk4vtDjE.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 47502,
+        "original_language": "en",
+        "original_title": "Faithful",
+        "overview": "A depressed housewife whose husband is having an affair contemplates suicide, but changes her mind when she faces death by a killer hired to do her in.",
+        "popularity": 2.1035,
+        "poster_path": "/dU1FhsiCDeXC7QlPycJo4swoLTF.jpg",
+        "release_date": "1996-04-03",
+        "title": "Faithful",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 28
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

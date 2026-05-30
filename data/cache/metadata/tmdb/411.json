@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:15.996027+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gHFuLHxruielBcMEZx1WowxbRWS.jpg",
+    "genre_ids": [
+      14,
+      35,
+      10749,
+      878
+    ],
+    "id": 9327,
+    "original_language": "en",
+    "original_title": "The Nutty Professor",
+    "overview": "When beautiful Carla Purty joins the university faculty, genetic professor Dr. Sherman Klump grows desperate to whittle his 400-pound frame down to size and win her heart. So, with one swig of his experimental fat-reducing serum, Sherman becomes 'Buddy Love', a fast-talking, pumped-up, plumped down Don Juan.",
+    "popularity": 4.8869,
+    "poster_path": "/fMtb5aZoLRNbMnCkatFsTmPRfl5.jpg",
+    "release_date": "1996-06-28",
+    "title": "The Nutty Professor",
+    "video": false,
+    "vote_average": 5.639,
+    "vote_count": 3070
+  },
+  "request": {
+    "query": "The Nutty Professor",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gHFuLHxruielBcMEZx1WowxbRWS.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10749,
+          878
+        ],
+        "id": 9327,
+        "original_language": "en",
+        "original_title": "The Nutty Professor",
+        "overview": "When beautiful Carla Purty joins the university faculty, genetic professor Dr. Sherman Klump grows desperate to whittle his 400-pound frame down to size and win her heart. So, with one swig of his experimental fat-reducing serum, Sherman becomes 'Buddy Love', a fast-talking, pumped-up, plumped down Don Juan.",
+        "popularity": 4.8869,
+        "poster_path": "/fMtb5aZoLRNbMnCkatFsTmPRfl5.jpg",
+        "release_date": "1996-06-28",
+        "title": "The Nutty Professor",
+        "video": false,
+        "vote_average": 5.639,
+        "vote_count": 3070
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:20:01.816499+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Richie Rich",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e3TJpdAJnuJkywVRvf4IevhSzM3.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 11011,
+        "original_language": "en",
+        "original_title": "Ri¢hie Ri¢h",
+        "overview": "Billionaire heir Richie Rich has it all, including Reggie Jackson as a batting coach and Claudia Schiffer as a personal trainer -- but no playmates. What's more, scoundrel Laurence Van Dough is scheming to take over the family empire. Uh-oh! Enter faithful butler Cadbury to save the day.",
+        "popularity": 21.0797,
+        "poster_path": "/qgGh5d0IHAZRlHIdFS3XWVygumR.jpg",
+        "release_date": "1994-12-19",
+        "title": "Ri¢hie Ri¢h",
+        "video": false,
+        "vote_average": 5.942,
+        "vote_count": 2389
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

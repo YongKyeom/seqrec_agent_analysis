@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:18:06.166099+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/auKXOVH7znRHb8rl7DAS3c98hp4.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 10443,
+    "original_language": "en",
+    "original_title": "Fearless",
+    "overview": "After surviving a plane crash that kills many others, Max Klein develops a sense of invulnerability, leading to radical, compulsive actions. Can a psychologist and a fellow guilt-ridden survivor bring him down to earth?",
+    "popularity": 1.5905,
+    "poster_path": "/sFhzvwgv04VUmedB7pOO4cMP9xq.jpg",
+    "release_date": "1993-10-15",
+    "title": "Fearless",
+    "video": false,
+    "vote_average": 6.895,
+    "vote_count": 332
+  },
+  "request": {
+    "query": "Fearless",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/auKXOVH7znRHb8rl7DAS3c98hp4.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 10443,
+        "original_language": "en",
+        "original_title": "Fearless",
+        "overview": "After surviving a plane crash that kills many others, Max Klein develops a sense of invulnerability, leading to radical, compulsive actions. Can a psychologist and a fellow guilt-ridden survivor bring him down to earth?",
+        "popularity": 1.5905,
+        "poster_path": "/sFhzvwgv04VUmedB7pOO4cMP9xq.jpg",
+        "release_date": "1993-10-15",
+        "title": "Fearless",
+        "video": false,
+        "vote_average": 6.895,
+        "vote_count": 332
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

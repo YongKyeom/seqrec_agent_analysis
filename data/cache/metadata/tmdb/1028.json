@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:22:06.779538+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1o4vuCHpmd4DXofMYDUwpnhKiuy.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 15602,
+    "original_language": "en",
+    "original_title": "Grumpier Old Men",
+    "overview": "A family wedding reignites the ancient feud between next-door neighbors and fishing buddies John and Max. Meanwhile, a sultry Italian divorcée opens a restaurant at the local bait shop, alarming the locals who worry she'll scare the fish away. But she's less interested in seafood than she is in cooking up a hot time with Max.",
+    "popularity": 1.9401,
+    "poster_path": "/1FSXpj5e8l4KH6nVFO5SPUeraOt.jpg",
+    "release_date": "1995-12-22",
+    "title": "Grumpier Old Men",
+    "video": false,
+    "vote_average": 6.477,
+    "vote_count": 419
+  },
+  "request": {
+    "query": "Grumpier Old Men",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1o4vuCHpmd4DXofMYDUwpnhKiuy.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 15602,
+        "original_language": "en",
+        "original_title": "Grumpier Old Men",
+        "overview": "A family wedding reignites the ancient feud between next-door neighbors and fishing buddies John and Max. Meanwhile, a sultry Italian divorcée opens a restaurant at the local bait shop, alarming the locals who worry she'll scare the fish away. But she's less interested in seafood than she is in cooking up a hot time with Max.",
+        "popularity": 1.9401,
+        "poster_path": "/1FSXpj5e8l4KH6nVFO5SPUeraOt.jpg",
+        "release_date": "1995-12-22",
+        "title": "Grumpier Old Men",
+        "video": false,
+        "vote_average": 6.477,
+        "vote_count": 419
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

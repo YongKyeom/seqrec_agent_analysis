@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:29.273658+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4FHcxMtVruMr7ltU2cItWssLjTP.jpg",
+    "genre_ids": [
+      18,
+      10752,
+      10749
+    ],
+    "id": 770,
+    "original_language": "en",
+    "original_title": "Gone with the Wind",
+    "overview": "The spoiled daughter of a Georgia plantation owner conducts a tumultuous romance with a cynical profiteer during the American Civil War and Reconstruction Era.",
+    "popularity": 8.9346,
+    "poster_path": "/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
+    "release_date": "1939-12-15",
+    "title": "Gone with the Wind",
+    "video": false,
+    "vote_average": 7.915,
+    "vote_count": 4324
+  },
+  "request": {
+    "query": "Gone with the Wind",
+    "year": 1939
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4FHcxMtVruMr7ltU2cItWssLjTP.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          10749
+        ],
+        "id": 770,
+        "original_language": "en",
+        "original_title": "Gone with the Wind",
+        "overview": "The spoiled daughter of a Georgia plantation owner conducts a tumultuous romance with a cynical profiteer during the American Civil War and Reconstruction Era.",
+        "popularity": 8.9346,
+        "poster_path": "/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
+        "release_date": "1939-12-15",
+        "title": "Gone with the Wind",
+        "video": false,
+        "vote_average": 7.915,
+        "vote_count": 4324
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

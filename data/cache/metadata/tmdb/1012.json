@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:58.221907+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/liPn0q65pOXosCpkr0BTbTHjbRT.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 9403,
+    "original_language": "en",
+    "original_title": "Private Parts",
+    "overview": "The life and career of shock-jock superstar Howard Stern is recounted from his humble beginnings to his view from the top. Possessing a desire to be an on-air personality since childhood, Stern meanders through the radio world, always with his supportive wife, Alison, by his side. Landing a gig in Washington, D.C., Stern meets Robin Quivers, who will become his long-time partner in crime. When the two move to New York, they face the wrath of NBC executives.",
+    "popularity": 1.6487,
+    "poster_path": "/8nCc9fhXCVvetlqpxkrCTc9NwOz.jpg",
+    "release_date": "1997-03-07",
+    "title": "Private Parts",
+    "video": false,
+    "vote_average": 6.458,
+    "vote_count": 371
+  },
+  "request": {
+    "query": "Private Parts",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/liPn0q65pOXosCpkr0BTbTHjbRT.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 9403,
+        "original_language": "en",
+        "original_title": "Private Parts",
+        "overview": "The life and career of shock-jock superstar Howard Stern is recounted from his humble beginnings to his view from the top. Possessing a desire to be an on-air personality since childhood, Stern meanders through the radio world, always with his supportive wife, Alison, by his side. Landing a gig in Washington, D.C., Stern meets Robin Quivers, who will become his long-time partner in crime. When the two move to New York, they face the wrath of NBC executives.",
+        "popularity": 1.6487,
+        "poster_path": "/8nCc9fhXCVvetlqpxkrCTc9NwOz.jpg",
+        "release_date": "1997-03-07",
+        "title": "Private Parts",
+        "video": false,
+        "vote_average": 6.458,
+        "vote_count": 371
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

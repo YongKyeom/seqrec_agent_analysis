@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:28.512023+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nVpp3ZcIFtJJ3fJp65eJczehIN8.jpg",
+    "genre_ids": [
+      35,
+      10752
+    ],
+    "id": 3063,
+    "original_language": "en",
+    "original_title": "Duck Soup",
+    "overview": "Rufus T. Firefly is named president/dictator of bankrupt Freedonia and declares war on neighboring Sylvania over the love of wealthy Mrs. Teasdale.",
+    "popularity": 5.4425,
+    "poster_path": "/31t63plEGKHhYuuCpC9bFWO9SBS.jpg",
+    "release_date": "1933-11-12",
+    "title": "Duck Soup",
+    "video": false,
+    "vote_average": 7.316,
+    "vote_count": 847
+  },
+  "request": {
+    "query": "Duck Soup",
+    "year": 1933
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nVpp3ZcIFtJJ3fJp65eJczehIN8.jpg",
+        "genre_ids": [
+          35,
+          10752
+        ],
+        "id": 3063,
+        "original_language": "en",
+        "original_title": "Duck Soup",
+        "overview": "Rufus T. Firefly is named president/dictator of bankrupt Freedonia and declares war on neighboring Sylvania over the love of wealthy Mrs. Teasdale.",
+        "popularity": 5.4425,
+        "poster_path": "/31t63plEGKHhYuuCpC9bFWO9SBS.jpg",
+        "release_date": "1933-11-12",
+        "title": "Duck Soup",
+        "video": false,
+        "vote_average": 7.316,
+        "vote_count": 847
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

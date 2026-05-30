@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:45.950199+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      35
+    ],
+    "id": 5757,
+    "original_language": "en",
+    "original_title": "Man of the Year",
+    "overview": "First-time director Dirk Shafer also penned this raucous \"mockumentary,\" a blend of fact and fiction that re-creates his 1992 reign as Playgirl magazine's Centerfold of the Year. When Shafer chooses to keep the fact that he's gay a secret from the magazine's editors, he finds himself living the ultimate lie -- and incapable of giving female readers what they really want. Will he succumb to his lover's pressures to come out of the closet?",
+    "popularity": 1.0359,
+    "poster_path": "/jVO3Gvsdqe5C9Jr7cE1fSOtW2Op.jpg",
+    "release_date": "1995-09-15",
+    "title": "Man of the Year",
+    "video": false,
+    "vote_average": 2.786,
+    "vote_count": 7
+  },
+  "request": {
+    "query": "Man of the Year",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 5757,
+        "original_language": "en",
+        "original_title": "Man of the Year",
+        "overview": "First-time director Dirk Shafer also penned this raucous \"mockumentary,\" a blend of fact and fiction that re-creates his 1992 reign as Playgirl magazine's Centerfold of the Year. When Shafer chooses to keep the fact that he's gay a secret from the magazine's editors, he finds himself living the ultimate lie -- and incapable of giving female readers what they really want. Will he succumb to his lover's pressures to come out of the closet?",
+        "popularity": 1.0359,
+        "poster_path": "/jVO3Gvsdqe5C9Jr7cE1fSOtW2Op.jpg",
+        "release_date": "1995-09-15",
+        "title": "Man of the Year",
+        "video": false,
+        "vote_average": 2.786,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

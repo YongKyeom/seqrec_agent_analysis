@@ -1,0 +1,76 @@
+{
+  "fetched_at": "2026-03-10T16:22:03.087410+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k8sH3RyFg1G4fHN0k9QNoHk8i4E.jpg",
+    "genre_ids": [
+      53,
+      18,
+      9648,
+      80
+    ],
+    "id": 13528,
+    "original_language": "en",
+    "original_title": "Gaslight",
+    "overview": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
+    "popularity": 2.3607,
+    "poster_path": "/gXKszCl5Q1KrgWRWpPcqn94CP58.jpg",
+    "release_date": "1944-05-04",
+    "title": "Gaslight",
+    "video": false,
+    "vote_average": 7.5,
+    "vote_count": 553
+  },
+  "request": {
+    "query": "Gaslight",
+    "year": 1944
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k8sH3RyFg1G4fHN0k9QNoHk8i4E.jpg",
+        "genre_ids": [
+          53,
+          18,
+          9648,
+          80
+        ],
+        "id": 13528,
+        "original_language": "en",
+        "original_title": "Gaslight",
+        "overview": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
+        "popularity": 2.3607,
+        "poster_path": "/gXKszCl5Q1KrgWRWpPcqn94CP58.jpg",
+        "release_date": "1944-05-04",
+        "title": "Gaslight",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 553
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2vSgTdbB6eANrTpiv71lJhsj3A3.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 113951,
+        "original_language": "en",
+        "original_title": "Fanny by Gaslight",
+        "overview": "Returning to 1870s London after finishing at boarding school, Fanny winesses the death of her father in a fight with Lord Manderstoke. She then finds that her family has for many years been running a bordello next door to their home. When her mother dies shortly after, she next discovers that her real father is in fact a well-respected politician. Meeting him and then falling in love with his young advisor Harry Somerford leads to a life of ups and downs and conflict between the classes. Periodically the scoundrel of a Lord crosses her path, always to tragic effect.",
+        "popularity": 0.4194,
+        "poster_path": "/w60FuEJQjkLZpX2KLKq3YiVx4Bx.jpg",
+        "release_date": "1944-05-08",
+        "title": "Fanny by Gaslight",
+        "video": false,
+        "vote_average": 5.167,
+        "vote_count": 9
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

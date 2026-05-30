@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:17.779706+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8uw6OCa4ofQ6A9xz5ldtgnEVPDr.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "id": 8438,
+    "original_language": "en",
+    "original_title": "Murder in the First",
+    "overview": "A young, inexperienced public defender is assigned to defend an inmate accused of committing murder while behind bars.",
+    "popularity": 7.7528,
+    "poster_path": "/duUpJUmuz82OKMwGnKc8sCV7emS.jpg",
+    "release_date": "1995-01-20",
+    "title": "Murder in the First",
+    "video": false,
+    "vote_average": 7.146,
+    "vote_count": 599
+  },
+  "request": {
+    "query": "Murder in the First",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8uw6OCa4ofQ6A9xz5ldtgnEVPDr.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 8438,
+        "original_language": "en",
+        "original_title": "Murder in the First",
+        "overview": "A young, inexperienced public defender is assigned to defend an inmate accused of committing murder while behind bars.",
+        "popularity": 7.7528,
+        "poster_path": "/duUpJUmuz82OKMwGnKc8sCV7emS.jpg",
+        "release_date": "1995-01-20",
+        "title": "Murder in the First",
+        "video": false,
+        "vote_average": 7.146,
+        "vote_count": 599
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

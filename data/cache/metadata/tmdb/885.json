@@ -1,0 +1,146 @@
+{
+  "fetched_at": "2026-03-10T16:20:48.599782+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sfZsUTH7MYxX2FsHOcWcx0YgkYa.jpg",
+    "genre_ids": [
+      27,
+      878,
+      53
+    ],
+    "id": 9827,
+    "original_language": "en",
+    "original_title": "Phantoms",
+    "overview": "In the peaceful Colorado town of Snowfield, something evil has wiped out the community. And now, it's up to a group of people to stop it, or at least get out of Snowfield alive.",
+    "popularity": 2.357,
+    "poster_path": "/aWkmnhNBlQNIPNNz4r0PGksXgT1.jpg",
+    "release_date": "1998-01-23",
+    "title": "Phantoms",
+    "video": false,
+    "vote_average": 5.394,
+    "vote_count": 382
+  },
+  "request": {
+    "query": "Phantoms",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sfZsUTH7MYxX2FsHOcWcx0YgkYa.jpg",
+        "genre_ids": [
+          27,
+          878,
+          53
+        ],
+        "id": 9827,
+        "original_language": "en",
+        "original_title": "Phantoms",
+        "overview": "In the peaceful Colorado town of Snowfield, something evil has wiped out the community. And now, it's up to a group of people to stop it, or at least get out of Snowfield alive.",
+        "popularity": 2.357,
+        "poster_path": "/aWkmnhNBlQNIPNNz4r0PGksXgT1.jpg",
+        "release_date": "1998-01-23",
+        "title": "Phantoms",
+        "video": false,
+        "vote_average": 5.394,
+        "vote_count": 382
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iw7WWV96g2mTQWPSRq5DuAdMlZK.jpg",
+        "genre_ids": [
+          27,
+          10749,
+          9648
+        ],
+        "id": 10593,
+        "original_language": "it",
+        "original_title": "Il fantasma dell'Opera",
+        "overview": "A series of terrifying accidents and brutal murders leave a bloody trail into the subterranean caverns of an Opera house. Below the theatre stalks a man raised by creatures of the underworld.",
+        "popularity": 8.5186,
+        "poster_path": "/uHKKGS3jrPo6wTMhIuBDpWMi7VT.jpg",
+        "release_date": "1998-11-20",
+        "title": "The Phantom of the Opera",
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 190
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3w7DeDj6xPDyKdu8fJvpSM0WHFx.jpg",
+        "genre_ids": [
+          12,
+          14
+        ],
+        "id": 1530061,
+        "original_language": "ja",
+        "original_title": "風のクロノア door to phantomile",
+        "overview": "Klonoa, a cat-like creature and his spirit friend Huepow travel through 12 levels of action to save the dream world of Phantomile from an evil spirit intent on turning it into a world of nightmares.",
+        "popularity": 0.6399,
+        "poster_path": "/vCnnOYcF4IHe8hex7WYFDFXC1lk.jpg",
+        "release_date": "1997-12-11",
+        "title": "Klonoa: Door to Phantomile",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nlZIiDxvoMlhjXzxjDvxJNpNHGC.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1161504,
+        "original_language": "en",
+        "original_title": "Adventures Beyond: Witches Ghosts & Phantoms",
+        "overview": "From the Adventures Beyond, an exploration into the world of the paranormal.",
+        "popularity": 0.0617,
+        "poster_path": "/vobp5mCAWpwXMeYV64TiuA70Yy0.jpg",
+        "release_date": "1998-05-12",
+        "title": "Adventures Beyond: Witches Ghosts & Phantoms",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1048171,
+        "original_language": "sv",
+        "original_title": "Spökskepp",
+        "overview": "A boy's experiences on a foggy day at Öresund, the water between Sweden and Denmark.",
+        "popularity": 0.0728,
+        "poster_path": "/aAytrOm3WUr3Dmjki0jXUOXPa3M.jpg",
+        "release_date": "1998-01-31",
+        "title": "Phantom Ship",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 327874,
+        "original_language": "ar",
+        "original_title": "أشباح بيروت",
+        "overview": "Late in the 1980s it seems like the Lebanese conflict will never end. Khalil returns to Beirut after many years. Ten years earlier, during a battle, he took advantage of the confusion and pretended he was dead.",
+        "popularity": 3.6422,
+        "poster_path": "/t3Als0ITZfWeVRTc9tfYb5mKzF1.jpg",
+        "release_date": "1998-01-02",
+        "title": "Beirut Phantom",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

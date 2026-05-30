@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:21:21.006721+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bNZ4G2h9EABULTThr7lEx9ODzoj.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 11858,
+    "original_language": "en",
+    "original_title": "Renaissance Man",
+    "overview": "An advertising man is slowly sliding downhill. When he is fired from his job in Detroit, he signs up for unemployment. One day they find him a job: teaching thinking skills to Army recruits. He arrives on base to find that there is no structure set up for the class.",
+    "popularity": 1.8137,
+    "poster_path": "/iPRtaSfN8gNWFclgrcg5oD3V41i.jpg",
+    "release_date": "1994-06-03",
+    "title": "Renaissance Man",
+    "video": false,
+    "vote_average": 6.109,
+    "vote_count": 311
+  },
+  "request": {
+    "query": "Renaissance Man",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bNZ4G2h9EABULTThr7lEx9ODzoj.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 11858,
+        "original_language": "en",
+        "original_title": "Renaissance Man",
+        "overview": "An advertising man is slowly sliding downhill. When he is fired from his job in Detroit, he signs up for unemployment. One day they find him a job: teaching thinking skills to Army recruits. He arrives on base to find that there is no structure set up for the class.",
+        "popularity": 1.8137,
+        "poster_path": "/iPRtaSfN8gNWFclgrcg5oD3V41i.jpg",
+        "release_date": "1994-06-03",
+        "title": "Renaissance Man",
+        "video": false,
+        "vote_average": 6.109,
+        "vote_count": 311
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 613008,
+        "original_language": "en",
+        "original_title": "Paul Robeson: 20th Century Renaissance Man, Entertainer & Activist",
+        "overview": "Paul Robeson was a celebrated African-American Actor, Athlete, Singer, Writer, and Civil Rights Activist. Robeson's many achievements are chronicled in this program, ranging from playing with the NFL to graduating from Columbia Law School, performing on Broadway and in Hollywood films to founding the American Crusade against Lynching as well as Council on African Affairs. Robeson was one of the most talented performers of his time and a dedicated humanitarian who ultimately sacrificed fame and fortune for what he believed in. His association with Leftist Politics during the era of the Cold War, and frequent denouncing of American political parties led to his eventual blacklisting with other prominent writers and artists during the McCarthy Era. His talents in all areas are remarkable, and his dedication to attaining a peaceful coexistence between all the people of the world is truly admirable.",
+        "popularity": 0.2701,
+        "poster_path": "/sAg1XZ8A6TlQWsa5Zl1albtZc6R.jpg",
+        "release_date": "1994-01-01",
+        "title": "Paul Robeson: 20th Century Renaissance Man, Entertainer & Activist",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

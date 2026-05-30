@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:46.873864+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gCYvQJ1MhyK4kYFnjpNbNqQtaYc.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 2064,
+    "original_language": "en",
+    "original_title": "While You Were Sleeping",
+    "overview": "A transit worker pulls commuter Peter off railway tracks after he's mugged, but—while he's in a coma—his family mistakenly thinks she's Peter's fiancée, and she doesn't correct them. Things get more complicated when she falls for his brother, who's not quite sure that she's who she claims to be.",
+    "popularity": 3.8055,
+    "poster_path": "/qNGO3ETcNwlWqK2kNRpbJSJRlos.jpg",
+    "release_date": "1995-04-21",
+    "title": "While You Were Sleeping",
+    "video": false,
+    "vote_average": 7.022,
+    "vote_count": 1973
+  },
+  "request": {
+    "query": "While You Were Sleeping",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gCYvQJ1MhyK4kYFnjpNbNqQtaYc.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 2064,
+        "original_language": "en",
+        "original_title": "While You Were Sleeping",
+        "overview": "A transit worker pulls commuter Peter off railway tracks after he's mugged, but—while he's in a coma—his family mistakenly thinks she's Peter's fiancée, and she doesn't correct them. Things get more complicated when she falls for his brother, who's not quite sure that she's who she claims to be.",
+        "popularity": 3.8055,
+        "poster_path": "/qNGO3ETcNwlWqK2kNRpbJSJRlos.jpg",
+        "release_date": "1995-04-21",
+        "title": "While You Were Sleeping",
+        "video": false,
+        "vote_average": 7.022,
+        "vote_count": 1973
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

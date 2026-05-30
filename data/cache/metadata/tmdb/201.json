@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:00.214700+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dOvEJK2u0slAGTfhdZOjnNgCQet.jpg",
+    "genre_ids": [
+      27,
+      35,
+      14
+    ],
+    "id": 765,
+    "original_language": "en",
+    "original_title": "Evil Dead II",
+    "overview": "Ash Williams and his girlfriend Linda find a log cabin in the woods with a voice recording from an archeologist who had recorded himself reciting ancient chants from \"The Book of the Dead.\" As they play the recording an evil power is unleashed taking over Linda's body.",
+    "popularity": 5.9079,
+    "poster_path": "/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
+    "release_date": "1987-03-13",
+    "title": "Evil Dead II",
+    "video": false,
+    "vote_average": 7.542,
+    "vote_count": 3414
+  },
+  "request": {
+    "query": "Evil Dead II",
+    "year": 1987
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dOvEJK2u0slAGTfhdZOjnNgCQet.jpg",
+        "genre_ids": [
+          27,
+          35,
+          14
+        ],
+        "id": 765,
+        "original_language": "en",
+        "original_title": "Evil Dead II",
+        "overview": "Ash Williams and his girlfriend Linda find a log cabin in the woods with a voice recording from an archeologist who had recorded himself reciting ancient chants from \"The Book of the Dead.\" As they play the recording an evil power is unleashed taking over Linda's body.",
+        "popularity": 5.9079,
+        "poster_path": "/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
+        "release_date": "1987-03-13",
+        "title": "Evil Dead II",
+        "video": false,
+        "vote_average": 7.542,
+        "vote_count": 3414
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

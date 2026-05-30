@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:26.411437+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xWtXjQn6YfqI4Oaz30UajrO1t2X.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 28353,
+    "original_language": "en",
+    "original_title": "How to Be a Player",
+    "overview": "Dray is a young playboy whose only objective in life seems to be to have sex with as many girls as he can without getting caught by his girlfriend Lisa. Dray's sister Jenny and her friend Katrina plan to show him that the way he lives is wrong and organize a party in Malibu, inviting all of his girlfriends.",
+    "popularity": 2.5716,
+    "poster_path": "/1BFKMh1ogtWzGOjKTzxCD2tG0K3.jpg",
+    "release_date": "1997-08-06",
+    "title": "How to Be a Player",
+    "video": false,
+    "vote_average": 5.489,
+    "vote_count": 45
+  },
+  "request": {
+    "query": "How to Be a Player",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xWtXjQn6YfqI4Oaz30UajrO1t2X.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 28353,
+        "original_language": "en",
+        "original_title": "How to Be a Player",
+        "overview": "Dray is a young playboy whose only objective in life seems to be to have sex with as many girls as he can without getting caught by his girlfriend Lisa. Dray's sister Jenny and her friend Katrina plan to show him that the way he lives is wrong and organize a party in Malibu, inviting all of his girlfriends.",
+        "popularity": 2.5716,
+        "poster_path": "/1BFKMh1ogtWzGOjKTzxCD2tG0K3.jpg",
+        "release_date": "1997-08-06",
+        "title": "How to Be a Player",
+        "video": false,
+        "vote_average": 5.489,
+        "vote_count": 45
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

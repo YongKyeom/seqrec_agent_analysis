@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:24:47.532155+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4pXKbwEFGxvBMFq4QjOjljtVzdq.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 9536,
+    "original_language": "en",
+    "original_title": "Bio-Dome",
+    "overview": "Moronic best friends get themselves locked inside the Bio-Dome, a science experiment, along with a group of environmental scientists for one year.",
+    "popularity": 1.088,
+    "poster_path": "/pjSkGZAvksrbO6tGain8PJ3rfC7.jpg",
+    "release_date": "1996-01-12",
+    "title": "Bio-Dome",
+    "video": false,
+    "vote_average": 4.5,
+    "vote_count": 396
+  },
+  "request": {
+    "query": "Bio-Dome",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4pXKbwEFGxvBMFq4QjOjljtVzdq.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 9536,
+        "original_language": "en",
+        "original_title": "Bio-Dome",
+        "overview": "Moronic best friends get themselves locked inside the Bio-Dome, a science experiment, along with a group of environmental scientists for one year.",
+        "popularity": 1.088,
+        "poster_path": "/pjSkGZAvksrbO6tGain8PJ3rfC7.jpg",
+        "release_date": "1996-01-12",
+        "title": "Bio-Dome",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 396
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

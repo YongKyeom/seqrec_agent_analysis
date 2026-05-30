@@ -1,0 +1,92 @@
+{
+  "fetched_at": "2026-03-10T14:27:08.182064+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fW4ZCoEZRBqLAJGFQ2g5AdAfPQR.jpg",
+    "genre_ids": [
+      10749,
+      10751,
+      16,
+      14
+    ],
+    "id": 10020,
+    "original_language": "en",
+    "original_title": "Beauty and the Beast",
+    "overview": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
+    "popularity": 12.8345,
+    "poster_path": "/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+    "release_date": "1991-10-22",
+    "title": "Beauty and the Beast",
+    "video": false,
+    "vote_average": 7.725,
+    "vote_count": 10544
+  },
+  "request": {
+    "query": "Beauty and the Beast",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fW4ZCoEZRBqLAJGFQ2g5AdAfPQR.jpg",
+        "genre_ids": [
+          10749,
+          10751,
+          16,
+          14
+        ],
+        "id": 10020,
+        "original_language": "en",
+        "original_title": "Beauty and the Beast",
+        "overview": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
+        "popularity": 12.8345,
+        "poster_path": "/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+        "release_date": "1991-10-22",
+        "title": "Beauty and the Beast",
+        "video": false,
+        "vote_average": 7.725,
+        "vote_count": 10544
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 344058,
+        "original_language": "en",
+        "original_title": "Britannica's Beauty and the Beast",
+        "overview": "Britannica's Fairy Tales from Around the World presents \"Beauty and the Beast &amp; Other Animated Tales.\" A bevy of beasts all come together in this dazzling assortment of fairy tale classics. Produced by Encyclopedia Beirtannica, this collection of colorful cartoons tell the stories of fretful maidens, cursed princes, and helpful animals both big and small.  Includes 4 Animated Tales- 1) Beauty and the Beast, 2) Sedna, 3) The Chinese Parrot, 4) The Scarecrow",
+        "popularity": 0.0168,
+        "poster_path": "/uxdYaTkempZt6qV7Jhu8eJtHQIu.jpg",
+        "release_date": "1991-01-01",
+        "title": "Britannica's Beauty and the Beast",
+        "video": true,
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          14
+        ],
+        "id": 358072,
+        "original_language": "en",
+        "original_title": "Golden Book Video - Beauty and the Beast",
+        "overview": "\"Beauty and the Beast\" - In order to save her father's life, the gentle Beauty must live in a castle of the ugly Beast. Though the Beast is kind, and tries in every way to make her happy, Beauty cannot bring herself to love him. Finally, as he lay dying, Beauty gives the beast a kiss which breaks the spell and magically transforms him into the handsome prince he once was.  \"The Silver Pony\" - A young farmboy daydreams about a beautiful, enchanted pony a pony with wings. The boy climbs upon his back, and they fly high above the treetops. Together, they bring happiness to four very different people. The boy's daydream is wonderful, but it ends all to soon, and the boy wakes up despondent and alone. But there is a wonderful surprise waiting for him as he approaches the once empty corral. Could it be that his day dream has come true?",
+        "popularity": 0.2045,
+        "poster_path": "/nbarVtE0GBW3odNnvWU7RLY9saR.jpg",
+        "release_date": "1981-09-04",
+        "title": "Golden Book Video - Beauty and the Beast",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

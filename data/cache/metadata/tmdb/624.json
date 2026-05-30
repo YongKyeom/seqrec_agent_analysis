@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T16:18:22.430266+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Three Caballeros",
+    "year": 1945
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kcWYiBWej3JdYbGEVaKYAQGfqYp.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          10402
+        ],
+        "id": 15947,
+        "original_language": "en",
+        "original_title": "The Three Caballeros",
+        "overview": "For Donald's birthday he receives a box with three gifts inside. The gifts, a movie projector, a pop-up book, and a pinata, each take Donald on wild adventures through Mexico and South America.",
+        "popularity": 2.909,
+        "poster_path": "/nMfScRxw9wVLoO7LiEjziFAKLSK.jpg",
+        "release_date": "1944-12-21",
+        "title": "The Three Caballeros",
+        "video": false,
+        "vote_average": 6.273,
+        "vote_count": 761
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

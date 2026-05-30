@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T16:21:51.859995+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rNxqquM6jUrm9rIBGtHc2NevC7y.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 16299,
+    "original_language": "en",
+    "original_title": "The Stupids",
+    "overview": "An incredibly dull-witted family unknowingly stumble upon an illegal weapons deal while on the trail of their \"stolen\" garbage.",
+    "popularity": 1.4903,
+    "poster_path": "/uR0EPkE66y2DU21NOZAu6xtfpQL.jpg",
+    "release_date": "1996-08-08",
+    "title": "The Stupids",
+    "video": false,
+    "vote_average": 4.845,
+    "vote_count": 84
+  },
+  "request": {
+    "query": "The Stupids",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rNxqquM6jUrm9rIBGtHc2NevC7y.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 16299,
+        "original_language": "en",
+        "original_title": "The Stupids",
+        "overview": "An incredibly dull-witted family unknowingly stumble upon an illegal weapons deal while on the trail of their \"stolen\" garbage.",
+        "popularity": 1.4903,
+        "poster_path": "/uR0EPkE66y2DU21NOZAu6xtfpQL.jpg",
+        "release_date": "1996-08-08",
+        "title": "The Stupids",
+        "video": false,
+        "vote_average": 4.845,
+        "vote_count": 84
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 651125,
+        "original_language": "en",
+        "original_title": "Hreiðar the Stupid",
+        "overview": "Twenty minutes of inventive puppet animation, it was finished in January 1996. The story, taken from an Icelandic saga, tells of the adventures in Norway of Hreidar, a \"big, ugly and slowwitted\" Icelander. Hreidar wants to meet King Magnus, whom he impresses with his enormous strength and candid behavior; then he has a fight with a soldier of another king, Harald, and kills him.",
+        "popularity": 0.0,
+        "poster_path": "/dIjU37bZ3d8grQqHvSgCyJerQni.jpg",
+        "release_date": "1996-10-31",
+        "title": "Hreidar the Stupid",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:59.757738+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pxZG68WgGqijh1TjxLEJqTRt5jw.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "id": 1413,
+    "original_language": "en",
+    "original_title": "M. Butterfly",
+    "overview": "In 1960s China, French diplomat Rene Gallimard falls in love with an opera singer, Song Liling – but Song is not at all who Gallimard thinks.",
+    "popularity": 1.1274,
+    "poster_path": "/vfutnJ9sgpAtNuPemksd26gd5dC.jpg",
+    "release_date": "1993-10-01",
+    "title": "M. Butterfly",
+    "video": false,
+    "vote_average": 6.578,
+    "vote_count": 236
+  },
+  "request": {
+    "query": "M. Butterfly",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pxZG68WgGqijh1TjxLEJqTRt5jw.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 1413,
+        "original_language": "en",
+        "original_title": "M. Butterfly",
+        "overview": "In 1960s China, French diplomat Rene Gallimard falls in love with an opera singer, Song Liling – but Song is not at all who Gallimard thinks.",
+        "popularity": 1.1274,
+        "poster_path": "/vfutnJ9sgpAtNuPemksd26gd5dC.jpg",
+        "release_date": "1993-10-01",
+        "title": "M. Butterfly",
+        "video": false,
+        "vote_average": 6.578,
+        "vote_count": 236
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

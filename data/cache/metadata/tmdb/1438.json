@@ -1,0 +1,148 @@
+{
+  "fetched_at": "2026-03-10T14:21:13.643090+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wLNDiDL0o4Ht2UsLd1jGu4tCM5N.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 41478,
+    "original_language": "en",
+    "original_title": "Panther",
+    "overview": "In this sprawling, fictionalized history of the Black Panthers, 1960s Oakland becomes a war zone as the Panthers battle for the right to exist.",
+    "popularity": 1.2823,
+    "poster_path": "/gxGOkt6WBhSIdZiQqyVEccRURVv.jpg",
+    "release_date": "1995-05-03",
+    "title": "Panther",
+    "video": false,
+    "vote_average": 6.186,
+    "vote_count": 43
+  },
+  "request": {
+    "query": "Panther",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wLNDiDL0o4Ht2UsLd1jGu4tCM5N.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 41478,
+        "original_language": "en",
+        "original_title": "Panther",
+        "overview": "In this sprawling, fictionalized history of the Black Panthers, 1960s Oakland becomes a war zone as the Panthers battle for the right to exist.",
+        "popularity": 1.2823,
+        "poster_path": "/gxGOkt6WBhSIdZiQqyVEccRURVv.jpg",
+        "release_date": "1995-05-03",
+        "title": "Panther",
+        "video": false,
+        "vote_average": 6.186,
+        "vote_count": 43
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28
+        ],
+        "id": 1160666,
+        "original_language": "id",
+        "original_title": "Panther",
+        "overview": "A drug dealer's gang arranges a brutal massacre in the house of the girl's relatives. But her loyal friend comes to the rescue.",
+        "popularity": 0.1421,
+        "poster_path": "/1xFfk4Eex9lsQtB3b3TKftyMUUG.jpg",
+        "release_date": "1995-01-01",
+        "title": "Panther",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/y2L5kW4SGseKH1XDL4c11qB21Xe.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 46828,
+        "original_language": "en",
+        "original_title": "Son of the Pink Panther",
+        "overview": "The illegitimate son of Inspector Clouseau is on the case of the kidnapped Princess Yasmin.",
+        "popularity": 1.3822,
+        "poster_path": "/vSBzy0XtZvJQ4N9KLoWvblprZY2.jpg",
+        "release_date": "1993-08-27",
+        "title": "Son of the Pink Panther",
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 234
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dAE4x4BgauvsRkErmLg1L05LNAV.jpg",
+        "genre_ids": [
+          9648,
+          27,
+          10749
+        ],
+        "id": 25508,
+        "original_language": "en",
+        "original_title": "Cat People",
+        "overview": "A Serbian émigré in Manhattan believes that, because of an ancient curse, any physical intimacy with the man she loves will turn her into a feline predator.",
+        "popularity": 1.4499,
+        "poster_path": "/zSNTDd5Q6No5BmY39Zp5BVgl8XE.jpg",
+        "release_date": "1942-12-05",
+        "title": "Cat People",
+        "video": false,
+        "vote_average": 6.929,
+        "vote_count": 660
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          28
+        ],
+        "id": 609496,
+        "original_language": "ja",
+        "original_title": "監禁烈島　美しき女豹",
+        "overview": "Rei, a beautiful psychotherapist  confronts a crazy cult evil group, known for their brainwashing methods.",
+        "popularity": 5.7318,
+        "poster_path": "/ufpW7nlg6QljezhOwsDlr6WfXvp.jpg",
+        "release_date": "1995-11-22",
+        "title": "Forbidden Island",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vXG0tpeWWK2ujOQWpYxJwPYF3Us.jpg",
+        "genre_ids": [
+          37,
+          10770
+        ],
+        "id": 108408,
+        "original_language": "en",
+        "original_title": "Tecumseh: The Last Warrior",
+        "overview": "This western began in 1812 when the settlers tried to take away more and more territories from the indians. Tecumseh, who is the leader of the Shawnee indians, tries to do something. He plans a big indian state, and tries to win the English settlers over to this plan...",
+        "popularity": 0.4873,
+        "poster_path": "/jsFoXbGzw8104GbjgEO2FPfJdJV.jpg",
+        "release_date": "1995-06-04",
+        "title": "Tecumseh: The Last Warrior",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

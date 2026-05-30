@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:48.673216+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gyu82kX4H1HoYYelCJNAW3rKZYq.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 32519,
+    "original_language": "en",
+    "original_title": "Kiss Me, Guido",
+    "overview": "When he discovers his girlfriend having sex with his brother, Frankie decides to head to Manhattan, leaving his Bronx pizza shop forever for the fame and fortune of show business. But before stardom, he needs a place to stay. Looking in the personals, he notices GWM. And thinking it \"Guy with Money,\" he heads to the Village and the apartment of gay actor Warren, who's in desperate need of this month's rent.",
+    "popularity": 0.4919,
+    "poster_path": "/3aFhsB4ez8ViUofXMaSI9k7bT1m.jpg",
+    "release_date": "1997-07-18",
+    "title": "Kiss Me, Guido",
+    "video": false,
+    "vote_average": 4.8,
+    "vote_count": 29
+  },
+  "request": {
+    "query": "Kiss Me, Guido",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gyu82kX4H1HoYYelCJNAW3rKZYq.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 32519,
+        "original_language": "en",
+        "original_title": "Kiss Me, Guido",
+        "overview": "When he discovers his girlfriend having sex with his brother, Frankie decides to head to Manhattan, leaving his Bronx pizza shop forever for the fame and fortune of show business. But before stardom, he needs a place to stay. Looking in the personals, he notices GWM. And thinking it \"Guy with Money,\" he heads to the Village and the apartment of gay actor Warren, who's in desperate need of this month's rent.",
+        "popularity": 0.4919,
+        "poster_path": "/3aFhsB4ez8ViUofXMaSI9k7bT1m.jpg",
+        "release_date": "1997-07-18",
+        "title": "Kiss Me, Guido",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 29
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

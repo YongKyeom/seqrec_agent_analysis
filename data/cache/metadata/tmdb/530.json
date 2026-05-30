@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:31.622623+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
+    "genre_ids": [
+      12,
+      18
+    ],
+    "id": 983,
+    "original_language": "en",
+    "original_title": "The Man Who Would Be King",
+    "overview": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+    "popularity": 4.5847,
+    "poster_path": "/xnEhm0CtgJoM9Z1dGGSQAwxU7oJ.jpg",
+    "release_date": "1975-12-03",
+    "title": "The Man Who Would Be King",
+    "video": false,
+    "vote_average": 7.486,
+    "vote_count": 694
+  },
+  "request": {
+    "query": "The Man Who Would Be King",
+    "year": 1975
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 983,
+        "original_language": "en",
+        "original_title": "The Man Who Would Be King",
+        "overview": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+        "popularity": 4.5847,
+        "poster_path": "/xnEhm0CtgJoM9Z1dGGSQAwxU7oJ.jpg",
+        "release_date": "1975-12-03",
+        "title": "The Man Who Would Be King",
+        "video": false,
+        "vote_average": 7.486,
+        "vote_count": 694
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

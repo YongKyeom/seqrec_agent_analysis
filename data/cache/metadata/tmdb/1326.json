@@ -1,0 +1,414 @@
+{
+  "fetched_at": "2026-03-10T14:20:40.550772+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/p0KCYjfoL0tnz8kpNbvv6DzMc1C.jpg",
+    "genre_ids": [
+      10749,
+      18,
+      9648
+    ],
+    "id": 43634,
+    "original_language": "en",
+    "original_title": "Boys",
+    "overview": "Fed up with boarding school and frustrated with the way others have planned his life, John Baker Jr. wants a change -- anything to shake up his staid routine. The moment arrives when he stumbles upon a woman, Patty Vare, unconscious in a field. Deciding to risk it, John takes her to his dorm to look after her, much to the disapproval of his friends. John's decision proves fateful as he and Patty grow close to one another. However, she may be keeping secrets from him.",
+    "popularity": 1.0197,
+    "poster_path": "/kxpLUlvqptToQbLZJbQ7YO4MUAe.jpg",
+    "release_date": "1996-05-10",
+    "title": "Boys",
+    "video": false,
+    "vote_average": 5.3,
+    "vote_count": 48
+  },
+  "request": {
+    "query": "Boys",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p0KCYjfoL0tnz8kpNbvv6DzMc1C.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          9648
+        ],
+        "id": 43634,
+        "original_language": "en",
+        "original_title": "Boys",
+        "overview": "Fed up with boarding school and frustrated with the way others have planned his life, John Baker Jr. wants a change -- anything to shake up his staid routine. The moment arrives when he stumbles upon a woman, Patty Vare, unconscious in a field. Deciding to risk it, John takes her to his dorm to look after her, much to the disapproval of his friends. John's decision proves fateful as he and Patty grow close to one another. However, she may be keeping secrets from him.",
+        "popularity": 1.0197,
+        "poster_path": "/kxpLUlvqptToQbLZJbQ7YO4MUAe.jpg",
+        "release_date": "1996-05-10",
+        "title": "Boys",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 48
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fsWxqHDROTUILk3EyrcqBXVY4HV.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 1513082,
+        "original_language": "ja",
+        "original_title": "黒夢「1996 FAKE STAR'S CIRCUIT/BOYS ONLY」",
+        "overview": "Live at AKASAKA BLITZ on June 15, 1996.",
+        "popularity": 0.0393,
+        "poster_path": "/VsQG6gmkZC1cSVFRG67jSaVstX.jpg",
+        "release_date": "1996-10-04",
+        "title": "Kuroyume「1996 FAKE STAR'S CIRCUIT/BOYS ONLY」",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 702097,
+        "original_language": "cn",
+        "original_title": "假男假女",
+        "overview": "Jaffee, Joey and Juek Juek Gai are three \"comrades\" (gay), each facing obstacles in their relationships.",
+        "popularity": 1.1002,
+        "poster_path": "/2JBkohufDadSsZtmam07E1KTaEg.jpg",
+        "release_date": "1996-08-30",
+        "title": "Boys?",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/knulxjtW41rT0RRWFMjR7vglgPi.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 457396,
+        "original_language": "zh",
+        "original_title": "少林十八銅人",
+        "overview": "Rocky, an American martial-arts student who leaves San Francisco for the famous Shaolin temple, where he proves his kung-fu prowess by dodging the abbot's mystical laser beams and performing other feats of skill. Rocky is then allowed to join the Shaolin as a student, and later helps the monks defeat a gang of thieves, led by the evil Pao, who wants to steal an invaluable Flying Horse statue from the temple.",
+        "popularity": 1.9489,
+        "poster_path": "/zgOviFZXbiQk4sngTN5L5ZrsAYn.jpg",
+        "release_date": "1996-07-03",
+        "title": "18 Shaolin Golden Boys",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rXHT7MmqXvkfTphzNhRn0bYCN5C.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 502455,
+        "original_language": "zh",
+        "original_title": "狗蛋大兵",
+        "overview": "",
+        "popularity": 5.6578,
+        "poster_path": "/7GcH4LTGYPhFIKn76tahY6R2yXv.jpg",
+        "release_date": "1996-12-28",
+        "title": "Naughty Boys & Soldiers",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/noAy6QvIyOtRzfFZz3RXd8VLIjg.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 486050,
+        "original_language": "ja",
+        "original_title": "岸和田少年愚連隊",
+        "overview": "Chunba and Kotetsu, grows up in the working class neighborhood of Kishiwada in Osaka in the mid-seventies. Their life in school is a never-ending series of fights and reprisals against rival gangs landing them in trouble with organised crime and in the juvenile court.",
+        "popularity": 3.5714,
+        "poster_path": "/tDgXgQECBYlGZPmYbdweeGQuCDp.jpg",
+        "release_date": "1996-03-09",
+        "title": "Boys, Be Ambitious",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6N6VUUR1gzbCkiGpQzvRREv3Od1.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 8092,
+        "original_language": "en",
+        "original_title": "This Boy's Life",
+        "overview": "When a son and mother move to Seattle in hopes for a better life, the mother meets a seemingly polite man. Things go south when the man turns out to be abusive, endangering their lives. As the mother struggles to maintain hope in an impossible situation, the son has plans to escape.",
+        "popularity": 3.8059,
+        "poster_path": "/pRMSZfen1Cv1eqwDbtxCBpBqxnU.jpg",
+        "release_date": "1993-04-09",
+        "title": "This Boy's Life",
+        "video": false,
+        "vote_average": 7.124,
+        "vote_count": 1063
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/d5nP1hkQ68sGLQUnNQi71Oh2eAB.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10770
+        ],
+        "id": 54240,
+        "original_language": "en",
+        "original_title": "The Boys Next Door",
+        "overview": "Kind-hearted social worker Jack Palmer feels guilty about not spending enough time with his wife due to the pressures of his job taking care of four developmentally disabled men: obsessive-compulsive Norman, bipolar Arnold, childlike Lucien, and schizophrenic Barry. When Jack announces his decision to leave his job, his four charges react quite unexpectedly to the news.",
+        "popularity": 0.6609,
+        "poster_path": "/t2tlnYQdRcRzOz8qOvyXD6bynWa.jpg",
+        "release_date": "1996-02-04",
+        "title": "The Boys Next Door",
+        "video": false,
+        "vote_average": 6.636,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6pUOjpK8AsxauSFSgr7IvL13Y6k.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10749
+        ],
+        "id": 60933,
+        "original_language": "ja",
+        "original_title": "ジャンクボーイ",
+        "overview": "Overconfident 23-year-old Ryouhei somehow lucks into a job at the lucrative skin mag Potato Boy, with his only qualification being an abnormally high sex drive. Immediately smitten with the publication's prestigious editor Yuki (and just about every other female colleague), Ryouhei shows a libidinous instinct that could take Potato Boy to the next level — if he can ever take the job seriously.",
+        "popularity": 2.6556,
+        "poster_path": "/jxF3fw11G2u3BWyhtst4f3mTJgq.jpg",
+        "release_date": "1987-12-16",
+        "title": "Junk Boy",
+        "video": false,
+        "vote_average": 3.85,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xPAlFxIoFKnDsfVf71qZSwh2CDc.jpg",
+        "genre_ids": [
+          35,
+          53
+        ],
+        "id": 199325,
+        "original_language": "en",
+        "original_title": "Captain Nuke and the Bomber Boys",
+        "overview": "Three teenage boys inadvertently find themselves holding the adult world hostage in this wild comedy caper. When Slug, Mickey and Frank flee to a secret hideout to avoid their angry parents, they find an atomic bomb! Instead of turning it in, they call the President and demand that he... cancels school!",
+        "popularity": 1.6352,
+        "poster_path": "/p0Yamh05OE1uebW8QNRn0qs2hOF.jpg",
+        "release_date": "1995-11-07",
+        "title": "Captain Nuke and the Bomber Boys",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kVQrqY4giMJtVHvUXw1tzK5do2U.jpg",
+        "genre_ids": [
+          10770,
+          18,
+          35
+        ],
+        "id": 119694,
+        "original_language": "en",
+        "original_title": "The Sunshine Boys",
+        "overview": "Two aging comedians, who acrimoniously dissolved their act eight years earlier, must overcome their differences when they have the chance for a lucrative movie comeback.",
+        "popularity": 0.5739,
+        "poster_path": "/omVSgJZHEe7B0TFfWKKGJscA1xI.jpg",
+        "release_date": "1996-08-08",
+        "title": "The Sunshine Boys",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6XhosgxUt4kQQfxNCC5xSTdc6Q2.jpg",
+        "genre_ids": [
+          18,
+          12,
+          80,
+          9648,
+          53
+        ],
+        "id": 73339,
+        "original_language": "en",
+        "original_title": "The Boys Club",
+        "overview": "Three teenage boys in small-town Southern Ontario are thrilled when Luke Cooper, a mysterious American fugitive with a gunshot wound in his leg, decides to crash their secret hideout. Luke tells them that he's a cop on the run from corrupt colleagues, and swears them to silence. As he recuperates, he becomes their buddy and confidante. By the time the boys realize Luke is not who he pretends to be, they're in way over their heads",
+        "popularity": 0.656,
+        "poster_path": "/axn4MXeCdFCOG7i8i6DvbolzZeG.jpg",
+        "release_date": "1996-09-19",
+        "title": "The Boys Club",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 20
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10749,
+          10752
+        ],
+        "id": 97002,
+        "original_language": "en",
+        "original_title": "The Brylcreem Boys",
+        "overview": "In 1941, as part of an effort to remain strictly neutral, the Dublin government made a deal with both Berlin and London whereby any soldier, sailor or pilot captured on Irish soil, whether of German or Allied forces, would be interned for the duration of the war. What the Irish failed to tell was that they would intern everybody in the same camp. It is here that Canadian pilot Miles Keogh and German pilot Rudolph Von Stegenbeck meet after a fight in which both their planes were downed.",
+        "popularity": 0.7117,
+        "poster_path": "/pdBmAciTPGfztncT34LYqyvKwj6.jpg",
+        "release_date": "1996-11-14",
+        "title": "The Brylcreem Boys",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5IzZfTeVdXOVpxKYgiohfcpxV5v.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 786009,
+        "original_language": "en",
+        "original_title": "Boys in Love",
+        "overview": "The Best of Boys in Love is a wildly diverse collection of films that mixes styles, settings, and stories ranging from \"elegant gay romance\" (Frontiers), to a musical send-up of Hollywood, to an \"exquisite period piece\" (Village Voice) set in New Zealand. The DVD features seven audience favorites selected from our collection of award-winning gay short films.",
+        "popularity": 0.1509,
+        "poster_path": "/pmkihSOTDAtY2NnCt8Y302VgE6O.jpg",
+        "release_date": "1996-02-01",
+        "title": "Boys in Love",
+        "video": true,
+        "vote_average": 1.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 312043,
+        "original_language": "en",
+        "original_title": "The Beach Boys: Nashville Sounds",
+        "overview": "Brian Wilson and the boys of summer add a pinch of down-home twang to their classic harmonies with the help of country music's finest. In this 1996 recording session for the album \"Stars and Stripes,\" The Beach Boys rework 12 of their songs, including \"409\" (with Junior Brown), \"The Warmth of the Sun\" (with Willie Nelson), \"In My Room\" (with Tammy Wynette), \"Don't Worry Baby\" (with Lorrie Morgan), and \"I Get Around\" (with Sawyer Brown).",
+        "popularity": 0.2996,
+        "poster_path": "/nufyIKXolRhYCJ3m5bU7syblIfv.jpg",
+        "release_date": "1996-11-23",
+        "title": "The Beach Boys: Nashville Sounds",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 984450,
+        "original_language": "en",
+        "original_title": "Backstreet Boys: The Video",
+        "overview": "1996 was an unbelievable year for Backstreet Boys. This video scrapbook captures the madness surrounding their debut album, and lets you follow them as they become one of the most successful groups EVER on their debut album.",
+        "popularity": 0.2675,
+        "poster_path": null,
+        "release_date": "1996-03-24",
+        "title": "Backstreet Boys: The Video",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 534008,
+        "original_language": "en",
+        "original_title": "Four Boys in a Volvo",
+        "overview": "The short film was made from material shot for a Levi’s commercial on which Gus Van Sant was given complete freedom. Van Sant delivered the ad, and separately made his own short film; one that feels complete in and unto itself.  Preserved by the Academy Film Archive in 2016.",
+        "popularity": 0.258,
+        "poster_path": "/ssB6MOaqcv2Ul9KiJDAir7oqCW4.jpg",
+        "release_date": "1996-06-22",
+        "title": "Four Boys in a Volvo",
+        "video": false,
+        "vote_average": 2.333,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1044852,
+        "original_language": "en",
+        "original_title": "The Teddy Boys of the Edwardian Drape Society",
+        "overview": "In the mid-to-late fifties the word “Rock-A-Billy” found its way into the vocabulary of America’s youth. Bill Haley and His Comets were the leaders of this short-lived musical movement. By 1962 Rock-A-Billy was all but gone. But in present day London the fashions, attitudes, tattoos and music of the Rock-A-Billy era are alive and well; if you know where to find it. In venues like The Tennessee Rock and Roll Club, Teddy Boy society still perpetuates the mores of Rock-A-Billy culture. Visually arresting in its approach, The Teddy Boys of the Edwardian Drape Society offers a glimpse into this little known world of late night London.",
+        "popularity": 0.0993,
+        "poster_path": "/o61QUkZJ1PV0EuxofbAoiDHAVJT.jpg",
+        "release_date": "1996-01-02",
+        "title": "The Teddy Boys of the Edwardian Drape Society",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 508607,
+        "original_language": "tl",
+        "original_title": "April Boys: Sana'y Mahalin Mo Rin Ako",
+        "overview": "Popular singing duo, Vingo and Jimmy, collectively known as the April Boys, brought the real life tale of their climb to fame to the big screen.",
+        "popularity": 0.336,
+        "poster_path": "/1mTdov0RC7QTywXQj7owO4lNyzH.jpg",
+        "release_date": "1996-03-02",
+        "title": "April Boys: Sana'y Mahalin Mo Rin Ako",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 579040,
+        "original_language": "en",
+        "original_title": "Jim Davidson and 'The Boys' Live",
+        "overview": "On September 15th 1996 Jim Davidson, 50 Crew Members, 4 articulated trucks, 1 ton of scaffolding, 200 lights and a 20,000 watt rock sound system arrive at Drawske Pomorski, Poland where Jim put on the biggest and most outrageous outdoor comedy event ever staged for our boys in uniform.",
+        "popularity": 0.0286,
+        "poster_path": "/k1wHPM9zRGN4BZKBcTEk8Ftv4eT.jpg",
+        "release_date": "1996-01-01",
+        "title": "Jim Davidson and 'The Boys' Live",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 26
+  },
+  "status": "matched"
+}

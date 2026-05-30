@@ -1,0 +1,126 @@
+{
+  "fetched_at": "2026-03-10T14:20:47.249726+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qiGF1b2vH38WRWQooLp3q9LS7m2.jpg",
+    "genre_ids": [
+      16,
+      14
+    ],
+    "id": 18919,
+    "original_language": "cs",
+    "original_title": "Lekce Faust",
+    "overview": "A very free adaptation of Marlowe's \"Doctor Faustus\", Goethe's \"Faust\" and various other treatments of the old legend of the man who sold his soul to the devil. A nondescript man is lured by a strange map into a sinister puppet theatre, where he finds himself immersed in an indescribably weird version of the play, blending live actors, clay animation and giant puppets.",
+    "popularity": 1.0649,
+    "poster_path": "/pyCHHLEdRJPx0BD22n9Cs7B78Wp.jpg",
+    "release_date": "1994-09-10",
+    "title": "Faust",
+    "video": false,
+    "vote_average": 7.442,
+    "vote_count": 77
+  },
+  "request": {
+    "query": "Faust",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 156968,
+        "original_language": "pl",
+        "original_title": "Faustyna",
+        "overview": "Faustina is a 1995 Polish film directed by Jerzy Łukaszewicz about Blessed Sister Faustina Kowalska, a saint of the Roman Catholic Church who was canonized by Pope John Paul II in 2000. It is the first feature film of its kind in Poland, and far from the path of modern cinema.",
+        "popularity": 0.2754,
+        "poster_path": "/606D6LMosf9XGLswbr2hhxbBOIJ.jpg",
+        "release_date": "1995-03-22",
+        "title": "Faustina",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qiGF1b2vH38WRWQooLp3q9LS7m2.jpg",
+        "genre_ids": [
+          16,
+          14
+        ],
+        "id": 18919,
+        "original_language": "cs",
+        "original_title": "Lekce Faust",
+        "overview": "A very free adaptation of Marlowe's \"Doctor Faustus\", Goethe's \"Faust\" and various other treatments of the old legend of the man who sold his soul to the devil. A nondescript man is lured by a strange map into a sinister puppet theatre, where he finds himself immersed in an indescribably weird version of the play, blending live actors, clay animation and giant puppets.",
+        "popularity": 1.0649,
+        "poster_path": "/pyCHHLEdRJPx0BD22n9Cs7B78Wp.jpg",
+        "release_date": "1994-09-10",
+        "title": "Faust",
+        "video": false,
+        "vote_average": 7.442,
+        "vote_count": 77
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/smngr04Je8s9FouUXdPI1d79QuH.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 349394,
+        "original_language": "fr",
+        "original_title": "Fausto",
+        "overview": "Fausto enters an orphanage and is initially bullied, but then makes friends with a new bunkmate, Raymond. He is apprenticed to Mietek, a tailor in the Jewish quarter, who teaches him the trade. Fausto charms everyone in the quarter, and falls in love with Tonie, the mechanic's daughter. He starts making outrageous suits for publicity and, after dressing Tonie, decides that he wants to be a famous couturier.",
+        "popularity": 0.6154,
+        "poster_path": "/hx95nBuHwprvE6f3N0Ho26s4Rtg.jpg",
+        "release_date": "1993-09-10",
+        "title": "À la Mode",
+        "video": false,
+        "vote_average": 4.45,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hQaYzVQGwLK04TgTiQkJB9lHmY8.jpg",
+        "genre_ids": [
+          28,
+          80
+        ],
+        "id": 9462,
+        "original_language": "cn",
+        "original_title": "猛龍過江",
+        "overview": "After a Chinese restaurant in Rome is threatened by the mafia, who will stop at nothing to acquire the property, the owner recruits a family friend in Hong Kong, kung fu expert Tang Lung, to help them defend their business.",
+        "popularity": 12.0831,
+        "poster_path": "/m7AIITQ624sfldI4SsX4htXPH1f.jpg",
+        "release_date": "1972-12-30",
+        "title": "The Way of the Dragon",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 1249
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uzlsjSdOZL1DdYEnLAZ3EtIiHkk.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 68478,
+        "original_language": "en",
+        "original_title": "Ring of Fire III: Lion Strike",
+        "overview": "Dr. Johnny Woo becomes involved in a global Mafia arms cartel when they kidnap his son Bobby. The cartel, made-up of underworld leaders from around the world, become aware that he stumbled onto valuable information on a computer disk he possesses. Louie and his Russian counterpart Vladimir Kruskev use every bit of their cunning to trap Johnny and retrieve the disk.",
+        "popularity": 0.7929,
+        "poster_path": "/tUYbL7fXp3zDA8BYpOCidfVJ8ic.jpg",
+        "release_date": "1995-02-28",
+        "title": "Ring of Fire III: Lion Strike",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 14
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

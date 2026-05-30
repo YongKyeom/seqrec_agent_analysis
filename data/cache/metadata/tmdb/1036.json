@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:00.641392+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/h8EZTu4ZqzTsXWo7N14t8qEj3gN.jpg",
+    "genre_ids": [
+      35,
+      14,
+      10751
+    ],
+    "id": 10379,
+    "original_language": "en",
+    "original_title": "Drop Dead Fred",
+    "overview": "An unhappy housewife gets a lift from the return of her imaginary childhood friend, Drop Dead Fred.",
+    "popularity": 2.2389,
+    "poster_path": "/v2kadCRcRdq8a0aRbQg4yVk3Xmd.jpg",
+    "release_date": "1991-04-19",
+    "title": "Drop Dead Fred",
+    "video": false,
+    "vote_average": 5.835,
+    "vote_count": 392
+  },
+  "request": {
+    "query": "Drop Dead Fred",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h8EZTu4ZqzTsXWo7N14t8qEj3gN.jpg",
+        "genre_ids": [
+          35,
+          14,
+          10751
+        ],
+        "id": 10379,
+        "original_language": "en",
+        "original_title": "Drop Dead Fred",
+        "overview": "An unhappy housewife gets a lift from the return of her imaginary childhood friend, Drop Dead Fred.",
+        "popularity": 2.2389,
+        "poster_path": "/v2kadCRcRdq8a0aRbQg4yVk3Xmd.jpg",
+        "release_date": "1991-04-19",
+        "title": "Drop Dead Fred",
+        "video": false,
+        "vote_average": 5.835,
+        "vote_count": 392
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

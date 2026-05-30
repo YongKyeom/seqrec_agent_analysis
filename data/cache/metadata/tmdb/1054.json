@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:11.346566+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sNMFqW8HCorpOQYpAOGXb7ADQSV.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 47475,
+    "original_language": "en",
+    "original_title": "Mr. Wrong",
+    "overview": "A single and lonely woman finds the seemingly perfect man to date, but soon regrets it when his deranged and possessive other personality emerges and worst still, she cannot convince anyone else of his Jekyll/Hyde true nature.",
+    "popularity": 1.5304,
+    "poster_path": "/csSkKS6rcGjG8jjpwKZPVCD7Kiq.jpg",
+    "release_date": "1996-02-16",
+    "title": "Mr. Wrong",
+    "video": false,
+    "vote_average": 4.0,
+    "vote_count": 63
+  },
+  "request": {
+    "query": "Mr. Wrong",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sNMFqW8HCorpOQYpAOGXb7ADQSV.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 47475,
+        "original_language": "en",
+        "original_title": "Mr. Wrong",
+        "overview": "A single and lonely woman finds the seemingly perfect man to date, but soon regrets it when his deranged and possessive other personality emerges and worst still, she cannot convince anyone else of his Jekyll/Hyde true nature.",
+        "popularity": 1.5304,
+        "poster_path": "/csSkKS6rcGjG8jjpwKZPVCD7Kiq.jpg",
+        "release_date": "1996-02-16",
+        "title": "Mr. Wrong",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 63
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

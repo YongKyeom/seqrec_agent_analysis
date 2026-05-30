@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:25.654700+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vga7453tBLXDqxeTV2IGUpVgIgk.jpg",
+    "genre_ids": [
+      35,
+      12,
+      28
+    ],
+    "id": 11575,
+    "original_language": "en",
+    "original_title": "The Great Race",
+    "overview": "Professional daredevil and white-suited hero, The Great Leslie, convinces turn-of-the-century auto makers that a race from New York to Paris (westward across America, the Bering Straight and Russia) will help to promote automobile sales. Leslie's arch-rival, the mustached and black-attired Professor Fate vows to beat Leslie to the finish line in a car of Fate's own invention.",
+    "popularity": 2.7376,
+    "poster_path": "/9rL8GWuFdO3fLXcNV9rZRHskoOn.jpg",
+    "release_date": "1965-07-01",
+    "title": "The Great Race",
+    "video": false,
+    "vote_average": 7.085,
+    "vote_count": 358
+  },
+  "request": {
+    "query": "The Great Race",
+    "year": 1965
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vga7453tBLXDqxeTV2IGUpVgIgk.jpg",
+        "genre_ids": [
+          35,
+          12,
+          28
+        ],
+        "id": 11575,
+        "original_language": "en",
+        "original_title": "The Great Race",
+        "overview": "Professional daredevil and white-suited hero, The Great Leslie, convinces turn-of-the-century auto makers that a race from New York to Paris (westward across America, the Bering Straight and Russia) will help to promote automobile sales. Leslie's arch-rival, the mustached and black-attired Professor Fate vows to beat Leslie to the finish line in a car of Fate's own invention.",
+        "popularity": 2.7376,
+        "poster_path": "/9rL8GWuFdO3fLXcNV9rZRHskoOn.jpg",
+        "release_date": "1965-07-01",
+        "title": "The Great Race",
+        "video": false,
+        "vote_average": 7.085,
+        "vote_count": 358
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:20:29.613125+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Indian Summer",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iqpDAPyGtuyFbBretFpoxhk8Nm4.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 172545,
+        "original_language": "en",
+        "original_title": "Alive and Kicking",
+        "overview": "A passionately committed young dancer is forced to re-examine his career and life when faced with death, finding hope through an older man who becomes his lover, mentor and companion.",
+        "popularity": 0.8851,
+        "poster_path": "/uCWcDTik7uyrDwaIIwFGvkHBrrn.jpg",
+        "release_date": "1996-11-08",
+        "title": "Alive and Kicking",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 10
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

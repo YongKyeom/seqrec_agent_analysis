@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:42.869882+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xScMrgLKcS3Uk0Sm21E38s6XuYF.jpg",
+    "genre_ids": [
+      53
+    ],
+    "id": 44465,
+    "original_language": "en",
+    "original_title": "The Rich Man's Wife",
+    "overview": "A rich man's wife finds she has a bad prenuptial agreement with an even worse husband. Over drinks with a stranger, she fantasizes about doing her husband in to void the prenup — but much to her surprise, the stranger decides to turn her imagination into reality.",
+    "popularity": 5.7559,
+    "poster_path": "/uE7BXhR6QkSGCIK6gTPGfFRAggY.jpg",
+    "release_date": "1996-09-13",
+    "title": "The Rich Man's Wife",
+    "video": false,
+    "vote_average": 5.3,
+    "vote_count": 55
+  },
+  "request": {
+    "query": "The Rich Man's Wife",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xScMrgLKcS3Uk0Sm21E38s6XuYF.jpg",
+        "genre_ids": [
+          53
+        ],
+        "id": 44465,
+        "original_language": "en",
+        "original_title": "The Rich Man's Wife",
+        "overview": "A rich man's wife finds she has a bad prenuptial agreement with an even worse husband. Over drinks with a stranger, she fantasizes about doing her husband in to void the prenup — but much to her surprise, the stranger decides to turn her imagination into reality.",
+        "popularity": 5.7559,
+        "poster_path": "/uE7BXhR6QkSGCIK6gTPGfFRAggY.jpg",
+        "release_date": "1996-09-13",
+        "title": "The Rich Man's Wife",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 55
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

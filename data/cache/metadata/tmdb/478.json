@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:57.861911+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iItypZVpdnxTFgA0iv345AzMUqk.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 981,
+    "original_language": "en",
+    "original_title": "The Philadelphia Story",
+    "overview": "When a rich woman's ex-husband and a tabloid-type reporter turn up just before her planned remarriage, she begins to learn the truth about herself.",
+    "popularity": 10.2902,
+    "poster_path": "/dKUubjvxO78XDts6VP1Ggcp4R9O.jpg",
+    "release_date": "1940-12-05",
+    "title": "The Philadelphia Story",
+    "video": false,
+    "vote_average": 7.578,
+    "vote_count": 958
+  },
+  "request": {
+    "query": "The Philadelphia Story",
+    "year": 1940
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iItypZVpdnxTFgA0iv345AzMUqk.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 981,
+        "original_language": "en",
+        "original_title": "The Philadelphia Story",
+        "overview": "When a rich woman's ex-husband and a tabloid-type reporter turn up just before her planned remarriage, she begins to learn the truth about herself.",
+        "popularity": 10.2902,
+        "poster_path": "/dKUubjvxO78XDts6VP1Ggcp4R9O.jpg",
+        "release_date": "1940-12-05",
+        "title": "The Philadelphia Story",
+        "video": false,
+        "vote_average": 7.578,
+        "vote_count": 958
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

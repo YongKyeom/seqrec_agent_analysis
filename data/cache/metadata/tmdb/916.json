@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:21:03.768082+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qu0HXKZBsugBiHJm4QZdFiSrvPi.jpg",
+    "genre_ids": [
+      878,
+      12
+    ],
+    "id": 2157,
+    "original_language": "en",
+    "original_title": "Lost in Space",
+    "overview": "The prospects for continuing life on Earth in the year 2058 are grim. So the Robinsons are launched into space to colonize Alpha Prime, the only other inhabitable planet in the galaxy. But when a stowaway sabotages the mission, the Robinsons find themselves hurtling through uncharted space.",
+    "popularity": 4.6095,
+    "poster_path": "/fCocPDUFuKswY2GxDdfYsT9BXMd.jpg",
+    "release_date": "1998-04-03",
+    "title": "Lost in Space",
+    "video": false,
+    "vote_average": 5.436,
+    "vote_count": 1288
+  },
+  "request": {
+    "query": "Lost in Space",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qu0HXKZBsugBiHJm4QZdFiSrvPi.jpg",
+        "genre_ids": [
+          878,
+          12
+        ],
+        "id": 2157,
+        "original_language": "en",
+        "original_title": "Lost in Space",
+        "overview": "The prospects for continuing life on Earth in the year 2058 are grim. So the Robinsons are launched into space to colonize Alpha Prime, the only other inhabitable planet in the galaxy. But when a stowaway sabotages the mission, the Robinsons find themselves hurtling through uncharted space.",
+        "popularity": 4.6095,
+        "poster_path": "/fCocPDUFuKswY2GxDdfYsT9BXMd.jpg",
+        "release_date": "1998-04-03",
+        "title": "Lost in Space",
+        "video": false,
+        "vote_average": 5.436,
+        "vote_count": 1288
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 59286,
+        "original_language": "en",
+        "original_title": "Lost In Space Forever",
+        "overview": "Host John Larroquette takes viewers on a nostalgic trip through the 1965-1968 sci-fi comedy series. The disc's rare footage include Guy Williams's screen test, extended clips from the 1965 pilot, bloopers and the original clips CBS network sales presentation. Viewers also get to go behind the scenes of the 1998 big-screen version. To top it off, Billy Mumy (Will), Jonathan Harris (Dr. Smith) and the robot reunite for a special tribute.",
+        "popularity": 3.9299,
+        "poster_path": "/1SkQVIb9dvLc1OLSfBY5UniHwDk.jpg",
+        "release_date": "1998-01-01",
+        "title": "Lost In Space Forever",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 10
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

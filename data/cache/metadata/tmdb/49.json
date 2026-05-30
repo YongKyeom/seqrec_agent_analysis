@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:07.133857+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/16ik8U3nxKZnRUguOUIxFe2yYdk.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 11777,
+    "original_language": "en",
+    "original_title": "I.Q.",
+    "overview": "Albert Einstein helps a young man who's in love with Einstein's niece to catch her attention by pretending temporarily to be a great physicist.",
+    "popularity": 1.3449,
+    "poster_path": "/1dLR9LX4O8DSyaU5OR3N0472IR.jpg",
+    "release_date": "1994-12-24",
+    "title": "I.Q.",
+    "video": false,
+    "vote_average": 6.013,
+    "vote_count": 482
+  },
+  "request": {
+    "query": "I.Q.",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/16ik8U3nxKZnRUguOUIxFe2yYdk.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 11777,
+        "original_language": "en",
+        "original_title": "I.Q.",
+        "overview": "Albert Einstein helps a young man who's in love with Einstein's niece to catch her attention by pretending temporarily to be a great physicist.",
+        "popularity": 1.3449,
+        "poster_path": "/1dLR9LX4O8DSyaU5OR3N0472IR.jpg",
+        "release_date": "1994-12-24",
+        "title": "I.Q.",
+        "video": false,
+        "vote_average": 6.013,
+        "vote_count": 482
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:08.843833+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wiZT8DVmAZNwmqd8G3QjWZ1mpLB.jpg",
+    "genre_ids": [
+      35,
+      53,
+      80
+    ],
+    "id": 8012,
+    "original_language": "en",
+    "original_title": "Get Shorty",
+    "overview": "Chili Palmer is a Miami mobster who gets sent to L.A. to collect a bad debt from Harry Zimm, a Hollywood producer who specializes in cheesy horror films. When Chili meets Harry's leading lady, the romantic sparks fly. After pitching his own life story as a movie idea, Chili learns that being a mobster and being a Hollywood producer really aren't all that different.",
+    "popularity": 11.3241,
+    "poster_path": "/r82SdPhg4fnIcLt0ogIjQxqjdcO.jpg",
+    "release_date": "1995-10-20",
+    "title": "Get Shorty",
+    "video": false,
+    "vote_average": 6.492,
+    "vote_count": 1186
+  },
+  "request": {
+    "query": "Get Shorty",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wiZT8DVmAZNwmqd8G3QjWZ1mpLB.jpg",
+        "genre_ids": [
+          35,
+          53,
+          80
+        ],
+        "id": 8012,
+        "original_language": "en",
+        "original_title": "Get Shorty",
+        "overview": "Chili Palmer is a Miami mobster who gets sent to L.A. to collect a bad debt from Harry Zimm, a Hollywood producer who specializes in cheesy horror films. When Chili meets Harry's leading lady, the romantic sparks fly. After pitching his own life story as a movie idea, Chili learns that being a mobster and being a Hollywood producer really aren't all that different.",
+        "popularity": 11.3241,
+        "poster_path": "/r82SdPhg4fnIcLt0ogIjQxqjdcO.jpg",
+        "release_date": "1995-10-20",
+        "title": "Get Shorty",
+        "video": false,
+        "vote_average": 6.492,
+        "vote_count": 1186
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

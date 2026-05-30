@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:38.345608+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tL8c4Oz3fXqRP3oquUpHWqpEC6B.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 12723,
+    "original_language": "en",
+    "original_title": "Inventing the Abbotts",
+    "overview": "In the 1950s, brothers Jacey and Doug Holt, who come from the poorer side of their sleepy Midwestern town, vie for the affections of the wealthy, lovely Abbott sisters. Lady-killer Jacey alternates between Eleanor and Alice, wanting simply to break the hearts of rich young women. But sensitive Doug has a real romance with Pamela, which Jacey and the Abbott patriarch, Lloyd, both frown upon.",
+    "popularity": 3.1721,
+    "poster_path": "/ysfD96fF56BEzpktyDWChC8Epgs.jpg",
+    "release_date": "1997-04-04",
+    "title": "Inventing the Abbotts",
+    "video": false,
+    "vote_average": 6.284,
+    "vote_count": 252
+  },
+  "request": {
+    "query": "Inventing the Abbotts",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tL8c4Oz3fXqRP3oquUpHWqpEC6B.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 12723,
+        "original_language": "en",
+        "original_title": "Inventing the Abbotts",
+        "overview": "In the 1950s, brothers Jacey and Doug Holt, who come from the poorer side of their sleepy Midwestern town, vie for the affections of the wealthy, lovely Abbott sisters. Lady-killer Jacey alternates between Eleanor and Alice, wanting simply to break the hearts of rich young women. But sensitive Doug has a real romance with Pamela, which Jacey and the Abbott patriarch, Lloyd, both frown upon.",
+        "popularity": 3.1721,
+        "poster_path": "/ysfD96fF56BEzpktyDWChC8Epgs.jpg",
+        "release_date": "1997-04-04",
+        "title": "Inventing the Abbotts",
+        "video": false,
+        "vote_average": 6.284,
+        "vote_count": 252
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

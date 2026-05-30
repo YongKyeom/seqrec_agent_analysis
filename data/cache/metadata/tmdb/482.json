@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:01.137575+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5zTwAcnI3zCJ0mucPPnoBtkSWEV.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      80
+    ],
+    "id": 239,
+    "original_language": "en",
+    "original_title": "Some Like It Hot",
+    "overview": "In Prohibition-era Chicago, musicians Joe and Jerry witness a mob hit, and flee the state in an all-female band disguised as Josephine and Daphne, but further complications set in.",
+    "popularity": 5.1101,
+    "poster_path": "/hVIKyTK13AvOGv7ICmJjK44DTzp.jpg",
+    "release_date": "1959-03-19",
+    "title": "Some Like It Hot",
+    "video": false,
+    "vote_average": 8.086,
+    "vote_count": 3802
+  },
+  "request": {
+    "query": "Some Like It Hot",
+    "year": 1959
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5zTwAcnI3zCJ0mucPPnoBtkSWEV.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          80
+        ],
+        "id": 239,
+        "original_language": "en",
+        "original_title": "Some Like It Hot",
+        "overview": "In Prohibition-era Chicago, musicians Joe and Jerry witness a mob hit, and flee the state in an all-female band disguised as Josephine and Daphne, but further complications set in.",
+        "popularity": 5.1101,
+        "poster_path": "/hVIKyTK13AvOGv7ICmJjK44DTzp.jpg",
+        "release_date": "1959-03-19",
+        "title": "Some Like It Hot",
+        "video": false,
+        "vote_average": 8.086,
+        "vote_count": 3802
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

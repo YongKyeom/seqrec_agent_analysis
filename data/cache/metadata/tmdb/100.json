@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:00.126785+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 275,
+    "original_language": "en",
+    "original_title": "Fargo",
+    "overview": "Jerry, a small-town Minnesota car salesman is bursting at the seams with debt... but he's got a plan. He's going to hire two thugs to kidnap his wife in a scheme to collect a hefty ransom from his wealthy father-in-law. It's going to be a snap and nobody's going to get hurt... until people start dying. Enter Police Chief Marge, a coffee-drinking, parka-wearing - and extremely pregnant - investigator who'll stop at nothing to get her man. And if you think her small-time investigative skills will give the crooks a run for their ransom... you betcha!",
+    "popularity": 12.5089,
+    "poster_path": "/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+    "release_date": "1996-03-08",
+    "title": "Fargo",
+    "video": false,
+    "vote_average": 7.849,
+    "vote_count": 8930
+  },
+  "request": {
+    "query": "Fargo",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 275,
+        "original_language": "en",
+        "original_title": "Fargo",
+        "overview": "Jerry, a small-town Minnesota car salesman is bursting at the seams with debt... but he's got a plan. He's going to hire two thugs to kidnap his wife in a scheme to collect a hefty ransom from his wealthy father-in-law. It's going to be a snap and nobody's going to get hurt... until people start dying. Enter Police Chief Marge, a coffee-drinking, parka-wearing - and extremely pregnant - investigator who'll stop at nothing to get her man. And if you think her small-time investigative skills will give the crooks a run for their ransom... you betcha!",
+        "popularity": 12.5089,
+        "poster_path": "/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+        "release_date": "1996-03-08",
+        "title": "Fargo",
+        "video": false,
+        "vote_average": 7.849,
+        "vote_count": 8930
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

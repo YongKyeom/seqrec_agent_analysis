@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:30.628299+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5pLaYZGbweHYULiNiRehPxYuUnn.jpg",
+    "genre_ids": [
+      35,
+      80
+    ],
+    "id": 2640,
+    "original_language": "en",
+    "original_title": "Heathers",
+    "overview": "A girl who halfheartedly tries to be part of the \"in crowd\" of her school meets a rebel who teaches her a more devious way to play social politics: by killing the popular kids.",
+    "popularity": 10.4158,
+    "poster_path": "/dGbVfM4WlM7uvIbyRehfPZUIgp2.jpg",
+    "release_date": "1989-03-31",
+    "title": "Heathers",
+    "video": false,
+    "vote_average": 7.271,
+    "vote_count": 1838
+  },
+  "request": {
+    "query": "Heathers",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5pLaYZGbweHYULiNiRehPxYuUnn.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 2640,
+        "original_language": "en",
+        "original_title": "Heathers",
+        "overview": "A girl who halfheartedly tries to be part of the \"in crowd\" of her school meets a rebel who teaches her a more devious way to play social politics: by killing the popular kids.",
+        "popularity": 10.4158,
+        "poster_path": "/dGbVfM4WlM7uvIbyRehfPZUIgp2.jpg",
+        "release_date": "1989-03-31",
+        "title": "Heathers",
+        "video": false,
+        "vote_average": 7.271,
+        "vote_count": 1838
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

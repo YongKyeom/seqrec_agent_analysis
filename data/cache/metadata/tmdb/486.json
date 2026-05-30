@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:03.938077+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oXTzokKufEGDcX7q5Cwoxlhmqxx.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 6620,
+    "original_language": "en",
+    "original_title": "Sabrina",
+    "overview": "After her return from school in Paris, a playboy finally takes notice of his family's chauffeur's daughter Sabrina, who's long had a crush on him, but he questions his more serious brother's motives when he warns against getting involved with her.",
+    "popularity": 2.9139,
+    "poster_path": "/e1Po9NDrH7IJZhv89467gJH5FS0.jpg",
+    "release_date": "1954-09-01",
+    "title": "Sabrina",
+    "video": false,
+    "vote_average": 7.513,
+    "vote_count": 1338
+  },
+  "request": {
+    "query": "Sabrina",
+    "year": 1954
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oXTzokKufEGDcX7q5Cwoxlhmqxx.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 6620,
+        "original_language": "en",
+        "original_title": "Sabrina",
+        "overview": "After her return from school in Paris, a playboy finally takes notice of his family's chauffeur's daughter Sabrina, who's long had a crush on him, but he questions his more serious brother's motives when he warns against getting involved with her.",
+        "popularity": 2.9139,
+        "poster_path": "/e1Po9NDrH7IJZhv89467gJH5FS0.jpg",
+        "release_date": "1954-09-01",
+        "title": "Sabrina",
+        "video": false,
+        "vote_average": 7.513,
+        "vote_count": 1338
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

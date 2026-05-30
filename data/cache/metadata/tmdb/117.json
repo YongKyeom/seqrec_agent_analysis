@@ -1,0 +1,322 @@
+{
+  "fetched_at": "2026-03-10T14:19:50.535582+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1SsHEx1sCfVZY6Nj0sMyFTlEDql.jpg",
+    "genre_ids": [
+      28,
+      12,
+      53
+    ],
+    "id": 9802,
+    "original_language": "en",
+    "original_title": "The Rock",
+    "overview": "When vengeful General Francis X. Hummel seizes control of Alcatraz Island and threatens to launch missiles loaded with deadly chemical weapons into San Francisco, only a young FBI chemical weapons expert and notorious Federal prisoner have the skills to penetrate the impregnable island fortress and take him down.",
+    "popularity": 12.4563,
+    "poster_path": "/eBcoxveWzzXQrCrwWMGAROcqgpP.jpg",
+    "release_date": "1996-06-07",
+    "title": "The Rock",
+    "video": false,
+    "vote_average": 7.14,
+    "vote_count": 5093
+  },
+  "request": {
+    "query": "The Rock",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1SsHEx1sCfVZY6Nj0sMyFTlEDql.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 9802,
+        "original_language": "en",
+        "original_title": "The Rock",
+        "overview": "When vengeful General Francis X. Hummel seizes control of Alcatraz Island and threatens to launch missiles loaded with deadly chemical weapons into San Francisco, only a young FBI chemical weapons expert and notorious Federal prisoner have the skills to penetrate the impregnable island fortress and take him down.",
+        "popularity": 12.4563,
+        "poster_path": "/eBcoxveWzzXQrCrwWMGAROcqgpP.jpg",
+        "release_date": "1996-06-07",
+        "title": "The Rock",
+        "video": false,
+        "vote_average": 7.14,
+        "vote_count": 5093
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 352770,
+        "original_language": "en",
+        "original_title": "The Smashing Pumpkins: Live at Rockpalast",
+        "overview": "Bonus from reissue of \"Mellon Collie and the Infinite Sadness\" album. Registered live on April 7, 1996 at the Philipshalle in Düsseldorf, Germany that was filmed by the German TV show Rockpalast.  Tracklist :  01.\t\"Fuck You (An Ode to No One)\"  02.\t\"Muzzle\"  03.\t\"Cherub Rock\"  04.\t\"X.Y.U.\"",
+        "popularity": 0.0071,
+        "poster_path": "/3tf5j7hNgV4BuADdxSxxoEQiZCO.jpg",
+        "release_date": "1996-04-07",
+        "title": "The Smashing Pumpkins: Live at Rockpalast",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gUmFhi8pPgoXVl8XW8UJQAu9jZ4.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 196953,
+        "original_language": "fr",
+        "original_title": "Le rocher d'Acapulco",
+        "overview": "Sandrine dreams of becoming a singer in Paris but for the time being she is only a salesgirl at Tati's and lives in a second rate hotel under the careful eye of Ahmed, the night watchman. One day, she meets Gérald, her brother's former boyfriend, who persuades her to move into his apartment. He soon takes control over Sandrine's life, organizing erotic rendezvous for her, taking her to her clients and waiting for her until she is through with her task.",
+        "popularity": 0.3329,
+        "poster_path": "/ogVwGejah1KxQFve572aI5wP98J.jpg",
+        "release_date": "1996-04-24",
+        "title": "The Rock of Acapulco",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/W1vDLQIhlTI4vyL7lEa2SfdGsz.jpg",
+        "genre_ids": [
+          80,
+          10770,
+          9648
+        ],
+        "id": 182376,
+        "original_language": "en",
+        "original_title": "The Rockford Files: If the Frame Fits...",
+        "overview": "Jim Rockford, is framed for the murder of another rival detective with whom Jim was seen having an argument.",
+        "popularity": 0.7048,
+        "poster_path": "/yXsxYJbkglk5YV7y5JvCJP0KqGk.jpg",
+        "release_date": "1996-01-14",
+        "title": "The Rockford Files: If the Frame Fits...",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7wRlBdXzDBOozGdHcELR0FujbEt.jpg",
+        "genre_ids": [
+          878,
+          27,
+          10770
+        ],
+        "id": 133714,
+        "original_language": "en",
+        "original_title": "Within the Rock",
+        "overview": "Space miners sent to stop a moon's collision course with the earth discover a hibernating creature that soon revives and starts slaughtering the mining crew.",
+        "popularity": 0.6413,
+        "poster_path": "/6t6YyKt2MrXCX0t01ww7jMDzxC7.jpg",
+        "release_date": "1996-06-08",
+        "title": "Within the Rock",
+        "video": false,
+        "vote_average": 4.313,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uRtwAXx1m0Bk6JTXkGTig3MAJ6v.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 18944,
+        "original_language": "en",
+        "original_title": "The Rolling Stones Rock and Roll Circus",
+        "overview": "A 1968 event put together by The Rolling Stones. The film is comprised of two concerts on a circus stage and included such acts as The Who, Taj Mahal, Marianne Faithfull, and Jethro Tull. John Lennon and his fiancee Yoko Ono performed as part of a supergroup called The Dirty Mac, along with Eric Clapton, Mitch Mitchell, and Keith Richards.",
+        "popularity": 0.9027,
+        "poster_path": "/4vm06pTpw2yfjaMV1j2weXkTJYL.jpg",
+        "release_date": "1996-10-12",
+        "title": "The Rolling Stones Rock and Roll Circus",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 38
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vUOi5p76YhvQltd3AH46T6IbzBa.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 51220,
+        "original_language": "en",
+        "original_title": "The Doobie Brothers: Rockin Down the Highway - The Wildlife Concert",
+        "overview": "This historic live concert event unites the three lead vocalists of the Doobie Brothers for a special greatest hits performance including brand new music, exclusive interviews and behind-the-scences footage not available on the television broadcast  Tracks: Dangerous, Jesus Is Just Alright, Rockin' Down the Highway, Slack Key Soquel Rag (instrumental), South City Midnight Lady, Clear as the Driven Snow, Excited, Takin' It to the Streets, Minute by Minute, What a Fool Believes, Black Water, Neil's Fandango, Wild Ride, The Doctor, Slow Burn, Take Me in Your Arms (Rock Me a Little While), Without You, Long Train Runnin', China Grove, Listen to the Music",
+        "popularity": 1.712,
+        "poster_path": "/wy7mjAuk4zr09Z0wVfQ7qNx2Soy.jpg",
+        "release_date": "1996-08-01",
+        "title": "The Doobie Brothers: Rockin Down the Highway - The Wildlife Concert",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/W1vDLQIhlTI4vyL7lEa2SfdGsz.jpg",
+        "genre_ids": [
+          10770,
+          80,
+          9648
+        ],
+        "id": 219732,
+        "original_language": "en",
+        "original_title": "The Rockford Files: Punishment and Crime",
+        "overview": "Laid-back private eye Jim Rockford and his brown Pontiac Firebird become embroiled in another case when he runs across an old flame, blind book editor Megan. Her no-good playboy cousin Patrick is involved with the Russian Mob, which puts everyone's life in danger. The weary Rockford must also deal with his old friend Angel, who is painting Jim's trailer to work off a debt.",
+        "popularity": 5.9856,
+        "poster_path": "/qllUaZBP9MTnsBVYU1BR5186Ilo.jpg",
+        "release_date": "1996-09-18",
+        "title": "The Rockford Files: Punishment and Crime",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/16wkjUkRjfzMr6htaeSAGK8zekH.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 18128,
+        "original_language": "en",
+        "original_title": "Chris Rock: Bring the Pain",
+        "overview": "A true equal-opportunity offender, Chris Rock's brand of humor will make you think after you're done laughing.",
+        "popularity": 0.2258,
+        "poster_path": "/iKBOkpJY53iCc5Ur3DjxVnlbd26.jpg",
+        "release_date": "1996-06-01",
+        "title": "Chris Rock: Bring the Pain",
+        "video": false,
+        "vote_average": 7.152,
+        "vote_count": 79
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/W1vDLQIhlTI4vyL7lEa2SfdGsz.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          10770
+        ],
+        "id": 208391,
+        "original_language": "en",
+        "original_title": "The Rockford Files: Godfather Knows Best",
+        "overview": "Jim Rockford tries to help his godson, son of Denis Becker, rise out of poverty and homelessness, but soon discovers the young man's problems are far more complicated than he imagined.",
+        "popularity": 0.7194,
+        "poster_path": "/7ftbMmlmertJxulscGk98e2bUXb.jpg",
+        "release_date": "1996-03-18",
+        "title": "The Rockford Files: Godfather Knows Best",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/W1vDLQIhlTI4vyL7lEa2SfdGsz.jpg",
+        "genre_ids": [
+          9648,
+          10770,
+          80
+        ],
+        "id": 286812,
+        "original_language": "en",
+        "original_title": "The Rockford Files: Friends and Foul Play",
+        "overview": "An friend of Jim's continues to seek his help for her murdered son, but when she winds up dead not long after an altercation with the mafia man, Jim must must do what it takes to put both her soul and her son's, at rest, himself.",
+        "popularity": 1.0154,
+        "poster_path": "/nHhvm62BYYJDm27xtOILp0vVeCf.jpg",
+        "release_date": "1996-04-25",
+        "title": "The Rockford Files: Friends and Foul Play",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/z57eslxO1L93O6yPTIRXD8JsFic.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 226661,
+        "original_language": "en",
+        "original_title": "The Rocker: A Portrait of Phil Lynott",
+        "overview": "When Thin Lizzy frontman Phil Lynott died on 4 January 1986, he was 36 years old. His early death from a drug-related illness placed him in the same rock 'n' roll league as his idols Elvis and Jimi Hendrix. This documentary looks behind the image to reveal the strains of life in the fast lane. It also focuses on Lynott as family man, writer, and black Irishman with a Brazilian father. Includes contributions from Bono, Van Morrison, Mark Knopfler, Scott Gorham, and Lynott's wife Caroline Crowther, who speaks publicly for the first time. (Radio Times)",
+        "popularity": 1.6842,
+        "poster_path": "/4s8jrZv4m6oKSq88d9QxGwPXS6e.jpg",
+        "release_date": "1996-01-03",
+        "title": "The Rocker: A Portrait of Phil Lynott",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 201063,
+        "original_language": "en",
+        "original_title": "David Bowie: Rockpalast",
+        "overview": "Live at Rockpalast Open Air Festival, Loreley, Germany 22nd June 1996.  1. Intro - 00:132. Look Back In Anger - 01:003. Scary Monsters - 05:304. Diamond Dogs - 10:535. The Heart's Filthy Lesson - 15:346. Outside - 20:517. Aladdin Sane - 26:058. Andy Warhol - 30:509. The Voyeur Of Utter Destruction (As Beauty) - 34:3610. The Man Who Sold The World - 40:0211. Telling Lies - 43:4012. Baby Universal - 47:5413. Hallo Spaceboy - 51:1014. Breaking Glass - 56:3215. We Prick You - 1:00:1516. Jump They Say - 1:04:3817. Lust For Life - 1:08:0618. Under Pressure - 1:14:1519. \"Heroes\" - 1:18:1320. White Light/White Heat - 1:24:1021. Moonage Daydream - 1:28:4022. All The Young Dudes - 1:34:25Musicians:- Reeves Gabrels (guitar)- Mike Garson (keyboards)- Gail Ann Dorsey (bass, vocals)- Zack Alford (drums)- David Bowie (vocals)",
+        "popularity": 0.1255,
+        "poster_path": "/lFvDDEMfYeMVsPoLmXotMrFi0RP.jpg",
+        "release_date": "1996-06-11",
+        "title": "David Bowie: Rockpalast",
+        "video": true,
+        "vote_average": 9.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fmIxSL9AJLedeuPc3y2DkgIn2YE.jpg",
+        "genre_ids": [
+          99,
+          12
+        ],
+        "id": 1414080,
+        "original_language": "fr",
+        "original_title": "Le Sel Et La Roche",
+        "overview": "After reading the book \"Guide to Hoggar Climbing,\" guide Pierre Agresti and his wife Isabelle Agresti set off into the Hoggar massif in the Algerian Sahara and tackled the west face of Garet El Djenoun. After a first attempt in 1967, they successfully reached the summit in 1970 and, with an old camera, made a film that remained unused for 25 years. In 1996, they decided to bring the past back to life through the ascent and encounters with the Tuaregs in the rock salt mines of Amadror. The film was shown in competition at the Trento Film Festival in 1997.",
+        "popularity": 0.1836,
+        "poster_path": "/gL2Ytnp1IpkjicI6FcXiNVXyWbh.jpg",
+        "release_date": "1996-01-01",
+        "title": "Salt and Rock",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          10402,
+          37
+        ],
+        "id": 928914,
+        "original_language": "es",
+        "original_title": "Su música suena todavía",
+        "overview": "A delinquent from the suburbs of Montevideo, fond of the guitar and singing, plans, thanks to the help of a journalist, to appear at a rock festival. The police, who have found out about his plans, hope to catch him.",
+        "popularity": 0.075,
+        "poster_path": "/mneFaQC6vTOmbqZ8Xhc9TWN6Rx3.jpg",
+        "release_date": "1996-11-20",
+        "title": "His Music Still Rocks On",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 15
+  },
+  "status": "matched"
+}

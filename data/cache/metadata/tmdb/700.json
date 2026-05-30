@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:06.240675+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7WdT5QF2HPPPeiNHcm6o4DfCsgI.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 17402,
+    "original_language": "en",
+    "original_title": "Miami Rhapsody",
+    "overview": "Even though Gwyn Marcus is engaged to her boyfriend, Matt, she is still afraid of commitment. While she admires her parents' loving relationship, she discovers that her family has not always been faithful in marriage, making it harder than ever to settle down. As her mother pressures her to get married, and plenty of attractive men appear in her life, Gwyn learns that she must balance her career, relationships and marriage to be truly happy.",
+    "popularity": 0.9763,
+    "poster_path": "/joturqaJfAJ8XHPadT8kibgSpS4.jpg",
+    "release_date": "1995-01-27",
+    "title": "Miami Rhapsody",
+    "video": false,
+    "vote_average": 5.229,
+    "vote_count": 59
+  },
+  "request": {
+    "query": "Miami Rhapsody",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7WdT5QF2HPPPeiNHcm6o4DfCsgI.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 17402,
+        "original_language": "en",
+        "original_title": "Miami Rhapsody",
+        "overview": "Even though Gwyn Marcus is engaged to her boyfriend, Matt, she is still afraid of commitment. While she admires her parents' loving relationship, she discovers that her family has not always been faithful in marriage, making it harder than ever to settle down. As her mother pressures her to get married, and plenty of attractive men appear in her life, Gwyn learns that she must balance her career, relationships and marriage to be truly happy.",
+        "popularity": 0.9763,
+        "poster_path": "/joturqaJfAJ8XHPadT8kibgSpS4.jpg",
+        "release_date": "1995-01-27",
+        "title": "Miami Rhapsody",
+        "video": false,
+        "vote_average": 5.229,
+        "vote_count": 59
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

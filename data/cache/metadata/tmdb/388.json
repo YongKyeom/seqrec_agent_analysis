@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:00.074118+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yrzJZwLW41fEnEgav4vyhUpGb4k.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80
+    ],
+    "id": 306,
+    "original_language": "en",
+    "original_title": "Beverly Hills Cop III",
+    "overview": "When his boss is killed, Detroit cop Axel Foley finds evidence that the murderer had ties to a California amusement park called Wonder World. Returning to sunny Beverly Hills once more, Foley reunites with Detective Billy Rosewood to solve the case. Along with Billy's new partner, Detective Jon Flint, they discover that Wonder World is being used as a front for a massive counterfeiting ring.",
+    "popularity": 4.9383,
+    "poster_path": "/7vIpCkgGEfk5LZwm78nMxswLJRH.jpg",
+    "release_date": "1994-05-24",
+    "title": "Beverly Hills Cop III",
+    "video": false,
+    "vote_average": 5.87,
+    "vote_count": 2080
+  },
+  "request": {
+    "query": "Beverly Hills Cop III",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yrzJZwLW41fEnEgav4vyhUpGb4k.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 306,
+        "original_language": "en",
+        "original_title": "Beverly Hills Cop III",
+        "overview": "When his boss is killed, Detroit cop Axel Foley finds evidence that the murderer had ties to a California amusement park called Wonder World. Returning to sunny Beverly Hills once more, Foley reunites with Detective Billy Rosewood to solve the case. Along with Billy's new partner, Detective Jon Flint, they discover that Wonder World is being used as a front for a massive counterfeiting ring.",
+        "popularity": 4.9383,
+        "poster_path": "/7vIpCkgGEfk5LZwm78nMxswLJRH.jpg",
+        "release_date": "1994-05-24",
+        "title": "Beverly Hills Cop III",
+        "video": false,
+        "vote_average": 5.87,
+        "vote_count": 2080
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

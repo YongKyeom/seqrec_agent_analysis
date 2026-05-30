@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:39.328936+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rPaOAtK6OpnHQ9r61WPM4WWNxaH.jpg",
+    "genre_ids": [
+      878,
+      12,
+      9648
+    ],
+    "id": 152,
+    "original_language": "en",
+    "original_title": "Star Trek: The Motion Picture",
+    "overview": "When an unidentified alien destroys three powerful Klingon cruisers, Captain James T. Kirk returns to the newly transformed U.S.S. Enterprise to take command.",
+    "popularity": 4.6785,
+    "poster_path": "/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg",
+    "release_date": "1979-12-07",
+    "title": "Star Trek: The Motion Picture",
+    "video": false,
+    "vote_average": 6.483,
+    "vote_count": 1892
+  },
+  "request": {
+    "query": "Star Trek: The Motion Picture",
+    "year": 1979
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rPaOAtK6OpnHQ9r61WPM4WWNxaH.jpg",
+        "genre_ids": [
+          878,
+          12,
+          9648
+        ],
+        "id": 152,
+        "original_language": "en",
+        "original_title": "Star Trek: The Motion Picture",
+        "overview": "When an unidentified alien destroys three powerful Klingon cruisers, Captain James T. Kirk returns to the newly transformed U.S.S. Enterprise to take command.",
+        "popularity": 4.6785,
+        "poster_path": "/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg",
+        "release_date": "1979-12-07",
+        "title": "Star Trek: The Motion Picture",
+        "video": false,
+        "vote_average": 6.483,
+        "vote_count": 1892
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

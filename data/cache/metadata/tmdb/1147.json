@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:19:05.150895+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7aobDzV4NBSTVvaltT74EbpkDwO.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 38722,
+    "original_language": "en",
+    "original_title": "My Family",
+    "overview": "Traces over three generations an immigrant family's trials, tribulations, tragedies, and triumphs. Maria and Jose, the first generation, come to Los Angeles, meet, marry, face deportation all in the 1930s. They establish their family in East L.A., and their children Chucho, Paco, Memo, Irene, Toni, and Jimmy deal with youth culture and the L.A. police in the '50s. As the second generation become adults in the '60s, the focus shifts to Jimmy, his marriage to Isabel (a Salvadorian refugee), their son, and Jimmy's journey to becoming a responsible parent.",
+    "popularity": 1.0841,
+    "poster_path": "/i6t6QF5QyUd3UAQ8JM8eVU1169D.jpg",
+    "release_date": "1995-05-03",
+    "title": "My Family",
+    "video": false,
+    "vote_average": 7.451,
+    "vote_count": 82
+  },
+  "request": {
+    "query": "My Family",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7aobDzV4NBSTVvaltT74EbpkDwO.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 38722,
+        "original_language": "en",
+        "original_title": "My Family",
+        "overview": "Traces over three generations an immigrant family's trials, tribulations, tragedies, and triumphs. Maria and Jose, the first generation, come to Los Angeles, meet, marry, face deportation all in the 1930s. They establish their family in East L.A., and their children Chucho, Paco, Memo, Irene, Toni, and Jimmy deal with youth culture and the L.A. police in the '50s. As the second generation become adults in the '60s, the focus shifts to Jimmy, his marriage to Isabel (a Salvadorian refugee), their son, and Jimmy's journey to becoming a responsible parent.",
+        "popularity": 1.0841,
+        "poster_path": "/i6t6QF5QyUd3UAQ8JM8eVU1169D.jpg",
+        "release_date": "1995-05-03",
+        "title": "My Family",
+        "video": false,
+        "vote_average": 7.451,
+        "vote_count": 82
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          12,
+          18,
+          35
+        ],
+        "id": 826376,
+        "original_language": "en",
+        "original_title": "My Family Treasure",
+        "overview": "A US mother goes to the USSR, just before its dissolution, to find the priceless Fabergé egg that the Russian Tsar left to her peasant father 70 years ago when the Russian Revolution hit, but the egg got lost in the commotion.",
+        "popularity": 0.3408,
+        "poster_path": "/4G0PnlMov1p1OAnB6DsJF9Hl8Y9.jpg",
+        "release_date": "1995-05-23",
+        "title": "My Family Treasure",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

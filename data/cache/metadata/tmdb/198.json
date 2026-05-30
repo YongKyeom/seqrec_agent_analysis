@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:22:56.811162+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Nikita (La Femme Nikita)",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rk56vslwBXUCcNlQ74s6gmpJqxa.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 9322,
+        "original_language": "fr",
+        "original_title": "Nikita",
+        "overview": "A beautiful felon, sentenced to life in prison for the murder of a policeman, is given a second chance – as a secret political assassin controlled by the government.",
+        "popularity": 11.2984,
+        "poster_path": "/1ulQDewUG4KKHOhpXdGKm3GdLFq.jpg",
+        "release_date": "1990-02-21",
+        "title": "Nikita",
+        "video": false,
+        "vote_average": 7.099,
+        "vote_count": 2111
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

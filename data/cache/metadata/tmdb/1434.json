@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:12.022062+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ldjjEZl2Ez6m32HAZJtfaF2aKGF.jpg",
+    "genre_ids": [
+      80,
+      35,
+      10749
+    ],
+    "id": 25719,
+    "original_language": "en",
+    "original_title": "Shooting Fish",
+    "overview": "Two con artists hire an unwitting medical-school student as a secretary for their latest scam.",
+    "popularity": 0.6926,
+    "poster_path": "/sBA1vTqjhKmtogB6PKQ3tOn2HNX.jpg",
+    "release_date": "1997-08-22",
+    "title": "Shooting Fish",
+    "video": false,
+    "vote_average": 6.3,
+    "vote_count": 84
+  },
+  "request": {
+    "query": "Shooting Fish",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ldjjEZl2Ez6m32HAZJtfaF2aKGF.jpg",
+        "genre_ids": [
+          80,
+          35,
+          10749
+        ],
+        "id": 25719,
+        "original_language": "en",
+        "original_title": "Shooting Fish",
+        "overview": "Two con artists hire an unwitting medical-school student as a secretary for their latest scam.",
+        "popularity": 0.6926,
+        "poster_path": "/sBA1vTqjhKmtogB6PKQ3tOn2HNX.jpg",
+        "release_date": "1997-08-22",
+        "title": "Shooting Fish",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 84
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

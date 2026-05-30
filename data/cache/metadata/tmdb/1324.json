@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:20:39.979836+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aQAHYNrBlkedJLAvI9ccos7NSUl.jpg",
+    "genre_ids": [
+      18,
+      9648,
+      53
+    ],
+    "id": 54850,
+    "original_language": "en",
+    "original_title": "Loaded",
+    "overview": "A group of young friends convene in the countryside to shoot a horror movie. But an experiment with LSD sees normal boundaries between them collapsing, and tragedy subsequently striking.",
+    "popularity": 0.2875,
+    "poster_path": "/4r5rgcUDYv8qMeQ8wzOPZsycjxY.jpg",
+    "release_date": "1994-09-01",
+    "title": "Loaded",
+    "video": false,
+    "vote_average": 3.727,
+    "vote_count": 11
+  },
+  "request": {
+    "query": "Loaded",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aQAHYNrBlkedJLAvI9ccos7NSUl.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 54850,
+        "original_language": "en",
+        "original_title": "Loaded",
+        "overview": "A group of young friends convene in the countryside to shoot a horror movie. But an experiment with LSD sees normal boundaries between them collapsing, and tragedy subsequently striking.",
+        "popularity": 0.2875,
+        "poster_path": "/4r5rgcUDYv8qMeQ8wzOPZsycjxY.jpg",
+        "release_date": "1994-09-01",
+        "title": "Loaded",
+        "video": false,
+        "vote_average": 3.727,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vYq0sXktMc9zwSiAsRCYwRlayk3.jpg",
+        "genre_ids": [
+          35,
+          80,
+          28
+        ],
+        "id": 9644,
+        "original_language": "en",
+        "original_title": "National Lampoon's Loaded Weapon 1",
+        "overview": "An LA detective is murdered because she has microfilm with the recipe to make cocaine cookies. Two cops partner to find and stop the fiends before they can dope the nation by distributing their wares via the 'Wilderness Girls' cookie drive.",
+        "popularity": 3.1174,
+        "poster_path": "/moP0nyVWVisqSeH6nMewWyIPV6z.jpg",
+        "release_date": "1993-02-04",
+        "title": "National Lampoon's Loaded Weapon 1",
+        "video": false,
+        "vote_average": 6.047,
+        "vote_count": 784
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

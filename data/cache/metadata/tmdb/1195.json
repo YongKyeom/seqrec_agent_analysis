@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:32.597314+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kTlrvY35ldGN0yReCu59DfQdlcp.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 12527,
+    "original_language": "es",
+    "original_title": "Fresa y chocolate",
+    "overview": "In 1979 Cuba, flamboyant gay artist Diego attempts to seduce  straitlaced David, an idealistic young communist, and fails dismally. But David conspires to be \"friends\" with Diego so he can monitor the artist's subversive life for the state. As Diego and David discuss politics, individuality and personal expression in Castro's Cuba, a genuine friendship develops between the two.",
+    "popularity": 0.3773,
+    "poster_path": "/8riS2hGneWg78MHuhP7NqvLERRy.jpg",
+    "release_date": "1993-12-01",
+    "title": "Strawberry and Chocolate",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 82
+  },
+  "request": {
+    "query": "Strawberry and Chocolate (Fresa y chocolate)",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kTlrvY35ldGN0yReCu59DfQdlcp.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 12527,
+        "original_language": "es",
+        "original_title": "Fresa y chocolate",
+        "overview": "In 1979 Cuba, flamboyant gay artist Diego attempts to seduce  straitlaced David, an idealistic young communist, and fails dismally. But David conspires to be \"friends\" with Diego so he can monitor the artist's subversive life for the state. As Diego and David discuss politics, individuality and personal expression in Castro's Cuba, a genuine friendship develops between the two.",
+        "popularity": 0.3773,
+        "poster_path": "/8riS2hGneWg78MHuhP7NqvLERRy.jpg",
+        "release_date": "1993-12-01",
+        "title": "Strawberry and Chocolate",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 82
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

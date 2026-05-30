@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:23.524927+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/krR08gys45BTnY3qXIfBJVDKrvK.jpg",
+    "genre_ids": [
+      27,
+      35
+    ],
+    "id": 10779,
+    "original_language": "en",
+    "original_title": "The Frighteners",
+    "overview": "Once an architect, Frank Bannister now passes himself off as an exorcist of evil spirits. To bolster his facade, he claims his \"special\" gift is the result of a car accident that killed his wife. But what he does not count on is more people dying in the small town where he lives. As he tries to piece together the supernatural mystery of these killings, he falls in love with the wife of one of the victims and deals with a crazy FBI agent.",
+    "popularity": 9.1114,
+    "poster_path": "/zcJbCMwFLJdn5OLjhYwMVaSB32R.jpg",
+    "release_date": "1996-07-19",
+    "title": "The Frighteners",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 1684
+  },
+  "request": {
+    "query": "The Frighteners",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/krR08gys45BTnY3qXIfBJVDKrvK.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 10779,
+        "original_language": "en",
+        "original_title": "The Frighteners",
+        "overview": "Once an architect, Frank Bannister now passes himself off as an exorcist of evil spirits. To bolster his facade, he claims his \"special\" gift is the result of a car accident that killed his wife. But what he does not count on is more people dying in the small town where he lives. As he tries to piece together the supernatural mystery of these killings, he falls in love with the wife of one of the victims and deals with a crazy FBI agent.",
+        "popularity": 9.1114,
+        "poster_path": "/zcJbCMwFLJdn5OLjhYwMVaSB32R.jpg",
+        "release_date": "1996-07-19",
+        "title": "The Frighteners",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 1684
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

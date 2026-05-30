@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:20:07.504225+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3J0N0ZdNucjJHVKhyUxII7GAuyw.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 9054,
+    "original_language": "en",
+    "original_title": "Gone Fishin'",
+    "overview": "Two fishing fanatics get in trouble when their fishing boat gets stolen while on a trip.",
+    "popularity": 1.3521,
+    "poster_path": "/lGRHE7s2iGgJ0JNO9gxm8BJKelt.jpg",
+    "release_date": "1997-05-30",
+    "title": "Gone Fishin'",
+    "video": false,
+    "vote_average": 4.9,
+    "vote_count": 161
+  },
+  "request": {
+    "query": "Gone Fishin'",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3J0N0ZdNucjJHVKhyUxII7GAuyw.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 9054,
+        "original_language": "en",
+        "original_title": "Gone Fishin'",
+        "overview": "Two fishing fanatics get in trouble when their fishing boat gets stolen while on a trip.",
+        "popularity": 1.3521,
+        "poster_path": "/lGRHE7s2iGgJ0JNO9gxm8BJKelt.jpg",
+        "release_date": "1997-05-30",
+        "title": "Gone Fishin'",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 161
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

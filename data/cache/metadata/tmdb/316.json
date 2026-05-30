@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:24:15.055321+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "id": 2898,
+    "original_language": "en",
+    "original_title": "As Good as It Gets",
+    "overview": "A misanthropic author, a single mother and waitress, and a gay artist form an unlikely friendship after the artist is assaulted in a robbery.",
+    "popularity": 10.8772,
+    "poster_path": "/xXxuJPNUDZ0vjsAXca0O5p3leVB.jpg",
+    "release_date": "1997-12-19",
+    "title": "As Good as It Gets",
+    "video": false,
+    "vote_average": 7.402,
+    "vote_count": 4055
+  },
+  "request": {
+    "query": "As Good As It Gets",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 2898,
+        "original_language": "en",
+        "original_title": "As Good as It Gets",
+        "overview": "A misanthropic author, a single mother and waitress, and a gay artist form an unlikely friendship after the artist is assaulted in a robbery.",
+        "popularity": 10.8772,
+        "poster_path": "/xXxuJPNUDZ0vjsAXca0O5p3leVB.jpg",
+        "release_date": "1997-12-19",
+        "title": "As Good as It Gets",
+        "video": false,
+        "vote_average": 7.402,
+        "vote_count": 4055
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xdde7SLC5E4DLcBBOw2XPkb7v3L.jpg",
+        "genre_ids": [],
+        "id": 398162,
+        "original_language": "en",
+        "original_title": "ECW As Good As It Gets",
+        "overview": "\"The Franchise\" Shane Douglas prepares to defend the ECW World Heavyweight Title against \"Ravishing\" Rick Rude's personally selected mystery opponent.  Bam Bam Bigelow introduces Spike Dudley to extreme crowd surfing. Beulah and Fonzie battle in a bloody brawl. Former nemeses \"The Original Gangsta\" New Jack and John Kronus join forces to battle their mutual enemy the Dudley Boys for the ECW World Tag Team Titles. \"The Hardcore Icon\" The Sandman faces \"The Homicidal Suicidal Genocidal Death-Defying Maniac\" Sabu for the first time ever, Jerry Lynn vs. Justin Credible, Chris Candido vs. Lance Storm, and more!",
+        "popularity": 3.1053,
+        "poster_path": "/iFxPgcXbXoWqiMfeqKYNXNYb9JW.jpg",
+        "release_date": "1997-09-20",
+        "title": "ECW As Good As It Gets",
+        "video": true,
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

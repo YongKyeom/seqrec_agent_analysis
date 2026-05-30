@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:19.342188+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9MbN03RE7vEn1trsdFaBdisFXPo.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 26933,
+    "original_language": "fr",
+    "original_title": "Les Roseaux sauvages",
+    "overview": "As the Algerian War draws to a close, a teenager with a girlfriend starts feeling homosexual urges for two of his classmates: a country boy, and a French-Algerian intellectual.",
+    "popularity": 0.3986,
+    "poster_path": "/yTBEcAsD8OoIs8thYXl7FZuUXN3.jpg",
+    "release_date": "1994-06-01",
+    "title": "Wild Reeds",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 142
+  },
+  "request": {
+    "query": "Wild Reeds",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9MbN03RE7vEn1trsdFaBdisFXPo.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 26933,
+        "original_language": "fr",
+        "original_title": "Les Roseaux sauvages",
+        "overview": "As the Algerian War draws to a close, a teenager with a girlfriend starts feeling homosexual urges for two of his classmates: a country boy, and a French-Algerian intellectual.",
+        "popularity": 0.3986,
+        "poster_path": "/yTBEcAsD8OoIs8thYXl7FZuUXN3.jpg",
+        "release_date": "1994-06-01",
+        "title": "Wild Reeds",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 142
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

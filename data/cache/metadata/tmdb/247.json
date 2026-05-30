@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:23:29.167087+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zTeRNwkRxEbZ6qrwnbbyJHiPdcG.jpg",
+    "genre_ids": [
+      28,
+      12,
+      10751,
+      14,
+      878
+    ],
+    "id": 6499,
+    "original_language": "en",
+    "original_title": "Turbo: A Power Rangers Movie",
+    "overview": "The legendary Power Rangers must stop the evil space pirate Divatox from releasing the powerful Maligore from his volcanic imprisonment on the island of Muranthias, where only the kindly wizard Lerigot has the key to release him. The hope of victory lies in the Ranger's incredible new Turbo powers and powerful Turbo Zords.",
+    "popularity": 1.199,
+    "poster_path": "/4mau5EXQoKUTiS5wx3Wocwrh5hG.jpg",
+    "release_date": "1997-03-27",
+    "title": "Turbo: A Power Rangers Movie",
+    "video": false,
+    "vote_average": 5.741,
+    "vote_count": 307
+  },
+  "request": {
+    "query": "Turbo: A Power Rangers Movie",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zTeRNwkRxEbZ6qrwnbbyJHiPdcG.jpg",
+        "genre_ids": [
+          28,
+          12,
+          10751,
+          14,
+          878
+        ],
+        "id": 6499,
+        "original_language": "en",
+        "original_title": "Turbo: A Power Rangers Movie",
+        "overview": "The legendary Power Rangers must stop the evil space pirate Divatox from releasing the powerful Maligore from his volcanic imprisonment on the island of Muranthias, where only the kindly wizard Lerigot has the key to release him. The hope of victory lies in the Ranger's incredible new Turbo powers and powerful Turbo Zords.",
+        "popularity": 1.199,
+        "poster_path": "/4mau5EXQoKUTiS5wx3Wocwrh5hG.jpg",
+        "release_date": "1997-03-27",
+        "title": "Turbo: A Power Rangers Movie",
+        "video": false,
+        "vote_average": 5.741,
+        "vote_count": 307
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

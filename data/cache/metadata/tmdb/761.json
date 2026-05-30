@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:42.272892+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/u1JzntSiNw9vUCqYIOcNDajWwdZ.jpg",
+    "genre_ids": [
+      53,
+      80,
+      28
+    ],
+    "id": 2086,
+    "original_language": "en",
+    "original_title": "Nick of Time",
+    "overview": "An ordinary man is suddenly forced into a plot to kill a politician in exchange for his kidnapped daughter's freedom.",
+    "popularity": 1.7397,
+    "poster_path": "/A1FJwUVg84sQSjHVz5jVMXQvifJ.jpg",
+    "release_date": "1995-11-22",
+    "title": "Nick of Time",
+    "video": false,
+    "vote_average": 6.231,
+    "vote_count": 785
+  },
+  "request": {
+    "query": "Nick of Time",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u1JzntSiNw9vUCqYIOcNDajWwdZ.jpg",
+        "genre_ids": [
+          53,
+          80,
+          28
+        ],
+        "id": 2086,
+        "original_language": "en",
+        "original_title": "Nick of Time",
+        "overview": "An ordinary man is suddenly forced into a plot to kill a politician in exchange for his kidnapped daughter's freedom.",
+        "popularity": 1.7397,
+        "poster_path": "/A1FJwUVg84sQSjHVz5jVMXQvifJ.jpg",
+        "release_date": "1995-11-22",
+        "title": "Nick of Time",
+        "video": false,
+        "vote_average": 6.231,
+        "vote_count": 785
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

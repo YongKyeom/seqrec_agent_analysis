@@ -1,0 +1,54 @@
+{
+  "fetched_at": "2026-03-10T14:25:13.815324+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "A Close Shave",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aD8ZhhrlJ6PXDiyyIvaMltxfbSz.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          35
+        ],
+        "id": 532,
+        "original_language": "en",
+        "original_title": "A Close Shave",
+        "overview": "Wallace's whirlwind romance with the proprietor of the local wool shop puts his head in a spin, and Gromit is framed for sheep-rustling in a fiendish criminal plot.",
+        "popularity": 2.76,
+        "poster_path": "/qdIR27trLyrlJ5nmkbcG3Bomah6.jpg",
+        "release_date": "1996-03-07",
+        "title": "A Close Shave",
+        "video": false,
+        "vote_average": 7.572,
+        "vote_count": 915
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1098060,
+        "original_language": "en",
+        "original_title": "The Digital Special Effects in \"A Close Shave\"",
+        "overview": "A behind the scene  look at some of the special effects employed in the making of Wallace & Gromit's A Close Shave.",
+        "popularity": 0.0143,
+        "poster_path": "/vgbdBs1r6Hj73ijtbAlBcfNjQue.jpg",
+        "release_date": "1995-01-01",
+        "title": "The Digital Special Effects in \"A Close Shave\"",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

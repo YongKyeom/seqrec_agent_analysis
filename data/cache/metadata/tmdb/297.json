@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:24:01.816239+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ps3Jl9zQSw8UJlgwlGmLvO3tl2N.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 55306,
+    "original_language": "en",
+    "original_title": "Ulee's Gold",
+    "overview": "Third-generation Florida beekeeper Ulee Jackson may have gotten out of Vietnam alive, but he left a part of himself behind. Now he methodically tends his bees, carefully provides for his two grandchildren and keeps his emotions at bay. But when a long-buried secret threatens Ulee's business and family, he is forced to break through his emotional walls and confront the terror of his wounded spirit.",
+    "popularity": 0.8938,
+    "poster_path": "/wMpZ7U7A0QHJptR9L573V3Y7SI0.jpg",
+    "release_date": "1997-06-13",
+    "title": "Ulee's Gold",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 77
+  },
+  "request": {
+    "query": "Ulee's Gold",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ps3Jl9zQSw8UJlgwlGmLvO3tl2N.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 55306,
+        "original_language": "en",
+        "original_title": "Ulee's Gold",
+        "overview": "Third-generation Florida beekeeper Ulee Jackson may have gotten out of Vietnam alive, but he left a part of himself behind. Now he methodically tends his bees, carefully provides for his two grandchildren and keeps his emotions at bay. But when a long-buried secret threatens Ulee's business and family, he is forced to break through his emotional walls and confront the terror of his wounded spirit.",
+        "popularity": 0.8938,
+        "poster_path": "/wMpZ7U7A0QHJptR9L573V3Y7SI0.jpg",
+        "release_date": "1997-06-13",
+        "title": "Ulee's Gold",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 77
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

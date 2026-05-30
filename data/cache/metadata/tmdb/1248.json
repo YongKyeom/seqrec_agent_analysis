@@ -1,0 +1,54 @@
+{
+  "fetched_at": "2026-03-10T14:20:04.016679+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Blink",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Gj5fEY9UuNKm9551wnhmKqy047.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 26203,
+        "original_language": "en",
+        "original_title": "Blink",
+        "overview": "Emma is an attractive girl in her 20s who has been blind for 20 years. A new type of eye operation partially restores her sight, but she is having problems: sometimes she doesn't \"remember\" what she's seen until later. One night she is awakened by a commotion upstairs. Peering out of her door, she sees a shadowy figure descending the stairs. Convinced that her neighbour has been murdered she approaches the police, only to find that she is unsure if it was just her new eyes playing tricks on her.",
+        "popularity": 5.5892,
+        "poster_path": "/wP6dfv85SQLogoNguUd6jO1A4be.jpg",
+        "release_date": "1993-10-01",
+        "title": "Blink",
+        "video": false,
+        "vote_average": 6.13,
+        "vote_count": 193
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/65m3dWjQOrvPwHnRlgXrzBreYJz.jpg",
+        "genre_ids": [
+          10751,
+          16
+        ],
+        "id": 156162,
+        "original_language": "en",
+        "original_title": "Blinky Bill",
+        "overview": "The film tells the story of Blinky Bill’s childhood with his animal friends in the Australian bush. The peace and charm of their existence is shattered by the destruction of their homes by humans. Blinky Bill rallies his friends, in a series of exciting adventures, as they battle to protect their homes from destruction and as he rescues his mother from captivity.",
+        "popularity": 0.4129,
+        "poster_path": "/8YhAky3khNPHOoMPXr6pmkDequr.jpg",
+        "release_date": "1992-09-24",
+        "title": "Blinky Bill",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:20:15.805201+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+    "genre_ids": [
+      35,
+      16,
+      10751,
+      878
+    ],
+    "id": 2300,
+    "original_language": "en",
+    "original_title": "Space Jam",
+    "overview": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens.",
+    "popularity": 9.1595,
+    "poster_path": "/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
+    "release_date": "1996-11-15",
+    "title": "Space Jam",
+    "video": false,
+    "vote_average": 6.808,
+    "vote_count": 6337
+  },
+  "request": {
+    "query": "Space Jam",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+        "genre_ids": [
+          35,
+          16,
+          10751,
+          878
+        ],
+        "id": 2300,
+        "original_language": "en",
+        "original_title": "Space Jam",
+        "overview": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens.",
+        "popularity": 9.1595,
+        "poster_path": "/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
+        "release_date": "1996-11-15",
+        "title": "Space Jam",
+        "video": false,
+        "vote_average": 6.808,
+        "vote_count": 6337
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

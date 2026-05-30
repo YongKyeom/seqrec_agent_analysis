@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:25:01.134394+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Fear of a Black Hat",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5ezE1ThLm4zLUX9VbXFXlXFePwt.jpg",
+        "genre_ids": [
+          35,
+          10402
+        ],
+        "id": 20239,
+        "original_language": "en",
+        "original_title": "Fear of a Black Hat",
+        "overview": "Chronicling the controversial career of bad boys N.W.H. (Niggaz With Hats), this uproarious 'mockumentary' lampoons all of hardcore rap's hot-button issues. This underground laugh riot recounts the rise, fall and resurrection of a clueless bunch of would-be rappers, Ice Cold, Tone-Def & Tasty Taste performing as N.W.H.",
+        "popularity": 4.6187,
+        "poster_path": "/jiJp7B74GBKJK8yCqLjMaFu24nJ.jpg",
+        "release_date": "1994-06-03",
+        "title": "Fear of a Black Hat",
+        "video": false,
+        "vote_average": 5.898,
+        "vote_count": 49
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

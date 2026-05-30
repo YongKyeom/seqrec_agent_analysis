@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:25.231946+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k9xilCWUwnBVz6rqmxQ90CDjtI9.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 31530,
+    "original_language": "en",
+    "original_title": "Shall We Dance",
+    "overview": "Ballet star Petrov arranges to cross the Atlantic aboard the same ship as the dancer and musical star he's fallen for but barely knows. By the time the ocean liner reaches New York, a little white lie has churned through the rumour mill and turned into a hot gossip item—that the two celebrities are secretly married.",
+    "popularity": 0.7585,
+    "poster_path": "/6anwn2NxTw7NwVEEU4qhVwN3Exi.jpg",
+    "release_date": "1937-05-07",
+    "title": "Shall We Dance",
+    "video": false,
+    "vote_average": 7.264,
+    "vote_count": 121
+  },
+  "request": {
+    "query": "Shall We Dance?",
+    "year": 1937
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k9xilCWUwnBVz6rqmxQ90CDjtI9.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 31530,
+        "original_language": "en",
+        "original_title": "Shall We Dance",
+        "overview": "Ballet star Petrov arranges to cross the Atlantic aboard the same ship as the dancer and musical star he's fallen for but barely knows. By the time the ocean liner reaches New York, a little white lie has churned through the rumour mill and turned into a hot gossip item—that the two celebrities are secretly married.",
+        "popularity": 0.7585,
+        "poster_path": "/6anwn2NxTw7NwVEEU4qhVwN3Exi.jpg",
+        "release_date": "1937-05-07",
+        "title": "Shall We Dance",
+        "video": false,
+        "vote_average": 7.264,
+        "vote_count": 121
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

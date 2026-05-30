@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:34.091403+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2TkuCpt75P5CyRgW1606dkY4JwM.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 4104,
+    "original_language": "en",
+    "original_title": "Benny & Joon",
+    "overview": "A mentally ill young woman finds her love in an eccentric man who models himself after Buster Keaton.",
+    "popularity": 5.9634,
+    "poster_path": "/7g7qYdUN9wDXJGIOj6U67RPIBHO.jpg",
+    "release_date": "1993-04-16",
+    "title": "Benny & Joon",
+    "video": false,
+    "vote_average": 7.023,
+    "vote_count": 815
+  },
+  "request": {
+    "query": "Benny & Joon",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2TkuCpt75P5CyRgW1606dkY4JwM.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 4104,
+        "original_language": "en",
+        "original_title": "Benny & Joon",
+        "overview": "A mentally ill young woman finds her love in an eccentric man who models himself after Buster Keaton.",
+        "popularity": 5.9634,
+        "poster_path": "/7g7qYdUN9wDXJGIOj6U67RPIBHO.jpg",
+        "release_date": "1993-04-16",
+        "title": "Benny & Joon",
+        "video": false,
+        "vote_average": 7.023,
+        "vote_count": 815
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

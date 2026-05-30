@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:52.439975+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iGjePiIOMhy8FZyVZaXkbw5lc2d.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 20539,
+    "original_language": "en",
+    "original_title": "The Crucible",
+    "overview": "A Salem resident attempts to frame her ex-lover's wife for being a witch in the middle of the 1692 witchcraft trials.",
+    "popularity": 12.2718,
+    "poster_path": "/zv69Rev43me5gQ68x7fk1mQzhHn.jpg",
+    "release_date": "1996-11-27",
+    "title": "The Crucible",
+    "video": false,
+    "vote_average": 6.586,
+    "vote_count": 545
+  },
+  "request": {
+    "query": "The Crucible",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iGjePiIOMhy8FZyVZaXkbw5lc2d.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 20539,
+        "original_language": "en",
+        "original_title": "The Crucible",
+        "overview": "A Salem resident attempts to frame her ex-lover's wife for being a witch in the middle of the 1692 witchcraft trials.",
+        "popularity": 12.2718,
+        "poster_path": "/zv69Rev43me5gQ68x7fk1mQzhHn.jpg",
+        "release_date": "1996-11-27",
+        "title": "The Crucible",
+        "video": false,
+        "vote_average": 6.586,
+        "vote_count": 545
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

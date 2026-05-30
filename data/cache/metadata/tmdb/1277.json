@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:20:19.744684+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8ebAtpx6YVfRGrxPrs4nTTWSbT9.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53,
+      28,
+      10749
+    ],
+    "id": 9400,
+    "original_language": "en",
+    "original_title": "Set It Off",
+    "overview": "Four inner-city Black women, determined to end their constant struggle, decide to live by one rule — get what you want or die trying. So the four women take back their lives and take out some banks in the process.",
+    "popularity": 2.911,
+    "poster_path": "/wpiARyUqTfabzakAXHMIUY6Tl1A.jpg",
+    "release_date": "1996-11-06",
+    "title": "Set It Off",
+    "video": false,
+    "vote_average": 7.199,
+    "vote_count": 392
+  },
+  "request": {
+    "query": "Set It Off",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8ebAtpx6YVfRGrxPrs4nTTWSbT9.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53,
+          28,
+          10749
+        ],
+        "id": 9400,
+        "original_language": "en",
+        "original_title": "Set It Off",
+        "overview": "Four inner-city Black women, determined to end their constant struggle, decide to live by one rule — get what you want or die trying. So the four women take back their lives and take out some banks in the process.",
+        "popularity": 2.911,
+        "poster_path": "/wpiARyUqTfabzakAXHMIUY6Tl1A.jpg",
+        "release_date": "1996-11-06",
+        "title": "Set It Off",
+        "video": false,
+        "vote_average": 7.199,
+        "vote_count": 392
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

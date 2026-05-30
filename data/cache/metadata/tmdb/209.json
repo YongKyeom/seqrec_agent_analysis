@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:04.719838+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/a3FaHEGActk76BeCBingyOvEqnm.jpg",
+    "genre_ids": [
+      35,
+      10402
+    ],
+    "id": 11031,
+    "original_language": "en",
+    "original_title": "This Is Spinal Tap",
+    "overview": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments that keep it all real.",
+    "popularity": 3.3956,
+    "poster_path": "/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
+    "release_date": "1984-03-02",
+    "title": "This Is Spinal Tap",
+    "video": false,
+    "vote_average": 7.414,
+    "vote_count": 1598
+  },
+  "request": {
+    "query": "This Is Spinal Tap",
+    "year": 1984
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a3FaHEGActk76BeCBingyOvEqnm.jpg",
+        "genre_ids": [
+          35,
+          10402
+        ],
+        "id": 11031,
+        "original_language": "en",
+        "original_title": "This Is Spinal Tap",
+        "overview": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments that keep it all real.",
+        "popularity": 3.3956,
+        "poster_path": "/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
+        "release_date": "1984-03-02",
+        "title": "This Is Spinal Tap",
+        "video": false,
+        "vote_average": 7.414,
+        "vote_count": 1598
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

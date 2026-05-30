@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:52.398069+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bwLQCW6LqmrJ6aJsevypcg93JCU.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 1645,
+    "original_language": "en",
+    "original_title": "A Time to Kill",
+    "overview": "A young lawyer defends a black man accused of murdering two white men who raped his 10-year-old daughter, sparking a rebirth of the KKK.",
+    "popularity": 6.7623,
+    "poster_path": "/w8UCke112E9jrhjKcwG32kyhTx5.jpg",
+    "release_date": "1996-07-24",
+    "title": "A Time to Kill",
+    "video": false,
+    "vote_average": 7.385,
+    "vote_count": 2880
+  },
+  "request": {
+    "query": "A Time to Kill",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bwLQCW6LqmrJ6aJsevypcg93JCU.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 1645,
+        "original_language": "en",
+        "original_title": "A Time to Kill",
+        "overview": "A young lawyer defends a black man accused of murdering two white men who raped his 10-year-old daughter, sparking a rebirth of the KKK.",
+        "popularity": 6.7623,
+        "poster_path": "/w8UCke112E9jrhjKcwG32kyhTx5.jpg",
+        "release_date": "1996-07-24",
+        "title": "A Time to Kill",
+        "video": false,
+        "vote_average": 7.385,
+        "vote_count": 2880
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

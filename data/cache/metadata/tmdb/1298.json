@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:31.718783+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bud4H3I6X9b9HIcilAb33k6mNES.jpg",
+    "genre_ids": [
+      10402,
+      35,
+      10749
+    ],
+    "id": 29376,
+    "original_language": "en",
+    "original_title": "The Band Wagon",
+    "overview": "A Broadway artiste turns a faded film star's comeback vehicle into an artsy flop.",
+    "popularity": 1.3275,
+    "poster_path": "/uxWFMdbgQ5TSZvUMVkHDeDCaGH8.jpg",
+    "release_date": "1953-08-07",
+    "title": "The Band Wagon",
+    "video": false,
+    "vote_average": 7.171,
+    "vote_count": 231
+  },
+  "request": {
+    "query": "The Band Wagon",
+    "year": 1953
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bud4H3I6X9b9HIcilAb33k6mNES.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          10749
+        ],
+        "id": 29376,
+        "original_language": "en",
+        "original_title": "The Band Wagon",
+        "overview": "A Broadway artiste turns a faded film star's comeback vehicle into an artsy flop.",
+        "popularity": 1.3275,
+        "poster_path": "/uxWFMdbgQ5TSZvUMVkHDeDCaGH8.jpg",
+        "release_date": "1953-08-07",
+        "title": "The Band Wagon",
+        "video": false,
+        "vote_average": 7.171,
+        "vote_count": 231
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

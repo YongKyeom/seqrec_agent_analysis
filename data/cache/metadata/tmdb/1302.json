@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:34.028972+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vzZGtJh17Qx4WQ97nY68gU5DRWZ.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 201445,
+    "original_language": "en",
+    "original_title": "Late Bloomers",
+    "overview": "A lonely secretary leaves her family for love with a female basketball coach. But their awakening galvanizes the local conservative community, with the small-town drama permeating everywhere from the teacher’s lounge to the student body to the PTA, yet leads to unexpected love-conquers-all resolutions.",
+    "popularity": 3.3564,
+    "poster_path": "/z7drJqkj6mg1cnU6UtmBYYyisYZ.jpg",
+    "release_date": "1996-03-01",
+    "title": "Late Bloomers",
+    "video": false,
+    "vote_average": 4.469,
+    "vote_count": 16
+  },
+  "request": {
+    "query": "Late Bloomers",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vzZGtJh17Qx4WQ97nY68gU5DRWZ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 201445,
+        "original_language": "en",
+        "original_title": "Late Bloomers",
+        "overview": "A lonely secretary leaves her family for love with a female basketball coach. But their awakening galvanizes the local conservative community, with the small-town drama permeating everywhere from the teacher’s lounge to the student body to the PTA, yet leads to unexpected love-conquers-all resolutions.",
+        "popularity": 3.3564,
+        "poster_path": "/z7drJqkj6mg1cnU6UtmBYYyisYZ.jpg",
+        "release_date": "1996-03-01",
+        "title": "Late Bloomers",
+        "video": false,
+        "vote_average": 4.469,
+        "vote_count": 16
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

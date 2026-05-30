@@ -1,0 +1,92 @@
+{
+  "fetched_at": "2026-03-10T16:20:18.171695+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fqGjwh4vmWUD4luen26Wtaf6xdd.jpg",
+    "genre_ids": [
+      878,
+      53,
+      27
+    ],
+    "id": 10547,
+    "original_language": "en",
+    "original_title": "The Arrival",
+    "overview": "Zane Ziminski is an astrophysicist who receives a message that seems to have extraterrestrial origins. Eerily soon after his discovery, Zane is fired. He then embarks on a search to determine the origins of the transmission that leads him into a Hitchcockian labyrinth of paranoia and intrigue.",
+    "popularity": 7.8011,
+    "poster_path": "/3051CM0SZfZJ3oOJG8P0YERQl1w.jpg",
+    "release_date": "1996-05-31",
+    "title": "The Arrival",
+    "video": false,
+    "vote_average": 6.018,
+    "vote_count": 815
+  },
+  "request": {
+    "query": "The Arrival",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fqGjwh4vmWUD4luen26Wtaf6xdd.jpg",
+        "genre_ids": [
+          878,
+          53,
+          27
+        ],
+        "id": 10547,
+        "original_language": "en",
+        "original_title": "The Arrival",
+        "overview": "Zane Ziminski is an astrophysicist who receives a message that seems to have extraterrestrial origins. Eerily soon after his discovery, Zane is fired. He then embarks on a search to determine the origins of the transmission that leads him into a Hitchcockian labyrinth of paranoia and intrigue.",
+        "popularity": 7.8011,
+        "poster_path": "/3051CM0SZfZJ3oOJG8P0YERQl1w.jpg",
+        "release_date": "1996-05-31",
+        "title": "The Arrival",
+        "video": false,
+        "vote_average": 6.018,
+        "vote_count": 815
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 569043,
+        "original_language": "ru",
+        "original_title": "Прибытие поезда",
+        "overview": "Almanac of five short stories commissioned by ROSKOMKINO to celebrate the 100th anniversary of cinema.",
+        "popularity": 2.7233,
+        "poster_path": "/g9XQZnqDf6glSx9kM7Ds3lGbmlM.jpg",
+        "release_date": "1996-10-08",
+        "title": "The Arrival of a Train",
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yCAxKEdkaYKTXVAcyQo1jQPOW1y.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 124999,
+        "original_language": "es",
+        "original_title": "Ilona llega con la lluvia",
+        "overview": "Maqroll, Ilona, and Abdul all share a common dream: to sail the world in a tramp-steamer.  But who could afford such a thing?  Over the years they have become separated.  Alone in Panama City, smuggler Maqroll is finding neither great success nor happiness — until the tropical rains come, bringing Ilona: friend, lover, and partner in crime.  Abdul, in Morocco, has found a steamer to suit them.  In Panama, Ilona and Maqroll begin a new scheme, in search of impossible wealth.  But fate has further twists in store.",
+        "popularity": 0.4649,
+        "poster_path": "/sghIZp9pODss6DIMlhYDdCPVS0Y.jpg",
+        "release_date": "1996-09-05",
+        "title": "Ilona Arrives with the Rain",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

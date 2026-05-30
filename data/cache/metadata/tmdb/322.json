@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:24:18.858767+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xgZyXaixTJERkUVqLHdhARga4zo.jpg",
+    "genre_ids": [
+      28,
+      18,
+      9648,
+      53,
+      80
+    ],
+    "id": 9415,
+    "original_language": "en",
+    "original_title": "Murder at 1600",
+    "overview": "A secretary is found dead in a White House bathroom during an international crisis, and Detective Harlan Regis is in charge of the investigation. Despite resistance from the Secret Service, Regis partners with agent Nina Chance. As political tensions rise, they learn that the crime could be part of an elaborate cover-up. Framed as traitors, the pair, plus Regis' partner, break into the White House in order to expose the true culprit.",
+    "popularity": 2.7108,
+    "poster_path": "/4WPR0m8zuzFAcRJAHcGs1AxkkpB.jpg",
+    "release_date": "1997-04-18",
+    "title": "Murder at 1600",
+    "video": false,
+    "vote_average": 6.061,
+    "vote_count": 570
+  },
+  "request": {
+    "query": "Murder at 1600",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xgZyXaixTJERkUVqLHdhARga4zo.jpg",
+        "genre_ids": [
+          28,
+          18,
+          9648,
+          53,
+          80
+        ],
+        "id": 9415,
+        "original_language": "en",
+        "original_title": "Murder at 1600",
+        "overview": "A secretary is found dead in a White House bathroom during an international crisis, and Detective Harlan Regis is in charge of the investigation. Despite resistance from the Secret Service, Regis partners with agent Nina Chance. As political tensions rise, they learn that the crime could be part of an elaborate cover-up. Framed as traitors, the pair, plus Regis' partner, break into the White House in order to expose the true culprit.",
+        "popularity": 2.7108,
+        "poster_path": "/4WPR0m8zuzFAcRJAHcGs1AxkkpB.jpg",
+        "release_date": "1997-04-18",
+        "title": "Murder at 1600",
+        "video": false,
+        "vote_average": 6.061,
+        "vote_count": 570
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:19:50.763441+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kZbLOAlCB3htkhyZzTkUv21i0gv.jpg",
+    "genre_ids": [
+      28,
+      9648,
+      14,
+      53
+    ],
+    "id": 11980,
+    "original_language": "en",
+    "original_title": "The Prophecy",
+    "overview": "The angel Gabriel comes to Earth to collect a soul which will end the stalemated war in Heaven, and only a former priest and a little girl can stop him.",
+    "popularity": 2.2182,
+    "poster_path": "/4ZWFhQipzBHJze2llzCzhrSIZsn.jpg",
+    "release_date": "1995-08-05",
+    "title": "The Prophecy",
+    "video": false,
+    "vote_average": 6.499,
+    "vote_count": 550
+  },
+  "request": {
+    "query": "The Prophecy",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kZbLOAlCB3htkhyZzTkUv21i0gv.jpg",
+        "genre_ids": [
+          28,
+          9648,
+          14,
+          53
+        ],
+        "id": 11980,
+        "original_language": "en",
+        "original_title": "The Prophecy",
+        "overview": "The angel Gabriel comes to Earth to collect a soul which will end the stalemated war in Heaven, and only a former priest and a little girl can stop him.",
+        "popularity": 2.2182,
+        "poster_path": "/4ZWFhQipzBHJze2llzCzhrSIZsn.jpg",
+        "release_date": "1995-08-05",
+        "title": "The Prophecy",
+        "video": false,
+        "vote_average": 6.499,
+        "vote_count": 550
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

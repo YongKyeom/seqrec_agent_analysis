@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:16.748480+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/opYMZxuPnwxjuObBqlFYS7bvFzF.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "id": 66588,
+    "original_language": "en",
+    "original_title": "A Thousand Acres",
+    "overview": "The lives of an Iowa farmer's three daughters are shattered when he suddenly decides to bequeath them the family's fertile farm.",
+    "popularity": 0.8422,
+    "poster_path": "/p7tsW4oUi7hHbpNtFZdMQEBj42g.jpg",
+    "release_date": "1997-09-19",
+    "title": "A Thousand Acres",
+    "video": false,
+    "vote_average": 5.704,
+    "vote_count": 77
+  },
+  "request": {
+    "query": "A Thousand Acres",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/opYMZxuPnwxjuObBqlFYS7bvFzF.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 66588,
+        "original_language": "en",
+        "original_title": "A Thousand Acres",
+        "overview": "The lives of an Iowa farmer's three daughters are shattered when he suddenly decides to bequeath them the family's fertile farm.",
+        "popularity": 0.8422,
+        "poster_path": "/p7tsW4oUi7hHbpNtFZdMQEBj42g.jpg",
+        "release_date": "1997-09-19",
+        "title": "A Thousand Acres",
+        "video": false,
+        "vote_average": 5.704,
+        "vote_count": 77
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

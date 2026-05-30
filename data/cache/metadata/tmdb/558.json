@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:49.358576+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jHjOY9vgE7maH2HRk2fd9lOPg8.jpg",
+    "genre_ids": [
+      18,
+      14
+    ],
+    "id": 1024,
+    "original_language": "en",
+    "original_title": "Heavenly Creatures",
+    "overview": "Precocious teenager Juliet moves to New Zealand with her family and soon befriends the quiet, brooding Pauline through their shared love of fantasy and literature. This friendship gradually develops into an intense and obsessive bond.",
+    "popularity": 2.7206,
+    "poster_path": "/uvb86wVCIqD3Rlbr0GTNgWDF7Zo.jpg",
+    "release_date": "1994-09-12",
+    "title": "Heavenly Creatures",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 1020
+  },
+  "request": {
+    "query": "Heavenly Creatures",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jHjOY9vgE7maH2HRk2fd9lOPg8.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 1024,
+        "original_language": "en",
+        "original_title": "Heavenly Creatures",
+        "overview": "Precocious teenager Juliet moves to New Zealand with her family and soon befriends the quiet, brooding Pauline through their shared love of fantasy and literature. This friendship gradually develops into an intense and obsessive bond.",
+        "popularity": 2.7206,
+        "poster_path": "/uvb86wVCIqD3Rlbr0GTNgWDF7Zo.jpg",
+        "release_date": "1994-09-12",
+        "title": "Heavenly Creatures",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1020
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

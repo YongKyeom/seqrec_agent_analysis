@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:51.887849+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/BuOA7HsDQmWLuvoTh7gCazSgCo.jpg",
+    "genre_ids": [
+      14,
+      10751,
+      18
+    ],
+    "id": 47939,
+    "original_language": "en",
+    "original_title": "Three Wishes",
+    "overview": "While Jane Holman is driving with her two sons, she accidentally runs into a drifter, Jack McCloud, who breaks his leg. Being responsible, Jane invites Jack, and his dog, to stay at her home until his leg has healed. Jack struggles to adapt their lifestyle, and finds himself loved by the family.",
+    "popularity": 4.8802,
+    "poster_path": "/qY1Mz8bPGKYmrb4kY1zm7s4480V.jpg",
+    "release_date": "1995-10-27",
+    "title": "Three Wishes",
+    "video": false,
+    "vote_average": 6.2,
+    "vote_count": 83
+  },
+  "request": {
+    "query": "Three Wishes",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/BuOA7HsDQmWLuvoTh7gCazSgCo.jpg",
+        "genre_ids": [
+          14,
+          10751,
+          18
+        ],
+        "id": 47939,
+        "original_language": "en",
+        "original_title": "Three Wishes",
+        "overview": "While Jane Holman is driving with her two sons, she accidentally runs into a drifter, Jack McCloud, who breaks his leg. Being responsible, Jane invites Jack, and his dog, to stay at her home until his leg has healed. Jack struggles to adapt their lifestyle, and finds himself loved by the family.",
+        "popularity": 4.8802,
+        "poster_path": "/qY1Mz8bPGKYmrb4kY1zm7s4480V.jpg",
+        "release_date": "1995-10-27",
+        "title": "Three Wishes",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 83
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

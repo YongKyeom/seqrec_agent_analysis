@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:24:52.128290+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7n6RzJfPGnSGsHidO2gUWYgs1TT.jpg",
+    "genre_ids": [
+      28,
+      12,
+      878,
+      14
+    ],
+    "id": 9070,
+    "original_language": "en",
+    "original_title": "Mighty Morphin Power Rangers: The Movie",
+    "overview": "Six incredible teens out-maneuver and defeat evil everywhere as the Mighty Morphin Power Rangers, but this time the Power Rangers may have met their match when they face off with Ivan Ooze, the most sinister monster the galaxy has ever seen.",
+    "popularity": 3.0061,
+    "poster_path": "/pcLbHqs80dchv0byHivhdwHKEup.jpg",
+    "release_date": "1995-06-30",
+    "title": "Mighty Morphin Power Rangers: The Movie",
+    "video": false,
+    "vote_average": 5.864,
+    "vote_count": 755
+  },
+  "request": {
+    "query": "Mighty Morphin Power Rangers: The Movie",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7n6RzJfPGnSGsHidO2gUWYgs1TT.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878,
+          14
+        ],
+        "id": 9070,
+        "original_language": "en",
+        "original_title": "Mighty Morphin Power Rangers: The Movie",
+        "overview": "Six incredible teens out-maneuver and defeat evil everywhere as the Mighty Morphin Power Rangers, but this time the Power Rangers may have met their match when they face off with Ivan Ooze, the most sinister monster the galaxy has ever seen.",
+        "popularity": 3.0061,
+        "poster_path": "/pcLbHqs80dchv0byHivhdwHKEup.jpg",
+        "release_date": "1995-06-30",
+        "title": "Mighty Morphin Power Rangers: The Movie",
+        "video": false,
+        "vote_average": 5.864,
+        "vote_count": 755
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7sVKiMlvl2E8M55q2EVxIqzu2fs.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1150895,
+        "original_language": "en",
+        "original_title": "Mighty Morphin Power Rangers: The Movie - Secrets Revealed",
+        "overview": "Behind-the-scenes look at the summer 1995 feature film \"Mighty Morphin Power Rangers: The Movie,\" based on the popular television series.",
+        "popularity": 4.2858,
+        "poster_path": "/x54dTCRkW1w4Z4tQVqqJAlhzQDp.jpg",
+        "release_date": "1995-01-01",
+        "title": "Mighty Morphin Power Rangers: The Movie - Secrets Revealed",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

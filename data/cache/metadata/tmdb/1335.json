@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:42.155370+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nkVsFtaCZTIgGwCTTkjqzMPGeAk.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 31546,
+    "original_language": "en",
+    "original_title": "American Buffalo",
+    "overview": "Three inner-city losers plan a robbery of a valuable coin in a seedy second-hand junk shop.",
+    "popularity": 1.4056,
+    "poster_path": "/tkIMquxwzMzZUrnAv43e3w0eX0F.jpg",
+    "release_date": "1996-09-13",
+    "title": "American Buffalo",
+    "video": false,
+    "vote_average": 5.371,
+    "vote_count": 66
+  },
+  "request": {
+    "query": "American Buffalo",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nkVsFtaCZTIgGwCTTkjqzMPGeAk.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 31546,
+        "original_language": "en",
+        "original_title": "American Buffalo",
+        "overview": "Three inner-city losers plan a robbery of a valuable coin in a seedy second-hand junk shop.",
+        "popularity": 1.4056,
+        "poster_path": "/tkIMquxwzMzZUrnAv43e3w0eX0F.jpg",
+        "release_date": "1996-09-13",
+        "title": "American Buffalo",
+        "video": false,
+        "vote_average": 5.371,
+        "vote_count": 66
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

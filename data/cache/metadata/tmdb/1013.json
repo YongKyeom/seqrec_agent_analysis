@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:58.732487+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/e2oO1FPwMiDEi119rJJspYI6TiG.jpg",
+    "genre_ids": [
+      12,
+      27,
+      53
+    ],
+    "id": 9360,
+    "original_language": "en",
+    "original_title": "Anaconda",
+    "overview": "A 'National Geographic' film crew is taken hostage by an insane hunter, who takes them along on his quest to capture the world's largest — and deadliest — snake.",
+    "popularity": 6.4435,
+    "poster_path": "/33NysOnLpLZY0ewHTcfpalzAsRG.jpg",
+    "release_date": "1997-04-11",
+    "title": "Anaconda",
+    "video": false,
+    "vote_average": 5.262,
+    "vote_count": 2743
+  },
+  "request": {
+    "query": "Anaconda",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e2oO1FPwMiDEi119rJJspYI6TiG.jpg",
+        "genre_ids": [
+          12,
+          27,
+          53
+        ],
+        "id": 9360,
+        "original_language": "en",
+        "original_title": "Anaconda",
+        "overview": "A 'National Geographic' film crew is taken hostage by an insane hunter, who takes them along on his quest to capture the world's largest — and deadliest — snake.",
+        "popularity": 6.4435,
+        "poster_path": "/33NysOnLpLZY0ewHTcfpalzAsRG.jpg",
+        "release_date": "1997-04-11",
+        "title": "Anaconda",
+        "video": false,
+        "vote_average": 5.262,
+        "vote_count": 2743
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

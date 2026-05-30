@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:07.064921+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bBiZN1epQTu3F8iFLBuMhc4TRzr.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 10997,
+    "original_language": "zh",
+    "original_title": "霸王别姬",
+    "overview": "In an epic tale of theater, gender, love and class, two Beijing opera actors navigate political turmoil as their friendship evolves over decades.",
+    "popularity": 5.0015,
+    "poster_path": "/iJ99VEPZ8aZTGm18DN6RfZCxYwk.jpg",
+    "release_date": "1993-01-01",
+    "title": "Farewell My Concubine",
+    "video": false,
+    "vote_average": 7.906,
+    "vote_count": 664
+  },
+  "request": {
+    "query": "Farewell My Concubine",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bBiZN1epQTu3F8iFLBuMhc4TRzr.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 10997,
+        "original_language": "zh",
+        "original_title": "霸王别姬",
+        "overview": "In an epic tale of theater, gender, love and class, two Beijing opera actors navigate political turmoil as their friendship evolves over decades.",
+        "popularity": 5.0015,
+        "poster_path": "/iJ99VEPZ8aZTGm18DN6RfZCxYwk.jpg",
+        "release_date": "1993-01-01",
+        "title": "Farewell My Concubine",
+        "video": false,
+        "vote_average": 7.906,
+        "vote_count": 664
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

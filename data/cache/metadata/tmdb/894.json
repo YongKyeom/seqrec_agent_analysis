@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:53.682913+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zG8CP8iRhLo7BNBsma6GfP6gkRF.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 9714,
+    "original_language": "en",
+    "original_title": "Home Alone 3",
+    "overview": "9-year-old Alex Pruitt is home alone with the chicken pox. Turns out, due to a mix-up among nefarious spies, Alex was given a toy car concealing a top-secret microchip. Now Alex must fend off the spies as they try to break into his house to get it back.",
+    "popularity": 5.7493,
+    "poster_path": "/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
+    "release_date": "1997-12-12",
+    "title": "Home Alone 3",
+    "video": false,
+    "vote_average": 5.276,
+    "vote_count": 3246
+  },
+  "request": {
+    "query": "Home Alone 3",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zG8CP8iRhLo7BNBsma6GfP6gkRF.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 9714,
+        "original_language": "en",
+        "original_title": "Home Alone 3",
+        "overview": "9-year-old Alex Pruitt is home alone with the chicken pox. Turns out, due to a mix-up among nefarious spies, Alex was given a toy car concealing a top-secret microchip. Now Alex must fend off the spies as they try to break into his house to get it back.",
+        "popularity": 5.7493,
+        "poster_path": "/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
+        "release_date": "1997-12-12",
+        "title": "Home Alone 3",
+        "video": false,
+        "vote_average": 5.276,
+        "vote_count": 3246
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

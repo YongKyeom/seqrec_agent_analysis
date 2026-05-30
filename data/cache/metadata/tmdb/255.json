@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:34.854166+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/naA6aqGYh8D8x2pODBAvFiqwuJh.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 8874,
+    "original_language": "en",
+    "original_title": "My Best Friend's Wedding",
+    "overview": "When she receives word that her longtime platonic pal Michael O'Neal is getting married to debutante Kimberly Wallace, food critic Julianne Potter realizes her true feelings for Michael -- and sets out to sabotage the wedding.",
+    "popularity": 4.0481,
+    "poster_path": "/b5g4bp8gS5ovMyR5439AII6zQ3n.jpg",
+    "release_date": "1997-06-19",
+    "title": "My Best Friend's Wedding",
+    "video": false,
+    "vote_average": 6.564,
+    "vote_count": 2844
+  },
+  "request": {
+    "query": "My Best Friend's Wedding",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/naA6aqGYh8D8x2pODBAvFiqwuJh.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 8874,
+        "original_language": "en",
+        "original_title": "My Best Friend's Wedding",
+        "overview": "When she receives word that her longtime platonic pal Michael O'Neal is getting married to debutante Kimberly Wallace, food critic Julianne Potter realizes her true feelings for Michael -- and sets out to sabotage the wedding.",
+        "popularity": 4.0481,
+        "poster_path": "/b5g4bp8gS5ovMyR5439AII6zQ3n.jpg",
+        "release_date": "1997-06-19",
+        "title": "My Best Friend's Wedding",
+        "video": false,
+        "vote_average": 6.564,
+        "vote_count": 2844
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

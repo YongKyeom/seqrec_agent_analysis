@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:51.778710+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/u06SympEEMb7pLhR9W3tvydHT9L.jpg",
+    "genre_ids": [
+      27,
+      14
+    ],
+    "id": 653,
+    "original_language": "de",
+    "original_title": "Nosferatu, eine Symphonie des Grauens",
+    "overview": "The mysterious Count Orlok summons a happily married real estate agent to his castle, located up in the Transylvanian mountains, to finalise a terrifying deal.",
+    "popularity": 10.1443,
+    "poster_path": "/zv7J85D8CC9qYagAEhPM63CIG6j.jpg",
+    "release_date": "1922-02-16",
+    "title": "Nosferatu",
+    "video": false,
+    "vote_average": 7.657,
+    "vote_count": 2404
+  },
+  "request": {
+    "query": "Nosferatu (Nosferatu, eine Symphonie des Grauens)",
+    "year": 1922
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u06SympEEMb7pLhR9W3tvydHT9L.jpg",
+        "genre_ids": [
+          27,
+          14
+        ],
+        "id": 653,
+        "original_language": "de",
+        "original_title": "Nosferatu, eine Symphonie des Grauens",
+        "overview": "The mysterious Count Orlok summons a happily married real estate agent to his castle, located up in the Transylvanian mountains, to finalise a terrifying deal.",
+        "popularity": 10.1443,
+        "poster_path": "/zv7J85D8CC9qYagAEhPM63CIG6j.jpg",
+        "release_date": "1922-02-16",
+        "title": "Nosferatu",
+        "video": false,
+        "vote_average": 7.657,
+        "vote_count": 2404
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

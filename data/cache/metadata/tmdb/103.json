@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:18:19.038436+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3DuDEqDDHG7OhbDpVEIMCTLHSic.jpg",
+    "genre_ids": [
+      10749,
+      16,
+      10751,
+      12,
+      14
+    ],
+    "id": 19042,
+    "original_language": "en",
+    "original_title": "All Dogs Go to Heaven 2",
+    "overview": "Charlie and Itchy return to Earth to find Gabriel's Horn, but along the way meet up with a young boy named David, who ran away from home.",
+    "popularity": 1.6902,
+    "poster_path": "/kNmIJILOW9qF2F1Z0qOXkadaS50.jpg",
+    "release_date": "1996-03-29",
+    "title": "All Dogs Go to Heaven 2",
+    "video": false,
+    "vote_average": 6.011,
+    "vote_count": 282
+  },
+  "request": {
+    "query": "All Dogs Go to Heaven 2",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3DuDEqDDHG7OhbDpVEIMCTLHSic.jpg",
+        "genre_ids": [
+          10749,
+          16,
+          10751,
+          12,
+          14
+        ],
+        "id": 19042,
+        "original_language": "en",
+        "original_title": "All Dogs Go to Heaven 2",
+        "overview": "Charlie and Itchy return to Earth to find Gabriel's Horn, but along the way meet up with a young boy named David, who ran away from home.",
+        "popularity": 1.6902,
+        "poster_path": "/kNmIJILOW9qF2F1Z0qOXkadaS50.jpg",
+        "release_date": "1996-03-29",
+        "title": "All Dogs Go to Heaven 2",
+        "video": false,
+        "vote_average": 6.011,
+        "vote_count": 282
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

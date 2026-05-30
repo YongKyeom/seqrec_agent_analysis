@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:08.920647+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hqn2GTCYk1qbUKM0oVtkdPRsSlF.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 17770,
+    "original_language": "en",
+    "original_title": "Trial and Error",
+    "overview": "When lawyer Charlie is sent to a small Nevada town to file a continuance request for a client, his actor friend Richard turns up to throw a surprise bachelor party celebrating his upcoming marriage to the boss's daughter. When Charlie is too hung-over to make it to court for the hearing, Richard fills in, inadvertently committing felony fraud, and Charlie is left with no choice but to coach the clueless Richard through the whole trial.",
+    "popularity": 2.6298,
+    "poster_path": "/menUTMx04eYe8EYKhJnGYA4gK6Q.jpg",
+    "release_date": "1997-05-30",
+    "title": "Trial and Error",
+    "video": false,
+    "vote_average": 5.4,
+    "vote_count": 86
+  },
+  "request": {
+    "query": "Trial and Error",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hqn2GTCYk1qbUKM0oVtkdPRsSlF.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 17770,
+        "original_language": "en",
+        "original_title": "Trial and Error",
+        "overview": "When lawyer Charlie is sent to a small Nevada town to file a continuance request for a client, his actor friend Richard turns up to throw a surprise bachelor party celebrating his upcoming marriage to the boss's daughter. When Charlie is too hung-over to make it to court for the hearing, Richard fills in, inadvertently committing felony fraud, and Charlie is left with no choice but to coach the clueless Richard through the whole trial.",
+        "popularity": 2.6298,
+        "poster_path": "/menUTMx04eYe8EYKhJnGYA4gK6Q.jpg",
+        "release_date": "1997-05-30",
+        "title": "Trial and Error",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 86
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

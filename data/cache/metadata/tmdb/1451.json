@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:18.997135+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2VK5l8wfRCCrR8AF0oFtG6ty6fO.jpg",
+    "genre_ids": [
+      53,
+      9648,
+      28
+    ],
+    "id": 25670,
+    "original_language": "en",
+    "original_title": "Foreign Correspondent",
+    "overview": "American crime reporter John Jones is reassigned to Europe as a foreign correspondent to cover the imminent war. When he walks into the middle of an assassination and stumbles on a spy ring, he seeks help from a beautiful politician’s daughter and an urbane English journalist to uncover the truth.",
+    "popularity": 2.9014,
+    "poster_path": "/n0WX6eIdIliKB66MI2MWZ3wHsoJ.jpg",
+    "release_date": "1940-08-16",
+    "title": "Foreign Correspondent",
+    "video": false,
+    "vote_average": 6.963,
+    "vote_count": 434
+  },
+  "request": {
+    "query": "Foreign Correspondent",
+    "year": 1940
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2VK5l8wfRCCrR8AF0oFtG6ty6fO.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          28
+        ],
+        "id": 25670,
+        "original_language": "en",
+        "original_title": "Foreign Correspondent",
+        "overview": "American crime reporter John Jones is reassigned to Europe as a foreign correspondent to cover the imminent war. When he walks into the middle of an assassination and stumbles on a spy ring, he seeks help from a beautiful politician’s daughter and an urbane English journalist to uncover the truth.",
+        "popularity": 2.9014,
+        "poster_path": "/n0WX6eIdIliKB66MI2MWZ3wHsoJ.jpg",
+        "release_date": "1940-08-16",
+        "title": "Foreign Correspondent",
+        "video": false,
+        "vote_average": 6.963,
+        "vote_count": 434
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

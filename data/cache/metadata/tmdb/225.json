@@ -1,0 +1,93 @@
+{
+  "fetched_at": "2026-03-10T14:23:15.048154+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yqh3mb9jd3GTTs09ZlnW4mxS95z.jpg",
+    "genre_ids": [
+      10751,
+      35
+    ],
+    "id": 11674,
+    "original_language": "en",
+    "original_title": "101 Dalmatians",
+    "overview": "An evil, high-fashion designer plots to steal Dalmatian puppies in order to make an extravagant fur coat, but instead creates an extravagant mess.",
+    "popularity": 13.2824,
+    "poster_path": "/8o2ADoAyG796UwTjwBFjPyBz0yG.jpg",
+    "release_date": "1996-11-27",
+    "title": "101 Dalmatians",
+    "video": false,
+    "vote_average": 5.94,
+    "vote_count": 3592
+  },
+  "request": {
+    "query": "101 Dalmatians",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yqh3mb9jd3GTTs09ZlnW4mxS95z.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 11674,
+        "original_language": "en",
+        "original_title": "101 Dalmatians",
+        "overview": "An evil, high-fashion designer plots to steal Dalmatian puppies in order to make an extravagant fur coat, but instead creates an extravagant mess.",
+        "popularity": 13.2824,
+        "poster_path": "/8o2ADoAyG796UwTjwBFjPyBz0yG.jpg",
+        "release_date": "1996-11-27",
+        "title": "101 Dalmatians",
+        "video": false,
+        "vote_average": 5.94,
+        "vote_count": 3592
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          10402
+        ],
+        "id": 328644,
+        "original_language": "en",
+        "original_title": "Disney Sing-Along Songs: 101 Dalmatians",
+        "overview": "It's the day of the annual Bow-Wow Ball at the Dalmatian Plantation! Pongo, Perdita, and Nanny do their best to keep your favorite puppies from Disney's live-action hit, 101 Dalmatians, out of trouble before their friends arrive for the big party. Features a song from Disney's animated classic 101 Dalmatians.",
+        "popularity": 0.1062,
+        "poster_path": "/9ek6fQROn3JuFol2WVhTx9QM09X.jpg",
+        "release_date": "1996-01-03",
+        "title": "Disney Sing-Along Songs: Pongo & Perdita",
+        "video": true,
+        "vote_average": 9.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cZgUATpU4NDlsfGj7sRriKJEiLB.jpg",
+        "genre_ids": [
+          12,
+          16,
+          35,
+          10751
+        ],
+        "id": 12230,
+        "original_language": "en",
+        "original_title": "One Hundred and One Dalmatians",
+        "overview": "When a litter of dalmatian puppies are abducted by the minions of Cruella De Vil, the parents must find them before she uses them for a diabolical fashion statement.",
+        "popularity": 6.6763,
+        "poster_path": "/kSlYq6FrBUviGSEh8v4L9nrSnBT.jpg",
+        "release_date": "1961-01-25",
+        "title": "One Hundred and One Dalmatians",
+        "video": false,
+        "vote_average": 7.173,
+        "vote_count": 6611
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:23.391185+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gkzfPl0rjp5COdFXPaxitp9J3X3.jpg",
+    "genre_ids": [
+      12,
+      16,
+      10751
+    ],
+    "id": 11238,
+    "original_language": "en",
+    "original_title": "Aladdin and the King of Thieves",
+    "overview": "Legendary secrets are revealed as Aladdin and his friends—Jasmine, Abu, Carpet and, of course, the always entertaining Genie—face all sorts of terrifying threats and make some exciting last-minute escapes pursuing the King Of Thieves and his villainous crew.",
+    "popularity": 6.2679,
+    "poster_path": "/kTH7qEyvdDYMoQraQZm3LFKCge3.jpg",
+    "release_date": "1996-05-20",
+    "title": "Aladdin and the King of Thieves",
+    "video": false,
+    "vote_average": 6.257,
+    "vote_count": 1952
+  },
+  "request": {
+    "query": "Aladdin and the King of Thieves",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gkzfPl0rjp5COdFXPaxitp9J3X3.jpg",
+        "genre_ids": [
+          12,
+          16,
+          10751
+        ],
+        "id": 11238,
+        "original_language": "en",
+        "original_title": "Aladdin and the King of Thieves",
+        "overview": "Legendary secrets are revealed as Aladdin and his friends—Jasmine, Abu, Carpet and, of course, the always entertaining Genie—face all sorts of terrifying threats and make some exciting last-minute escapes pursuing the King Of Thieves and his villainous crew.",
+        "popularity": 6.2679,
+        "poster_path": "/kTH7qEyvdDYMoQraQZm3LFKCge3.jpg",
+        "release_date": "1996-05-20",
+        "title": "Aladdin and the King of Thieves",
+        "video": false,
+        "vote_average": 6.257,
+        "vote_count": 1952
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

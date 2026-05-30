@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:18:57.161570+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ct9dN0QUh5SMAexvyQ9IaA7HpOP.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18,
+      53
+    ],
+    "id": 2320,
+    "original_language": "en",
+    "original_title": "Executive Decision",
+    "overview": "Terrorists hijack a 747 inbound to Washington D.C., demanding the release of their imprisoned leader. Intelligence expert David Grant suspects another reason and he is soon the reluctant member of a special assault team that is assigned to intercept the plane and hijackers.",
+    "popularity": 18.1841,
+    "poster_path": "/hLjXkFr9fHlWzRVwu1T31QSVHRq.jpg",
+    "release_date": "1996-03-15",
+    "title": "Executive Decision",
+    "video": false,
+    "vote_average": 6.341,
+    "vote_count": 1012
+  },
+  "request": {
+    "query": "Executive Decision",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ct9dN0QUh5SMAexvyQ9IaA7HpOP.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          53
+        ],
+        "id": 2320,
+        "original_language": "en",
+        "original_title": "Executive Decision",
+        "overview": "Terrorists hijack a 747 inbound to Washington D.C., demanding the release of their imprisoned leader. Intelligence expert David Grant suspects another reason and he is soon the reluctant member of a special assault team that is assigned to intercept the plane and hijackers.",
+        "popularity": 18.1841,
+        "poster_path": "/hLjXkFr9fHlWzRVwu1T31QSVHRq.jpg",
+        "release_date": "1996-03-15",
+        "title": "Executive Decision",
+        "video": false,
+        "vote_average": 6.341,
+        "vote_count": 1012
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

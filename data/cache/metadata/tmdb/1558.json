@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:21:44.677155+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qDEZmaaAGhEso6kvB5kk1CROPwG.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 897,
+    "original_language": "bn",
+    "original_title": "অপরাজিত",
+    "overview": "Apu and his family have moved away from the country to live in the bustling holy city of Benares. As he progresses from wide-eyed child to intellectually curious teenager, eventually studying in Kolkata, we witness his academic and moral education, as well as the growing complexity of his relationship with his mother.",
+    "popularity": 5.6109,
+    "poster_path": "/qvR2Qs42WHwCEcuwhQnterU3gVY.jpg",
+    "release_date": "1956-10-11",
+    "title": "Aparajito",
+    "video": false,
+    "vote_average": 7.866,
+    "vote_count": 280
+  },
+  "request": {
+    "query": "Aparajito",
+    "year": 1956
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qDEZmaaAGhEso6kvB5kk1CROPwG.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 897,
+        "original_language": "bn",
+        "original_title": "অপরাজিত",
+        "overview": "Apu and his family have moved away from the country to live in the bustling holy city of Benares. As he progresses from wide-eyed child to intellectually curious teenager, eventually studying in Kolkata, we witness his academic and moral education, as well as the growing complexity of his relationship with his mother.",
+        "popularity": 5.6109,
+        "poster_path": "/qvR2Qs42WHwCEcuwhQnterU3gVY.jpg",
+        "release_date": "1956-10-11",
+        "title": "Aparajito",
+        "video": false,
+        "vote_average": 7.866,
+        "vote_count": 280
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

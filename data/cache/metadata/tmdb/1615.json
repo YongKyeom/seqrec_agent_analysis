@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:47.875825+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fmlKLVNNL62XJ28fhU2SjlozJl.jpg",
+    "genre_ids": [
+      14,
+      10751,
+      28
+    ],
+    "id": 49478,
+    "original_language": "en",
+    "original_title": "Warriors of Virtue",
+    "overview": "A young boy is whisked away to the mythical land of Tao where he becomes the center of a conflict between an evil lord and a group of animal warriors.",
+    "popularity": 2.3652,
+    "poster_path": "/8fT8cttGyXx36P24W0tum2QxsLf.jpg",
+    "release_date": "1997-05-02",
+    "title": "Warriors of Virtue",
+    "video": false,
+    "vote_average": 4.676,
+    "vote_count": 71
+  },
+  "request": {
+    "query": "Warriors of Virtue",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fmlKLVNNL62XJ28fhU2SjlozJl.jpg",
+        "genre_ids": [
+          14,
+          10751,
+          28
+        ],
+        "id": 49478,
+        "original_language": "en",
+        "original_title": "Warriors of Virtue",
+        "overview": "A young boy is whisked away to the mythical land of Tao where he becomes the center of a conflict between an evil lord and a group of animal warriors.",
+        "popularity": 2.3652,
+        "poster_path": "/8fT8cttGyXx36P24W0tum2QxsLf.jpg",
+        "release_date": "1997-05-02",
+        "title": "Warriors of Virtue",
+        "video": false,
+        "vote_average": 4.676,
+        "vote_count": 71
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

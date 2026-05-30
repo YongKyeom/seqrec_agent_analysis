@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:54.841301+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ppZtadyxjgRZAZneKzUmNY2bVgg.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 75250,
+    "original_language": "en",
+    "original_title": "The Locusts",
+    "overview": "Delilah Potts has always had her choice of men to work her ranch and fill her bed. But from the moment Clay Hewitt, a handsome drifter with a mysterious past, arrives at her door, Delilah knows that her life will never be the same. And when he spurns her affections, she unleashes a torrent of forbidden passions and deadly secrets that will prove to Clay that the only thing darker and more dangerous than the past he's escaping... is the one he's about to discover.",
+    "popularity": 5.2832,
+    "poster_path": "/jw5iuM3UdjnX6UaPcoOaga8Rbr1.jpg",
+    "release_date": "1997-10-03",
+    "title": "The Locusts",
+    "video": false,
+    "vote_average": 5.7,
+    "vote_count": 23
+  },
+  "request": {
+    "query": "The Locusts",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ppZtadyxjgRZAZneKzUmNY2bVgg.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 75250,
+        "original_language": "en",
+        "original_title": "The Locusts",
+        "overview": "Delilah Potts has always had her choice of men to work her ranch and fill her bed. But from the moment Clay Hewitt, a handsome drifter with a mysterious past, arrives at her door, Delilah knows that her life will never be the same. And when he spurns her affections, she unleashes a torrent of forbidden passions and deadly secrets that will prove to Clay that the only thing darker and more dangerous than the past he's escaping... is the one he's about to discover.",
+        "popularity": 5.2832,
+        "poster_path": "/jw5iuM3UdjnX6UaPcoOaga8Rbr1.jpg",
+        "release_date": "1997-10-03",
+        "title": "The Locusts",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 23
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

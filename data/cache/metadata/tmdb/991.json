@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:46.610590+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AXGq5mxfNFSFANjZsqwPUnb6TO.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 118991,
+    "original_language": "en",
+    "original_title": "Keys to Tulsa",
+    "overview": "Richter Boudreau is on a bad streak: Languishing in the shadow of his celebrity mother, he loses his job as a film critic for the town paper, and now he's been approached with a dangerous proposition that ultimately leads to blackmail. Richter's friend Ronnie ropes him into a scheme to steal the inheritance of his wife, Vicky.",
+    "popularity": 8.1038,
+    "poster_path": "/g3Y1t6AXTVyRrz2DOIGsBeeA3YB.jpg",
+    "release_date": "1997-04-11",
+    "title": "Keys to Tulsa",
+    "video": false,
+    "vote_average": 4.7,
+    "vote_count": 29
+  },
+  "request": {
+    "query": "Keys to Tulsa",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AXGq5mxfNFSFANjZsqwPUnb6TO.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 118991,
+        "original_language": "en",
+        "original_title": "Keys to Tulsa",
+        "overview": "Richter Boudreau is on a bad streak: Languishing in the shadow of his celebrity mother, he loses his job as a film critic for the town paper, and now he's been approached with a dangerous proposition that ultimately leads to blackmail. Richter's friend Ronnie ropes him into a scheme to steal the inheritance of his wife, Vicky.",
+        "popularity": 8.1038,
+        "poster_path": "/g3Y1t6AXTVyRrz2DOIGsBeeA3YB.jpg",
+        "release_date": "1997-04-11",
+        "title": "Keys to Tulsa",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 29
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

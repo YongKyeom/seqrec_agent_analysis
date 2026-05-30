@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:05.065769+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3ejBdBUpqHFnGNZgvP2gicCerw0.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      10770
+    ],
+    "id": 36357,
+    "original_language": "en",
+    "original_title": "Rent-a-Kid",
+    "overview": "Harry Habert, owner of a rental company, has an original idea—to rent baby's from a nearby orphanage to local families. He rents the Ward siblings, 2 boys and a girl, to his first customers.",
+    "popularity": 0.6198,
+    "poster_path": "/hnL5TxGumlBy68D4HovSlndEIkz.jpg",
+    "release_date": "1995-01-01",
+    "title": "Rent-a-Kid",
+    "video": false,
+    "vote_average": 5.58,
+    "vote_count": 75
+  },
+  "request": {
+    "query": "Rent-a-Kid",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ejBdBUpqHFnGNZgvP2gicCerw0.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          10770
+        ],
+        "id": 36357,
+        "original_language": "en",
+        "original_title": "Rent-a-Kid",
+        "overview": "Harry Habert, owner of a rental company, has an original idea—to rent baby's from a nearby orphanage to local families. He rents the Ward siblings, 2 boys and a girl, to his first customers.",
+        "popularity": 0.6198,
+        "poster_path": "/hnL5TxGumlBy68D4HovSlndEIkz.jpg",
+        "release_date": "1995-01-01",
+        "title": "Rent-a-Kid",
+        "video": false,
+        "vote_average": 5.58,
+        "vote_count": 75
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

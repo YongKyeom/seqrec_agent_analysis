@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:25.838321+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qszPxuer6ibhX8IAFVrGPeAGlAF.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 5894,
+    "original_language": "en",
+    "original_title": "Blue in the Face",
+    "overview": "A wacky group of locals visit the neighborhood cigar shop, looking for good times and finding plenty of hilarious fun. But when the greedy owner threatens to close the shop for good and turn it into a trendy vegetarian restaurant, the neighborhood proves they'll do just about anything to save their favorite hangout.",
+    "popularity": 0.9031,
+    "poster_path": "/u0iwm9SDjlfFZDrSdSbcebX7VUG.jpg",
+    "release_date": "1995-09-15",
+    "title": "Blue in the Face",
+    "video": false,
+    "vote_average": 6.503,
+    "vote_count": 179
+  },
+  "request": {
+    "query": "Blue in the Face",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qszPxuer6ibhX8IAFVrGPeAGlAF.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 5894,
+        "original_language": "en",
+        "original_title": "Blue in the Face",
+        "overview": "A wacky group of locals visit the neighborhood cigar shop, looking for good times and finding plenty of hilarious fun. But when the greedy owner threatens to close the shop for good and turn it into a trendy vegetarian restaurant, the neighborhood proves they'll do just about anything to save their favorite hangout.",
+        "popularity": 0.9031,
+        "poster_path": "/u0iwm9SDjlfFZDrSdSbcebX7VUG.jpg",
+        "release_date": "1995-09-15",
+        "title": "Blue in the Face",
+        "video": false,
+        "vote_average": 6.503,
+        "vote_count": 179
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

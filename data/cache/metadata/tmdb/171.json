@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:22:11.359527+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/A3qvUUd36LUF5sfPYOHEd3ahDp2.jpg",
+    "genre_ids": [
+      35,
+      878,
+      14
+    ],
+    "id": 892,
+    "original_language": "fr",
+    "original_title": "Delicatessen",
+    "overview": "In a post-apocalyptic world, the residents of an apartment above the butcher shop receive an occasional delicacy of meat, something that is in low supply. A young man new in town falls in love with the butcher's daughter, which causes conflicts in her family, who need the young man for other business-related purposes.",
+    "popularity": 2.6892,
+    "poster_path": "/gNtOgQHxE5B8e08zuNRAdDpmK5Z.jpg",
+    "release_date": "1991-04-17",
+    "title": "Delicatessen",
+    "video": false,
+    "vote_average": 7.302,
+    "vote_count": 1593
+  },
+  "request": {
+    "query": "Delicatessen",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A3qvUUd36LUF5sfPYOHEd3ahDp2.jpg",
+        "genre_ids": [
+          35,
+          878,
+          14
+        ],
+        "id": 892,
+        "original_language": "fr",
+        "original_title": "Delicatessen",
+        "overview": "In a post-apocalyptic world, the residents of an apartment above the butcher shop receive an occasional delicacy of meat, something that is in low supply. A young man new in town falls in love with the butcher's daughter, which causes conflicts in her family, who need the young man for other business-related purposes.",
+        "popularity": 2.6892,
+        "poster_path": "/gNtOgQHxE5B8e08zuNRAdDpmK5Z.jpg",
+        "release_date": "1991-04-17",
+        "title": "Delicatessen",
+        "video": false,
+        "vote_average": 7.302,
+        "vote_count": 1593
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

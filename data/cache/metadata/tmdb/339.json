@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:29.233001+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2fwIJbYECKet1r4DfR8ZHOGhCvn.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "id": 9770,
+    "original_language": "en",
+    "original_title": "Mad City",
+    "overview": "A misguided museum guard who loses his job and then tries to get it back at gunpoint is thrown into the fierce world of ratings-driven TV gone mad.",
+    "popularity": 1.5735,
+    "poster_path": "/wXb9KGqxyrAHNygRRI1HW1BhcU.jpg",
+    "release_date": "1997-11-07",
+    "title": "Mad City",
+    "video": false,
+    "vote_average": 6.248,
+    "vote_count": 361
+  },
+  "request": {
+    "query": "Mad City",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2fwIJbYECKet1r4DfR8ZHOGhCvn.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 9770,
+        "original_language": "en",
+        "original_title": "Mad City",
+        "overview": "A misguided museum guard who loses his job and then tries to get it back at gunpoint is thrown into the fierce world of ratings-driven TV gone mad.",
+        "popularity": 1.5735,
+        "poster_path": "/wXb9KGqxyrAHNygRRI1HW1BhcU.jpg",
+        "release_date": "1997-11-07",
+        "title": "Mad City",
+        "video": false,
+        "vote_average": 6.248,
+        "vote_count": 361
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

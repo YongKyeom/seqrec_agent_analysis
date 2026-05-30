@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:46.960656+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gILte6Zd7m1YneIr6MVhh30S9pr.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 769,
+    "original_language": "en",
+    "original_title": "GoodFellas",
+    "overview": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+    "popularity": 19.8633,
+    "poster_path": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+    "release_date": "1990-09-12",
+    "title": "GoodFellas",
+    "video": false,
+    "vote_average": 8.452,
+    "vote_count": 14089
+  },
+  "request": {
+    "query": "GoodFellas",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gILte6Zd7m1YneIr6MVhh30S9pr.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 769,
+        "original_language": "en",
+        "original_title": "GoodFellas",
+        "overview": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+        "popularity": 19.8633,
+        "poster_path": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+        "release_date": "1990-09-12",
+        "title": "GoodFellas",
+        "video": false,
+        "vote_average": 8.452,
+        "vote_count": 14089
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:05.731419+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cIxRNZqafLWrS9WfkB7e7v6aJ0g.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 9587,
+    "original_language": "en",
+    "original_title": "Little Women",
+    "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
+    "popularity": 9.7316,
+    "poster_path": "/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
+    "release_date": "1994-12-21",
+    "title": "Little Women",
+    "video": false,
+    "vote_average": 7.277,
+    "vote_count": 1327
+  },
+  "request": {
+    "query": "Little Women",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cIxRNZqafLWrS9WfkB7e7v6aJ0g.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 9587,
+        "original_language": "en",
+        "original_title": "Little Women",
+        "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
+        "popularity": 9.7316,
+        "poster_path": "/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
+        "release_date": "1994-12-21",
+        "title": "Little Women",
+        "video": false,
+        "vote_average": 7.277,
+        "vote_count": 1327
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

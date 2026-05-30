@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T16:19:36.249672+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6dTbovP5RdrNjroTpke0DQAvidN.jpg",
+    "genre_ids": [
+      18,
+      36,
+      9648
+    ],
+    "id": 11831,
+    "original_language": "en",
+    "original_title": "Amistad",
+    "overview": "In 1839, the slave ship Amistad set sail from Cuba to America. During the long trip, Cinque leads the slaves in an unprecedented uprising. They are then held prisoner in Connecticut, and their release becomes the subject of heated debate. Freed slave Theodore Joadson wants Cinque and the others exonerated and recruits property lawyer Roger Baldwin to help his case. Eventually, John Quincy Adams also becomes an ally.",
+    "popularity": 0.7736,
+    "poster_path": "/6QqNyIHKow0jngiQgTNBOBrLILM.jpg",
+    "release_date": "1997-12-10",
+    "title": "Amistad",
+    "video": false,
+    "vote_average": 7.011,
+    "vote_count": 1393
+  },
+  "request": {
+    "query": "Amistad",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6dTbovP5RdrNjroTpke0DQAvidN.jpg",
+        "genre_ids": [
+          18,
+          36,
+          9648
+        ],
+        "id": 11831,
+        "original_language": "en",
+        "original_title": "Amistad",
+        "overview": "In 1839, the slave ship Amistad set sail from Cuba to America. During the long trip, Cinque leads the slaves in an unprecedented uprising. They are then held prisoner in Connecticut, and their release becomes the subject of heated debate. Freed slave Theodore Joadson wants Cinque and the others exonerated and recruits property lawyer Roger Baldwin to help his case. Eventually, John Quincy Adams also becomes an ally.",
+        "popularity": 0.7736,
+        "poster_path": "/6QqNyIHKow0jngiQgTNBOBrLILM.jpg",
+        "release_date": "1997-12-10",
+        "title": "Amistad",
+        "video": false,
+        "vote_average": 7.011,
+        "vote_count": 1393
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kQEtGzwKu3hE3S3obSCwz40mpxu.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 111878,
+        "original_language": "en",
+        "original_title": "Shadow Zone: My Teacher Ate My Homework",
+        "overview": "Thirteen-year-old Jesse is a typical teenager who hates his teacher, Mrs. Fink. While visiting a vintage clothing shop, Jesse sees a doll that looks exactly like his dreaded teacher, and he convinces the shopkeeper to sell it to him. When Jesse accidentally pierces the doll's arm with a sewing needle, he is shocked to find Mrs. Fink with her arm in a sling the next day and gets spooked when a spot on the doll's face appears, exactly where Mrs. Fink has a mole.",
+        "popularity": 0.4573,
+        "poster_path": "/rUppXkPbaj8LxErZ0qRB2MMGQFr.jpg",
+        "release_date": "1997-01-01",
+        "title": "Shadow Zone: My Teacher Ate My Homework",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

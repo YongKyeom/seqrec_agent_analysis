@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:25.121678+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tcMG8GQ0m61PWIWkdJfOERrl1sJ.jpg",
+    "genre_ids": [
+      10402,
+      35,
+      10749
+    ],
+    "id": 12614,
+    "original_language": "en",
+    "original_title": "Victor/Victoria",
+    "overview": "A struggling female soprano finds work playing a male female impersonator, but it complicates her personal life.",
+    "popularity": 1.6188,
+    "poster_path": "/mCjXcPRM3Rc7gOCGeVrBdPvF2bk.jpg",
+    "release_date": "1982-04-25",
+    "title": "Victor/Victoria",
+    "video": false,
+    "vote_average": 7.269,
+    "vote_count": 443
+  },
+  "request": {
+    "query": "Victor/Victoria",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tcMG8GQ0m61PWIWkdJfOERrl1sJ.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          10749
+        ],
+        "id": 12614,
+        "original_language": "en",
+        "original_title": "Victor/Victoria",
+        "overview": "A struggling female soprano finds work playing a male female impersonator, but it complicates her personal life.",
+        "popularity": 1.6188,
+        "poster_path": "/mCjXcPRM3Rc7gOCGeVrBdPvF2bk.jpg",
+        "release_date": "1982-04-25",
+        "title": "Victor/Victoria",
+        "video": false,
+        "vote_average": 7.269,
+        "vote_count": 443
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:38.078899+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gyaBJn7eR8Ol205wmT2Xpi6IuhA.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80
+    ],
+    "id": 11517,
+    "original_language": "en",
+    "original_title": "Money Train",
+    "overview": "When a vengeful New York transit cop decides to steal a trainload of subway fares, his foster brother—a fellow cop—tries to protect him.",
+    "popularity": 3.1183,
+    "poster_path": "/jWBDz6Mf9aQVBiUS76JQsEhvoJl.jpg",
+    "release_date": "1995-11-21",
+    "title": "Money Train",
+    "video": false,
+    "vote_average": 5.852,
+    "vote_count": 843
+  },
+  "request": {
+    "query": "Money Train",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gyaBJn7eR8Ol205wmT2Xpi6IuhA.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 11517,
+        "original_language": "en",
+        "original_title": "Money Train",
+        "overview": "When a vengeful New York transit cop decides to steal a trainload of subway fares, his foster brother—a fellow cop—tries to protect him.",
+        "popularity": 3.1183,
+        "poster_path": "/jWBDz6Mf9aQVBiUS76JQsEhvoJl.jpg",
+        "release_date": "1995-11-21",
+        "title": "Money Train",
+        "video": false,
+        "vote_average": 5.852,
+        "vote_count": 843
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

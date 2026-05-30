@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:08.309072+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/s5PP0ryxAo12jzvPntSEybahpCw.jpg",
+    "genre_ids": [
+      18,
+      80,
+      53
+    ],
+    "id": 9516,
+    "original_language": "en",
+    "original_title": "Menace II Society",
+    "overview": "A young street hustler attempts to escape the rigors and temptations of the ghetto in a quest for a better life.",
+    "popularity": 8.5829,
+    "poster_path": "/nS7yqmSVeNoH22VXj69JoFCxW1h.jpg",
+    "release_date": "1993-05-26",
+    "title": "Menace II Society",
+    "video": false,
+    "vote_average": 7.488,
+    "vote_count": 871
+  },
+  "request": {
+    "query": "Menace II Society",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s5PP0ryxAo12jzvPntSEybahpCw.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 9516,
+        "original_language": "en",
+        "original_title": "Menace II Society",
+        "overview": "A young street hustler attempts to escape the rigors and temptations of the ghetto in a quest for a better life.",
+        "popularity": 8.5829,
+        "poster_path": "/nS7yqmSVeNoH22VXj69JoFCxW1h.jpg",
+        "release_date": "1993-05-26",
+        "title": "Menace II Society",
+        "video": false,
+        "vote_average": 7.488,
+        "vote_count": 871
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:26:16.101388+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oaRdRdqahtSvHK6VkOphVwGtPRN.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 221,
+    "original_language": "en",
+    "original_title": "Rebel Without a Cause",
+    "overview": "After moving to a new town, troublemaking teen Jim Stark is supposed to have a clean slate, although being the new kid in town brings its own problems. While searching for some stability, Stark forms a bond with a disturbed classmate, Plato, and falls for local girl Judy. However, Judy is the girlfriend of neighborhood tough, Buzz. When Buzz violently confronts Jim and challenges him to a drag race, the new kid's real troubles begin.",
+    "popularity": 6.0669,
+    "poster_path": "/yHStsC8rRRfIjqRN38BQsLh6S7k.jpg",
+    "release_date": "1955-10-27",
+    "title": "Rebel Without a Cause",
+    "video": false,
+    "vote_average": 7.503,
+    "vote_count": 1733
+  },
+  "request": {
+    "query": "Rebel Without a Cause",
+    "year": 1955
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oaRdRdqahtSvHK6VkOphVwGtPRN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 221,
+        "original_language": "en",
+        "original_title": "Rebel Without a Cause",
+        "overview": "After moving to a new town, troublemaking teen Jim Stark is supposed to have a clean slate, although being the new kid in town brings its own problems. While searching for some stability, Stark forms a bond with a disturbed classmate, Plato, and falls for local girl Judy. However, Judy is the girlfriend of neighborhood tough, Buzz. When Buzz violently confronts Jim and challenges him to a drag race, the new kid's real troubles begin.",
+        "popularity": 6.0669,
+        "poster_path": "/yHStsC8rRRfIjqRN38BQsLh6S7k.jpg",
+        "release_date": "1955-10-27",
+        "title": "Rebel Without a Cause",
+        "video": false,
+        "vote_average": 7.503,
+        "vote_count": 1733
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

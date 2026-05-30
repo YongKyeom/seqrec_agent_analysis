@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:18:25.442575+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/71BTsB16aNZrbidjrV6eLwWGdh2.jpg",
+    "genre_ids": [
+      14,
+      878,
+      10751,
+      35
+    ],
+    "id": 36259,
+    "original_language": "en",
+    "original_title": "Theodore Rex",
+    "overview": "In an alternate futuristic society, a tough female police detective is paired with a talking dinosaur to find the killer of dinosaurs and other prehistoric animals leading them to a mad scientist bent on creating a new Armageddon.",
+    "popularity": 1.1753,
+    "poster_path": "/fUUbOE91SK4GCpiyftEY5USjCh1.jpg",
+    "release_date": "1995-12-14",
+    "title": "Theodore Rex",
+    "video": false,
+    "vote_average": 3.636,
+    "vote_count": 118
+  },
+  "request": {
+    "query": "Theodore Rex",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/71BTsB16aNZrbidjrV6eLwWGdh2.jpg",
+        "genre_ids": [
+          14,
+          878,
+          10751,
+          35
+        ],
+        "id": 36259,
+        "original_language": "en",
+        "original_title": "Theodore Rex",
+        "overview": "In an alternate futuristic society, a tough female police detective is paired with a talking dinosaur to find the killer of dinosaurs and other prehistoric animals leading them to a mad scientist bent on creating a new Armageddon.",
+        "popularity": 1.1753,
+        "poster_path": "/fUUbOE91SK4GCpiyftEY5USjCh1.jpg",
+        "release_date": "1995-12-14",
+        "title": "Theodore Rex",
+        "video": false,
+        "vote_average": 3.636,
+        "vote_count": 118
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

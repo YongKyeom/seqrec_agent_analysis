@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:18:50.148165+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gtErXYPyXgKAFt3bTELWRJGQbOr.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 61536,
+    "original_language": "en",
+    "original_title": "I'm Not Rappaport",
+    "overview": "Old Nat Moyer is a talker, a philosopher, and a troublemaker with a fanciful imagination. His companion is Midge Carter, who is half-blind, but still the super of an apartment house. When he is threatened with retirement, Nat battles on his behalf. Nat also takes on his daughter, a drug dealer, and a mugger in this appealing version of a really 'odd couple'.",
+    "popularity": 0.766,
+    "poster_path": "/1gatAVNrBnDnbbwj4FNIwlMBpUd.jpg",
+    "release_date": "1996-12-24",
+    "title": "I'm Not Rappaport",
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 31
+  },
+  "request": {
+    "query": "I'm Not Rappaport",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gtErXYPyXgKAFt3bTELWRJGQbOr.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 61536,
+        "original_language": "en",
+        "original_title": "I'm Not Rappaport",
+        "overview": "Old Nat Moyer is a talker, a philosopher, and a troublemaker with a fanciful imagination. His companion is Midge Carter, who is half-blind, but still the super of an apartment house. When he is threatened with retirement, Nat battles on his behalf. Nat also takes on his daughter, a drug dealer, and a mugger in this appealing version of a really 'odd couple'.",
+        "popularity": 0.766,
+        "poster_path": "/1gatAVNrBnDnbbwj4FNIwlMBpUd.jpg",
+        "release_date": "1996-12-24",
+        "title": "I'm Not Rappaport",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 31
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

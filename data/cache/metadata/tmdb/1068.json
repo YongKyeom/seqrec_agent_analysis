@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:18:20.539009+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Star Maker, The (Uomo delle stelle, L')",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ePyZVtn6j8upnk44HnDARDDOuPD.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 37975,
+        "original_language": "it",
+        "original_title": "L'uomo delle stelle",
+        "overview": "The adventures and deceptions of a photographer who travels through small villages of 1950s Sicily pretending to work for the big film studios in Rome.",
+        "popularity": 1.5134,
+        "poster_path": "/xa3IfslUY5hjIWFb3Z2Ofq37KHF.jpg",
+        "release_date": "1995-09-21",
+        "title": "The Star Maker",
+        "video": false,
+        "vote_average": 7.073,
+        "vote_count": 191
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

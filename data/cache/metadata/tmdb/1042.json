@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:18:04.520990+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/i9opFwOh2DvFyjy8uQXC17UEUzL.jpg",
+    "genre_ids": [
+      28,
+      18,
+      9648,
+      53
+    ],
+    "id": 9061,
+    "original_language": "en",
+    "original_title": "Just Cause",
+    "overview": "A Harvard professor is lured back into the courtroom after twenty-five years to take the case of a young black man condemned to death for the horrific murder of a child.",
+    "popularity": 7.5555,
+    "poster_path": "/hbkS4UpgHcGhLlGy9YCX4WIJ4lu.jpg",
+    "release_date": "1995-02-17",
+    "title": "Just Cause",
+    "video": false,
+    "vote_average": 6.265,
+    "vote_count": 611
+  },
+  "request": {
+    "query": "Just Cause",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i9opFwOh2DvFyjy8uQXC17UEUzL.jpg",
+        "genre_ids": [
+          28,
+          18,
+          9648,
+          53
+        ],
+        "id": 9061,
+        "original_language": "en",
+        "original_title": "Just Cause",
+        "overview": "A Harvard professor is lured back into the courtroom after twenty-five years to take the case of a young black man condemned to death for the horrific murder of a child.",
+        "popularity": 7.5555,
+        "poster_path": "/hbkS4UpgHcGhLlGy9YCX4WIJ4lu.jpg",
+        "release_date": "1995-02-17",
+        "title": "Just Cause",
+        "video": false,
+        "vote_average": 6.265,
+        "vote_count": 611
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

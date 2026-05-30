@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:18:18.480872+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hljMglukfpnfaNmUgMuORmL4OVW.jpg",
+    "genre_ids": [
+      10751,
+      16,
+      12,
+      18,
+      36
+    ],
+    "id": 21032,
+    "original_language": "en",
+    "original_title": "Balto",
+    "overview": "An outcast half-wolf risks his life to prevent a deadly epidemic from ravaging Nome, Alaska.",
+    "popularity": 3.6484,
+    "poster_path": "/dCVcdb5oxDizqFLz0F7TE60NoC9.jpg",
+    "release_date": "1995-12-22",
+    "title": "Balto",
+    "video": false,
+    "vote_average": 7.303,
+    "vote_count": 2155
+  },
+  "request": {
+    "query": "Balto",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hljMglukfpnfaNmUgMuORmL4OVW.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          12,
+          18,
+          36
+        ],
+        "id": 21032,
+        "original_language": "en",
+        "original_title": "Balto",
+        "overview": "An outcast half-wolf risks his life to prevent a deadly epidemic from ravaging Nome, Alaska.",
+        "popularity": 3.6484,
+        "poster_path": "/dCVcdb5oxDizqFLz0F7TE60NoC9.jpg",
+        "release_date": "1995-12-22",
+        "title": "Balto",
+        "video": false,
+        "vote_average": 7.303,
+        "vote_count": 2155
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

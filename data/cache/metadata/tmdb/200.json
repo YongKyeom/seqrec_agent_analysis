@@ -1,0 +1,87 @@
+{
+  "fetched_at": "2026-03-10T14:22:58.032350+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mmd1HnuvAzFc4iuVJcnBrhDNEKr.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 694,
+    "original_language": "en",
+    "original_title": "The Shining",
+    "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+    "popularity": 15.7922,
+    "poster_path": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+    "release_date": "1980-05-23",
+    "title": "The Shining",
+    "video": false,
+    "vote_average": 8.205,
+    "vote_count": 18674
+  },
+  "request": {
+    "query": "The Shining",
+    "year": 1980
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mmd1HnuvAzFc4iuVJcnBrhDNEKr.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 694,
+        "original_language": "en",
+        "original_title": "The Shining",
+        "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+        "popularity": 15.7922,
+        "poster_path": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+        "release_date": "1980-05-23",
+        "title": "The Shining",
+        "video": false,
+        "vote_average": 8.205,
+        "vote_count": 18674
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/m8PPjY6igKfsMp0wZC1JtmMRgTT.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 18875,
+        "original_language": "en",
+        "original_title": "Making 'The Shining'",
+        "overview": "Directed and edited by Stanley Kubrick's daughter Vivian Kubrick, this film offers a look behind the scenes during the making of The Shining.",
+        "popularity": 1.6636,
+        "poster_path": "/upBsuweJjBftrkJGqVf8PHCdH0l.jpg",
+        "release_date": "1980-10-04",
+        "title": "Making 'The Shining'",
+        "video": false,
+        "vote_average": 7.092,
+        "vote_count": 114
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 972594,
+        "original_language": "en",
+        "original_title": "Ragyogás",
+        "overview": "Ragyogás is a polyphonic series of studies on film and light; it creates and reshapes cinema’s mythical world and language.",
+        "popularity": 0.0243,
+        "poster_path": "/p71Fm8DOeZPjMG7xcXbv0m3prP8.jpg",
+        "release_date": "1980-01-01",
+        "title": "Shine",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

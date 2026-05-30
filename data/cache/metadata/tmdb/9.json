@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:11.973837+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gwRWQeHfPuA8mg73kydQsM8rdXq.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 687,
+    "original_language": "en",
+    "original_title": "Dead Man Walking",
+    "overview": "A death row inmate turns for spiritual guidance to a local nun in the days leading up to his scheduled execution for the murders of a young couple.",
+    "popularity": 4.66,
+    "poster_path": "/eShxyjhWoFl3BwsuEmVsr4nLaMZ.jpg",
+    "release_date": "1995-12-29",
+    "title": "Dead Man Walking",
+    "video": false,
+    "vote_average": 7.321,
+    "vote_count": 1470
+  },
+  "request": {
+    "query": "Dead Man Walking",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gwRWQeHfPuA8mg73kydQsM8rdXq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 687,
+        "original_language": "en",
+        "original_title": "Dead Man Walking",
+        "overview": "A death row inmate turns for spiritual guidance to a local nun in the days leading up to his scheduled execution for the murders of a young couple.",
+        "popularity": 4.66,
+        "poster_path": "/eShxyjhWoFl3BwsuEmVsr4nLaMZ.jpg",
+        "release_date": "1995-12-29",
+        "title": "Dead Man Walking",
+        "video": false,
+        "vote_average": 7.321,
+        "vote_count": 1470
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

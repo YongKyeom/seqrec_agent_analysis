@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:40.638712+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iFfbBL8vtiuTkqb9Os7lO8y3KnY.jpg",
+    "genre_ids": [
+      28
+    ],
+    "id": 11859,
+    "original_language": "en",
+    "original_title": "Fair Game",
+    "overview": "Max Kirkpatrick is a cop who protects Kate McQuean, a civil law attorney, from a renegade KGB team out to terminate her",
+    "popularity": 8.7324,
+    "poster_path": "/qcxsWOzBaF7MZNNThtRQWQ9Wrdk.jpg",
+    "release_date": "1995-11-03",
+    "title": "Fair Game",
+    "video": false,
+    "vote_average": 5.119,
+    "vote_count": 331
+  },
+  "request": {
+    "query": "Fair Game",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iFfbBL8vtiuTkqb9Os7lO8y3KnY.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 11859,
+        "original_language": "en",
+        "original_title": "Fair Game",
+        "overview": "Max Kirkpatrick is a cop who protects Kate McQuean, a civil law attorney, from a renegade KGB team out to terminate her",
+        "popularity": 8.7324,
+        "poster_path": "/qcxsWOzBaF7MZNNThtRQWQ9Wrdk.jpg",
+        "release_date": "1995-11-03",
+        "title": "Fair Game",
+        "video": false,
+        "vote_average": 5.119,
+        "vote_count": 331
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

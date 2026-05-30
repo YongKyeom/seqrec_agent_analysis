@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:50.664688+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gPqtCp55HWsJ2f3fEPsoXD77KQx.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "id": 11349,
+    "original_language": "en",
+    "original_title": "Cape Fear",
+    "overview": "Sam Bowden witnesses a rape committed by Max Cady and testifies against him. When released after 8 years in prison, Cady begins stalking Bowden and his family but is always clever enough not to violate the law.",
+    "popularity": 7.8979,
+    "poster_path": "/xDqaHjMbnebtB05QWgAR8wW86sb.jpg",
+    "release_date": "1962-04-12",
+    "title": "Cape Fear",
+    "video": false,
+    "vote_average": 7.456,
+    "vote_count": 613
+  },
+  "request": {
+    "query": "Cape Fear",
+    "year": 1962
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gPqtCp55HWsJ2f3fEPsoXD77KQx.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 11349,
+        "original_language": "en",
+        "original_title": "Cape Fear",
+        "overview": "Sam Bowden witnesses a rape committed by Max Cady and testifies against him. When released after 8 years in prison, Cady begins stalking Bowden and his family but is always clever enough not to violate the law.",
+        "popularity": 7.8979,
+        "poster_path": "/xDqaHjMbnebtB05QWgAR8wW86sb.jpg",
+        "release_date": "1962-04-12",
+        "title": "Cape Fear",
+        "video": false,
+        "vote_average": 7.456,
+        "vote_count": 613
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

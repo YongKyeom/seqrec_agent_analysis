@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:20:39.430335+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Metisse (Café au Lait)",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fjFsPT76Mxpe74hSErVamagHVWd.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 47507,
+        "original_language": "fr",
+        "original_title": "Métisse",
+        "overview": "Lola is pregnant, and she isn’t sure who the father is: Félix, a Jewish delivery boy, or Jamal, a black law student.",
+        "popularity": 1.052,
+        "poster_path": "/ojNzabwK0IaAVIjQwcNhxBNYRmr.jpg",
+        "release_date": "1993-08-18",
+        "title": "Métisse",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 39
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

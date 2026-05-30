@@ -1,0 +1,177 @@
+{
+  "fetched_at": "2026-03-10T14:19:19.892282+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/v7d5LDcIhNn9j3wWeSWp1mesgBe.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 22490,
+    "original_language": "en",
+    "original_title": "The Women",
+    "overview": "A happily married woman lets her catty friends talk her into divorce when her husband strays.",
+    "popularity": 1.7198,
+    "poster_path": "/wMTbDI60uvt7ecLZ301XEE8mAOo.jpg",
+    "release_date": "1939-09-01",
+    "title": "The Women",
+    "video": false,
+    "vote_average": 7.107,
+    "vote_count": 173
+  },
+  "request": {
+    "query": "The Women",
+    "year": 1939
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v7d5LDcIhNn9j3wWeSWp1mesgBe.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 22490,
+        "original_language": "en",
+        "original_title": "The Women",
+        "overview": "A happily married woman lets her catty friends talk her into divorce when her husband strays.",
+        "popularity": 1.7198,
+        "poster_path": "/wMTbDI60uvt7ecLZ301XEE8mAOo.jpg",
+        "release_date": "1939-09-01",
+        "title": "The Women",
+        "video": false,
+        "vote_average": 7.107,
+        "vote_count": 173
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1296593,
+        "original_language": "sv",
+        "original_title": "Kvinnorna som trodde på framtiden",
+        "overview": "A film about the history of Sweden's Social Democratic Women's Association.",
+        "popularity": 0.0261,
+        "poster_path": null,
+        "release_date": "1939-01-01",
+        "title": "The Women Who Believed in the Future",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ymTz4JEWBZoDzVUFUOTgAcARBP9.jpg",
+        "genre_ids": [
+          12
+        ],
+        "id": 186691,
+        "original_language": "en",
+        "original_title": "Women in the Wind",
+        "overview": "A famous aviator helps an amateur enter a cross-country air race for women.",
+        "popularity": 0.5327,
+        "poster_path": "/xcZ3wRz1D5bOZMwgGSFvxP4PwHf.jpg",
+        "release_date": "1939-04-15",
+        "title": "Women in the Wind",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 501070,
+        "original_language": "cn",
+        "original_title": "女人世界",
+        "overview": "The first Hong Kong produced film to feature an all-female cast of 36 actresses. The ambitious project follows its 36 female characters, all of whom occupy different social positions to highlight the harsh reality of living as a woman in a modern society.",
+        "popularity": 0.1542,
+        "poster_path": "/afBkU5qvQG5vb3SNsuGF65cB8ai.jpg",
+        "release_date": "1939-02-01",
+        "title": "It's a Women's World",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/y4155MRj1FXF07E6q4m5WrCLyJI.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 861911,
+        "original_language": "ja",
+        "original_title": "東京の女性",
+        "overview": "This is the story of a woman who enters the world of sales. She works at a company in Ginza as a typist. She determines that she needs money for her family and herself and asks her co-worker, who is a salesman, for guidance on sales. Armed with the information he provides, she begins in sales and is successful. Her original guide eventually begins to feel strange about her...",
+        "popularity": 5.7328,
+        "poster_path": "/wrFNfW7baYaQFS2T7sdMfxRCec2.jpg",
+        "release_date": "1939-10-31",
+        "title": "Women in Tokyo",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 982440,
+        "original_language": "ja",
+        "original_title": "女性の戦ひ",
+        "overview": "Naomi Tazawa (Hiroko Kawasaki), who works at Isetan Department Store, was told by an executive at a film company (Ken Uehara), that he was going to make a film about her. She was scouted to become an actress, but she held strong. Around that time, her adoptive father dies, and at the time of his death, she learns that her real father was a man of high rank.",
+        "popularity": 0.5337,
+        "poster_path": "/qezOGYyGTvK0Hvff37kevJbMWZ7.jpg",
+        "release_date": "1939-02-01",
+        "title": "Women at War",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 538503,
+        "original_language": "fr",
+        "original_title": "Les Femmes collantes",
+        "overview": "Babinois courts all the women he meets. He has a mistress, Gladys. He would like to marry the Bourillon's daughter, Monique. His maid, Rose, claims to marry him; Héloïse, a young widow, is madly in love with him. Babinois, not knowing how to refuse women anything, promises marriage to all. The fatal day arrives. The four women show up at the town hall in bridal costume and while the other three are doing their buns, Babinois marries Monique.",
+        "popularity": 0.176,
+        "poster_path": "/zbFre2mOdh8oAYv9tb25U76TmMb.jpg",
+        "release_date": "1938-04-28",
+        "title": "Clingy Women",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2PKeFwsuYYiYd4YXfi9eO2sqT7C.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 666356,
+        "original_language": "en",
+        "original_title": "The Forgotten Woman",
+        "overview": "A beautiful woman is forced to help gangsters in a robbery, and is arrested as an accessory.",
+        "popularity": 0.4023,
+        "poster_path": "/6gsGC0vxdrpadPIFBR2QodjoGT3.jpg",
+        "release_date": "1939-07-07",
+        "title": "The Forgotten Woman",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

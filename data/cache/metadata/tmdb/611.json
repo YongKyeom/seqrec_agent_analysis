@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:14.704866+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/d5HjGve67GkNC9lWpzZVKSotLlT.jpg",
+    "genre_ids": [
+      18,
+      9648
+    ],
+    "id": 1939,
+    "original_language": "en",
+    "original_title": "Laura",
+    "overview": "A police detective falls in love with the woman whose murder he's investigating.",
+    "popularity": 7.2896,
+    "poster_path": "/j0zEiFFrdbZnMXqD3piOtZBJeNB.jpg",
+    "release_date": "1944-10-11",
+    "title": "Laura",
+    "video": false,
+    "vote_average": 7.629,
+    "vote_count": 892
+  },
+  "request": {
+    "query": "Laura",
+    "year": 1944
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d5HjGve67GkNC9lWpzZVKSotLlT.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 1939,
+        "original_language": "en",
+        "original_title": "Laura",
+        "overview": "A police detective falls in love with the woman whose murder he's investigating.",
+        "popularity": 7.2896,
+        "poster_path": "/j0zEiFFrdbZnMXqD3piOtZBJeNB.jpg",
+        "release_date": "1944-10-11",
+        "title": "Laura",
+        "video": false,
+        "vote_average": 7.629,
+        "vote_count": 892
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

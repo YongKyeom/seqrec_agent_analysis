@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:08.779878+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4wxCj0BIr7hGpqD7g4VkZbE5dFb.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 18862,
+    "original_language": "en",
+    "original_title": "House Arrest",
+    "overview": "High-schooler Grover Beindorf and his younger sister Stacy decide that their parents, Janet and Ned, are acting childishly when they decide to divorce after 18 years of marriage, so they lock them up in the basement until they'll sort out their problems.",
+    "popularity": 1.4934,
+    "poster_path": "/mpQg8IgbmrMY0skgpTXBA9EhiWy.jpg",
+    "release_date": "1996-08-14",
+    "title": "House Arrest",
+    "video": false,
+    "vote_average": 5.3,
+    "vote_count": 135
+  },
+  "request": {
+    "query": "House Arrest",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4wxCj0BIr7hGpqD7g4VkZbE5dFb.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 18862,
+        "original_language": "en",
+        "original_title": "House Arrest",
+        "overview": "High-schooler Grover Beindorf and his younger sister Stacy decide that their parents, Janet and Ned, are acting childishly when they decide to divorce after 18 years of marriage, so they lock them up in the basement until they'll sort out their problems.",
+        "popularity": 1.4934,
+        "poster_path": "/mpQg8IgbmrMY0skgpTXBA9EhiWy.jpg",
+        "release_date": "1996-08-14",
+        "title": "House Arrest",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 135
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:19:18.277684+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tsgEdYjwWVhdGHv01djx7KdXDJm.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18,
+      10749
+    ],
+    "id": 6520,
+    "original_language": "en",
+    "original_title": "First Knight",
+    "overview": "The timeless tale of King Arthur and the legend of Camelot are retold in this passionate period drama. Arthur is reluctant to hand the crown to Lancelot, and Guinevere is torn between her loyalty to her husband and her growing love for his rival. But Lancelot must balance his loyalty to the throne with the rewards of true love.",
+    "popularity": 4.3769,
+    "poster_path": "/dJH5bwtu3UxbwRsSlhlhmMrV8ZH.jpg",
+    "release_date": "1995-07-07",
+    "title": "First Knight",
+    "video": false,
+    "vote_average": 6.104,
+    "vote_count": 1316
+  },
+  "request": {
+    "query": "First Knight",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tsgEdYjwWVhdGHv01djx7KdXDJm.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          10749
+        ],
+        "id": 6520,
+        "original_language": "en",
+        "original_title": "First Knight",
+        "overview": "The timeless tale of King Arthur and the legend of Camelot are retold in this passionate period drama. Arthur is reluctant to hand the crown to Lancelot, and Guinevere is torn between her loyalty to her husband and her growing love for his rival. But Lancelot must balance his loyalty to the throne with the rewards of true love.",
+        "popularity": 4.3769,
+        "poster_path": "/dJH5bwtu3UxbwRsSlhlhmMrV8ZH.jpg",
+        "release_date": "1995-07-07",
+        "title": "First Knight",
+        "video": false,
+        "vote_average": 6.104,
+        "vote_count": 1316
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:22.263482+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8n9dYsTbXTykzm2Nuy7R2ftapXQ.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 703,
+    "original_language": "en",
+    "original_title": "Annie Hall",
+    "overview": "New York comedian Alvy Singer falls in love with the ditsy Annie Hall.",
+    "popularity": 9.0569,
+    "poster_path": "/dEtjPywhDbAXYjoFfhBC4U9unU7.jpg",
+    "release_date": "1977-04-19",
+    "title": "Annie Hall",
+    "video": false,
+    "vote_average": 7.733,
+    "vote_count": 4182
+  },
+  "request": {
+    "query": "Annie Hall",
+    "year": 1977
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8n9dYsTbXTykzm2Nuy7R2ftapXQ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 703,
+        "original_language": "en",
+        "original_title": "Annie Hall",
+        "overview": "New York comedian Alvy Singer falls in love with the ditsy Annie Hall.",
+        "popularity": 9.0569,
+        "poster_path": "/dEtjPywhDbAXYjoFfhBC4U9unU7.jpg",
+        "release_date": "1977-04-19",
+        "title": "Annie Hall",
+        "video": false,
+        "vote_average": 7.733,
+        "vote_count": 4182
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

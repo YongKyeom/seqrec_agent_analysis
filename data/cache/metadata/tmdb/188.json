@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:22:50.229377+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+    "genre_ids": [
+      18,
+      10752
+    ],
+    "id": 600,
+    "original_language": "en",
+    "original_title": "Full Metal Jacket",
+    "overview": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+    "popularity": 9.9391,
+    "poster_path": "/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+    "release_date": "1987-06-26",
+    "title": "Full Metal Jacket",
+    "video": false,
+    "vote_average": 8.12,
+    "vote_count": 11278
+  },
+  "request": {
+    "query": "Full Metal Jacket",
+    "year": 1987
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 600,
+        "original_language": "en",
+        "original_title": "Full Metal Jacket",
+        "overview": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+        "popularity": 9.9391,
+        "poster_path": "/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+        "release_date": "1987-06-26",
+        "title": "Full Metal Jacket",
+        "video": false,
+        "vote_average": 8.12,
+        "vote_count": 11278
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1361279,
+        "original_language": "en",
+        "original_title": "Shooting 'Full Metal Jacket'",
+        "overview": "Vivian, daughter of famed director Stanley Kubrick, shot 18 hours of behind-the-scenes footage for a documentary on the making of Full Metal Jacket. She never completed the project.",
+        "popularity": 0.2331,
+        "poster_path": "/8ZiofUIGgsVKqVJ2OFAX2UKQNWr.jpg",
+        "release_date": "1987-06-26",
+        "title": "Shooting 'Full Metal Jacket'",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

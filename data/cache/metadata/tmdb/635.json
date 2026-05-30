@@ -1,0 +1,181 @@
+{
+  "fetched_at": "2026-03-10T16:18:28.353893+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pAOLiapALC7Q5pcCPDTA6P9pRuv.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 790,
+    "original_language": "en",
+    "original_title": "The Fog",
+    "overview": "Strange things begin to occur as a tiny California coastal town prepares to commemorate its centenary. Inanimate objects spring eerily to life; Rev. Malone stumbles upon a dark secret about the town's founding; radio announcer Stevie witnesses a mystical fire; and hitchhiker Elizabeth discovers the mutilated corpse of a fisherman. Then a mysterious iridescent fog descends upon the village, and more people start to die.",
+    "popularity": 7.774,
+    "poster_path": "/12EeSboRofP3CI4SPmMFNNXCbtY.jpg",
+    "release_date": "1980-02-01",
+    "title": "The Fog",
+    "video": false,
+    "vote_average": 6.726,
+    "vote_count": 1709
+  },
+  "request": {
+    "query": "The Fog",
+    "year": 1980
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pAOLiapALC7Q5pcCPDTA6P9pRuv.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 790,
+        "original_language": "en",
+        "original_title": "The Fog",
+        "overview": "Strange things begin to occur as a tiny California coastal town prepares to commemorate its centenary. Inanimate objects spring eerily to life; Rev. Malone stumbles upon a dark secret about the town's founding; radio announcer Stevie witnesses a mystical fire; and hitchhiker Elizabeth discovers the mutilated corpse of a fisherman. Then a mysterious iridescent fog descends upon the village, and more people start to die.",
+        "popularity": 7.774,
+        "poster_path": "/12EeSboRofP3CI4SPmMFNNXCbtY.jpg",
+        "release_date": "1980-02-01",
+        "title": "The Fog",
+        "video": false,
+        "vote_average": 6.726,
+        "vote_count": 1709
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sdo0t5vJNJycuX0VO0AlUih5eNE.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1283859,
+        "original_language": "ru",
+        "original_title": "Пастух и туман",
+        "overview": "A documentary on the life of Kyrgyz shepherds.",
+        "popularity": 0.0377,
+        "poster_path": "/7NLkr2l4oAWGaOxXv3nrjFOtF1U.jpg",
+        "release_date": "1980-03-11",
+        "title": "The Shepherd and the Fog",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 998545,
+        "original_language": "el",
+        "original_title": "Ομίχλη κάτω απ' τον ήλιο",
+        "overview": "Chania, Crete, during the 1970s. Hippolytos, a student of Botany, finds a way to carry on with his experiments on the medicinal plant called datura fastuosa, by marrying the widow of his late professor. In the very same house lives the professor's adopted daughter who - just like the widow herself - falls for him. One day, Hippolytos meets a couple of two enigmatic Germans who seduce him.",
+        "popularity": 0.0286,
+        "poster_path": "/ev7qKpyxsnTPLDmpt3gCP6BOFqr.jpg",
+        "release_date": "1980-10-02",
+        "title": "Fog Under the Sun",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 332527,
+        "original_language": "en",
+        "original_title": "Fear on Film: Inside 'The Fog'",
+        "overview": "Short documentary. Interviews with the cast & crew of 'The Fog'",
+        "popularity": 4.2969,
+        "poster_path": "/lR7VAxXsCchuAsC2lWxsc1erxvg.jpg",
+        "release_date": "1980-01-01",
+        "title": "Fear on Film: Inside 'The Fog'",
+        "video": true,
+        "vote_average": 4.8,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8SwSFhXl6eo4b2WCEAtIUjiOMmR.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 158823,
+        "original_language": "it",
+        "original_title": "La locandiera",
+        "overview": "The innkeeper Mirandolina is a beautiful girl, and for her beauty the Count of Albafiorita and the Marquis of Forlimpopoli fall in love.",
+        "popularity": 3.2121,
+        "poster_path": "/oCLR1nC3jxWa0iMRiCr6zNfllqr.jpg",
+        "release_date": "1980-10-02",
+        "title": "La locandiera",
+        "video": false,
+        "vote_average": 5.352,
+        "vote_count": 27
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9H64mSSezN1T9CQKgbgV06BCZM4.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 9652,
+        "original_language": "it",
+        "original_title": "Professione: reporter",
+        "overview": "David Locke is a world-weary American journalist who has been sent to cover a conflict in northern Africa, but he makes little progress with the story. When he discovers the body of a stranger who looks similar to him, Locke assumes the dead man's identity. However, he soon finds out that the man was an arms dealer, leading Locke into dangerous situations. Aided by a beautiful woman, Locke attempts to avoid both the police and criminals out to get him.",
+        "popularity": 3.3042,
+        "poster_path": "/A8jYH43plz70dNmHy82zAHGTqxN.jpg",
+        "release_date": "1975-02-28",
+        "title": "The Passenger",
+        "video": false,
+        "vote_average": 7.233,
+        "vote_count": 530
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hDHf09aazDPRzyHTBD2WBR1BzWN.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 104287,
+        "original_language": "cn",
+        "original_title": "第一類型危險",
+        "overview": "Three lazybones friends manufacture a firebomb and place it in a cinema. Pearl, a sadistic young girl, has observed the scene, follows the bombers and starts to manipulate them. The four criminals plan more and more daring acts.",
+        "popularity": 5.8863,
+        "poster_path": "/to8xnhanY8VMJFhEHE5kd8836h.jpg",
+        "release_date": "1980-12-04",
+        "title": "Dangerous Encounters of the First Kind",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 42
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8YtoBa2uuPgOBywEVjm8N8U8uxr.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 30934,
+        "original_language": "en",
+        "original_title": "Tower of Evil",
+        "overview": "A group of experienced archeologists are searching for an old and mystic Phoenician treasure when they are surprised by a series of mysterious murders...",
+        "popularity": 0.9691,
+        "poster_path": "/5jA87R0qusg35M8kIXhfIoPesYI.jpg",
+        "release_date": "1972-05-26",
+        "title": "Tower of Evil",
+        "video": false,
+        "vote_average": 5.611,
+        "vote_count": 54
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:20:22.424822+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Grass Harp",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xAFX96GvkxmF6GisSRFEFs3nz7A.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 46732,
+        "original_language": "en",
+        "original_title": "The Grass Harp",
+        "overview": "Based on the novel by Truman Capote, this often-witty coming-of-age drama looks at a young man growing up with an unusual family in the Deep South in the 1940s. Becoming an orphan in 1935, Collin moves to his dad's cousins Verena and Dolly. Verena is a rich, bossy businesswoman. Dolly, Collin and the maid revolt, moving to a tree house.",
+        "popularity": 1.8162,
+        "poster_path": "/pcdi92LC26RW3zm97SwF3NXYTUr.jpg",
+        "release_date": "1996-10-11",
+        "title": "The Grass Harp",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 33
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

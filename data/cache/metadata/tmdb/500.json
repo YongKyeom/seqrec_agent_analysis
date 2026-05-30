@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:11.864256+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gJeF1Pn9nsSsexqaQpS0G840nI2.jpg",
+    "genre_ids": [
+      12,
+      18,
+      10751
+    ],
+    "id": 11076,
+    "original_language": "en",
+    "original_title": "Fly Away Home",
+    "overview": "Amy is only 13 years old when her mother is killed. She goes to Canada to live with her father, an eccentric inventor whom she barely knows. Amy is miserable in her new life... until she discovers a nest of goose eggs that were abandoned when a local forest was torn down. The eggs hatch and Amy becomes \"Mama Goose\". When winter comes, Amy and her dad must find a way to lead the birds South.",
+    "popularity": 2.2439,
+    "poster_path": "/obcQJkZB2OsRxd5GWIcQ5Qjv4YW.jpg",
+    "release_date": "1996-09-13",
+    "title": "Fly Away Home",
+    "video": false,
+    "vote_average": 6.944,
+    "vote_count": 501
+  },
+  "request": {
+    "query": "Fly Away Home",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gJeF1Pn9nsSsexqaQpS0G840nI2.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10751
+        ],
+        "id": 11076,
+        "original_language": "en",
+        "original_title": "Fly Away Home",
+        "overview": "Amy is only 13 years old when her mother is killed. She goes to Canada to live with her father, an eccentric inventor whom she barely knows. Amy is miserable in her new life... until she discovers a nest of goose eggs that were abandoned when a local forest was torn down. The eggs hatch and Amy becomes \"Mama Goose\". When winter comes, Amy and her dad must find a way to lead the birds South.",
+        "popularity": 2.2439,
+        "poster_path": "/obcQJkZB2OsRxd5GWIcQ5Qjv4YW.jpg",
+        "release_date": "1996-09-13",
+        "title": "Fly Away Home",
+        "video": false,
+        "vote_average": 6.944,
+        "vote_count": 501
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

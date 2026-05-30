@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T16:18:05.086139+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "True Crime",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bWQ73Pn7WhkT4Ba7xaeG3tcXLlt.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53
+        ],
+        "id": 37144,
+        "original_language": "en",
+        "original_title": "True Crime",
+        "overview": "Mary Giordano is a bright, intelligent student who goes to a catholic school. She also has an addiction to mystery novels and detective magazines, which inspire her to do her own detective work. When she starts snooping around on the case of a murderer of teenage girls, it gets her in hot water with her mentor Detective Jerry Gunn. But it also starts a team up with police cadet Tony Campbell. The two work together to find the murderer. But the closer Mary gets to solving the murder, the more danger she puts herself in of being the next victim.",
+        "popularity": 8.1984,
+        "poster_path": "/nPYe83tWVSwVFRyWa6f5aaE7bbu.jpg",
+        "release_date": "1996-03-12",
+        "title": "True Crime",
+        "video": false,
+        "vote_average": 5.669,
+        "vote_count": 86
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

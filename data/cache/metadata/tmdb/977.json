@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:21:39.125226+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uFdLjtlgCbEtkQfBiZQPLfVryr5.jpg",
+    "genre_ids": [
+      28,
+      80,
+      18,
+      53
+    ],
+    "id": 20762,
+    "original_language": "en",
+    "original_title": "The Substitute",
+    "overview": "When an inner-city Miami schoolteacher gets her knee broken after standing up to the school's gang leader, her mercenary combat specialist boyfriend goes undercover as a substitute teacher to take down the punk. Soon he discovers a conspiracy of criminals at work, and must reassemble his team from his last jungle raid to stop them.",
+    "popularity": 8.8897,
+    "poster_path": "/7vfzvhPMNauUXrVxVOPEfpOsful.jpg",
+    "release_date": "1996-04-19",
+    "title": "The Substitute",
+    "video": false,
+    "vote_average": 6.926,
+    "vote_count": 537
+  },
+  "request": {
+    "query": "The Substitute",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uFdLjtlgCbEtkQfBiZQPLfVryr5.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 20762,
+        "original_language": "en",
+        "original_title": "The Substitute",
+        "overview": "When an inner-city Miami schoolteacher gets her knee broken after standing up to the school's gang leader, her mercenary combat specialist boyfriend goes undercover as a substitute teacher to take down the punk. Soon he discovers a conspiracy of criminals at work, and must reassemble his team from his last jungle raid to stop them.",
+        "popularity": 8.8897,
+        "poster_path": "/7vfzvhPMNauUXrVxVOPEfpOsful.jpg",
+        "release_date": "1996-04-19",
+        "title": "The Substitute",
+        "video": false,
+        "vote_average": 6.926,
+        "vote_count": 537
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

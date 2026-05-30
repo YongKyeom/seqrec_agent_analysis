@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:20:46.918685+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wgtPEiQPIreKRZYYDv4H0KTQwsM.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 63437,
+    "original_language": "en",
+    "original_title": "Telling Lies in America",
+    "overview": "A 17-year-old boy becomes friends with Billy Magic, the radio DJ he idolizes, and eventually slips into the payola and corruption of the entertainment world.",
+    "popularity": 10.8958,
+    "poster_path": "/yNKGhbqUgFp7gDG4btnJdLIUzSM.jpg",
+    "release_date": "1997-08-02",
+    "title": "Telling Lies in America",
+    "video": false,
+    "vote_average": 5.7,
+    "vote_count": 43
+  },
+  "request": {
+    "query": "Telling Lies in America",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wgtPEiQPIreKRZYYDv4H0KTQwsM.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 63437,
+        "original_language": "en",
+        "original_title": "Telling Lies in America",
+        "overview": "A 17-year-old boy becomes friends with Billy Magic, the radio DJ he idolizes, and eventually slips into the payola and corruption of the entertainment world.",
+        "popularity": 10.8958,
+        "poster_path": "/yNKGhbqUgFp7gDG4btnJdLIUzSM.jpg",
+        "release_date": "1997-08-02",
+        "title": "Telling Lies in America",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 43
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

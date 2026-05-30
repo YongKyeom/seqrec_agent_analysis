@@ -1,0 +1,203 @@
+{
+  "fetched_at": "2026-03-10T16:18:06.173826+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vUE36DmWSGVScjpDl0sl5eeDDKT.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 22621,
+    "original_language": "en",
+    "original_title": "Heavy",
+    "overview": "Victor is a cook who works in a greasy roadside restaurant owned by his mother, Dolly. It's just the two of them, a waitress named Delores, and a heavy drinking regular, Leo. But things change when Callie, a beautiful college dropout, shows up as a new waitress and steals Victor's heart. But Victor is too shy to do anything about it, and too self-consciously overweight to dream of winning Callie away.",
+    "popularity": 1.1692,
+    "poster_path": "/xo2KsY7hOHDqpgYlDStL56zmgaq.jpg",
+    "release_date": "1995-12-29",
+    "title": "Heavy",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 86
+  },
+  "request": {
+    "query": "Heavy",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vUE36DmWSGVScjpDl0sl5eeDDKT.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 22621,
+        "original_language": "en",
+        "original_title": "Heavy",
+        "overview": "Victor is a cook who works in a greasy roadside restaurant owned by his mother, Dolly. It's just the two of them, a waitress named Delores, and a heavy drinking regular, Leo. But things change when Callie, a beautiful college dropout, shows up as a new waitress and steals Victor's heart. But Victor is too shy to do anything about it, and too self-consciously overweight to dream of winning Callie away.",
+        "popularity": 1.1692,
+        "poster_path": "/xo2KsY7hOHDqpgYlDStL56zmgaq.jpg",
+        "release_date": "1995-12-29",
+        "title": "Heavy",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 86
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10770
+        ],
+        "id": 144183,
+        "original_language": "en",
+        "original_title": "Heavy Weather",
+        "overview": "At Blandings Castle, the Earl of Emsworth only cares about his prize pig 'The Empress' and is wilfully ignorant of the fact that his brother is planning to publish a book which might ruin the family name forever. Moreover, the Earl's nephew might cause the family some major damage by getting married to a terribly unsuitable chorus girl. An adaptation of P.G. Wodehouse's novel of the same name.",
+        "popularity": 0.8415,
+        "poster_path": "/2e9A2aL69xPNprJ3MIojhgmrKm5.jpg",
+        "release_date": "1995-12-24",
+        "title": "Heavy Weather",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hBUgtysIiuvJite0NX0C0FHJ90m.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 14819,
+        "original_language": "en",
+        "original_title": "Heavyweights",
+        "overview": "Camp Hope is a summer retreat for overweight boys run by a kindly couple who make the campers feel comfortable with their extra pounds. But when tyrannical fitness guru Tony buys the camp, he puts the kids on a cruel regimen that goes too far. Sick of the endless weeks of \"all work and no play,\" the kids stage a coup and reclaim their summer of fun.",
+        "popularity": 6.3604,
+        "poster_path": "/uN65XQzyPknLZs2R6koZ2Cu6eGC.jpg",
+        "release_date": "1995-02-17",
+        "title": "Heavyweights",
+        "video": false,
+        "vote_average": 6.157,
+        "vote_count": 410
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 433312,
+        "original_language": "en",
+        "original_title": "Kings of the Ring: Four Legends of Heavyweight Boxing",
+        "overview": "This comprehensive HBO presentation documents the history of heavyweight boxing through the 20th century, beginning with Jess Willard's victory over Jack Johnson in the early 1900s and running through the reign of the controversial Mike Tyson.",
+        "popularity": 13.0975,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Kings of the Ring: Four Legends of Heavyweight Boxing",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 433434,
+        "original_language": "en",
+        "original_title": "Kings of The Ring - History of Heavyweight Boxing 1919-1990",
+        "overview": "The BBC produced “Kings of The Ring – History of Heavyweight Boxing 1919-1990” celebrates boxing’s marquee division. Comprehensive and nonjudgmental, it begins with Jess Willard’s victory over Jack Johnson in Cuba and runs through the Mike Tyson era.",
+        "popularity": 3.4718,
+        "poster_path": "/xLJygrgKeKzeYxQfeQIUADKbY1C.jpg",
+        "release_date": "1995-01-01",
+        "title": "Kings of The Ring - History of Heavyweight Boxing 1919-1990",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 697483,
+        "original_language": "en",
+        "original_title": "Toy Machine – Heavy Metal",
+        "overview": "Skaters: Ed Templeton, Jamie Thomas, Josh Kalis, Panama Dan, Satva Leung. Soundtrack: Intro – ZZ Top La Grange. Josh Kalis – Marvin Gaye Lets Get It On. Ed Templeton – Jon Spencer Blues Explosion Bellbottoms. Satva Leung – The Police Every Little Thing She Does Is Magic. Panama Dan – Santana Soul Sacrifice. Jamie Thomas – Gloria Gaynor I Will Survive. Bails – Metallica Whiplash. Credits #1 – Canned Heat On The Road Again. Credits #2 – Dan McLean American Pie.",
+        "popularity": 0.0393,
+        "poster_path": "/c42kAdRUfR0b9UFA5SpcTHytygT.jpg",
+        "release_date": "1995-01-01",
+        "title": "Toy Machine – Heavy Metal",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eelNTG2S6WTS7KpZ0D8ekvAuqmd.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 576465,
+        "original_language": "ja",
+        "original_title": "重甲ビーファイター",
+        "overview": "The movie version of Juukou B-Fighter premiered in Japan on April 15, 1995 at the Toei Super Hero Fair '95. It was originally shown as a triple feature alongside Mechanical Violator Hakaider and the feature film version of Chouriki Sentai Ohranger.",
+        "popularity": 2.3227,
+        "poster_path": "/eo3w6MNdY1njRkYngeW9XVGBRgi.jpg",
+        "release_date": "1995-04-15",
+        "title": "Juukou B-Fighter: The Movie",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eEfj6fOu1EGoYX5w3yYA481YB1Z.jpg",
+        "genre_ids": [
+          35,
+          53
+        ],
+        "id": 30028,
+        "original_language": "en",
+        "original_title": "Assault of the Party Nerds II",
+        "overview": "Five years after throwing a killer party and stealing Muffin away from alpha-male Zeta frat member Bud, head party nerd Ritchie is married (to Muffin!) and runs a detective agency.",
+        "popularity": 6.5559,
+        "poster_path": "/bxTeJtv4Sk7xC51j9vkHGl6nqPV.jpg",
+        "release_date": "1995-05-09",
+        "title": "Assault of the Party Nerds II",
+        "video": false,
+        "vote_average": 1.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x02mOk52TwDYTj6Ku7QS1W9WWNG.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 223772,
+        "original_language": "en",
+        "original_title": "Brothers' Destiny",
+        "overview": "Threatened with separation, two young brothers escape from an orphanage and make a perilous journey from New York to Boys' Town in Nebraska.",
+        "popularity": 0.9929,
+        "poster_path": "/o1nQq0bRSSxecpDaQc4JBMPZhtZ.jpg",
+        "release_date": "1995-01-01",
+        "title": "Brothers' Destiny",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 9
+  },
+  "status": "matched"
+}

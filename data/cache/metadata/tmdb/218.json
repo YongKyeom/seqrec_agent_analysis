@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:10.106999+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ntgpger7OwFNlEldxuvvFHDKzjW.jpg",
+    "genre_ids": [
+      18,
+      80,
+      53
+    ],
+    "id": 1598,
+    "original_language": "en",
+    "original_title": "Cape Fear",
+    "overview": "Sam Bowden is a small-town corporate attorney. Max Cady is a tattooed, cigar-smoking, Bible-quoting, psychotic rapist. What do they have in common? 14 years ago, Sam was a public defender assigned to Max Cady's rape trial, and he made a serious error: he hid a document from his illiterate client that could have gotten him acquitted. Now, the cagey Cady has been released, and he intends to teach Sam Bowden and his family a thing or two about loss.",
+    "popularity": 10.6872,
+    "poster_path": "/ws4mrtndzgSH5QGCamOFAgilr2R.jpg",
+    "release_date": "1991-11-13",
+    "title": "Cape Fear",
+    "video": false,
+    "vote_average": 7.256,
+    "vote_count": 3791
+  },
+  "request": {
+    "query": "Cape Fear",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ntgpger7OwFNlEldxuvvFHDKzjW.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 1598,
+        "original_language": "en",
+        "original_title": "Cape Fear",
+        "overview": "Sam Bowden is a small-town corporate attorney. Max Cady is a tattooed, cigar-smoking, Bible-quoting, psychotic rapist. What do they have in common? 14 years ago, Sam was a public defender assigned to Max Cady's rape trial, and he made a serious error: he hid a document from his illiterate client that could have gotten him acquitted. Now, the cagey Cady has been released, and he intends to teach Sam Bowden and his family a thing or two about loss.",
+        "popularity": 10.6872,
+        "poster_path": "/ws4mrtndzgSH5QGCamOFAgilr2R.jpg",
+        "release_date": "1991-11-13",
+        "title": "Cape Fear",
+        "video": false,
+        "vote_average": 7.256,
+        "vote_count": 3791
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

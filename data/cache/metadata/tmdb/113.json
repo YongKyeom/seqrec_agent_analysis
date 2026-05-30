@@ -1,0 +1,37 @@
+{
+  "fetched_at": "2026-03-10T14:19:24.189821+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Horseman on the Roof, The (Hussard sur le toit, Le)",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5aXOJ5cpzodpZoTDe4NVL0kSkRl.jpg",
+        "genre_ids": [
+          12,
+          10749,
+          36,
+          18
+        ],
+        "id": 11876,
+        "original_language": "fr",
+        "original_title": "Le Hussard sur le toit",
+        "overview": "In a time of war and disease, a young officer gallantly tries to help a young woman find her husband.",
+        "popularity": 6.5766,
+        "poster_path": "/tsmwnxi8hGXQTNVqBRCAVsfeGON.jpg",
+        "release_date": "1995-09-20",
+        "title": "The Horseman on the Roof",
+        "video": false,
+        "vote_average": 6.48,
+        "vote_count": 151
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

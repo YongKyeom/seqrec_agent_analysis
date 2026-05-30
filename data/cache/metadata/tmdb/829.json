@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:20:20.812931+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/z9jJJX0FPhwEHjbLzVmVsAOtMI2.jpg",
+    "genre_ids": [
+      28
+    ],
+    "id": 18550,
+    "original_language": "en",
+    "original_title": "Fled",
+    "overview": "During a routine prison work detail, convict Piper is chained to Dodge, a cyberhacker, when gunfire breaks out. Apparently, the attack is related to stolen money that the Mafia is after, and some computer files that somebody wants desperately to bury. The pair, who don't exactly enjoy each other's company, escape and must work together if they are to reach Atlanta alive. Luckily, they meet a woman who may be willing to help them.",
+    "popularity": 1.2949,
+    "poster_path": "/5oGdTgWXCOKerrfdBxJrOlFyifL.jpg",
+    "release_date": "1996-07-19",
+    "title": "Fled",
+    "video": false,
+    "vote_average": 5.59,
+    "vote_count": 244
+  },
+  "request": {
+    "query": "Fled",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z9jJJX0FPhwEHjbLzVmVsAOtMI2.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 18550,
+        "original_language": "en",
+        "original_title": "Fled",
+        "overview": "During a routine prison work detail, convict Piper is chained to Dodge, a cyberhacker, when gunfire breaks out. Apparently, the attack is related to stolen money that the Mafia is after, and some computer files that somebody wants desperately to bury. The pair, who don't exactly enjoy each other's company, escape and must work together if they are to reach Atlanta alive. Luckily, they meet a woman who may be willing to help them.",
+        "popularity": 1.2949,
+        "poster_path": "/5oGdTgWXCOKerrfdBxJrOlFyifL.jpg",
+        "release_date": "1996-07-19",
+        "title": "Fled",
+        "video": false,
+        "vote_average": 5.59,
+        "vote_count": 244
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

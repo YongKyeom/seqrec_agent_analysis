@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:37.543129+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sve315CAjMhSZBKBthDHJI77gmb.jpg",
+    "genre_ids": [
+      27,
+      53,
+      9648
+    ],
+    "id": 13549,
+    "original_language": "en",
+    "original_title": "Burnt Offerings",
+    "overview": "A couple and their twelve-year-old son move into a giant house for the summer where things aren’t quite what they seem. Every time someone gets hurt on the grounds, the beat-up house seems to repair itself…",
+    "popularity": 4.2663,
+    "poster_path": "/2ipG69lXOjGMX7F7qxJQzUoiUsd.jpg",
+    "release_date": "1976-10-18",
+    "title": "Burnt Offerings",
+    "video": false,
+    "vote_average": 6.506,
+    "vote_count": 266
+  },
+  "request": {
+    "query": "Burnt Offerings",
+    "year": 1976
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sve315CAjMhSZBKBthDHJI77gmb.jpg",
+        "genre_ids": [
+          27,
+          53,
+          9648
+        ],
+        "id": 13549,
+        "original_language": "en",
+        "original_title": "Burnt Offerings",
+        "overview": "A couple and their twelve-year-old son move into a giant house for the summer where things aren’t quite what they seem. Every time someone gets hurt on the grounds, the beat-up house seems to repair itself…",
+        "popularity": 4.2663,
+        "poster_path": "/2ipG69lXOjGMX7F7qxJQzUoiUsd.jpg",
+        "release_date": "1976-10-18",
+        "title": "Burnt Offerings",
+        "video": false,
+        "vote_average": 6.506,
+        "vote_count": 266
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

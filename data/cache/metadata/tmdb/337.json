@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:27.883615+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iaYuSaZejvNoEjM5Mjfoi9V7dbT.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 33344,
+    "original_language": "en",
+    "original_title": "The House of Yes",
+    "overview": "Jackie-O is anxiously awaiting the visit of her brother home for Thanksgiving, but isn't expecting him to bring a friend — and she's even more shocked to learn that this friend is his fiance. It soon becomes clear that her obsession with Jackie Kennedy is nothing compared to her obsession with her brother, and she isn't the only member of the family with problems.",
+    "popularity": 0.6547,
+    "poster_path": "/42mp1sJw6E7BDNMrF65IOZ4j4zq.jpg",
+    "release_date": "1997-10-10",
+    "title": "The House of Yes",
+    "video": false,
+    "vote_average": 6.158,
+    "vote_count": 114
+  },
+  "request": {
+    "query": "The House of Yes",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iaYuSaZejvNoEjM5Mjfoi9V7dbT.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 33344,
+        "original_language": "en",
+        "original_title": "The House of Yes",
+        "overview": "Jackie-O is anxiously awaiting the visit of her brother home for Thanksgiving, but isn't expecting him to bring a friend — and she's even more shocked to learn that this friend is his fiance. It soon becomes clear that her obsession with Jackie Kennedy is nothing compared to her obsession with her brother, and she isn't the only member of the family with problems.",
+        "popularity": 0.6547,
+        "poster_path": "/42mp1sJw6E7BDNMrF65IOZ4j4zq.jpg",
+        "release_date": "1997-10-10",
+        "title": "The House of Yes",
+        "video": false,
+        "vote_average": 6.158,
+        "vote_count": 114
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

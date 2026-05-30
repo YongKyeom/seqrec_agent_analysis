@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:15.551311+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gTsiagZaMjJxr6Q12KfOfC556d6.jpg",
+    "genre_ids": [
+      53,
+      80
+    ],
+    "id": 521,
+    "original_language": "en",
+    "original_title": "Dial M for Murder",
+    "overview": "When her American lover visits London, a wealthy woman’s jealous husband hatches a plan to murder her and inherit her fortune.",
+    "popularity": 5.7673,
+    "poster_path": "/4KKiFDvtEusJzqzlwHp7iMceXKS.jpg",
+    "release_date": "1954-05-29",
+    "title": "Dial M for Murder",
+    "video": false,
+    "vote_average": 8.002,
+    "vote_count": 2808
+  },
+  "request": {
+    "query": "Dial M for Murder",
+    "year": 1954
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gTsiagZaMjJxr6Q12KfOfC556d6.jpg",
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 521,
+        "original_language": "en",
+        "original_title": "Dial M for Murder",
+        "overview": "When her American lover visits London, a wealthy woman’s jealous husband hatches a plan to murder her and inherit her fortune.",
+        "popularity": 5.7673,
+        "poster_path": "/4KKiFDvtEusJzqzlwHp7iMceXKS.jpg",
+        "release_date": "1954-05-29",
+        "title": "Dial M for Murder",
+        "video": false,
+        "vote_average": 8.002,
+        "vote_count": 2808
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

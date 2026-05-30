@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:20:21.336114+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xCvbe2cTLc27EB1AtQhVrzqoZoY.jpg",
+    "genre_ids": [
+      28,
+      80,
+      53,
+      18,
+      10749
+    ],
+    "id": 14398,
+    "original_language": "en",
+    "original_title": "Gang Related",
+    "overview": "After murdering an undercover DEA agent, two corrupt cops scramble to cover up what they've done.",
+    "popularity": 1.3232,
+    "poster_path": "/zvl4RYK5OHo2d9V1aUkHkxhh9Zv.jpg",
+    "release_date": "1997-10-08",
+    "title": "Gang Related",
+    "video": false,
+    "vote_average": 6.368,
+    "vote_count": 174
+  },
+  "request": {
+    "query": "Gang Related",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xCvbe2cTLc27EB1AtQhVrzqoZoY.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53,
+          18,
+          10749
+        ],
+        "id": 14398,
+        "original_language": "en",
+        "original_title": "Gang Related",
+        "overview": "After murdering an undercover DEA agent, two corrupt cops scramble to cover up what they've done.",
+        "popularity": 1.3232,
+        "poster_path": "/zvl4RYK5OHo2d9V1aUkHkxhh9Zv.jpg",
+        "release_date": "1997-10-08",
+        "title": "Gang Related",
+        "video": false,
+        "vote_average": 6.368,
+        "vote_count": 174
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

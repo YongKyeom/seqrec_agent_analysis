@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:22:44.290407+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/w4bTBXcqXc2TUyS5Fc4h67uWbPn.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 389,
+    "original_language": "en",
+    "original_title": "12 Angry Men",
+    "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
+    "popularity": 17.6774,
+    "poster_path": "/ow3wq89wM8qd5X7hWKxiRfsFf9C.jpg",
+    "release_date": "1957-04-10",
+    "title": "12 Angry Men",
+    "video": false,
+    "vote_average": 8.555,
+    "vote_count": 9804
+  },
+  "request": {
+    "query": "12 Angry Men",
+    "year": 1957
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w4bTBXcqXc2TUyS5Fc4h67uWbPn.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 389,
+        "original_language": "en",
+        "original_title": "12 Angry Men",
+        "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
+        "popularity": 17.6774,
+        "poster_path": "/ow3wq89wM8qd5X7hWKxiRfsFf9C.jpg",
+        "release_date": "1957-04-10",
+        "title": "12 Angry Men",
+        "video": false,
+        "vote_average": 8.555,
+        "vote_count": 9804
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

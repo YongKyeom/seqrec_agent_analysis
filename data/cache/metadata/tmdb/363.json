@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:24:44.203591+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wPSHboBNEInknw4VnCWOD2D8qc2.jpg",
+    "genre_ids": [
+      28,
+      18,
+      53,
+      80
+    ],
+    "id": 9091,
+    "original_language": "en",
+    "original_title": "Sudden Death",
+    "overview": "When a man's daughter is suddenly taken during a championship hockey game – with the captors demanding a billion dollars by game's end – he frantically sets a plan in motion to rescue her and abort an impending explosion before the final buzzer.",
+    "popularity": 9.5472,
+    "poster_path": "/1pylO6YX5XdOA6QCc5IRxrrffkg.jpg",
+    "release_date": "1995-10-27",
+    "title": "Sudden Death",
+    "video": false,
+    "vote_average": 6.01,
+    "vote_count": 787
+  },
+  "request": {
+    "query": "Sudden Death",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wPSHboBNEInknw4VnCWOD2D8qc2.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53,
+          80
+        ],
+        "id": 9091,
+        "original_language": "en",
+        "original_title": "Sudden Death",
+        "overview": "When a man's daughter is suddenly taken during a championship hockey game – with the captors demanding a billion dollars by game's end – he frantically sets a plan in motion to rescue her and abort an impending explosion before the final buzzer.",
+        "popularity": 9.5472,
+        "poster_path": "/1pylO6YX5XdOA6QCc5IRxrrffkg.jpg",
+        "release_date": "1995-10-27",
+        "title": "Sudden Death",
+        "video": false,
+        "vote_average": 6.01,
+        "vote_count": 787
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 395913,
+        "original_language": "en",
+        "original_title": "Sudden Death",
+        "overview": "In 1995 I conducted my safaris in one of Tanzania's most remote and beautiful regions called Mlele. Located along the northeast boundary of Katavi National Park, Mlele holds a wealth of game including great maned lion, heavy leopard and truly big buffalo.",
+        "popularity": 0.0491,
+        "poster_path": "/jNBluitlQ2rEb8vVMoCrN5liJSx.jpg",
+        "release_date": "1995-01-01",
+        "title": "Sudden Death",
+        "video": true,
+        "vote_average": 5.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

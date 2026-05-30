@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:22:08.374549+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wMQhw2BAXUATb59teXQSzgqzurh.jpg",
+    "genre_ids": [
+      10751,
+      12
+    ],
+    "id": 29918,
+    "original_language": "en",
+    "original_title": "Lassie",
+    "overview": "On their way to start a new life at a sheep farm in rural Virginia, the Turner family are halted by a wreck on the highway that has claimed the life of a truck driver. Spotting the trucker's now-abandoned collie on the side of the road, they take pity on the dog and adopt her. As the city family copes with the change to rural life, including a feud with a neighboring farm family who resent the city interlopers, the ever-loyal Lassie helps them adjust to their new surroundings.",
+    "popularity": 1.6114,
+    "poster_path": "/5Tz2rzFivQKmMBz5T8Cj7M7CdnI.jpg",
+    "release_date": "1994-07-22",
+    "title": "Lassie",
+    "video": false,
+    "vote_average": 6.107,
+    "vote_count": 214
+  },
+  "request": {
+    "query": "Lassie",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wMQhw2BAXUATb59teXQSzgqzurh.jpg",
+        "genre_ids": [
+          10751,
+          12
+        ],
+        "id": 29918,
+        "original_language": "en",
+        "original_title": "Lassie",
+        "overview": "On their way to start a new life at a sheep farm in rural Virginia, the Turner family are halted by a wreck on the highway that has claimed the life of a truck driver. Spotting the trucker's now-abandoned collie on the side of the road, they take pity on the dog and adopt her. As the city family copes with the change to rural life, including a feud with a neighboring farm family who resent the city interlopers, the ever-loyal Lassie helps them adjust to their new surroundings.",
+        "popularity": 1.6114,
+        "poster_path": "/5Tz2rzFivQKmMBz5T8Cj7M7CdnI.jpg",
+        "release_date": "1994-07-22",
+        "title": "Lassie",
+        "video": false,
+        "vote_average": 6.107,
+        "vote_count": 214
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10751
+        ],
+        "id": 756656,
+        "original_language": "en",
+        "original_title": "The Story of Lassie",
+        "overview": "Documentary about canine superstar Lassie, combining film clips, still photographs, home movies, archival footage and on-camera interviews with many figures involved with the Lassie films or television series.",
+        "popularity": 0.2671,
+        "poster_path": "/7jB1zMCaMB4EgMY53jHSzEK4Lhz.jpg",
+        "release_date": "1994-08-14",
+        "title": "The Story of Lassie",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

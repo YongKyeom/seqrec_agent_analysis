@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:13.636488+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6F3S8eNVnAkUsllkCPpIZGKXxIE.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 20758,
+    "original_language": "en",
+    "original_title": "Father of the Bride",
+    "overview": "Proud father Stanley Banks remembers the day his daughter, Kay, got married. Starting when she announces her engagement through to the wedding itself, we learn of all the surprises and disasters along the way.",
+    "popularity": 1.5132,
+    "poster_path": "/sygyqqXq41SBZiYjY8nuQRAcuUv.jpg",
+    "release_date": "1950-05-18",
+    "title": "Father of the Bride",
+    "video": false,
+    "vote_average": 6.991,
+    "vote_count": 225
+  },
+  "request": {
+    "query": "Father of the Bride",
+    "year": 1950
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6F3S8eNVnAkUsllkCPpIZGKXxIE.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 20758,
+        "original_language": "en",
+        "original_title": "Father of the Bride",
+        "overview": "Proud father Stanley Banks remembers the day his daughter, Kay, got married. Starting when she announces her engagement through to the wedding itself, we learn of all the surprises and disasters along the way.",
+        "popularity": 1.5132,
+        "poster_path": "/sygyqqXq41SBZiYjY8nuQRAcuUv.jpg",
+        "release_date": "1950-05-18",
+        "title": "Father of the Bride",
+        "video": false,
+        "vote_average": 6.991,
+        "vote_count": 225
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

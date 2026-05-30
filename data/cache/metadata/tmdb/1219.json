@@ -1,0 +1,78 @@
+{
+  "fetched_at": "2026-03-10T14:19:46.603753+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/Sb2cLe2xW5OATkZZJBbGrB6qjl.jpg",
+    "genre_ids": [
+      12,
+      35,
+      10749,
+      16,
+      10751
+    ],
+    "id": 15789,
+    "original_language": "en",
+    "original_title": "A Goofy Movie",
+    "overview": "Goofy’s teenage son Max is desperate to impress his crush and fit in at school. After well-meaning but ignorant Goofy suddenly whisks him away on a cross-country road trip—messing up Max’s first date plans in the process—Goofy’s old-school parenting and Max’s desire for independence lead to a vacation of hilarious mishaps, as they both learn to understand and listen to eachother.",
+    "popularity": 3.6597,
+    "poster_path": "/bycmMhO3iIoEDzP768sUjq2RV4T.jpg",
+    "release_date": "1995-04-05",
+    "title": "A Goofy Movie",
+    "video": false,
+    "vote_average": 7.022,
+    "vote_count": 1884
+  },
+  "request": {
+    "query": "A Goofy Movie",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Sb2cLe2xW5OATkZZJBbGrB6qjl.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10749,
+          16,
+          10751
+        ],
+        "id": 15789,
+        "original_language": "en",
+        "original_title": "A Goofy Movie",
+        "overview": "Goofy’s teenage son Max is desperate to impress his crush and fit in at school. After well-meaning but ignorant Goofy suddenly whisks him away on a cross-country road trip—messing up Max’s first date plans in the process—Goofy’s old-school parenting and Max’s desire for independence lead to a vacation of hilarious mishaps, as they both learn to understand and listen to eachother.",
+        "popularity": 3.6597,
+        "poster_path": "/bycmMhO3iIoEDzP768sUjq2RV4T.jpg",
+        "release_date": "1995-04-05",
+        "title": "A Goofy Movie",
+        "video": false,
+        "vote_average": 7.022,
+        "vote_count": 1884
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pfJmUTqVf9rwzjY4bRLMzhX8eTe.jpg",
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 1273477,
+        "original_language": "en",
+        "original_title": "The Making of A Goofy Movie",
+        "overview": "Jenna von Oÿ takes viewers on a behind-the-scenes look at Disney's A Goofy Movie.",
+        "popularity": 0.7034,
+        "poster_path": "/wlZ8k32pfN2uhv591x7CwqC84C6.jpg",
+        "release_date": "1995-01-20",
+        "title": "The Making of A Goofy Movie",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

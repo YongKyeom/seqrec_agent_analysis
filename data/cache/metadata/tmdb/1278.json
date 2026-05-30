@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:20:20.270824+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gHuYLoBIOXug2azA5NYsXcaxsEm.jpg",
+    "genre_ids": [
+      18,
+      10402,
+      36
+    ],
+    "id": 16052,
+    "original_language": "en",
+    "original_title": "Selena",
+    "overview": "In this biographical drama, Selena Quintanilla is born into a musical Mexican-American family in Texas. Her father, Abraham, realizes that his young daughter is talented and begins performing with her at small venues. She finds success and falls for her guitarist, Chris Perez, who draws the ire of her father. Seeking mainstream stardom, Selena begins recording an English-language album which, tragically, she would never complete.",
+    "popularity": 2.013,
+    "poster_path": "/j8xX3yBAFOayfSaImgLZPnAcdWz.jpg",
+    "release_date": "1997-03-21",
+    "title": "Selena",
+    "video": false,
+    "vote_average": 7.692,
+    "vote_count": 1294
+  },
+  "request": {
+    "query": "Selena",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gHuYLoBIOXug2azA5NYsXcaxsEm.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          36
+        ],
+        "id": 16052,
+        "original_language": "en",
+        "original_title": "Selena",
+        "overview": "In this biographical drama, Selena Quintanilla is born into a musical Mexican-American family in Texas. Her father, Abraham, realizes that his young daughter is talented and begins performing with her at small venues. She finds success and falls for her guitarist, Chris Perez, who draws the ire of her father. Seeking mainstream stardom, Selena begins recording an English-language album which, tragically, she would never complete.",
+        "popularity": 2.013,
+        "poster_path": "/j8xX3yBAFOayfSaImgLZPnAcdWz.jpg",
+        "release_date": "1997-03-21",
+        "title": "Selena",
+        "video": false,
+        "vote_average": 7.692,
+        "vote_count": 1294
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 936873,
+        "original_language": "en",
+        "original_title": "Selena Remembered",
+        "overview": "A collection of moments and triumphs that helped Selena, and her band Selena y Los Dinos, into superstardom in North America.",
+        "popularity": 0.2263,
+        "poster_path": "/a6PkBlaeXEzGKFf8sVNIpSAuUWg.jpg",
+        "release_date": "1997-04-01",
+        "title": "Selena Remembered",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

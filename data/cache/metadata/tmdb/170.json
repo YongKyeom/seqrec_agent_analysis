@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:10.229764+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 11216,
+    "original_language": "it",
+    "original_title": "Nuovo Cinema Paradiso",
+    "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist.",
+    "popularity": 8.183,
+    "poster_path": "/gCI2AeMV4IHSewhJkzsur5MEp6R.jpg",
+    "release_date": "1988-11-17",
+    "title": "Cinema Paradiso",
+    "video": false,
+    "vote_average": 8.424,
+    "vote_count": 4750
+  },
+  "request": {
+    "query": "Cinema Paradiso",
+    "year": 1988
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 11216,
+        "original_language": "it",
+        "original_title": "Nuovo Cinema Paradiso",
+        "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist.",
+        "popularity": 8.183,
+        "poster_path": "/gCI2AeMV4IHSewhJkzsur5MEp6R.jpg",
+        "release_date": "1988-11-17",
+        "title": "Cinema Paradiso",
+        "video": false,
+        "vote_average": 8.424,
+        "vote_count": 4750
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

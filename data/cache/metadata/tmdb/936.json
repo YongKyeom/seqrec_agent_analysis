@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:16.193773+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qVKZwQyHbgh69EgJacEM4kiJ9lY.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 9450,
+    "original_language": "en",
+    "original_title": "Brassed Off",
+    "overview": "A Yorkshire coal mine is threatened with closure and the only hope is for the men to enter their Grimley Colliery Brass Band into a national competition. They believe they have no hope until Gloria appears carrying her Flugelhorn. At first mocked for being a woman, she soon becomes the only chance for the band to win.",
+    "popularity": 1.4766,
+    "poster_path": "/qS2cZYWn2jlQs4Ej5O42LVIANQB.jpg",
+    "release_date": "1996-11-01",
+    "title": "Brassed Off",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 291
+  },
+  "request": {
+    "query": "Brassed Off",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qVKZwQyHbgh69EgJacEM4kiJ9lY.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 9450,
+        "original_language": "en",
+        "original_title": "Brassed Off",
+        "overview": "A Yorkshire coal mine is threatened with closure and the only hope is for the men to enter their Grimley Colliery Brass Band into a national competition. They believe they have no hope until Gloria appears carrying her Flugelhorn. At first mocked for being a woman, she soon becomes the only chance for the band to win.",
+        "popularity": 1.4766,
+        "poster_path": "/qS2cZYWn2jlQs4Ej5O42LVIANQB.jpg",
+        "release_date": "1996-11-01",
+        "title": "Brassed Off",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 291
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

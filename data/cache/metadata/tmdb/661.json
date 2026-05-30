@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:43.630248+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/raYHhtIDyh3qDS6WdyRzeqjLyIK.jpg",
+    "genre_ids": [
+      37,
+      18,
+      53
+    ],
+    "id": 288,
+    "original_language": "en",
+    "original_title": "High Noon",
+    "overview": "Will Kane, the sheriff of a small town in New Mexico, learns a notorious outlaw he put in jail has been freed, and will be arriving on the noon train. Knowing the outlaw and his gang are coming to kill him, Kane is determined to stand his ground, so he attempts to gather a posse from among the local townspeople.",
+    "popularity": 3.5771,
+    "poster_path": "/qETSMQ4IXBSAS409Z9OL0ppXWTW.jpg",
+    "release_date": "1952-06-09",
+    "title": "High Noon",
+    "video": false,
+    "vote_average": 7.664,
+    "vote_count": 1546
+  },
+  "request": {
+    "query": "High Noon",
+    "year": 1952
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/raYHhtIDyh3qDS6WdyRzeqjLyIK.jpg",
+        "genre_ids": [
+          37,
+          18,
+          53
+        ],
+        "id": 288,
+        "original_language": "en",
+        "original_title": "High Noon",
+        "overview": "Will Kane, the sheriff of a small town in New Mexico, learns a notorious outlaw he put in jail has been freed, and will be arriving on the noon train. Knowing the outlaw and his gang are coming to kill him, Kane is determined to stand his ground, so he attempts to gather a posse from among the local townspeople.",
+        "popularity": 3.5771,
+        "poster_path": "/qETSMQ4IXBSAS409Z9OL0ppXWTW.jpg",
+        "release_date": "1952-06-09",
+        "title": "High Noon",
+        "video": false,
+        "vote_average": 7.664,
+        "vote_count": 1546
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:27.251070+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1e3nb2OYeLIXQ9yYdLb9NZVQmyv.jpg",
+    "genre_ids": [
+      18,
+      14,
+      10751
+    ],
+    "id": 25842,
+    "original_language": "en",
+    "original_title": "A Christmas Carol",
+    "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
+    "popularity": 1.0995,
+    "poster_path": "/cvr7x3CjBMsHv2GptR0tcFddMSa.jpg",
+    "release_date": "1938-12-16",
+    "title": "A Christmas Carol",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 150
+  },
+  "request": {
+    "query": "A Christmas Carol",
+    "year": 1938
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1e3nb2OYeLIXQ9yYdLb9NZVQmyv.jpg",
+        "genre_ids": [
+          18,
+          14,
+          10751
+        ],
+        "id": 25842,
+        "original_language": "en",
+        "original_title": "A Christmas Carol",
+        "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
+        "popularity": 1.0995,
+        "poster_path": "/cvr7x3CjBMsHv2GptR0tcFddMSa.jpg",
+        "release_date": "1938-12-16",
+        "title": "A Christmas Carol",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 150
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

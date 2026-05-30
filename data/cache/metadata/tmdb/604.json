@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:09.817447+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hmiC0MsI0PDd1TJXC62xyw0tX0s.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 3078,
+    "original_language": "en",
+    "original_title": "It Happened One Night",
+    "overview": "A runaway heiress makes a deal with the rogue reporter trailing her but the mismatched pair end up stuck with each other when their bus leaves them behind.",
+    "popularity": 3.4665,
+    "poster_path": "/2PNUGWAflH6UUumas0POMmokHlc.jpg",
+    "release_date": "1934-02-22",
+    "title": "It Happened One Night",
+    "video": false,
+    "vote_average": 7.814,
+    "vote_count": 1377
+  },
+  "request": {
+    "query": "It Happened One Night",
+    "year": 1934
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hmiC0MsI0PDd1TJXC62xyw0tX0s.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 3078,
+        "original_language": "en",
+        "original_title": "It Happened One Night",
+        "overview": "A runaway heiress makes a deal with the rogue reporter trailing her but the mismatched pair end up stuck with each other when their bus leaves them behind.",
+        "popularity": 3.4665,
+        "poster_path": "/2PNUGWAflH6UUumas0POMmokHlc.jpg",
+        "release_date": "1934-02-22",
+        "title": "It Happened One Night",
+        "video": false,
+        "vote_average": 7.814,
+        "vote_count": 1377
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

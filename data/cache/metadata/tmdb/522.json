@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:27.365742+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8kVPLOzuZ1G9EBYxcOrzaHbxCeC.jpg",
+    "genre_ids": [
+      80,
+      18,
+      35
+    ],
+    "id": 1554,
+    "original_language": "en",
+    "original_title": "Down by Law",
+    "overview": "A disc jockey, a pimp and an Italian tourist escape from jail in New Orleans.",
+    "popularity": 5.1373,
+    "poster_path": "/4IyxoUQ7BB5kcSd7gASe2dTyWu7.jpg",
+    "release_date": "1986-09-20",
+    "title": "Down by Law",
+    "video": false,
+    "vote_average": 7.341,
+    "vote_count": 825
+  },
+  "request": {
+    "query": "Down by Law",
+    "year": 1986
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8kVPLOzuZ1G9EBYxcOrzaHbxCeC.jpg",
+        "genre_ids": [
+          80,
+          18,
+          35
+        ],
+        "id": 1554,
+        "original_language": "en",
+        "original_title": "Down by Law",
+        "overview": "A disc jockey, a pimp and an Italian tourist escape from jail in New Orleans.",
+        "popularity": 5.1373,
+        "poster_path": "/4IyxoUQ7BB5kcSd7gASe2dTyWu7.jpg",
+        "release_date": "1986-09-20",
+        "title": "Down by Law",
+        "video": false,
+        "vote_average": 7.341,
+        "vote_count": 825
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

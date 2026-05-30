@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:46.883890+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/65d0MccsiRSPTVicregKQL8owoo.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 9603,
+    "original_language": "en",
+    "original_title": "Clueless",
+    "overview": "Shallow, rich and socially successful Cher is at the top of her Beverly Hills high school's pecking scale. Seeing herself as a matchmaker, Cher first coaxes two teachers into dating each other. Emboldened by her success, she decides to give hopelessly klutzy new student Tai a makeover. When Tai becomes more popular than she is, Cher realizes that her disapproving ex-stepbrother was right about how misguided she was -- and falls for him.",
+    "popularity": 11.9775,
+    "poster_path": "/8AwVTcgpTnmeOs4TdTWqcFDXEsA.jpg",
+    "release_date": "1995-07-19",
+    "title": "Clueless",
+    "video": false,
+    "vote_average": 7.254,
+    "vote_count": 4732
+  },
+  "request": {
+    "query": "Clueless",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/65d0MccsiRSPTVicregKQL8owoo.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 9603,
+        "original_language": "en",
+        "original_title": "Clueless",
+        "overview": "Shallow, rich and socially successful Cher is at the top of her Beverly Hills high school's pecking scale. Seeing herself as a matchmaker, Cher first coaxes two teachers into dating each other. Emboldened by her success, she decides to give hopelessly klutzy new student Tai a makeover. When Tai becomes more popular than she is, Cher realizes that her disapproving ex-stepbrother was right about how misguided she was -- and falls for him.",
+        "popularity": 11.9775,
+        "poster_path": "/8AwVTcgpTnmeOs4TdTWqcFDXEsA.jpg",
+        "release_date": "1995-07-19",
+        "title": "Clueless",
+        "video": false,
+        "vote_average": 7.254,
+        "vote_count": 4732
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,160 @@
+{
+  "created_at": "2026-03-10T16:22:10.577552+00:00",
+  "dataset": "ml-100k",
+  "fallback_examples": [
+    {
+      "canonical_title": "Shanghai Triad (Yao a yao yao dao waipo qiao)",
+      "internal_item_id": 6,
+      "movielens_movie_id": "6",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Postino, Il",
+      "internal_item_id": 14,
+      "movielens_movie_id": "14",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Crumb",
+      "internal_item_id": 32,
+      "movielens_movie_id": "32",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Nadja",
+      "internal_item_id": 37,
+      "movielens_movie_id": "37",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Dolores Claiborne",
+      "internal_item_id": 44,
+      "movielens_movie_id": "44",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "The Professional",
+      "internal_item_id": 55,
+      "movielens_movie_id": "55",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Priest",
+      "internal_item_id": 57,
+      "movielens_movie_id": "57",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Brother Minister: The Assassination of Malcolm X",
+      "internal_item_id": 75,
+      "movielens_movie_id": "75",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Robert A. Heinlein's The Puppet Masters",
+      "internal_item_id": 84,
+      "movielens_movie_id": "84",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Welcome to the Dollhouse",
+      "internal_item_id": 93,
+      "movielens_movie_id": "93",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Snow White and the Seven Dwarfs",
+      "internal_item_id": 99,
+      "movielens_movie_id": "99",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Horseman on the Roof, The (Hussard sur le toit, Le)",
+      "internal_item_id": 113,
+      "movielens_movie_id": "113",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "The Haunted World of Edward D. Wood Jr.",
+      "internal_item_id": 115,
+      "movielens_movie_id": "115",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Independence Day (ID4)",
+      "internal_item_id": 120,
+      "movielens_movie_id": "121",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Supercop",
+      "internal_item_id": 127,
+      "movielens_movie_id": "128",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "The Love Bug",
+      "internal_item_id": 138,
+      "movielens_movie_id": "139",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Monty Python's Life of Brian",
+      "internal_item_id": 153,
+      "movielens_movie_id": "154",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "The Return of the Pink Panther",
+      "internal_item_id": 162,
+      "movielens_movie_id": "163",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Monty Python and the Holy Grail",
+      "internal_item_id": 167,
+      "movielens_movie_id": "168",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    },
+    {
+      "canonical_title": "Army of Darkness",
+      "internal_item_id": 183,
+      "movielens_movie_id": "184",
+      "movielens_only": true,
+      "tmdb_status": "no_match"
+    }
+  ],
+  "provider": {
+    "tmdb_available": true
+  },
+  "summary": {
+    "fallback_items": 139,
+    "overview_coverage": 0.8969607116382505,
+    "poster_coverage": 0.8969607116382505,
+    "tmdb_enriched_items": 1210,
+    "total_items": 1349
+  },
+  "tmdb_status_counts": {
+    "matched": 1210,
+    "no_match": 139
+  }
+}

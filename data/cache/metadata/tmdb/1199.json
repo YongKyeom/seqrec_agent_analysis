@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:34.680786+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hEhOPX1NCke6ky7930NqNXZYuu1.jpg",
+    "genre_ids": [
+      35,
+      27
+    ],
+    "id": 21588,
+    "original_language": "it",
+    "original_title": "DellaMorte DellAmore",
+    "overview": "Francesco Dellamorte  is the groundskeeper at a cemetery where the dead just won’t stay dead—and it’s up to him to deal with those who come back to life with a hunger for human flesh. But Dellamorte’s job soon becomes much more complicated when he falls for an enigmatic young woman whose husband has recently died.",
+    "popularity": 4.4318,
+    "poster_path": "/cI5AV3jCuxmoQp0N7Z16SI2b7Xk.jpg",
+    "release_date": "1994-03-25",
+    "title": "Cemetery Man",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 564
+  },
+  "request": {
+    "query": "Cemetery Man (Dellamorte Dellamore)",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hEhOPX1NCke6ky7930NqNXZYuu1.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 21588,
+        "original_language": "it",
+        "original_title": "DellaMorte DellAmore",
+        "overview": "Francesco Dellamorte  is the groundskeeper at a cemetery where the dead just won’t stay dead—and it’s up to him to deal with those who come back to life with a hunger for human flesh. But Dellamorte’s job soon becomes much more complicated when he falls for an enigmatic young woman whose husband has recently died.",
+        "popularity": 4.4318,
+        "poster_path": "/cI5AV3jCuxmoQp0N7Z16SI2b7Xk.jpg",
+        "release_date": "1994-03-25",
+        "title": "Cemetery Man",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 564
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

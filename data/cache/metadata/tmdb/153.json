@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:59.499181+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6IFTmhNh9kmwd5ix53OdlSphPYl.jpg",
+    "genre_ids": [
+      35,
+      80
+    ],
+    "id": 623,
+    "original_language": "en",
+    "original_title": "A Fish Called Wanda",
+    "overview": "While a diamond advocate attempts to steal a collection of diamonds, troubles arise when he realises he’s not the only one after the collection.",
+    "popularity": 5.3423,
+    "poster_path": "/hkSGFNVfEEUXFCxRZDITFHVhUlu.jpg",
+    "release_date": "1988-07-15",
+    "title": "A Fish Called Wanda",
+    "video": false,
+    "vote_average": 7.208,
+    "vote_count": 2382
+  },
+  "request": {
+    "query": "A Fish Called Wanda",
+    "year": 1988
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6IFTmhNh9kmwd5ix53OdlSphPYl.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 623,
+        "original_language": "en",
+        "original_title": "A Fish Called Wanda",
+        "overview": "While a diamond advocate attempts to steal a collection of diamonds, troubles arise when he realises he’s not the only one after the collection.",
+        "popularity": 5.3423,
+        "poster_path": "/hkSGFNVfEEUXFCxRZDITFHVhUlu.jpg",
+        "release_date": "1988-07-15",
+        "title": "A Fish Called Wanda",
+        "video": false,
+        "vote_average": 7.208,
+        "vote_count": 2382
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

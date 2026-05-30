@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:17:59.027032+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      16,
+      12
+    ],
+    "id": 862,
+    "original_language": "en",
+    "original_title": "Toy Story",
+    "overview": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+    "popularity": 25.2903,
+    "poster_path": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+    "release_date": "1995-11-22",
+    "title": "Toy Story",
+    "video": false,
+    "vote_average": 7.971,
+    "vote_count": 19628
+  },
+  "request": {
+    "query": "Toy Story",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          16,
+          12
+        ],
+        "id": 862,
+        "original_language": "en",
+        "original_title": "Toy Story",
+        "overview": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+        "popularity": 25.2903,
+        "poster_path": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+        "release_date": "1995-11-22",
+        "title": "Toy Story",
+        "video": false,
+        "vote_average": 7.971,
+        "vote_count": 19628
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/k7vO3lOOkxZ88Bieu5UQLEBKZOl.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 711704,
+        "original_language": "en",
+        "original_title": "Making 'Toy Story'",
+        "overview": "Documentary of the making of the groundbreaking Disney/Pixar animated hit movie.",
+        "popularity": 1.3198,
+        "poster_path": "/s2vPOYtuOY3DMYTduRx0cOzDcWm.jpg",
+        "release_date": "1995-12-02",
+        "title": "Making 'Toy Story'",
+        "video": false,
+        "vote_average": 5.944,
+        "vote_count": 9
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

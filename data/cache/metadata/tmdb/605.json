@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:18:11.444712+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fQ93o3wVSIe0dXMLTVTBHoqWwew.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749,
+      10751
+    ],
+    "id": 909,
+    "original_language": "en",
+    "original_title": "Meet Me in St. Louis",
+    "overview": "A year in the life of a turn-of-the-century middle class family, leading up to the opening of the 1904 St. Louis World's Fair.",
+    "popularity": 5.892,
+    "poster_path": "/ekVeUvG81pidsv2LMtWf5yYcNbq.jpg",
+    "release_date": "1944-11-28",
+    "title": "Meet Me in St. Louis",
+    "video": false,
+    "vote_average": 7.006,
+    "vote_count": 422
+  },
+  "request": {
+    "query": "Meet Me in St. Louis",
+    "year": 1944
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fQ93o3wVSIe0dXMLTVTBHoqWwew.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749,
+          10751
+        ],
+        "id": 909,
+        "original_language": "en",
+        "original_title": "Meet Me in St. Louis",
+        "overview": "A year in the life of a turn-of-the-century middle class family, leading up to the opening of the 1904 St. Louis World's Fair.",
+        "popularity": 5.892,
+        "poster_path": "/ekVeUvG81pidsv2LMtWf5yYcNbq.jpg",
+        "release_date": "1944-11-28",
+        "title": "Meet Me in St. Louis",
+        "video": false,
+        "vote_average": 7.006,
+        "vote_count": 422
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

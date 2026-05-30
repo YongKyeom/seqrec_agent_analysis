@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:40.716205+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xyL8QHwMdWPdFYqe7Edu8N0F4Vx.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 20318,
+    "original_language": "en",
+    "original_title": "Mother Night",
+    "overview": "An American spy behind the lines during WWII serves as a Nazi propagandist, a role he cannot escape in his future life as he can never reveal his real role in the war.",
+    "popularity": 3.3285,
+    "poster_path": "/cJtOHLb96rcLjgLS4FM9fqEKcd6.jpg",
+    "release_date": "1996-11-01",
+    "title": "Mother Night",
+    "video": false,
+    "vote_average": 6.591,
+    "vote_count": 56
+  },
+  "request": {
+    "query": "Mother Night",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xyL8QHwMdWPdFYqe7Edu8N0F4Vx.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 20318,
+        "original_language": "en",
+        "original_title": "Mother Night",
+        "overview": "An American spy behind the lines during WWII serves as a Nazi propagandist, a role he cannot escape in his future life as he can never reveal his real role in the war.",
+        "popularity": 3.3285,
+        "poster_path": "/cJtOHLb96rcLjgLS4FM9fqEKcd6.jpg",
+        "release_date": "1996-11-01",
+        "title": "Mother Night",
+        "video": false,
+        "vote_average": 6.591,
+        "vote_count": 56
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

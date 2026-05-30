@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:18:12.379339+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oM5mMTGBqsmMJO3l5tkQdQ0Xujm.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751,
+      12
+    ],
+    "id": 10112,
+    "original_language": "en",
+    "original_title": "The Aristocats",
+    "overview": "When Madame Adelaide Bonfamille leaves her fortune to Duchess and her children—Bonfamille’s beloved family of cats—the butler plots to steal the money and kidnaps the legatees, leaving them out on a country road. All seems lost until the wily Thomas O’Malley Cat and his jazz-playing alley cats come to the aristocats’ rescue.",
+    "popularity": 8.722,
+    "poster_path": "/1BVOSmQUhphMgnTxnXyfQ9tL1Sc.jpg",
+    "release_date": "1970-12-24",
+    "title": "The Aristocats",
+    "video": false,
+    "vote_average": 7.294,
+    "vote_count": 5313
+  },
+  "request": {
+    "query": "The Aristocats",
+    "year": 1970
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oM5mMTGBqsmMJO3l5tkQdQ0Xujm.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751,
+          12
+        ],
+        "id": 10112,
+        "original_language": "en",
+        "original_title": "The Aristocats",
+        "overview": "When Madame Adelaide Bonfamille leaves her fortune to Duchess and her children—Bonfamille’s beloved family of cats—the butler plots to steal the money and kidnaps the legatees, leaving them out on a country road. All seems lost until the wily Thomas O’Malley Cat and his jazz-playing alley cats come to the aristocats’ rescue.",
+        "popularity": 8.722,
+        "poster_path": "/1BVOSmQUhphMgnTxnXyfQ9tL1Sc.jpg",
+        "release_date": "1970-12-24",
+        "title": "The Aristocats",
+        "video": false,
+        "vote_average": 7.294,
+        "vote_count": 5313
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

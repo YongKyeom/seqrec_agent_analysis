@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:25:02.187791+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/neVhDxYVsmMMSuhXpHMT3LMK9f.jpg",
+    "genre_ids": [
+      12,
+      14,
+      28,
+      35,
+      10751
+    ],
+    "id": 9593,
+    "original_language": "en",
+    "original_title": "Last Action Hero",
+    "overview": "After his father's death, a young boy finds solace in action movies featuring an indestructible cop. Given a magic ticket by a theater manager, he is transported into the film and teams up with the cop to stop a villain who escapes into the real world.",
+    "popularity": 4.482,
+    "poster_path": "/vkhEaWAv5j3qgrOGp3BgMeiYPKj.jpg",
+    "release_date": "1993-06-18",
+    "title": "Last Action Hero",
+    "video": false,
+    "vote_average": 6.469,
+    "vote_count": 2941
+  },
+  "request": {
+    "query": "Last Action Hero",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/neVhDxYVsmMMSuhXpHMT3LMK9f.jpg",
+        "genre_ids": [
+          12,
+          14,
+          28,
+          35,
+          10751
+        ],
+        "id": 9593,
+        "original_language": "en",
+        "original_title": "Last Action Hero",
+        "overview": "After his father's death, a young boy finds solace in action movies featuring an indestructible cop. Given a magic ticket by a theater manager, he is transported into the film and teams up with the cop to stop a villain who escapes into the real world.",
+        "popularity": 4.482,
+        "poster_path": "/vkhEaWAv5j3qgrOGp3BgMeiYPKj.jpg",
+        "release_date": "1993-06-18",
+        "title": "Last Action Hero",
+        "video": false,
+        "vote_average": 6.469,
+        "vote_count": 2941
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

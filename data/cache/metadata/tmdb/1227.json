@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:51.742262+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jCMX5qTsYKxCHYBywCH8vzATLfU.jpg",
+    "genre_ids": [
+      10749,
+      18,
+      35
+    ],
+    "id": 22279,
+    "original_language": "en",
+    "original_title": "An Awfully Big Adventure",
+    "overview": "Liverpool. 1947. Right after World War II, a star struck naive teenage girl joins a shabby theatre troupe in Liverpool. During a winter production of Peter Pan, the play quickly turns into a dark metaphor for youth as she becomes drawn into a web of sexual politics and intrigue and learns about the grown-up world of the theater.",
+    "popularity": 2.3408,
+    "poster_path": "/tfXBuRBMbyu9IF9KCFz3kXeWQDT.jpg",
+    "release_date": "1995-05-11",
+    "title": "An Awfully Big Adventure",
+    "video": false,
+    "vote_average": 6.541,
+    "vote_count": 68
+  },
+  "request": {
+    "query": "An Awfully Big Adventure",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jCMX5qTsYKxCHYBywCH8vzATLfU.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35
+        ],
+        "id": 22279,
+        "original_language": "en",
+        "original_title": "An Awfully Big Adventure",
+        "overview": "Liverpool. 1947. Right after World War II, a star struck naive teenage girl joins a shabby theatre troupe in Liverpool. During a winter production of Peter Pan, the play quickly turns into a dark metaphor for youth as she becomes drawn into a web of sexual politics and intrigue and learns about the grown-up world of the theater.",
+        "popularity": 2.3408,
+        "poster_path": "/tfXBuRBMbyu9IF9KCFz3kXeWQDT.jpg",
+        "release_date": "1995-05-11",
+        "title": "An Awfully Big Adventure",
+        "video": false,
+        "vote_average": 6.541,
+        "vote_count": 68
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

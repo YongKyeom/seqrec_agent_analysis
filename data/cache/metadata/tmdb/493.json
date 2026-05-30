@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:08.214831+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/b1bMEMtuiHBX23tfQU5ybNpakVf.jpg",
+    "genre_ids": [
+      35,
+      9648,
+      80
+    ],
+    "id": 3529,
+    "original_language": "en",
+    "original_title": "The Thin Man",
+    "overview": "A husband and wife detective team takes on the search for a missing inventor and almost get killed for their efforts.",
+    "popularity": 3.1113,
+    "poster_path": "/6cL89ok9t8xEKboOjOVga2W66jj.jpg",
+    "release_date": "1934-05-25",
+    "title": "The Thin Man",
+    "video": false,
+    "vote_average": 7.503,
+    "vote_count": 523
+  },
+  "request": {
+    "query": "The Thin Man",
+    "year": 1934
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b1bMEMtuiHBX23tfQU5ybNpakVf.jpg",
+        "genre_ids": [
+          35,
+          9648,
+          80
+        ],
+        "id": 3529,
+        "original_language": "en",
+        "original_title": "The Thin Man",
+        "overview": "A husband and wife detective team takes on the search for a missing inventor and almost get killed for their efforts.",
+        "popularity": 3.1113,
+        "poster_path": "/6cL89ok9t8xEKboOjOVga2W66jj.jpg",
+        "release_date": "1934-05-25",
+        "title": "The Thin Man",
+        "video": false,
+        "vote_average": 7.503,
+        "vote_count": 523
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

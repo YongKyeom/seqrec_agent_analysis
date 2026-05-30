@@ -1,0 +1,147 @@
+{
+  "fetched_at": "2026-03-10T14:20:55.387716+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9fPCWtf7qFGp5zmZkB1aGjqq8DU.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "id": 36434,
+    "original_language": "en",
+    "original_title": "Stag",
+    "overview": "An accidental death at a bachelor party spurs a night of shooting, kidnapping and murder in the host's home.",
+    "popularity": 0.9545,
+    "poster_path": "/kzy8BK7qN6HzOY79py1Dhvk7KLu.jpg",
+    "release_date": "1997-04-01",
+    "title": "Stag",
+    "video": false,
+    "vote_average": 4.8,
+    "vote_count": 16
+  },
+  "request": {
+    "query": "Stag",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9fPCWtf7qFGp5zmZkB1aGjqq8DU.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 36434,
+        "original_language": "en",
+        "original_title": "Stag",
+        "overview": "An accidental death at a bachelor party spurs a night of shooting, kidnapping and murder in the host's home.",
+        "popularity": 0.9545,
+        "poster_path": "/kzy8BK7qN6HzOY79py1Dhvk7KLu.jpg",
+        "release_date": "1997-04-01",
+        "title": "Stag",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lRtf46aFET4MAR5AEsVzN9HIC1e.jpg",
+        "genre_ids": [
+          18,
+          16,
+          27
+        ],
+        "id": 54818,
+        "original_language": "en",
+        "original_title": "Stage Fright",
+        "overview": "A vaudevillian's act involving the juggling of dogs is no longer a hit. He and his partner must face a brutal villain and assorted obstacles in order to secure their future.",
+        "popularity": 0.5328,
+        "poster_path": "/3NGktwg4IZgycJCMI24G8dWTwKA.jpg",
+        "release_date": "1997-11-19",
+        "title": "Stage Fright",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/osgS7IMbJy5mpN96OR0hOpdy3A7.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 815004,
+        "original_language": "it",
+        "original_title": "La bruttina stagionata",
+        "overview": "",
+        "popularity": 1.4197,
+        "poster_path": "/uBZ6y1kAGjsq2DwWAxqKzxQM6fR.jpg",
+        "release_date": "1997-11-12",
+        "title": "La bruttina stagionata",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1243888,
+        "original_language": "it",
+        "original_title": "Le stagioni dell'aquila",
+        "overview": "The story of Istituto Luce and it's newsreels, full of visual records of the social and political history of Italy under Mussolini's leadership.",
+        "popularity": 0.0839,
+        "poster_path": null,
+        "release_date": "1997-09-11",
+        "title": "Years of the Eagle",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4K2mgmVneXYuCmfjJb6k8iHGr46.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 64802,
+        "original_language": "en",
+        "original_title": "Love! Valour! Compassion!",
+        "overview": "A group of gay friends spend summer weekends together at a lakeside house in upstate New York. As the season progresses and secrets begin to surface, the complex relationships within the group are sometimes strained and sometimes strengthened.",
+        "popularity": 0.7121,
+        "poster_path": "/1IcLQpZZUPgevqj05xFbg40jTle.jpg",
+        "release_date": "1997-05-16",
+        "title": "Love! Valour! Compassion!",
+        "video": false,
+        "vote_average": 6.143,
+        "vote_count": 42
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8edMloIwppGDsJ4tqqhDfH9IOSN.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 54795,
+        "original_language": "en",
+        "original_title": "Keep the Aspidistra Flying",
+        "overview": "Gordon Comstock is a copywriter at an ad agency, and his girlfriend Rosemary is a designer. Gordon believes he is a genius, a marvelous poet and quits the ad agency, trying to live on his poems, but poverty soon comes to him.",
+        "popularity": 0.8836,
+        "poster_path": "/kOqZpuN5Q3F1GU6SFJjWnYd2uBo.jpg",
+        "release_date": "1997-11-20",
+        "title": "Keep the Aspidistra Flying",
+        "video": false,
+        "vote_average": 5.765,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

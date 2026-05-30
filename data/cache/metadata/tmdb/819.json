@@ -1,0 +1,109 @@
+{
+  "fetched_at": "2026-03-10T16:20:15.284564+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hpP2NfkfXN9K6WGOWKt8zRq87Xx.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "id": 11107,
+    "original_language": "en",
+    "original_title": "Eddie",
+    "overview": "Eddie is a New York limo driver and a fanatical follower of the New York Knicks professional basketball team. The team is struggling with a mediocre record when, in mid-season, \"Wild Bill\" Burgess, the new owner, as a public relations gimmick, stages an 'honorary coach' contest, which Eddie wins. The fans love it, so \"Wild Bill\" fires the coach and hires her. She takes the bunch of overpaid prima",
+    "popularity": 1.5861,
+    "poster_path": "/qIJ4PU6WifgRs8RpiN3LkNYjzlS.jpg",
+    "release_date": "1996-05-31",
+    "title": "Eddie",
+    "video": false,
+    "vote_average": 5.442,
+    "vote_count": 173
+  },
+  "request": {
+    "query": "Eddie",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hpP2NfkfXN9K6WGOWKt8zRq87Xx.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 11107,
+        "original_language": "en",
+        "original_title": "Eddie",
+        "overview": "Eddie is a New York limo driver and a fanatical follower of the New York Knicks professional basketball team. The team is struggling with a mediocre record when, in mid-season, \"Wild Bill\" Burgess, the new owner, as a public relations gimmick, stages an 'honorary coach' contest, which Eddie wins. The fans love it, so \"Wild Bill\" fires the coach and hires her. She takes the bunch of overpaid prima",
+        "popularity": 1.5861,
+        "poster_path": "/qIJ4PU6WifgRs8RpiN3LkNYjzlS.jpg",
+        "release_date": "1996-05-31",
+        "title": "Eddie",
+        "video": false,
+        "vote_average": 5.442,
+        "vote_count": 173
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 124857,
+        "original_language": "en",
+        "original_title": "Trojan Eddie",
+        "overview": "Trojan Eddie sells stolen goods for John Power, aging godfather of a local network of Irish gypsies, known as \"travelers.\" Having done time rather than inform on his partner in a failed burglary, Eddie now struggles to raise his two daughters alone. Power falls for and marries traveler girl Kathleen, but when she runs off with Power's nephew Dermot — and takes the $11,000 dowry with her — Eddie must track the couple down.",
+        "popularity": 7.9063,
+        "poster_path": "/vloeKuBqm81eZ7rj02fWWGZUl6R.jpg",
+        "release_date": "1996-09-09",
+        "title": "Trojan Eddie",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kaKROIzDDPQdfzspYeFXFb6tXe5.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 13588,
+        "original_language": "en",
+        "original_title": "Eddie Izzard: Definite Article",
+        "overview": "Eddie arrives on stage through a huge book which opens to reveal herself sitting at the top of a staircase. Then discusses Caesar dog food, 24 hour garages, Latin, and winds her way through James Bond gadgets, Einstein and Pavlov.",
+        "popularity": 0.2353,
+        "poster_path": "/1yG50ajC6EEEQq01Y96SkXIqILy.jpg",
+        "release_date": "1996-10-21",
+        "title": "Eddie Izzard: Definite Article",
+        "video": false,
+        "vote_average": 7.7,
+        "vote_count": 40
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6hlMzwOBaAmtlqUTZHoAaDlk9AF.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 131222,
+        "original_language": "en",
+        "original_title": "Je Suis A Stand-Up: Eddie Izzard Abroad",
+        "overview": "BBC2 documentary of Eddie Izzard's first foray into world touring. Beginning in her \"hometown\" of Eastbourne and and culminating in her month long show in the East village of New York, Izzard travels to Paris (her first, unsuccessful French language show,) Copenhagen, Reykjavik, and Stockholm.",
+        "popularity": 5.1004,
+        "poster_path": "/wRfeDAjViMyf1skPYcsXkhMVsYd.jpg",
+        "release_date": "1996-12-06",
+        "title": "Je Suis A Stand-Up: Eddie Izzard Abroad",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

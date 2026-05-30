@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:23:25.880875+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fUYxUbxnDH5r6vLc6eqkHhPltYv.jpg",
+    "genre_ids": [
+      28,
+      36,
+      10749,
+      10752
+    ],
+    "id": 9361,
+    "original_language": "en",
+    "original_title": "The Last of the Mohicans",
+    "overview": "In war-torn colonial America, in the midst of a bloody battle between British, the French and Native American allies, the aristocratic daughter of a British Colonel and her party are captured by a group of Huron warriors. Fortunately, a group of three Mohican trappers comes to their rescue.",
+    "popularity": 6.363,
+    "poster_path": "/qzJMPWRtZveBkxXOv3ucWhoJuyj.jpg",
+    "release_date": "1992-08-26",
+    "title": "The Last of the Mohicans",
+    "video": false,
+    "vote_average": 7.384,
+    "vote_count": 3353
+  },
+  "request": {
+    "query": "The Last of the Mohicans",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fUYxUbxnDH5r6vLc6eqkHhPltYv.jpg",
+        "genre_ids": [
+          28,
+          36,
+          10749,
+          10752
+        ],
+        "id": 9361,
+        "original_language": "en",
+        "original_title": "The Last of the Mohicans",
+        "overview": "In war-torn colonial America, in the midst of a bloody battle between British, the French and Native American allies, the aristocratic daughter of a British Colonel and her party are captured by a group of Huron warriors. Fortunately, a group of three Mohican trappers comes to their rescue.",
+        "popularity": 6.363,
+        "poster_path": "/qzJMPWRtZveBkxXOv3ucWhoJuyj.jpg",
+        "release_date": "1992-08-26",
+        "title": "The Last of the Mohicans",
+        "video": false,
+        "vote_average": 7.384,
+        "vote_count": 3353
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

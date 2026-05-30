@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:37.045840+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/v3sRVoYfBNUAwAXQgEOa5CL3aeI.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 30346,
+    "original_language": "en",
+    "original_title": "The Body Snatcher",
+    "overview": "Edinburgh, 1831. Among those who undertake the illegal trade of grave robbery is Gray, ostensibly a cab driver. Formerly a medical student convicted of grave robbery, Gray holds a grudge against Dr. MacFarlane who had escaped detection and punishment.",
+    "popularity": 0.9247,
+    "poster_path": "/1dOCP2ahMVlA95SivxhEdVvcXZE.jpg",
+    "release_date": "1945-05-25",
+    "title": "The Body Snatcher",
+    "video": false,
+    "vote_average": 6.975,
+    "vote_count": 199
+  },
+  "request": {
+    "query": "The Body Snatcher",
+    "year": 1945
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v3sRVoYfBNUAwAXQgEOa5CL3aeI.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 30346,
+        "original_language": "en",
+        "original_title": "The Body Snatcher",
+        "overview": "Edinburgh, 1831. Among those who undertake the illegal trade of grave robbery is Gray, ostensibly a cab driver. Formerly a medical student convicted of grave robbery, Gray holds a grudge against Dr. MacFarlane who had escaped detection and punishment.",
+        "popularity": 0.9247,
+        "poster_path": "/1dOCP2ahMVlA95SivxhEdVvcXZE.jpg",
+        "release_date": "1945-05-25",
+        "title": "The Body Snatcher",
+        "video": false,
+        "vote_average": 6.975,
+        "vote_count": 199
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

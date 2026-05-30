@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:24:29.756859+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 4995,
+    "original_language": "en",
+    "original_title": "Boogie Nights",
+    "overview": "Set in 1977, back when sex was safe, pleasure was a business and business was booming, idealistic porn producer Jack Horner aspires to elevate his craft to an art form. Horner discovers Eddie Adams, a hot young talent working as a busboy in a nightclub, and welcomes him into the extended family of movie-makers, misfits and hangers-on that are always around. Adams' rise from nobody to a celebrity adult entertainer is meteoric, and soon the whole world seems to know his porn alter ego, \"Dirk Diggler\". Now, when disco and drugs are in vogue, fashion is in flux and the party never seems to stop, Adams' dreams of turning sex into stardom are about to collide with cold, hard reality.",
+    "popularity": 14.6074,
+    "poster_path": "/wnE24UPCPQsQnbBOu4zVE2qaDNm.jpg",
+    "release_date": "1997-10-10",
+    "title": "Boogie Nights",
+    "video": false,
+    "vote_average": 7.628,
+    "vote_count": 3489
+  },
+  "request": {
+    "query": "Boogie Nights",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 4995,
+        "original_language": "en",
+        "original_title": "Boogie Nights",
+        "overview": "Set in 1977, back when sex was safe, pleasure was a business and business was booming, idealistic porn producer Jack Horner aspires to elevate his craft to an art form. Horner discovers Eddie Adams, a hot young talent working as a busboy in a nightclub, and welcomes him into the extended family of movie-makers, misfits and hangers-on that are always around. Adams' rise from nobody to a celebrity adult entertainer is meteoric, and soon the whole world seems to know his porn alter ego, \"Dirk Diggler\". Now, when disco and drugs are in vogue, fashion is in flux and the party never seems to stop, Adams' dreams of turning sex into stardom are about to collide with cold, hard reality.",
+        "popularity": 14.6074,
+        "poster_path": "/wnE24UPCPQsQnbBOu4zVE2qaDNm.jpg",
+        "release_date": "1997-10-10",
+        "title": "Boogie Nights",
+        "video": false,
+        "vote_average": 7.628,
+        "vote_count": 3489
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:17.905106+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/84E96lyR81OvUjCimcrfuzn9er5.jpg",
+    "genre_ids": [
+      99,
+      10402
+    ],
+    "id": 11314,
+    "original_language": "en",
+    "original_title": "Koyaanisqatsi",
+    "overview": "Takes us to locations all around the US and shows us the heavy toll that modern technology is having on humans and the earth. The visual tone poem contains neither dialogue nor a vocalized narration: its tone is set by the juxtaposition of images and the exceptional music by Philip Glass.",
+    "popularity": 8.4645,
+    "poster_path": "/6zCNciRcob8lwuydVXgq0esla8L.jpg",
+    "release_date": "1983-04-27",
+    "title": "Koyaanisqatsi",
+    "video": false,
+    "vote_average": 7.878,
+    "vote_count": 760
+  },
+  "request": {
+    "query": "Koyaanisqatsi",
+    "year": 1983
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/84E96lyR81OvUjCimcrfuzn9er5.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 11314,
+        "original_language": "en",
+        "original_title": "Koyaanisqatsi",
+        "overview": "Takes us to locations all around the US and shows us the heavy toll that modern technology is having on humans and the earth. The visual tone poem contains neither dialogue nor a vocalized narration: its tone is set by the juxtaposition of images and the exceptional music by Philip Glass.",
+        "popularity": 8.4645,
+        "poster_path": "/6zCNciRcob8lwuydVXgq0esla8L.jpg",
+        "release_date": "1983-04-27",
+        "title": "Koyaanisqatsi",
+        "video": false,
+        "vote_average": 7.878,
+        "vote_count": 760
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

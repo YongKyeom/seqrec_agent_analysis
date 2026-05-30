@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:18:19.197104+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pI4l6pRclnUWUSE1YGbLghvymCc.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 39940,
+    "original_language": "en",
+    "original_title": "Picnic",
+    "overview": "Labor Day in a small Kansas farm town. Hal, a burly and resolute drifter, jumps off a dusty freight train car with the purpose of visiting Alan, a former college classmate and son of the richest man in town.",
+    "popularity": 3.6767,
+    "poster_path": "/aKCSA9JUp9JkztAjzODPTrtZmzC.jpg",
+    "release_date": "1955-11-18",
+    "title": "Picnic",
+    "video": false,
+    "vote_average": 6.3,
+    "vote_count": 107
+  },
+  "request": {
+    "query": "Picnic",
+    "year": 1955
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pI4l6pRclnUWUSE1YGbLghvymCc.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 39940,
+        "original_language": "en",
+        "original_title": "Picnic",
+        "overview": "Labor Day in a small Kansas farm town. Hal, a burly and resolute drifter, jumps off a dusty freight train car with the purpose of visiting Alan, a former college classmate and son of the richest man in town.",
+        "popularity": 3.6767,
+        "poster_path": "/aKCSA9JUp9JkztAjzODPTrtZmzC.jpg",
+        "release_date": "1955-11-18",
+        "title": "Picnic",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 107
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lm1TAnNJ1ljp2Od2DU0ZnJb2FwC.jpg",
+        "genre_ids": [
+          16,
+          35
+        ],
+        "id": 76008,
+        "original_language": "en",
+        "original_title": "Pup on a Picnic",
+        "overview": "Spike is taking his son on a picnic. Jerry keeps hiding in the basket, so Tom keeps disrupting the picnic while chasing him.",
+        "popularity": 0.5098,
+        "poster_path": "/ra7vfY189lE1wD7UfirRz6Ab7ti.jpg",
+        "release_date": "1955-04-30",
+        "title": "Pup on a Picnic",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 31
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

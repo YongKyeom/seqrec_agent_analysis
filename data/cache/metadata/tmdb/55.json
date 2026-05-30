@@ -1,0 +1,56 @@
+{
+  "fetched_at": "2026-03-10T14:26:45.624237+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Professional",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jRJrQ72VLyEnVsvwfep8Xjlvu8c.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 101,
+        "original_language": "fr",
+        "original_title": "Léon",
+        "overview": "Léon, the top hit man in New York, has earned a rep as an effective \"cleaner\". But when his next-door neighbors are wiped out by a loose-cannon DEA agent, he becomes the unwilling custodian of 12-year-old Mathilda. Before long, Mathilda's thoughts turn to revenge, and she considers following in Léon's footsteps.",
+        "popularity": 25.089,
+        "poster_path": "/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg",
+        "release_date": "1994-09-14",
+        "title": "Léon: The Professional",
+        "video": false,
+        "vote_average": 8.295,
+        "vote_count": 15855
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yH36l9jTeeY69clGiPgtORQRZnG.jpg",
+        "genre_ids": [
+          80,
+          16,
+          28
+        ],
+        "id": 17922,
+        "original_language": "ja",
+        "original_title": "ゴルゴ13",
+        "overview": "Indestructible to his enemies and irresistible to women, the professional assassin codenamed Golgo 13 is shrouded in mystery and anonymity. If you're on his hit list, you're already dead. Always hired on his reputation alone, Golgo never breaks a contract. Can he survive the combined forces of the FBI, CIA, the Pentagon and the U.S. Army? Has the nameless agent finally met his match against the superhuman powers of the Snake and the twin evils of the psychopathic mercenaries, Gold and Silver?",
+        "popularity": 2.0505,
+        "poster_path": "/nOTFmar2FyhDEDFNIMQL97K5Pcg.jpg",
+        "release_date": "1983-05-28",
+        "title": "Golgo 13: The Professional",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 81
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

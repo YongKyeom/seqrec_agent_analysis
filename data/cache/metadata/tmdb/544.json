@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:41.286460+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/J4l8AvrK8ByAjnoKposMLh3ubL.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 400,
+    "original_language": "en",
+    "original_title": "Things to Do in Denver When You're Dead",
+    "overview": "Five different criminals face imminent death after botching a job quite badly.",
+    "popularity": 2.6217,
+    "poster_path": "/3LxYzYybOVpnw0juCSlNL5cj8NK.jpg",
+    "release_date": "1995-12-01",
+    "title": "Things to Do in Denver When You're Dead",
+    "video": false,
+    "vote_average": 6.45,
+    "vote_count": 420
+  },
+  "request": {
+    "query": "Things to Do in Denver when You're Dead",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/J4l8AvrK8ByAjnoKposMLh3ubL.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 400,
+        "original_language": "en",
+        "original_title": "Things to Do in Denver When You're Dead",
+        "overview": "Five different criminals face imminent death after botching a job quite badly.",
+        "popularity": 2.6217,
+        "poster_path": "/3LxYzYybOVpnw0juCSlNL5cj8NK.jpg",
+        "release_date": "1995-12-01",
+        "title": "Things to Do in Denver When You're Dead",
+        "video": false,
+        "vote_average": 6.45,
+        "vote_count": 420
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

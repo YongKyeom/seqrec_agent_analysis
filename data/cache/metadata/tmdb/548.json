@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:26:43.538298+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/leuav0ikW74sCZyuthKyvcKYVMP.jpg",
+    "genre_ids": [
+      10751,
+      14,
+      12,
+      35
+    ],
+    "id": 27793,
+    "original_language": "de",
+    "original_title": "Die unendliche Geschichte III - Rettung aus Phantásien",
+    "overview": "A young boy must restore order when a group of bullies steal the magical book that acts as a portal between Earth and the imaginary world of Fantasia.",
+    "popularity": 3.9484,
+    "poster_path": "/o75HHfr23sgeqIeUPwjKY0V9Ppi.jpg",
+    "release_date": "1994-10-26",
+    "title": "The NeverEnding Story III",
+    "video": false,
+    "vote_average": 4.482,
+    "vote_count": 420
+  },
+  "request": {
+    "query": "The NeverEnding Story III",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/leuav0ikW74sCZyuthKyvcKYVMP.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          12,
+          35
+        ],
+        "id": 27793,
+        "original_language": "de",
+        "original_title": "Die unendliche Geschichte III - Rettung aus Phantásien",
+        "overview": "A young boy must restore order when a group of bullies steal the magical book that acts as a portal between Earth and the imaginary world of Fantasia.",
+        "popularity": 3.9484,
+        "poster_path": "/o75HHfr23sgeqIeUPwjKY0V9Ppi.jpg",
+        "release_date": "1994-10-26",
+        "title": "The NeverEnding Story III",
+        "video": false,
+        "vote_average": 4.482,
+        "vote_count": 420
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

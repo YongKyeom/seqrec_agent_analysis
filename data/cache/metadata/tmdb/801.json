@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:05.079251+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/z25QroFHstdSqVuQfeGqpLu49DK.jpg",
+    "genre_ids": [
+      10751,
+      35
+    ],
+    "id": 46094,
+    "original_language": "en",
+    "original_title": "The Air Up There",
+    "overview": "Jimmy Dolan is a college basketball coach who wants a big promotion. To get it, he needs to make a dramatic find. He ends up deep in Africa, hoping to recruit Saleh, a huge basketball prodigy Jimmy glimpsed in a home movie. But Saleh is the chief's son and has responsibilities at home, since the tribe's land is threatened by a mining company with its own hotshot basketball team.",
+    "popularity": 1.1786,
+    "poster_path": "/lY1yhtg0DRaMTzclYCXo0sP1kAV.jpg",
+    "release_date": "1994-01-07",
+    "title": "The Air Up There",
+    "video": false,
+    "vote_average": 6.171,
+    "vote_count": 162
+  },
+  "request": {
+    "query": "The Air Up There",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z25QroFHstdSqVuQfeGqpLu49DK.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 46094,
+        "original_language": "en",
+        "original_title": "The Air Up There",
+        "overview": "Jimmy Dolan is a college basketball coach who wants a big promotion. To get it, he needs to make a dramatic find. He ends up deep in Africa, hoping to recruit Saleh, a huge basketball prodigy Jimmy glimpsed in a home movie. But Saleh is the chief's son and has responsibilities at home, since the tribe's land is threatened by a mining company with its own hotshot basketball team.",
+        "popularity": 1.1786,
+        "poster_path": "/lY1yhtg0DRaMTzclYCXo0sP1kAV.jpg",
+        "release_date": "1994-01-07",
+        "title": "The Air Up There",
+        "video": false,
+        "vote_average": 6.171,
+        "vote_count": 162
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

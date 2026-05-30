@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:31.362015+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vb6JwkHIcKiVvYrUFzuZbN7nUqN.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 3595,
+    "original_language": "en",
+    "original_title": "Ransom",
+    "overview": "When a rich man's son is kidnapped, he cooperates with the police at first but then tries a unique tactic against the criminals.",
+    "popularity": 3.6734,
+    "poster_path": "/4nmOA5ZOY2VlHzwSlKY03sF2JUz.jpg",
+    "release_date": "1996-11-08",
+    "title": "Ransom",
+    "video": false,
+    "vote_average": 6.668,
+    "vote_count": 2025
+  },
+  "request": {
+    "query": "Ransom",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vb6JwkHIcKiVvYrUFzuZbN7nUqN.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 3595,
+        "original_language": "en",
+        "original_title": "Ransom",
+        "overview": "When a rich man's son is kidnapped, he cooperates with the police at first but then tries a unique tactic against the criminals.",
+        "popularity": 3.6734,
+        "poster_path": "/4nmOA5ZOY2VlHzwSlKY03sF2JUz.jpg",
+        "release_date": "1996-11-08",
+        "title": "Ransom",
+        "video": false,
+        "vote_average": 6.668,
+        "vote_count": 2025
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

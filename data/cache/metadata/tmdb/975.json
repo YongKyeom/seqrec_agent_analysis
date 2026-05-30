@@ -1,0 +1,346 @@
+{
+  "fetched_at": "2026-03-10T16:21:38.033472+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vqycIvfLRFtdiCAvOmGX9iP7mAE.jpg",
+    "genre_ids": [
+      53
+    ],
+    "id": 10543,
+    "original_language": "en",
+    "original_title": "Fear",
+    "overview": "Nicole Walker always dreamed of being swept away by someone special — someone strong, sexy and sensitive who would care for her more than anything else in the world. David is all that and more: a modern-day knight who charms and seduces her, body and soul. But her perfect boyfriend is not all he seems to be. His sweet facade masks a savage, dark side that will soon transform Nicole's dream into a nightmare.",
+    "popularity": 9.9024,
+    "poster_path": "/ut8snuINzOibbKnvpTnsGWQr4Nl.jpg",
+    "release_date": "1996-04-12",
+    "title": "Fear",
+    "video": false,
+    "vote_average": 6.558,
+    "vote_count": 980
+  },
+  "request": {
+    "query": "Fear",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vqycIvfLRFtdiCAvOmGX9iP7mAE.jpg",
+        "genre_ids": [
+          53
+        ],
+        "id": 10543,
+        "original_language": "en",
+        "original_title": "Fear",
+        "overview": "Nicole Walker always dreamed of being swept away by someone special — someone strong, sexy and sensitive who would care for her more than anything else in the world. David is all that and more: a modern-day knight who charms and seduces her, body and soul. But her perfect boyfriend is not all he seems to be. His sweet facade masks a savage, dark side that will soon transform Nicole's dream into a nightmare.",
+        "popularity": 9.9024,
+        "poster_path": "/ut8snuINzOibbKnvpTnsGWQr4Nl.jpg",
+        "release_date": "1996-04-12",
+        "title": "Fear",
+        "video": false,
+        "vote_average": 6.558,
+        "vote_count": 980
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8j70OIZzpxuAB8dsjxhsqLmTuhW.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 15097,
+        "original_language": "fr",
+        "original_title": "La Cité de la peur",
+        "overview": "A second-class horror movie has to be shown at Cannes Film Festival, but, before each screening, the projectionist is killed by a mysterious fellow, with hammer and sickle, just as it happens in the film to be shown.",
+        "popularity": 6.7466,
+        "poster_path": "/7RFbGblTn679rjPo88MPSbtbJx9.jpg",
+        "release_date": "1994-03-09",
+        "title": "Fear City: A Family-Style Comedy",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 1328
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dZM71rHXh3Oo3WZlw8YpMMsoVB5.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648,
+          53
+        ],
+        "id": 1592,
+        "original_language": "en",
+        "original_title": "Primal Fear",
+        "overview": "Defense attorney Martin Vail takes on jobs for money and prestige rather than any sense of the greater good. His latest case involves an altar boy, accused of brutally murdering the archbishop of Chicago. Vail finds himself up against his ex-pupil and ex-lover, but as the case progresses and the Church's dark secrets are revealed, Vail finds that what appeared a simple case takes on a darker, more dangerous aspect.",
+        "popularity": 10.7571,
+        "poster_path": "/qJf2TzE8nRTFbFMPJNW6c8mI0KU.jpg",
+        "release_date": "1996-03-06",
+        "title": "Primal Fear",
+        "video": false,
+        "vote_average": 7.656,
+        "vote_count": 3799
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27
+        ],
+        "id": 487210,
+        "original_language": "es",
+        "original_title": "Miedo Silencioso",
+        "overview": "",
+        "popularity": 0.0614,
+        "poster_path": null,
+        "release_date": "1996-07-31",
+        "title": "Silent Fear",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 451907,
+        "original_language": "ja",
+        "original_title": "トイレの花子さん　恐怖校舎",
+        "overview": "First-year junior high students Mai and Miyuki naturally huddle together during their transitional year from classmates of elementary school. Once in their more metropolitan junior high school, however, they are soon introduced to a wider and more exciting exposure to the world.  On the positive side, this includes independent ventures into the more culturally notorious elements of Tokyo such as Harajuku with slightly drunken upperclassmen. Unfortunately it also involves being thoroughly initiated into their new school's rumored history of an omen-filled death three years prior on the school's rooftop and stories of hauntings by the ghost of a young girl.",
+        "popularity": 1.5558,
+        "poster_path": "/i1pm1yT0LdeUI7PYZnHdtN0p7pv.jpg",
+        "release_date": "1996-04-12",
+        "title": "Toilet Hanako-san: School of Fear",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7eGGOnJNuoubKj2atB0yPhS7fF4.jpg",
+        "genre_ids": [
+          28,
+          878,
+          53
+        ],
+        "id": 55687,
+        "original_language": "en",
+        "original_title": "Adrenalin: Fear the Rush",
+        "overview": "In a not-too-distant future, a lethal virus sweeps across Europe, prompting the creation of quarantine refugee camps in the United States. Police officers Delon and Lemieux learn of a grisly murder in the Boston camp and team up to investigate. Suspecting the ruthless killer is infected with the virus, the pair have just hours to stop him before he becomes contagious and infects the entire population.",
+        "popularity": 2.5487,
+        "poster_path": "/azeZdo0MfO3ZcDa0GzgAC7zVP5m.jpg",
+        "release_date": "1996-11-29",
+        "title": "Adrenalin: Fear the Rush",
+        "video": false,
+        "vote_average": 4.539,
+        "vote_count": 77
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 288273,
+        "original_language": "en",
+        "original_title": "The Conspiracy of Fear",
+        "overview": "The shocking, tragic death of his father propels Chris King into a nightmare. Running for his life, Chris fights off street thugs, a homicidal psychopath, and the CIA. He teams up with a beautiful but rough petty thief to uncover why he has become the hunted. Together, they discover that a valuable piece of information his father left behind is worth killing for-they just have to stay alive to find it.",
+        "popularity": 0.5843,
+        "poster_path": "/dXCF3et7229pSfoyIt14ouAhWjj.jpg",
+        "release_date": "1996-01-01",
+        "title": "The Conspiracy of Fear",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 259941,
+        "original_language": "en",
+        "original_title": "Stand Against Fear",
+        "overview": "A popular high school cheerleader finds herself under attack from school officials and friends when she accuses two star football players of sexually molesting her and another cheerleader.",
+        "popularity": 10.9361,
+        "poster_path": "/3FZFApiYnFSQGuu0QGDGu2va2Bu.jpg",
+        "release_date": "1996-12-06",
+        "title": "Stand Against Fear",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/98JGGMD6JBqoP8P49JEvgfFtlwX.jpg",
+        "genre_ids": [
+          10770,
+          27
+        ],
+        "id": 245367,
+        "original_language": "en",
+        "original_title": "Summer of Fear",
+        "overview": "The presence of a malicious stranger threatens to destroy the peace and harmony of a vacationing executive's family life.",
+        "popularity": 0.3882,
+        "poster_path": "/lKAqldjy73MkXYrybqa1IOvU84p.jpg",
+        "release_date": "1996-04-03",
+        "title": "Summer of Fear",
+        "video": false,
+        "vote_average": 4.4,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 367695,
+        "original_language": "en",
+        "original_title": "Dr. Jekyll and Mr. Hyde: A Legacy of Fear",
+        "overview": "TV-Movie: Thriller",
+        "popularity": 0.0687,
+        "poster_path": null,
+        "release_date": "1996-03-02",
+        "title": "Dr. Jekyll and Mr. Hyde: A Legacy of Fear",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1615174,
+        "original_language": "en",
+        "original_title": "Aladdin's Arabian Adventures: Fearless Friends",
+        "overview": "Much Abu About Something finds the citizens of Ziggerock frightened by the thunder lizard, Tyrannosaurus Rex! Aladdin and his friends come to help, but only Abu holds the power to liberate the city! In The Day The Bird Stood Still , Abis Mal concocts a curse that will turn the Sultan into stone! But when Iago falls victim to the curse, will he sacrifice Genie to save his own tail?",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1996-04-09",
+        "title": "Aladdin's Arabian Adventures: Fearless Friends",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 132797,
+        "original_language": "en",
+        "original_title": "Fear Itself:  The Bread of Circuses",
+        "overview": "Videos of songs by aspiring metal band in Gettysburg, PA.  Interviews with band members regarding band history, song writing, fan commentary, and some live footage clips.  Circa 1996.",
+        "popularity": 0.0261,
+        "poster_path": null,
+        "release_date": "1996-01-31",
+        "title": "Fear Itself:  The Bread of Circuses",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 26739,
+        "original_language": "en",
+        "original_title": "Inside Burma: Land of Fear",
+        "overview": "“On the surface, everything appears serene... But Burma is also a secret country, isolated for the past 34 years since a brutal dictatorship seized power, the assault on its people all but forgotten. To tell their story, we had to go undercover. What we found was a land of fear.”",
+        "popularity": 0.1355,
+        "poster_path": null,
+        "release_date": "1996-05-14",
+        "title": "Inside Burma: Land of Fear",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770,
+          35
+        ],
+        "id": 1643241,
+        "original_language": "en",
+        "original_title": "The Fear",
+        "overview": "The film tells with light humor the devastating effect that fear instilled by a dictatorial regime has on a person, how it clouds and shuts down the mind, and ultimately destroys the personality.",
+        "popularity": 0.0239,
+        "poster_path": "/dBOVuHEJouDfTDy2vchCQoeXF3a.jpg",
+        "release_date": "1996-07-19",
+        "title": "შიში",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 474066,
+        "original_language": "en",
+        "original_title": "What Do You Fear?",
+        "overview": "A dog and two cats in France living, naturally.",
+        "popularity": 0.0143,
+        "poster_path": "/qUQTLgbo163CfIcaUqtXuMjMDyj.jpg",
+        "release_date": "1996-01-01",
+        "title": "What Do You Fear?",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+        "genre_ids": [
+          9648,
+          10749,
+          53
+        ],
+        "id": 426,
+        "original_language": "en",
+        "original_title": "Vertigo",
+        "overview": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
+        "popularity": 10.1531,
+        "poster_path": "/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+        "release_date": "1958-05-09",
+        "title": "Vertigo",
+        "video": false,
+        "vote_average": 8.146,
+        "vote_count": 6241
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qYsTf39gTBoE0dDwDU0clDhaNnh.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 28126,
+        "original_language": "en",
+        "original_title": "Fugitive Rage",
+        "overview": "Tara McCormick is sent to prison for the attempted murder of a local drug lord named Tommy Stompanato. Inside, she befriends Josie and is approached by a government agent to finish the job she started in exchange for her freedom.",
+        "popularity": 0.3994,
+        "poster_path": "/4hmwjp3tHruxE3Xi98FuMGCLiVw.jpg",
+        "release_date": "1996-11-19",
+        "title": "Fugitive Rage",
+        "video": false,
+        "vote_average": 2.286,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 17
+  },
+  "status": "matched"
+}

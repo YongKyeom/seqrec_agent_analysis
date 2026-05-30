@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:35.350318+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ns6V1elw5gDg1ouDDDjy5HsHM6z.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 54405,
+    "original_language": "en",
+    "original_title": "Hear My Song",
+    "overview": "Singer Josef Locke fled to Ireland 25 years ago to escape the clutches of the tax man and police Chief Jim Abbott. What he also left behind was the love of his life Cathleen Doyle. Now, Micky O’Neill is desperate to save both his ailing Liverpool nightclub ‘Heartly’s’ and his failing relationship with the beautiful Nancy, Cathleen’s daughter. The solution? Book the infamous Josef Locke.",
+    "popularity": 0.5609,
+    "poster_path": "/xD8hh10Atodan4tzYg3K2QFCrJ1.jpg",
+    "release_date": "1991-12-27",
+    "title": "Hear My Song",
+    "video": false,
+    "vote_average": 5.8,
+    "vote_count": 31
+  },
+  "request": {
+    "query": "Hear My Song",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ns6V1elw5gDg1ouDDDjy5HsHM6z.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 54405,
+        "original_language": "en",
+        "original_title": "Hear My Song",
+        "overview": "Singer Josef Locke fled to Ireland 25 years ago to escape the clutches of the tax man and police Chief Jim Abbott. What he also left behind was the love of his life Cathleen Doyle. Now, Micky O’Neill is desperate to save both his ailing Liverpool nightclub ‘Heartly’s’ and his failing relationship with the beautiful Nancy, Cathleen’s daughter. The solution? Book the infamous Josef Locke.",
+        "popularity": 0.5609,
+        "poster_path": "/xD8hh10Atodan4tzYg3K2QFCrJ1.jpg",
+        "release_date": "1991-12-27",
+        "title": "Hear My Song",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 31
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

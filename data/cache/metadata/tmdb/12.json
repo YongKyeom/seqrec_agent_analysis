@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:10.105431+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+    "genre_ids": [
+      18,
+      80,
+      53
+    ],
+    "id": 629,
+    "original_language": "en",
+    "original_title": "The Usual Suspects",
+    "overview": "Held in an L.A. interrogation room, Verbal Kint attempts to convince the feds that a mythic crime lord, Keyser Soze, not only exists, but was also responsible for drawing him and his four partners into a multi-million dollar heist that ended with an explosion in San Pedro harbor – leaving few survivors. Verbal lures his interrogators with an incredible story of the crime lord's almost supernatural prowess.",
+    "popularity": 11.7673,
+    "poster_path": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+    "release_date": "1995-07-19",
+    "title": "The Usual Suspects",
+    "video": false,
+    "vote_average": 8.169,
+    "vote_count": 11214
+  },
+  "request": {
+    "query": "The Usual Suspects",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 629,
+        "original_language": "en",
+        "original_title": "The Usual Suspects",
+        "overview": "Held in an L.A. interrogation room, Verbal Kint attempts to convince the feds that a mythic crime lord, Keyser Soze, not only exists, but was also responsible for drawing him and his four partners into a multi-million dollar heist that ended with an explosion in San Pedro harbor – leaving few survivors. Verbal lures his interrogators with an incredible story of the crime lord's almost supernatural prowess.",
+        "popularity": 11.7673,
+        "poster_path": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+        "release_date": "1995-07-19",
+        "title": "The Usual Suspects",
+        "video": false,
+        "vote_average": 8.169,
+        "vote_count": 11214
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

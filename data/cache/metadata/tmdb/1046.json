@@ -1,0 +1,88 @@
+{
+  "fetched_at": "2026-03-10T14:18:07.222744+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oBFoH4TozWBAxkHMBsQBBK5ONd8.jpg",
+    "genre_ids": [
+      53
+    ],
+    "id": 2246,
+    "original_language": "en",
+    "original_title": "Malice",
+    "overview": "A tale about a happily married couple who would like to have children. Tracy teaches infants, Andy's a college professor. Things are never the same after she is taken to hospital and operated upon by Jed, a \"know all\" doctor.",
+    "popularity": 3.7977,
+    "poster_path": "/6kcjUrhvHrXSLDLQHvcOvJmLSqs.jpg",
+    "release_date": "1993-09-29",
+    "title": "Malice",
+    "video": false,
+    "vote_average": 6.257,
+    "vote_count": 504
+  },
+  "request": {
+    "query": "Malice",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oBFoH4TozWBAxkHMBsQBBK5ONd8.jpg",
+        "genre_ids": [
+          53
+        ],
+        "id": 2246,
+        "original_language": "en",
+        "original_title": "Malice",
+        "overview": "A tale about a happily married couple who would like to have children. Tracy teaches infants, Andy's a college professor. Things are never the same after she is taken to hospital and operated upon by Jed, a \"know all\" doctor.",
+        "popularity": 3.7977,
+        "poster_path": "/6kcjUrhvHrXSLDLQHvcOvJmLSqs.jpg",
+        "release_date": "1993-09-29",
+        "title": "Malice",
+        "video": false,
+        "vote_average": 6.257,
+        "vote_count": 504
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          36
+        ],
+        "id": 1339072,
+        "original_language": "mn",
+        "original_title": "Өс хонзон",
+        "overview": "The irreconcilable struggle between the farmer Vandan and the rich son Urtnasan continues, and they chase each other across the country, eager to take blood revenge. The story tells about the tragedy of how the fierce rivalry becomes more intense, and how people come from Inner Mongolia to settle in the hinterland and find and kill each other.",
+        "popularity": 0.0507,
+        "poster_path": null,
+        "release_date": "1993-01-12",
+        "title": "Malice",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/etFlyQjyo64NbMV8P85x3b12Rxg.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 12139,
+        "original_language": "en",
+        "original_title": "Dennis the Menace",
+        "overview": "Mr. Wilson's ever-present annoyance comes in the form of one mischievous kid named Dennis. But he'll need Dennis's tricks to uncover a collection of gold coins that go missing when a shady drifter named Switchblade Sam comes to town.",
+        "popularity": 4.9386,
+        "poster_path": "/t642WwGifbQ2fEuKTJRgpPzsgtX.jpg",
+        "release_date": "1993-06-09",
+        "title": "Dennis the Menace",
+        "video": false,
+        "vote_average": 5.876,
+        "vote_count": 1568
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

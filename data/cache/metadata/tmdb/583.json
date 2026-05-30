@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:27:05.471248+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bI6fptNOG0mS2pNNZgbZSxuVaPN.jpg",
+    "genre_ids": [
+      80,
+      18,
+      10749
+    ],
+    "id": 2088,
+    "original_language": "en",
+    "original_title": "Romeo Is Bleeding",
+    "overview": "A corrupt cop gets in over his head when he tries to assassinate a beautiful Russian hit-woman.",
+    "popularity": 4.2754,
+    "poster_path": "/ojXNRpHMXU99UFmF9MKKiJCymKr.jpg",
+    "release_date": "1993-09-13",
+    "title": "Romeo Is Bleeding",
+    "video": false,
+    "vote_average": 6.268,
+    "vote_count": 205
+  },
+  "request": {
+    "query": "Romeo Is Bleeding",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bI6fptNOG0mS2pNNZgbZSxuVaPN.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 2088,
+        "original_language": "en",
+        "original_title": "Romeo Is Bleeding",
+        "overview": "A corrupt cop gets in over his head when he tries to assassinate a beautiful Russian hit-woman.",
+        "popularity": 4.2754,
+        "poster_path": "/ojXNRpHMXU99UFmF9MKKiJCymKr.jpg",
+        "release_date": "1993-09-13",
+        "title": "Romeo Is Bleeding",
+        "video": false,
+        "vote_average": 6.268,
+        "vote_count": 205
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

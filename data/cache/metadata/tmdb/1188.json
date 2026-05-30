@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:28.544541+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sQNPWOTzl5kkZTW5ogSu0uSnreB.jpg",
+    "genre_ids": [
+      37,
+      12
+    ],
+    "id": 9086,
+    "original_language": "en",
+    "original_title": "Young Guns II",
+    "overview": "Three of the original five \"young guns\" — Billy the Kid, Jose Chavez y Chavez, and Doc Scurlock — return in Young Guns, Part 2, which is the story of Billy the Kid and his race to safety in Old Mexico while being trailed by a group of government agents led by Pat Garrett.",
+    "popularity": 2.2589,
+    "poster_path": "/7kMjla98srGHlFzAEmoGRcr6GN1.jpg",
+    "release_date": "1990-08-01",
+    "title": "Young Guns II",
+    "video": false,
+    "vote_average": 6.492,
+    "vote_count": 585
+  },
+  "request": {
+    "query": "Young Guns II",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sQNPWOTzl5kkZTW5ogSu0uSnreB.jpg",
+        "genre_ids": [
+          37,
+          12
+        ],
+        "id": 9086,
+        "original_language": "en",
+        "original_title": "Young Guns II",
+        "overview": "Three of the original five \"young guns\" — Billy the Kid, Jose Chavez y Chavez, and Doc Scurlock — return in Young Guns, Part 2, which is the story of Billy the Kid and his race to safety in Old Mexico while being trailed by a group of government agents led by Pat Garrett.",
+        "popularity": 2.2589,
+        "poster_path": "/7kMjla98srGHlFzAEmoGRcr6GN1.jpg",
+        "release_date": "1990-08-01",
+        "title": "Young Guns II",
+        "video": false,
+        "vote_average": 6.492,
+        "vote_count": 585
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

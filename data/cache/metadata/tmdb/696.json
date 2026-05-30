@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:03.600220+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9z9SwlbhlV1oaai2gPhyRE8xpIG.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "id": 11062,
+    "original_language": "en",
+    "original_title": "City Hall",
+    "overview": "The accidental shooting of a boy in New York City leads to an investigation by the Deputy Mayor, and unexpectedly far-reaching consequences.",
+    "popularity": 3.4011,
+    "poster_path": "/w7EkAl4Oi8Lc6VQKaqRHrOV3CxR.jpg",
+    "release_date": "1996-02-16",
+    "title": "City Hall",
+    "video": false,
+    "vote_average": 5.958,
+    "vote_count": 311
+  },
+  "request": {
+    "query": "City Hall",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9z9SwlbhlV1oaai2gPhyRE8xpIG.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 11062,
+        "original_language": "en",
+        "original_title": "City Hall",
+        "overview": "The accidental shooting of a boy in New York City leads to an investigation by the Deputy Mayor, and unexpectedly far-reaching consequences.",
+        "popularity": 3.4011,
+        "poster_path": "/w7EkAl4Oi8Lc6VQKaqRHrOV3CxR.jpg",
+        "release_date": "1996-02-16",
+        "title": "City Hall",
+        "video": false,
+        "vote_average": 5.958,
+        "vote_count": 311
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

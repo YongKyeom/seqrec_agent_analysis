@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:23:37.483963+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zqkfvhbBf3IftOr1g7qjtwpFy6d.jpg",
+    "genre_ids": [
+      12,
+      35,
+      10751,
+      10749
+    ],
+    "id": 10603,
+    "original_language": "en",
+    "original_title": "George of the Jungle",
+    "overview": "Deep in the African jungle, a baby named George, the sole survivor of a plane crash, is raised by gorillas. George grows up to be a buff and lovable klutz who has a rainforest full of animal friends: Tookie, his big-beaked toucan messenger; Ape, a witty talking gorilla; and Shep, a peanut-loving pooch of an elephant. But when poachers mess with George's pals, the King of Swing swings into action.",
+    "popularity": 4.3123,
+    "poster_path": "/lWp8hUqE4oLPxsYgilXoYoVThfU.jpg",
+    "release_date": "1997-07-15",
+    "title": "George of the Jungle",
+    "video": false,
+    "vote_average": 5.653,
+    "vote_count": 2213
+  },
+  "request": {
+    "query": "George of the Jungle",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zqkfvhbBf3IftOr1g7qjtwpFy6d.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10751,
+          10749
+        ],
+        "id": 10603,
+        "original_language": "en",
+        "original_title": "George of the Jungle",
+        "overview": "Deep in the African jungle, a baby named George, the sole survivor of a plane crash, is raised by gorillas. George grows up to be a buff and lovable klutz who has a rainforest full of animal friends: Tookie, his big-beaked toucan messenger; Ape, a witty talking gorilla; and Shep, a peanut-loving pooch of an elephant. But when poachers mess with George's pals, the King of Swing swings into action.",
+        "popularity": 4.3123,
+        "poster_path": "/lWp8hUqE4oLPxsYgilXoYoVThfU.jpg",
+        "release_date": "1997-07-15",
+        "title": "George of the Jungle",
+        "video": false,
+        "vote_average": 5.653,
+        "vote_count": 2213
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

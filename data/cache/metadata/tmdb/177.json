@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:22:43.762446+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/Adrip2Jqzw56KeuV2nAxucKMNXA.jpg",
+    "genre_ids": [
+      37
+    ],
+    "id": 429,
+    "original_language": "it",
+    "original_title": "Il buono, il brutto, il cattivo",
+    "overview": "While the Civil War rages on between the Union and the Confederacy, three men – a quiet loner, a ruthless hitman, and a Mexican bandit – comb the American Southwest in search of a strongbox containing $200,000 in stolen gold.",
+    "popularity": 18.9398,
+    "poster_path": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+    "release_date": "1966-12-23",
+    "title": "The Good, the Bad and the Ugly",
+    "video": false,
+    "vote_average": 8.468,
+    "vote_count": 9470
+  },
+  "request": {
+    "query": "The Good, The Bad and The Ugly",
+    "year": 1966
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Adrip2Jqzw56KeuV2nAxucKMNXA.jpg",
+        "genre_ids": [
+          37
+        ],
+        "id": 429,
+        "original_language": "it",
+        "original_title": "Il buono, il brutto, il cattivo",
+        "overview": "While the Civil War rages on between the Union and the Confederacy, three men – a quiet loner, a ruthless hitman, and a Mexican bandit – comb the American Southwest in search of a strongbox containing $200,000 in stolen gold.",
+        "popularity": 18.9398,
+        "poster_path": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+        "release_date": "1966-12-23",
+        "title": "The Good, the Bad and the Ugly",
+        "video": false,
+        "vote_average": 8.468,
+        "vote_count": 9470
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

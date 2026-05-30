@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:27.440434+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 76,
+    "original_language": "en",
+    "original_title": "Before Sunrise",
+    "overview": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+    "popularity": 12.0769,
+    "poster_path": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+    "release_date": "1995-01-27",
+    "title": "Before Sunrise",
+    "video": false,
+    "vote_average": 7.971,
+    "vote_count": 4583
+  },
+  "request": {
+    "query": "Before Sunrise",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 76,
+        "original_language": "en",
+        "original_title": "Before Sunrise",
+        "overview": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+        "popularity": 12.0769,
+        "poster_path": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+        "release_date": "1995-01-27",
+        "title": "Before Sunrise",
+        "video": false,
+        "vote_average": 7.971,
+        "vote_count": 4583
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:27:03.349571+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wY1Rn2DnmDt7QKnGSH5be3JM7u7.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "id": 10612,
+    "original_language": "en",
+    "original_title": "The Englishman Who Went Up a Hill But Came Down a Mountain",
+    "overview": "When an English cartographer arrives in Wales to tell the residents of the Welsh village of Ffynnon Garw  that their 'mountain' is only a hill, the offended community sets out to remedy the situation.",
+    "popularity": 7.9182,
+    "poster_path": "/s96XNz6eBsYDK3A9nVyEuHdv7BG.jpg",
+    "release_date": "1995-05-12",
+    "title": "The Englishman Who Went Up a Hill But Came Down a Mountain",
+    "video": false,
+    "vote_average": 6.311,
+    "vote_count": 314
+  },
+  "request": {
+    "query": "The Englishman Who Went Up a Hill, But Came Down a Mountain",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wY1Rn2DnmDt7QKnGSH5be3JM7u7.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 10612,
+        "original_language": "en",
+        "original_title": "The Englishman Who Went Up a Hill But Came Down a Mountain",
+        "overview": "When an English cartographer arrives in Wales to tell the residents of the Welsh village of Ffynnon Garw  that their 'mountain' is only a hill, the offended community sets out to remedy the situation.",
+        "popularity": 7.9182,
+        "poster_path": "/s96XNz6eBsYDK3A9nVyEuHdv7BG.jpg",
+        "release_date": "1995-05-12",
+        "title": "The Englishman Who Went Up a Hill But Came Down a Mountain",
+        "video": false,
+        "vote_average": 6.311,
+        "vote_count": 314
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,87 @@
+{
+  "fetched_at": "2026-03-10T14:25:47.765299+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dkg2DcGg6cjDia20yLWDaNLBRIb.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 10149,
+    "original_language": "en",
+    "original_title": "Smoke",
+    "overview": "Writer Paul Benjamin is nearly hit by a bus when he leaves Auggie Wren's smoke shop. Stranger Rashid Cole  saves his life, and soon middle-aged Paul tells homeless Rashid that he wouldn't mind a short-term housemate. Still grieving over his wife's murder, Paul is moved by both Rashid's quest to reconnect with his father and Auggie's discovery that a woman who might be his daughter is about to give birth.",
+    "popularity": 1.2459,
+    "poster_path": "/1WMUaTQaj2dQrhsPI3Px0OR9eTF.jpg",
+    "release_date": "1995-06-09",
+    "title": "Smoke",
+    "video": false,
+    "vote_average": 7.205,
+    "vote_count": 519
+  },
+  "request": {
+    "query": "Smoke",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dkg2DcGg6cjDia20yLWDaNLBRIb.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10149,
+        "original_language": "en",
+        "original_title": "Smoke",
+        "overview": "Writer Paul Benjamin is nearly hit by a bus when he leaves Auggie Wren's smoke shop. Stranger Rashid Cole  saves his life, and soon middle-aged Paul tells homeless Rashid that he wouldn't mind a short-term housemate. Still grieving over his wife's murder, Paul is moved by both Rashid's quest to reconnect with his father and Auggie's discovery that a woman who might be his daughter is about to give birth.",
+        "popularity": 1.2459,
+        "poster_path": "/1WMUaTQaj2dQrhsPI3Px0OR9eTF.jpg",
+        "release_date": "1995-06-09",
+        "title": "Smoke",
+        "video": false,
+        "vote_average": 7.205,
+        "vote_count": 519
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1041122,
+        "original_language": "en",
+        "original_title": "Smoke",
+        "overview": "Abstract exploration of individuality by Pelle Lowe",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Smoke",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28
+        ],
+        "id": 146792,
+        "original_language": "en",
+        "original_title": "Smoke N Lightnin",
+        "overview": "Two Miami car mechanics borrow a luxury car for a night, unaware that it contains classified documents",
+        "popularity": 1.6266,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Smoke N Lightnin",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

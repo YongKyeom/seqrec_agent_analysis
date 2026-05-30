@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:58.951684+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gmLnYsIxrF9JQgzp8sTu8urZxdr.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10751
+    ],
+    "id": 48287,
+    "original_language": "en",
+    "original_title": "The Baby-Sitters Club",
+    "overview": "Seven junior-high-school girls organize a daycare camp for children while at the same time experiencing classic adolescent growing pains.",
+    "popularity": 1.6823,
+    "poster_path": "/gJ5caIjtASchaTFx2VJr6drFYBx.jpg",
+    "release_date": "1995-08-18",
+    "title": "The Baby-Sitters Club",
+    "video": false,
+    "vote_average": 5.4,
+    "vote_count": 97
+  },
+  "request": {
+    "query": "The Baby-Sitters Club",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gmLnYsIxrF9JQgzp8sTu8urZxdr.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 48287,
+        "original_language": "en",
+        "original_title": "The Baby-Sitters Club",
+        "overview": "Seven junior-high-school girls organize a daycare camp for children while at the same time experiencing classic adolescent growing pains.",
+        "popularity": 1.6823,
+        "poster_path": "/gJ5caIjtASchaTFx2VJr6drFYBx.jpg",
+        "release_date": "1995-08-18",
+        "title": "The Baby-Sitters Club",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 97
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

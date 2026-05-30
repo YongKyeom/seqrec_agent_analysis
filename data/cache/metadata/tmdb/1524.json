@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:21:38.604363+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/u56QuOLIWxcbTaZNUwiir3Q6NPY.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 12632,
+    "original_language": "de",
+    "original_title": "Kaspar Hauser",
+    "overview": "In May 1828, a feral boy aged around 16 was found in Nuremberg. Kaspar Hauser, as he is called, can only speak a few indistinct words and knows nothing about his origins or family. The film depicts the - presumed - circumstances under which Hauser was held captive in complete isolation in a hiding place from infancy onwards. From this emerges the picture of an intrigue involving high circles of aristocratic society. Five years after his liberation, in December 1833, Kaspar Hauser died as a result of a stab wound inflicted by an unknown perpetrator.",
+    "popularity": 0.4666,
+    "poster_path": "/7gA2f8X9bim0905iC5NMXCJh7OS.jpg",
+    "release_date": "1993-09-11",
+    "title": "Kaspar Hauser",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 15
+  },
+  "request": {
+    "query": "Kaspar Hauser",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u56QuOLIWxcbTaZNUwiir3Q6NPY.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 12632,
+        "original_language": "de",
+        "original_title": "Kaspar Hauser",
+        "overview": "In May 1828, a feral boy aged around 16 was found in Nuremberg. Kaspar Hauser, as he is called, can only speak a few indistinct words and knows nothing about his origins or family. The film depicts the - presumed - circumstances under which Hauser was held captive in complete isolation in a hiding place from infancy onwards. From this emerges the picture of an intrigue involving high circles of aristocratic society. Five years after his liberation, in December 1833, Kaspar Hauser died as a result of a stab wound inflicted by an unknown perpetrator.",
+        "popularity": 0.4666,
+        "poster_path": "/7gA2f8X9bim0905iC5NMXCJh7OS.jpg",
+        "release_date": "1993-09-11",
+        "title": "Kaspar Hauser",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 15
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

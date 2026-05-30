@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:18:33.526815+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hoItQR25BE6qWLInEq1iRPgBDDZ.jpg",
+    "genre_ids": [
+      14,
+      16,
+      35,
+      10751
+    ],
+    "id": 11114,
+    "original_language": "en",
+    "original_title": "Pete's Dragon",
+    "overview": "Pete, a young orphan, runs away to a Maine fishing town with his best friend a lovable, sometimes invisible dragon named Elliott! When they are taken in by a kind lighthouse keeper, Nora, and her father, Elliott's prank playing lands them in big trouble. Then, when crooked salesmen try to capture Elliott for their own gain, Pete must attempt a daring rescue.",
+    "popularity": 4.4689,
+    "poster_path": "/noShGNQKAgMqNanJL5EiZlf6LCp.jpg",
+    "release_date": "1977-11-03",
+    "title": "Pete's Dragon",
+    "video": false,
+    "vote_average": 6.3,
+    "vote_count": 713
+  },
+  "request": {
+    "query": "Pete's Dragon",
+    "year": 1977
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hoItQR25BE6qWLInEq1iRPgBDDZ.jpg",
+        "genre_ids": [
+          14,
+          16,
+          35,
+          10751
+        ],
+        "id": 11114,
+        "original_language": "en",
+        "original_title": "Pete's Dragon",
+        "overview": "Pete, a young orphan, runs away to a Maine fishing town with his best friend a lovable, sometimes invisible dragon named Elliott! When they are taken in by a kind lighthouse keeper, Nora, and her father, Elliott's prank playing lands them in big trouble. Then, when crooked salesmen try to capture Elliott for their own gain, Pete must attempt a daring rescue.",
+        "popularity": 4.4689,
+        "poster_path": "/noShGNQKAgMqNanJL5EiZlf6LCp.jpg",
+        "release_date": "1977-11-03",
+        "title": "Pete's Dragon",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 713
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

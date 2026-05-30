@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:48.948211+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4HagjGPF6dMGYlmx7mEfjLV2kQ0.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 3083,
+    "original_language": "en",
+    "original_title": "Mr. Smith Goes to Washington",
+    "overview": "After the death of a United States Senator, idealistic Jefferson Smith is appointed as his replacement in Washington. Soon, the naive and earnest new senator has to battle political corruption.",
+    "popularity": 6.569,
+    "poster_path": "/nDjg1fbNyq15excNDl3acd2IqAk.jpg",
+    "release_date": "1939-10-19",
+    "title": "Mr. Smith Goes to Washington",
+    "video": false,
+    "vote_average": 7.829,
+    "vote_count": 1170
+  },
+  "request": {
+    "query": "Mr. Smith Goes to Washington",
+    "year": 1939
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4HagjGPF6dMGYlmx7mEfjLV2kQ0.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 3083,
+        "original_language": "en",
+        "original_title": "Mr. Smith Goes to Washington",
+        "overview": "After the death of a United States Senator, idealistic Jefferson Smith is appointed as his replacement in Washington. Soon, the naive and earnest new senator has to battle political corruption.",
+        "popularity": 6.569,
+        "poster_path": "/nDjg1fbNyq15excNDl3acd2IqAk.jpg",
+        "release_date": "1939-10-19",
+        "title": "Mr. Smith Goes to Washington",
+        "video": false,
+        "vote_average": 7.829,
+        "vote_count": 1170
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

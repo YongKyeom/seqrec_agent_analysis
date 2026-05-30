@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:22.565571+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ArNNCDc3Ndg9d0PkkOYHsZeLsbo.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      12
+    ],
+    "id": 17414,
+    "original_language": "en",
+    "original_title": "Dunston Checks In",
+    "overview": "Hotel manager Robert Grant is forced by his boss to postpone his family vacation when a hotel critic checks in. Trouble is, the critic is really a villainous jewel thief with an orangutan assistant named Dunston. When Dunston gets loose and tries to escape a life of crime -- aided by Robert's sons -- havoc, hijinks and lots of laughs abound!",
+    "popularity": 1.3178,
+    "poster_path": "/xR2cWC04kWNr7TBeXNOf4uOqn00.jpg",
+    "release_date": "1996-01-12",
+    "title": "Dunston Checks In",
+    "video": false,
+    "vote_average": 5.369,
+    "vote_count": 241
+  },
+  "request": {
+    "query": "Dunston Checks In",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ArNNCDc3Ndg9d0PkkOYHsZeLsbo.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          12
+        ],
+        "id": 17414,
+        "original_language": "en",
+        "original_title": "Dunston Checks In",
+        "overview": "Hotel manager Robert Grant is forced by his boss to postpone his family vacation when a hotel critic checks in. Trouble is, the critic is really a villainous jewel thief with an orangutan assistant named Dunston. When Dunston gets loose and tries to escape a life of crime -- aided by Robert's sons -- havoc, hijinks and lots of laughs abound!",
+        "popularity": 1.3178,
+        "poster_path": "/xR2cWC04kWNr7TBeXNOf4uOqn00.jpg",
+        "release_date": "1996-01-12",
+        "title": "Dunston Checks In",
+        "video": false,
+        "vote_average": 5.369,
+        "vote_count": 241
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:38.053510+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/A9oxp0W1fpI4beE3LECEmzlNnq4.jpg",
+    "genre_ids": [
+      18,
+      28,
+      53
+    ],
+    "id": 41590,
+    "original_language": "en",
+    "original_title": "Trial by Jury",
+    "overview": "Valerie is a juror in the trial of a mob boss. When her young son's life is threatened, she has no option other than to see that justice isn't done.",
+    "popularity": 1.3249,
+    "poster_path": "/uYVGv35bMH7MybbfvWHEC9xQDMY.jpg",
+    "release_date": "1994-09-09",
+    "title": "Trial by Jury",
+    "video": false,
+    "vote_average": 5.3,
+    "vote_count": 49
+  },
+  "request": {
+    "query": "Trial by Jury",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A9oxp0W1fpI4beE3LECEmzlNnq4.jpg",
+        "genre_ids": [
+          18,
+          28,
+          53
+        ],
+        "id": 41590,
+        "original_language": "en",
+        "original_title": "Trial by Jury",
+        "overview": "Valerie is a juror in the trial of a mob boss. When her young son's life is threatened, she has no option other than to see that justice isn't done.",
+        "popularity": 1.3249,
+        "poster_path": "/uYVGv35bMH7MybbfvWHEC9xQDMY.jpg",
+        "release_date": "1994-09-09",
+        "title": "Trial by Jury",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 49
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

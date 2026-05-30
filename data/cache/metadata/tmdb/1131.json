@@ -1,0 +1,158 @@
+{
+  "fetched_at": "2026-03-10T14:18:55.278630+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/p8O3WhMWumLrLp21BRW80kBND4d.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 32646,
+    "original_language": "en",
+    "original_title": "Safe",
+    "overview": "Carol White, a Los Angeles housewife in the late 1980s, comes down with a debilitating illness with no clear diagnosis.",
+    "popularity": 2.2587,
+    "poster_path": "/2O71QsBkbqdLqQdx2yuNpJ4pFPq.jpg",
+    "release_date": "1995-06-23",
+    "title": "Safe",
+    "video": false,
+    "vote_average": 6.966,
+    "vote_count": 334
+  },
+  "request": {
+    "query": "Safe",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p8O3WhMWumLrLp21BRW80kBND4d.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 32646,
+        "original_language": "en",
+        "original_title": "Safe",
+        "overview": "Carol White, a Los Angeles housewife in the late 1980s, comes down with a debilitating illness with no clear diagnosis.",
+        "popularity": 2.2587,
+        "poster_path": "/2O71QsBkbqdLqQdx2yuNpJ4pFPq.jpg",
+        "release_date": "1995-06-23",
+        "title": "Safe",
+        "video": false,
+        "vote_average": 6.966,
+        "vote_count": 334
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 623675,
+        "original_language": "en",
+        "original_title": "Safe Haven",
+        "overview": "Danger and betrayal attend two sisters and their boyfriends on a remote Scottish island.",
+        "popularity": 1.401,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Safe Haven",
+        "video": false,
+        "vote_average": 3.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 985748,
+        "original_language": "en",
+        "original_title": "Get With a Safe Food Attitude",
+        "overview": "Discusses safe food handling for mothers-to-be. Topics covered include shopping, food storage, food preparation, cooking, serving food on the go, leftovers/reheating, safe bottle-feeding, diaper changing, etc.",
+        "popularity": 0.1424,
+        "poster_path": "/fXOhbzUNZVzx3p9udA7PbLWo0TQ.jpg",
+        "release_date": "1995-01-01",
+        "title": "Get With a Safe Food Attitude",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 456901,
+        "original_language": "en",
+        "original_title": "From Danger to Dignity: The Fight For Safe Abortion",
+        "overview": "The film weaves together two parallel stories: the evolution of underground networks that helped women find safe abortions outside the law, and the intensive efforts by activists and legislators to decriminalize abortion through legislative and judicial channels. This film combines rare archival footage with interviews that document the courageous efforts of those who fought to break the silence, change the laws and end the shame which surrounded abortion when it was a crime. The film is the second of the Abortion Rights Film Trilogy.",
+        "popularity": 0.0368,
+        "poster_path": "/ufbvLsNm7vvAYCvDfdTQ2gzFTaJ.jpg",
+        "release_date": "1995-10-13",
+        "title": "From Danger to Dignity: The Fight For Safe Abortion",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1562875,
+        "original_language": "en",
+        "original_title": "Electrical Safety Tips with Safety Man",
+        "overview": "Why would a handsome lifeguard stress electrical safety in the home? Because he's a lifeguard for life! Together with input from Safety Man, Melinda and Aaron tour Melinda's home in an effort to convince her 'blockhead' brother about household electrical hazards. A short question-and-answer session with Safety Man follows the program.",
+        "popularity": 0.0264,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Electrical Safety Tips with Safety Man",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10751
+        ],
+        "id": 986078,
+        "original_language": "en",
+        "original_title": "Riding Mower Safety",
+        "overview": "Learn how to safely operate your Toro Riding Mower in this heartwarming instructional video for you and your family.  Featuring a power ballad encouraging you to mow safely.",
+        "popularity": 0.0687,
+        "poster_path": "/2vwXlrJEUzhPCRZ5SsfeAdUli0H.jpg",
+        "release_date": "1995-01-01",
+        "title": "Riding Mower Safety",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 803169,
+        "original_language": "en",
+        "original_title": "KEYS: Keeping Every Youth Safe",
+        "overview": "Traffic crashes are the number one cause of death for youth. 16 to 19 year olds crash four times more than all other ages combined. Over 6500 teenagers die every year as a result of traffic crashes. This video shows interviews with teenagers who have survived traffic crashes. They talk about the consequences of their driving and the need for a new attitude when they drive.",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1995-03-06",
+        "title": "KEYS: Keeping Every Youth Safe",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "status": "matched"
+}

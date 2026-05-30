@@ -1,0 +1,151 @@
+{
+  "fetched_at": "2026-03-10T16:20:19.231523+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jeVion38tN3JVaAB44EhiBSbXC1.jpg",
+    "genre_ids": [
+      12,
+      28
+    ],
+    "id": 9826,
+    "original_language": "en",
+    "original_title": "The Phantom",
+    "overview": "The 21st successor to the role of Bengalla's resident superhero must travel to New York to prevent a rich madman from obtaining three magic skulls that would give him the secret to ultimate power.",
+    "popularity": 8.2648,
+    "poster_path": "/8k8RSMkmGR9Lp6FbKtithM3KIQb.jpg",
+    "release_date": "1996-06-06",
+    "title": "The Phantom",
+    "video": false,
+    "vote_average": 5.279,
+    "vote_count": 603
+  },
+  "request": {
+    "query": "The Phantom",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jeVion38tN3JVaAB44EhiBSbXC1.jpg",
+        "genre_ids": [
+          12,
+          28
+        ],
+        "id": 9826,
+        "original_language": "en",
+        "original_title": "The Phantom",
+        "overview": "The 21st successor to the role of Bengalla's resident superhero must travel to New York to prevent a rich madman from obtaining three magic skulls that would give him the secret to ultimate power.",
+        "popularity": 8.2648,
+        "poster_path": "/8k8RSMkmGR9Lp6FbKtithM3KIQb.jpg",
+        "release_date": "1996-06-06",
+        "title": "The Phantom",
+        "video": false,
+        "vote_average": 5.279,
+        "vote_count": 603
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1177360,
+        "original_language": "en",
+        "original_title": "The Phantom: The Man, the Myth, the Legend",
+        "overview": "HBO First Look's episode on The Phantom",
+        "popularity": 6.0724,
+        "poster_path": null,
+        "release_date": "1996-01-01",
+        "title": "The Phantom: The Man, the Myth, the Legend",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4XubunC34xCE54Bvx6x3dTptFFP.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 187401,
+        "original_language": "zh",
+        "original_title": "夜半歌聲",
+        "overview": "In 1936 China, a nearly bankrupt drama troupe starts performing in a burned-out theater where the great actor Song Danping was killed. One of the actors, Wei Qing, starts seeing strange apparitions that could revive his troupe and deliver him to the same fate as Song Danping.",
+        "popularity": 6.4081,
+        "poster_path": "/u63yzFmZsPd7jK5T61W8Gf2jugZ.jpg",
+        "release_date": "1995-07-22",
+        "title": "The Phantom Lover",
+        "video": false,
+        "vote_average": 5.594,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gOImkpFSCOUbrYHRZqQf0ZLmIeo.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 125320,
+        "original_language": "fr",
+        "original_title": "Le Cœur fantôme",
+        "overview": "Philippe is a middle-aged painter, he lives with Annie : they have two kids. Just after they split up, Philippe meets Justine. He starts thinking about love, the relationship between former lovers..",
+        "popularity": 0.719,
+        "poster_path": "/9hLYWvePhXWKLFPBxyWXR1w5NMP.jpg",
+        "release_date": "1996-03-27",
+        "title": "The Phantom Heart",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          14,
+          18,
+          10749
+        ],
+        "id": 346257,
+        "original_language": "fr",
+        "original_title": "Le Fantôme de Longstaff",
+        "overview": "A short film based on Henry James' short story \"Longstaff's Marriage\".",
+        "popularity": 0.2541,
+        "poster_path": "/qtcmO5y2vgqQ1tV3OZaHoUdXnHB.jpg",
+        "release_date": "1996-08-08",
+        "title": "The Phantom of Longstaff",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg",
+        "genre_ids": [
+          28,
+          16,
+          80,
+          9648,
+          10749
+        ],
+        "id": 14919,
+        "original_language": "en",
+        "original_title": "Batman: Mask of the Phantasm",
+        "overview": "Andrea Beaumont leaves her father to return to Gotham, rekindling an old romance with Bruce Wayne. At the same time, a mysterious figure begins to hunt down Gotham's criminals, wrongly implicating Batman in the murders. Now on the run from the law, Batman must find and stop the culprit, while also navigating his relationship with Andrea.",
+        "popularity": 4.9755,
+        "poster_path": "/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
+        "release_date": "1993-12-25",
+        "title": "Batman: Mask of the Phantasm",
+        "video": false,
+        "vote_average": 7.494,
+        "vote_count": 1224
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:50.769530+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8UepZvv8uGXa5x6v5hrNTlkTBPJ.jpg",
+    "genre_ids": [
+      18,
+      10402,
+      10749
+    ],
+    "id": 34838,
+    "original_language": "en",
+    "original_title": "The Tango Lesson",
+    "overview": "On a trip to Paris Sally meets Pablo, a tango dancer. He starts teaching her to dance then she returns to London to work on some \"projects\". She visits Buenos Aires and learns more from Pablo's friends. Sally and Pablo meet again but this time their relationship changes, she realises they want different things from each other. On a trip to Buenos Aires they cement their friendship.",
+    "popularity": 0.5981,
+    "poster_path": "/dFrkFLIGUiHTu74WGE3633XXi4C.jpg",
+    "release_date": "1997-11-28",
+    "title": "The Tango Lesson",
+    "video": false,
+    "vote_average": 6.466,
+    "vote_count": 29
+  },
+  "request": {
+    "query": "The Tango Lesson",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8UepZvv8uGXa5x6v5hrNTlkTBPJ.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 34838,
+        "original_language": "en",
+        "original_title": "The Tango Lesson",
+        "overview": "On a trip to Paris Sally meets Pablo, a tango dancer. He starts teaching her to dance then she returns to London to work on some \"projects\". She visits Buenos Aires and learns more from Pablo's friends. Sally and Pablo meet again but this time their relationship changes, she realises they want different things from each other. On a trip to Buenos Aires they cement their friendship.",
+        "popularity": 0.5981,
+        "poster_path": "/dFrkFLIGUiHTu74WGE3633XXi4C.jpg",
+        "release_date": "1997-11-28",
+        "title": "The Tango Lesson",
+        "video": false,
+        "vote_average": 6.466,
+        "vote_count": 29
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

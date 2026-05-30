@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:16.601780+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6PktHOB9WiszclMWMNE8mbh4ww2.jpg",
+    "genre_ids": [
+      10751,
+      35
+    ],
+    "id": 12606,
+    "original_language": "en",
+    "original_title": "A Very Brady Sequel",
+    "overview": "A man claiming to be Carol Brady's long-lost first husband, Roy Martin, shows up at the suburban Brady residence one evening. An impostor, the man is actually determined to steal the Bradys' familiar horse statue, a $20-million ancient Asian artifact.",
+    "popularity": 1.4272,
+    "poster_path": "/7xqOkzAQvXCLkDtmlWU6HZnOhru.jpg",
+    "release_date": "1996-08-23",
+    "title": "A Very Brady Sequel",
+    "video": false,
+    "vote_average": 5.78,
+    "vote_count": 175
+  },
+  "request": {
+    "query": "A Very Brady Sequel",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6PktHOB9WiszclMWMNE8mbh4ww2.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 12606,
+        "original_language": "en",
+        "original_title": "A Very Brady Sequel",
+        "overview": "A man claiming to be Carol Brady's long-lost first husband, Roy Martin, shows up at the suburban Brady residence one evening. An impostor, the man is actually determined to steal the Bradys' familiar horse statue, a $20-million ancient Asian artifact.",
+        "popularity": 1.4272,
+        "poster_path": "/7xqOkzAQvXCLkDtmlWU6HZnOhru.jpg",
+        "release_date": "1996-08-23",
+        "title": "A Very Brady Sequel",
+        "video": false,
+        "vote_average": 5.78,
+        "vote_count": 175
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

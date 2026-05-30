@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:53.496979+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9FeYBZDvNTh4ZmweekJvwyIxIiL.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 8467,
+    "original_language": "en",
+    "original_title": "Dumb and Dumber",
+    "overview": "Lloyd and Harry are two men whose stupidity is really indescribable. When Mary, a beautiful woman, loses an important suitcase with money before she leaves for Aspen, the two friends (who have found the suitcase) decide to return it to her. After some \"adventures\" they finally get to Aspen where, using the lost money they live it up and fight for Mary's heart.",
+    "popularity": 11.9816,
+    "poster_path": "/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg",
+    "release_date": "1994-12-16",
+    "title": "Dumb and Dumber",
+    "video": false,
+    "vote_average": 6.646,
+    "vote_count": 6597
+  },
+  "request": {
+    "query": "Dumb & Dumber",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9FeYBZDvNTh4ZmweekJvwyIxIiL.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 8467,
+        "original_language": "en",
+        "original_title": "Dumb and Dumber",
+        "overview": "Lloyd and Harry are two men whose stupidity is really indescribable. When Mary, a beautiful woman, loses an important suitcase with money before she leaves for Aspen, the two friends (who have found the suitcase) decide to return it to her. After some \"adventures\" they finally get to Aspen where, using the lost money they live it up and fight for Mary's heart.",
+        "popularity": 11.9816,
+        "poster_path": "/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg",
+        "release_date": "1994-12-16",
+        "title": "Dumb and Dumber",
+        "video": false,
+        "vote_average": 6.646,
+        "vote_count": 6597
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

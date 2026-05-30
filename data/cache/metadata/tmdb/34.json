@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:30.315267+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9mHvO0PzmEgxDtmRq3VeTVELYqb.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18
+    ],
+    "id": 13552,
+    "original_language": "en",
+    "original_title": "The Doom Generation",
+    "overview": "Jordan White and Amy Blue, two troubled teens, pick up an adolescent drifter, Xavier Red. Together, the threesome embarks on a sex- and violence-filled journey through a United States of psychos and quickie marts.",
+    "popularity": 1.4583,
+    "poster_path": "/cRzRj2UBvIH8ryWhu5PNL2PzV7j.jpg",
+    "release_date": "1995-10-20",
+    "title": "The Doom Generation",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 303
+  },
+  "request": {
+    "query": "The Doom Generation",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9mHvO0PzmEgxDtmRq3VeTVELYqb.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 13552,
+        "original_language": "en",
+        "original_title": "The Doom Generation",
+        "overview": "Jordan White and Amy Blue, two troubled teens, pick up an adolescent drifter, Xavier Red. Together, the threesome embarks on a sex- and violence-filled journey through a United States of psychos and quickie marts.",
+        "popularity": 1.4583,
+        "poster_path": "/cRzRj2UBvIH8ryWhu5PNL2PzV7j.jpg",
+        "release_date": "1995-10-20",
+        "title": "The Doom Generation",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 303
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:14.538903+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1a1QU6pD3MzrjrPXhBctuPm3oCl.jpg",
+    "genre_ids": [
+      36,
+      18,
+      10749
+    ],
+    "id": 47018,
+    "original_language": "en",
+    "original_title": "Carrington",
+    "overview": "Painter Dora Carrington develops an intimate but extremely complex bond with writer Lytton Strachey. Though Lytton is a homosexual, he is enchanted by the mysterious Dora and they begin a lifelong friendship that has strangely romantic undertones. Eventually, Lytton and Dora decide to live together, despite the fact that the latter has fallen in love with military man Ralph Partridge, whom she plans to marry.",
+    "popularity": 1.5019,
+    "poster_path": "/8NmeBTkC4UQa8XT2GGsBN2R8Bqo.jpg",
+    "release_date": "1995-05-25",
+    "title": "Carrington",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 67
+  },
+  "request": {
+    "query": "Carrington",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1a1QU6pD3MzrjrPXhBctuPm3oCl.jpg",
+        "genre_ids": [
+          36,
+          18,
+          10749
+        ],
+        "id": 47018,
+        "original_language": "en",
+        "original_title": "Carrington",
+        "overview": "Painter Dora Carrington develops an intimate but extremely complex bond with writer Lytton Strachey. Though Lytton is a homosexual, he is enchanted by the mysterious Dora and they begin a lifelong friendship that has strangely romantic undertones. Eventually, Lytton and Dora decide to live together, despite the fact that the latter has fallen in love with military man Ralph Partridge, whom she plans to marry.",
+        "popularity": 1.5019,
+        "poster_path": "/8NmeBTkC4UQa8XT2GGsBN2R8Bqo.jpg",
+        "release_date": "1995-05-25",
+        "title": "Carrington",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 67
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

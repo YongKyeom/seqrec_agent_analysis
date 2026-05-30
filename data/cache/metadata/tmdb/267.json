@@ -1,0 +1,397 @@
+{
+  "fetched_at": "2026-03-10T14:23:42.415310+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/f2d419xzKDbtVpToJorTxlKMvgQ.jpg",
+    "genre_ids": [
+      28,
+      9648,
+      53
+    ],
+    "id": 48138,
+    "original_language": "en",
+    "original_title": "Unknown",
+    "overview": "A man awakens from a coma, only to discover that someone has taken on his identity and that no one, (not even his wife), believes him. With the help of a young woman, he sets out to prove who he is.",
+    "popularity": 4.9358,
+    "poster_path": "/aXBQD515okXQZmYA89ntXMvSJSd.jpg",
+    "release_date": "2011-02-16",
+    "title": "Unknown",
+    "video": false,
+    "vote_average": 6.688,
+    "vote_count": 4111
+  },
+  "request": {
+    "query": "unknown",
+    "year": null
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f2d419xzKDbtVpToJorTxlKMvgQ.jpg",
+        "genre_ids": [
+          28,
+          9648,
+          53
+        ],
+        "id": 48138,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "A man awakens from a coma, only to discover that someone has taken on his identity and that no one, (not even his wife), believes him. With the help of a young woman, he sets out to prove who he is.",
+        "popularity": 4.9358,
+        "poster_path": "/aXBQD515okXQZmYA89ntXMvSJSd.jpg",
+        "release_date": "2011-02-16",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 6.688,
+        "vote_count": 4111
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2AnWtbrtWgZBiul29Fe3ArddSsv.jpg",
+        "genre_ids": [
+          9648,
+          53
+        ],
+        "id": 9828,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "Five men wake up in a locked-down warehouse with no memory of who they are. They are forced to figure out who is good and who is bad to stay alive.",
+        "popularity": 1.6479,
+        "poster_path": "/h6hz8LjwyYM0jrz6pxAYicwwIrj.jpg",
+        "release_date": "2006-11-03",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 6.242,
+        "vote_count": 450
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2Kr5HrVwaAlbL1MwPN9neQwJZEy.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 926378,
+        "original_language": "en",
+        "original_title": "#Unknown",
+        "overview": "Years after a series of random murders took place in 2017, book author Michael Lane suddenly begins receiving haunting calls from the unknown. Instead of focusing on the encore to his successful debut book, he becomes obsessed with this mystery and spirals out of control as he unravels each victim caught in the web of a sadistic killer.",
+        "popularity": 0.8058,
+        "poster_path": "/ekCbhoFDScMQGtzhrqrphfCfSXN.jpg",
+        "release_date": "2022-01-10",
+        "title": "#Unknown",
+        "video": false,
+        "vote_average": 3.889,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/swEnLAsc1kM4Ovh1lPDaqcJB5eY.jpg",
+        "genre_ids": [
+          18,
+          878,
+          9648,
+          12
+        ],
+        "id": 1215645,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "A famous book author Drew who is now a professor at a local college that gets offered a life changing opportunity to turn his book based on COVID-19 into a Virtual Experience which allows them to go back to 2020. Andrew, his nephew along with 4 students and 3 colleagues all take a virtual trip back to 2020 during the epicenter of the pandemic.",
+        "popularity": 0.0286,
+        "poster_path": "/tSTjnZ9hQJKJUiR8CfoZxUqRTZF.jpg",
+        "release_date": "",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 746645,
+        "original_language": "en",
+        "original_title": "unknown",
+        "overview": "Nathan Holmes and his girlfriend Ashlee have the perfect life together - a storybook romance - but Nathan is a man possessed by intense and disturbing dreams. His psychiatrist, Dr. Cameron Graye, doesn't seem to be helping, and neither are Nathan's parents, who seem to be holding something back. As Nathan delves deeper into the unknown, he begins distancing himself from everyone, and as life continues to spiral out of control, the line between dreams and reality blurs and not even Nathan knows when he's awake or when he's dreaming.",
+        "popularity": 0.0461,
+        "poster_path": "/62h5Wpos6znGnxKU9QqnMrnNwt.jpg",
+        "release_date": "2005-11-23",
+        "title": "unknown",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2g0IvqTRmCyIyG0rhdeUvr9DOCZ.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          878
+        ],
+        "id": 1444554,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "A girl, troubled by thoughts of her future, fades into the overwhelming darkness of nighttime Istanbul",
+        "popularity": 0.0882,
+        "poster_path": "/1aq511NMTgBoGnd0FLWoeKeksAU.jpg",
+        "release_date": "2025-03-09",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 107679,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "",
+        "popularity": 0.1429,
+        "poster_path": null,
+        "release_date": "2015-04-17",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 948806,
+        "original_language": "ar",
+        "original_title": "Unknown",
+        "overview": "",
+        "popularity": 0.1363,
+        "poster_path": null,
+        "release_date": "",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 1371556,
+        "original_language": "pl",
+        "original_title": "Unknown",
+        "overview": "Alice, a young college student, receives mysterious messages from an unknown person. The messages progressively reveal intimate details about Alice's life, causing her increasing distress and prompting her to confront the stranger. As the tension escalates, Alice seeks support from her friend Kate. However, the arrival of a chilling message urging her to open the door intensifies the unsettling atmosphere. The story explores themes of paranoia and split identity, as Alice's encounter with the unknown takes her on a disturbing journey into the depths of her psyche.",
+        "popularity": 0.0617,
+        "poster_path": "/wJgPdLaE32XzBpIXOCIBhBkZHqx.jpg",
+        "release_date": "2024-10-17",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1568395,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "Samuel, desperate to buy his little sister a gift for her birthday, gets pulled into the world of gambling. As he chases quick money, he faces peer pressure and animosity, learning that every win comes with a price and every loss comes with a lesson.",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1272705,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "A horror short film.",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "2023-06-01",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53
+        ],
+        "id": 798638,
+        "original_language": "en",
+        "original_title": "UNKNOWN",
+        "overview": "Max Morrison and Jack Rose's entry into the Filmstro & Film Riot One Minute Short Film Competition",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "2018-11-26",
+        "title": "UNKNOWN",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2tx3pJuElz4Y94kboSouoGEklch.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 1399593,
+        "original_language": "id",
+        "original_title": "Unknown",
+        "overview": "tells the story of a nuclear explosion that attacks the earth which will focus on three brothers who flee to the forest to take shelter from the boom boom attacks out there.",
+        "popularity": 0.0143,
+        "poster_path": "/qA2tKKeFGOLAvzIwt9xonWlkwF8.jpg",
+        "release_date": "2024-11-16",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878
+        ],
+        "id": 318462,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "The Film Unit at Sheffield University Union of Students produced many fascinating films during the 1950s, 60s and 70s. This one, with its surreal landscapes and alarmingly prescient storyline, is definitely on the imaginative outer limits of their collection. It has five men on the run from a controlling state organisation that is capturing the population on 3D film images, thereby making everyone dispensable.",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1972-01-01",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 642073,
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "The Film Unit at Sheffield University Union of Students produced many fascinating films during the 1950s, ‘60s and ‘70s. This one, with its surreal landscapes and alarmingly prescient storyline, is definitely on the imaginative outer limits of their collection. It has five men on the run from a controlling state organisation that is capturing the population on 3D film images, thereby making everyone dispensable.",
+        "popularity": 0.0071,
+        "poster_path": null,
+        "release_date": "1972-07-11",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 900736,
+        "original_language": "hu",
+        "original_title": "Unknown",
+        "overview": "A testimony of two transgender women about childhood, desires, violence, and perseverance in modern day Hungary.",
+        "popularity": 0.0,
+        "poster_path": "/7D6kKRPVkxw3FFffhthG1zOzSoa.jpg",
+        "release_date": "2021-09-18",
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          28
+        ],
+        "id": 52215,
+        "original_language": "en",
+        "original_title": "Persons Unknown",
+        "overview": "When former cop and current security expert Jim Holland has a one night stand with Amanda after getting in her way roller-blading. That introduction turns out to be a well thought out plan by Amanda and her sister Molly, to obtain security codes. The girls and their cohorts rob his client and stash the loot. All the while, detective Jim has been following them and he grabs the money for himself. Then his conscience gets the best of him and he falls in love with Molly. His client turns out to be drug dealers and he's forced to risk his life to protect Molly and Amanda.",
+        "popularity": 0.9884,
+        "poster_path": "/5eLBOd20va5DMbfBmWF931ilgIl.jpg",
+        "release_date": "1996-12-27",
+        "title": "Persons Unknown",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          53,
+          80,
+          9648
+        ],
+        "id": 62517,
+        "original_language": "es",
+        "original_title": "Desconocidos",
+        "overview": "A group of young unknown actors arrive in Hollywood with dreams of fame and fortune. When they are cast in a horror film they become the unsuspecting participants in a snuff film - theirs.",
+        "popularity": 0.2491,
+        "poster_path": "/nnncKJU3J6T4gUXPqVp5ngXxaWj.jpg",
+        "release_date": "2012-09-06",
+        "title": "Unknowns",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eggeux1pBxM0yXEoScd9dT3M8cg.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 384262,
+        "original_language": "fi",
+        "original_title": "Takaisin pintaan",
+        "overview": "After a terrible accident deep inside an underwater cave, the survivors are forced to risk their own lives to bring the bodies of their friends home.",
+        "popularity": 0.2732,
+        "poster_path": "/cRcEjGfXCFoTf7Xz8SijybllcVa.jpg",
+        "release_date": "2016-02-19",
+        "title": "Diving Into the Unknown",
+        "video": false,
+        "vote_average": 6.593,
+        "vote_count": 27
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qGeUsoEt2KQoP0LtB1igK2OjX5P.jpg",
+        "genre_ids": [
+          878,
+          27,
+          9648
+        ],
+        "id": 34754,
+        "original_language": "sv",
+        "original_title": "Det okända.",
+        "overview": "Five young field-biologists are sent to northern Sweden to investigate effects of a large forest fire. However, what was thought to be some weeks of camping and easy work soon turns into a nightmare as they find the remains of a mysterious creature and take it in for examination...",
+        "popularity": 0.322,
+        "poster_path": "/sTuaZUUTY6X3sTlHikr50mPr4f9.jpg",
+        "release_date": "2000-10-06",
+        "title": "The Unknown",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 28
+      }
+    ],
+    "total_pages": 36,
+    "total_results": 703
+  },
+  "status": "matched"
+}

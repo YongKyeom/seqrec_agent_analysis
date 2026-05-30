@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:30.498641+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      10751,
+      16,
+      35
+    ],
+    "id": 503475,
+    "original_language": "en",
+    "original_title": "Wallace & Gromit: The Best of Aardman Animation",
+    "overview": "Anthology of Aardman Animation short films released in theaters in 1996, centered on the new release of the third Wallace & Gromit short, \"A Close Shave.\"  Includes: \"A Close Shave,\" \"Creature Comforts\" and \"Heat Electric Commercials\" by Nick Park; \"Rex the Runt: How Dinosaurs Became Extinct\", \"Rex the Runt: Dreams\" and \"Ident\" by Richard Goleszowski; \"Wat's Pig\" and \"My Baby Just Cares For Me\" by Peter Lord; \"Early Bird\" by Peter Lord and David Sproxton; \"Pib and Pog\" directed by Peter Peake",
+    "popularity": 0.2298,
+    "poster_path": "/tWkYclnnChwoMMBFECsEjd5hb77.jpg",
+    "release_date": "1996-06-14",
+    "title": "Wallace & Gromit: The Best of Aardman Animation",
+    "video": true,
+    "vote_average": 7.6,
+    "vote_count": 5
+  },
+  "request": {
+    "query": "Wallace & Gromit: The Best of Aardman Animation",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          16,
+          35
+        ],
+        "id": 503475,
+        "original_language": "en",
+        "original_title": "Wallace & Gromit: The Best of Aardman Animation",
+        "overview": "Anthology of Aardman Animation short films released in theaters in 1996, centered on the new release of the third Wallace & Gromit short, \"A Close Shave.\"  Includes: \"A Close Shave,\" \"Creature Comforts\" and \"Heat Electric Commercials\" by Nick Park; \"Rex the Runt: How Dinosaurs Became Extinct\", \"Rex the Runt: Dreams\" and \"Ident\" by Richard Goleszowski; \"Wat's Pig\" and \"My Baby Just Cares For Me\" by Peter Lord; \"Early Bird\" by Peter Lord and David Sproxton; \"Pib and Pog\" directed by Peter Peake",
+        "popularity": 0.2298,
+        "poster_path": "/tWkYclnnChwoMMBFECsEjd5hb77.jpg",
+        "release_date": "1996-06-14",
+        "title": "Wallace & Gromit: The Best of Aardman Animation",
+        "video": true,
+        "vote_average": 7.6,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

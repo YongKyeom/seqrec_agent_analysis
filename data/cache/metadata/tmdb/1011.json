@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:57.721644+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7JmTlybgcuEH6uuOIOk96Bupj4Z.jpg",
+    "genre_ids": [
+      35,
+      80,
+      53
+    ],
+    "id": 9401,
+    "original_language": "en",
+    "original_title": "2 Days in the Valley",
+    "overview": "In a sleepy bedroom community of LA's San Fernando Valley, the murder of a professional athlete by two hit men sets into motion a chain of events that puts the mundane lives of a dozen residents on a collision course. This clever tale tells the story of two hit men, a mistress, a nurse, a vindictive ex-wife, a wealthy art dealer and his lovelorn assistant, a suicidal writer and his dog, and a bitter cop and his partner.",
+    "popularity": 6.8915,
+    "poster_path": "/dKmOINYPpg2W8SMRicnFdusqk1x.jpg",
+    "release_date": "1996-09-11",
+    "title": "2 Days in the Valley",
+    "video": false,
+    "vote_average": 6.17,
+    "vote_count": 293
+  },
+  "request": {
+    "query": "2 Days in the Valley",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7JmTlybgcuEH6uuOIOk96Bupj4Z.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53
+        ],
+        "id": 9401,
+        "original_language": "en",
+        "original_title": "2 Days in the Valley",
+        "overview": "In a sleepy bedroom community of LA's San Fernando Valley, the murder of a professional athlete by two hit men sets into motion a chain of events that puts the mundane lives of a dozen residents on a collision course. This clever tale tells the story of two hit men, a mistress, a nurse, a vindictive ex-wife, a wealthy art dealer and his lovelorn assistant, a suicidal writer and his dog, and a bitter cop and his partner.",
+        "popularity": 6.8915,
+        "poster_path": "/dKmOINYPpg2W8SMRicnFdusqk1x.jpg",
+        "release_date": "1996-09-11",
+        "title": "2 Days in the Valley",
+        "video": false,
+        "vote_average": 6.17,
+        "vote_count": 293
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

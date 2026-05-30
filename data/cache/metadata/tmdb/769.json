@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:19:47.520883+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dT8Fhrh3eVazbuSSIarFPXniQh4.jpg",
+    "genre_ids": [
+      28,
+      12,
+      878
+    ],
+    "id": 10329,
+    "original_language": "en",
+    "original_title": "Congo",
+    "overview": "Eight people embark on an expedition into the Congo, a mysterious expanse of unexplored Africa, where human greed and the laws of nature have gone berserk.",
+    "popularity": 7.6007,
+    "poster_path": "/hPNSToNIIpRO6y5Rh973leqQqNr.jpg",
+    "release_date": "1995-06-09",
+    "title": "Congo",
+    "video": false,
+    "vote_average": 5.595,
+    "vote_count": 963
+  },
+  "request": {
+    "query": "Congo",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dT8Fhrh3eVazbuSSIarFPXniQh4.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 10329,
+        "original_language": "en",
+        "original_title": "Congo",
+        "overview": "Eight people embark on an expedition into the Congo, a mysterious expanse of unexplored Africa, where human greed and the laws of nature have gone berserk.",
+        "popularity": 7.6007,
+        "poster_path": "/hPNSToNIIpRO6y5Rh973leqQqNr.jpg",
+        "release_date": "1995-06-09",
+        "title": "Congo",
+        "video": false,
+        "vote_average": 5.595,
+        "vote_count": 963
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1425647,
+        "original_language": "es",
+        "original_title": "Congo Mirador",
+        "overview": "The imaginary crossing of the last pirogue to Congo Mirador at the south end of Lake Maracaibo.",
+        "popularity": 0.0981,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Congo Mirador",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

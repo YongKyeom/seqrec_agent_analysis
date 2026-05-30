@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:08.712634+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kpVQHZrBLUsB35S1pTbP8apgT5W.jpg",
+    "genre_ids": [
+      18,
+      12
+    ],
+    "id": 10534,
+    "original_language": "en",
+    "original_title": "White Squall",
+    "overview": "In 1960, a hardy group of prep school students boards an old-fashioned sailing ship. With Capt. Christopher Sheldon at the helm, the oceangoing voyage is intended to teach the boys fortitude and discipline. But the youthful crew are about to get some unexpected instruction in survival when they get caught in the clutches of a white squall storm.",
+    "popularity": 2.5491,
+    "poster_path": "/muhTVa52IufjTaqNseXFQUAEuyG.jpg",
+    "release_date": "1996-02-02",
+    "title": "White Squall",
+    "video": false,
+    "vote_average": 6.27,
+    "vote_count": 397
+  },
+  "request": {
+    "query": "White Squall",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kpVQHZrBLUsB35S1pTbP8apgT5W.jpg",
+        "genre_ids": [
+          18,
+          12
+        ],
+        "id": 10534,
+        "original_language": "en",
+        "original_title": "White Squall",
+        "overview": "In 1960, a hardy group of prep school students boards an old-fashioned sailing ship. With Capt. Christopher Sheldon at the helm, the oceangoing voyage is intended to teach the boys fortitude and discipline. But the youthful crew are about to get some unexpected instruction in survival when they get caught in the clutches of a white squall storm.",
+        "popularity": 2.5491,
+        "poster_path": "/muhTVa52IufjTaqNseXFQUAEuyG.jpg",
+        "release_date": "1996-02-02",
+        "title": "White Squall",
+        "video": false,
+        "vote_average": 6.27,
+        "vote_count": 397
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

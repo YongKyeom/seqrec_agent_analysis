@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:37.309297+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/28vvMlh490bxipmhkbYTQissiof.jpg",
+    "genre_ids": [
+      35,
+      10752,
+      10749
+    ],
+    "id": 198,
+    "original_language": "en",
+    "original_title": "To Be or Not to Be",
+    "overview": "During the Nazi occupation of Poland, an acting troupe becomes embroiled in a Polish soldier's efforts to track down a German spy.",
+    "popularity": 3.5877,
+    "poster_path": "/dDQRpEoyjHT4fzw9cNklIvZuXYg.jpg",
+    "release_date": "1942-03-06",
+    "title": "To Be or Not to Be",
+    "video": false,
+    "vote_average": 7.807,
+    "vote_count": 817
+  },
+  "request": {
+    "query": "To Be or Not to Be",
+    "year": 1942
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/28vvMlh490bxipmhkbYTQissiof.jpg",
+        "genre_ids": [
+          35,
+          10752,
+          10749
+        ],
+        "id": 198,
+        "original_language": "en",
+        "original_title": "To Be or Not to Be",
+        "overview": "During the Nazi occupation of Poland, an acting troupe becomes embroiled in a Polish soldier's efforts to track down a German spy.",
+        "popularity": 3.5877,
+        "poster_path": "/dDQRpEoyjHT4fzw9cNklIvZuXYg.jpg",
+        "release_date": "1942-03-06",
+        "title": "To Be or Not to Be",
+        "video": false,
+        "vote_average": 7.807,
+        "vote_count": 817
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

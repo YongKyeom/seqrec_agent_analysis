@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:46.967066+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sQPckU0TfSeYIlUneHfIXwzQC2f.jpg",
+    "genre_ids": [
+      14,
+      35,
+      10751
+    ],
+    "id": 8839,
+    "original_language": "en",
+    "original_title": "Casper",
+    "overview": "Casper is a kind young ghost who peacefully haunts a mansion in Maine. When specialist James Harvey arrives to communicate with Casper and his fellow spirits, he brings along his teenage daughter, Kat. Casper quickly falls in love with Kat, but their budding relationship is complicated not only by his transparent state, but also by his troublemaking apparition uncles and their mischievous antics.",
+    "popularity": 13.5809,
+    "poster_path": "/2ah8fNJFZVU3vcXhU5xfAYi2eym.jpg",
+    "release_date": "1995-05-26",
+    "title": "Casper",
+    "video": false,
+    "vote_average": 6.336,
+    "vote_count": 4873
+  },
+  "request": {
+    "query": "Casper",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sQPckU0TfSeYIlUneHfIXwzQC2f.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10751
+        ],
+        "id": 8839,
+        "original_language": "en",
+        "original_title": "Casper",
+        "overview": "Casper is a kind young ghost who peacefully haunts a mansion in Maine. When specialist James Harvey arrives to communicate with Casper and his fellow spirits, he brings along his teenage daughter, Kat. Casper quickly falls in love with Kat, but their budding relationship is complicated not only by his transparent state, but also by his troublemaking apparition uncles and their mischievous antics.",
+        "popularity": 13.5809,
+        "poster_path": "/2ah8fNJFZVU3vcXhU5xfAYi2eym.jpg",
+        "release_date": "1995-05-26",
+        "title": "Casper",
+        "video": false,
+        "vote_average": 6.336,
+        "vote_count": 4873
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

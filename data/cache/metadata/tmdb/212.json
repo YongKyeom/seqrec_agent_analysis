@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:06.894020+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wru4lC7aK4BYJzxAOoDI0vlfXL7.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 10644,
+    "original_language": "en",
+    "original_title": "The Unbearable Lightness of Being",
+    "overview": "Successful surgeon Tomas leaves Prague for an operation, meets a young photographer named Tereza, and brings her back with him. Tereza is surprised to learn that Tomas is already having an affair with the bohemian Sabina, but when the Soviet invasion occurs, all three flee to Switzerland. Sabina begins an affair, Tom continues womanizing, and Tereza, disgusted, returns to Czechoslovakia. Realizing his mistake, Tomas decides to chase after her.",
+    "popularity": 3.499,
+    "poster_path": "/g1kPEwATsCI8DnGx6ViAhUVKQSI.jpg",
+    "release_date": "1988-02-05",
+    "title": "The Unbearable Lightness of Being",
+    "video": false,
+    "vote_average": 6.879,
+    "vote_count": 506
+  },
+  "request": {
+    "query": "The Unbearable Lightness of Being",
+    "year": 1988
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wru4lC7aK4BYJzxAOoDI0vlfXL7.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 10644,
+        "original_language": "en",
+        "original_title": "The Unbearable Lightness of Being",
+        "overview": "Successful surgeon Tomas leaves Prague for an operation, meets a young photographer named Tereza, and brings her back with him. Tereza is surprised to learn that Tomas is already having an affair with the bohemian Sabina, but when the Soviet invasion occurs, all three flee to Switzerland. Sabina begins an affair, Tom continues womanizing, and Tereza, disgusted, returns to Czechoslovakia. Realizing his mistake, Tomas decides to chase after her.",
+        "popularity": 3.499,
+        "poster_path": "/g1kPEwATsCI8DnGx6ViAhUVKQSI.jpg",
+        "release_date": "1988-02-05",
+        "title": "The Unbearable Lightness of Being",
+        "video": false,
+        "vote_average": 6.879,
+        "vote_count": 506
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

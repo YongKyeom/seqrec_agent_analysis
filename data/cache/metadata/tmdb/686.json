@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:57.674311+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bbHziUiIFiSFYNnPfD1pPfRvyFe.jpg",
+    "genre_ids": [
+      18,
+      80,
+      53
+    ],
+    "id": 9559,
+    "original_language": "en",
+    "original_title": "A Perfect World",
+    "overview": "A kidnapped boy strikes up a friendship with his captor: an escaped convict on the run from the law, headed by an honorable U.S. Marshal.",
+    "popularity": 7.2066,
+    "poster_path": "/kWX2CYM5TbWaZwll4ysh7OjVUmJ.jpg",
+    "release_date": "1993-11-24",
+    "title": "A Perfect World",
+    "video": false,
+    "vote_average": 7.489,
+    "vote_count": 1805
+  },
+  "request": {
+    "query": "A Perfect World",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bbHziUiIFiSFYNnPfD1pPfRvyFe.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 9559,
+        "original_language": "en",
+        "original_title": "A Perfect World",
+        "overview": "A kidnapped boy strikes up a friendship with his captor: an escaped convict on the run from the law, headed by an honorable U.S. Marshal.",
+        "popularity": 7.2066,
+        "poster_path": "/kWX2CYM5TbWaZwll4ysh7OjVUmJ.jpg",
+        "release_date": "1993-11-24",
+        "title": "A Perfect World",
+        "video": false,
+        "vote_average": 7.489,
+        "vote_count": 1805
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

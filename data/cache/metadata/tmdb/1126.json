@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:52.452052+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5S916KQ6Wmn0pDFoeknIvpMgL9v.jpg",
+    "genre_ids": [
+      12,
+      18
+    ],
+    "id": 11331,
+    "original_language": "en",
+    "original_title": "The Old Man and the Sea",
+    "overview": "Santiago is an aging, down-on-his-luck, Cuban fisherman who, after catching nothing for nearly 3 months, hooks a huge Marlin and struggles to land it far out in the Gulf Stream.",
+    "popularity": 1.3339,
+    "poster_path": "/6Q34dJL6m1vdzAr0jDDKDmNL52e.jpg",
+    "release_date": "1958-10-07",
+    "title": "The Old Man and the Sea",
+    "video": false,
+    "vote_average": 6.512,
+    "vote_count": 162
+  },
+  "request": {
+    "query": "The Old Man and the Sea",
+    "year": 1958
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5S916KQ6Wmn0pDFoeknIvpMgL9v.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 11331,
+        "original_language": "en",
+        "original_title": "The Old Man and the Sea",
+        "overview": "Santiago is an aging, down-on-his-luck, Cuban fisherman who, after catching nothing for nearly 3 months, hooks a huge Marlin and struggles to land it far out in the Gulf Stream.",
+        "popularity": 1.3339,
+        "poster_path": "/6Q34dJL6m1vdzAr0jDDKDmNL52e.jpg",
+        "release_date": "1958-10-07",
+        "title": "The Old Man and the Sea",
+        "video": false,
+        "vote_average": 6.512,
+        "vote_count": 162
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

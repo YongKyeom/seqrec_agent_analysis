@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:25:17.150767+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Tales from the Crypt Presents: Bordello of Blood",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4pdn51JC1pliaFjf5tNDi8sMRqs.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 9431,
+        "original_language": "en",
+        "original_title": "Bordello of Blood",
+        "overview": "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine's boss, televangelist Jimmy Current.",
+        "popularity": 3.5164,
+        "poster_path": "/aKkUQ0Zd9TFlqfcMMHFKQBB15wZ.jpg",
+        "release_date": "1996-08-16",
+        "title": "Bordello of Blood",
+        "video": false,
+        "vote_average": 5.93,
+        "vote_count": 407
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

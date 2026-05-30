@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:14.694542+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vEBGkO0D8Feh7jpwZGZ4UqEZZxQ.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 19092,
+    "original_language": "en",
+    "original_title": "Above the Rim",
+    "overview": "Story of a promising high school basketball star and his relationships with two brothers, one a drug dealer and the other a former basketball star fallen on hard times and now employed as a security guard.",
+    "popularity": 1.8776,
+    "poster_path": "/q7CCx8aj8uME1fBa4KzTMdeWxXu.jpg",
+    "release_date": "1994-03-23",
+    "title": "Above the Rim",
+    "video": false,
+    "vote_average": 6.979,
+    "vote_count": 218
+  },
+  "request": {
+    "query": "Above the Rim",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vEBGkO0D8Feh7jpwZGZ4UqEZZxQ.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 19092,
+        "original_language": "en",
+        "original_title": "Above the Rim",
+        "overview": "Story of a promising high school basketball star and his relationships with two brothers, one a drug dealer and the other a former basketball star fallen on hard times and now employed as a security guard.",
+        "popularity": 1.8776,
+        "poster_path": "/q7CCx8aj8uME1fBa4KzTMdeWxXu.jpg",
+        "release_date": "1994-03-23",
+        "title": "Above the Rim",
+        "video": false,
+        "vote_average": 6.979,
+        "vote_count": 218
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

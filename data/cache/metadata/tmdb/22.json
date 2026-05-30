@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:23:11.772136+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1m1c5gIWWkb1FEC9lzsoXHhhs7b.jpg",
+    "genre_ids": [
+      28,
+      18,
+      36,
+      10752
+    ],
+    "id": 197,
+    "original_language": "en",
+    "original_title": "Braveheart",
+    "overview": "Enraged at the slaughter of Murron, his new bride and childhood love, Scottish warrior William Wallace slays a platoon of the local English lord's soldiers. This leads the village to revolt and, eventually, the entire country to rise up against English rule.",
+    "popularity": 16.6111,
+    "poster_path": "/or1gBugydmjToAEq7OZY0owwFk.jpg",
+    "release_date": "1995-05-24",
+    "title": "Braveheart",
+    "video": false,
+    "vote_average": 7.941,
+    "vote_count": 10921
+  },
+  "request": {
+    "query": "Braveheart",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1m1c5gIWWkb1FEC9lzsoXHhhs7b.jpg",
+        "genre_ids": [
+          28,
+          18,
+          36,
+          10752
+        ],
+        "id": 197,
+        "original_language": "en",
+        "original_title": "Braveheart",
+        "overview": "Enraged at the slaughter of Murron, his new bride and childhood love, Scottish warrior William Wallace slays a platoon of the local English lord's soldiers. This leads the village to revolt and, eventually, the entire country to rise up against English rule.",
+        "popularity": 16.6111,
+        "poster_path": "/or1gBugydmjToAEq7OZY0owwFk.jpg",
+        "release_date": "1995-05-24",
+        "title": "Braveheart",
+        "video": false,
+        "vote_average": 7.941,
+        "vote_count": 10921
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

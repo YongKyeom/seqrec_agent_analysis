@@ -1,0 +1,93 @@
+{
+  "fetched_at": "2026-03-10T14:23:06.327608+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3YWL6rZmvZxCQw2qEwxPGrqhYku.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10752
+    ],
+    "id": 651,
+    "original_language": "en",
+    "original_title": "M*A*S*H",
+    "overview": "One of the world's most acclaimed comedies, M*A*S*H focuses on three Korean War Army surgeons brilliantly brought to life by Donald Sutherland, Tom Skerritt and Elliott Gould. Though highly skilled and deeply dedicated, they adopt a hilarious, lunatic lifestyle as an antidote to the tragedies of their Mobile Army Surgical Hospital, and in the process infuriate Army bureaucrats. Robert Duvall, Gary Burghoff and Sally Kellerman co-star as a sanctimonious Major, an other-worldly Corporal, and a self-righteous yet lusty nurse.",
+    "popularity": 7.6938,
+    "poster_path": "/on8Q9LhtHYNhmITjUMpgOUkIG8o.jpg",
+    "release_date": "1970-02-18",
+    "title": "M*A*S*H",
+    "video": false,
+    "vote_average": 6.953,
+    "vote_count": 1129
+  },
+  "request": {
+    "query": "M*A*S*H",
+    "year": 1970
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3YWL6rZmvZxCQw2qEwxPGrqhYku.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10752
+        ],
+        "id": 651,
+        "original_language": "en",
+        "original_title": "M*A*S*H",
+        "overview": "One of the world's most acclaimed comedies, M*A*S*H focuses on three Korean War Army surgeons brilliantly brought to life by Donald Sutherland, Tom Skerritt and Elliott Gould. Though highly skilled and deeply dedicated, they adopt a hilarious, lunatic lifestyle as an antidote to the tragedies of their Mobile Army Surgical Hospital, and in the process infuriate Army bureaucrats. Robert Duvall, Gary Burghoff and Sally Kellerman co-star as a sanctimonious Major, an other-worldly Corporal, and a self-righteous yet lusty nurse.",
+        "popularity": 7.6938,
+        "poster_path": "/on8Q9LhtHYNhmITjUMpgOUkIG8o.jpg",
+        "release_date": "1970-02-18",
+        "title": "M*A*S*H",
+        "video": false,
+        "vote_average": 6.953,
+        "vote_count": 1129
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6xwE9IF4z0GAzAKYafaEyHIL0lJ.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 24197,
+        "original_language": "en",
+        "original_title": "Mr. & Mrs. Smith",
+        "overview": "Happily married for three years, Ann and David Smith live in New York. One morning Ann asks David if he had to do it over again, would he marry her? To her shock, he answers, \"No\". Later that day, they separately discover that, due to a legal complication, they are not legally married.",
+        "popularity": 1.8219,
+        "poster_path": "/lIFBvhh9EbQpwkYa135dQvMHXSj.jpg",
+        "release_date": "1941-01-31",
+        "title": "Mr. & Mrs. Smith",
+        "video": false,
+        "vote_average": 5.967,
+        "vote_count": 241
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ppzEKHnsnGsd9RtyHlC7ZNI9aNK.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 42599,
+        "original_language": "en",
+        "original_title": "There's a Girl in My Soup",
+        "overview": "TV personality Robert Danvers, an exceedingly vain rotter, seduces young women daily, never staying long with one. He meets his match in Marion, an American, 19, who's available but refuses any romantic illusions.",
+        "popularity": 0.9163,
+        "poster_path": "/195ursANUsXrV5voVTkPGDtpueE.jpg",
+        "release_date": "1970-12-15",
+        "title": "There's a Girl in My Soup",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 63
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

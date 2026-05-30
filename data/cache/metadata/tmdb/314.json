@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:13.736426+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/q7soebyjssEwNulE3SsWX96UfSb.jpg",
+    "genre_ids": [
+      10751,
+      28,
+      35
+    ],
+    "id": 32302,
+    "original_language": "en",
+    "original_title": "3 Ninjas: High Noon at Mega Mountain",
+    "overview": "Three young boys, Rocky, Colt and Tum Tum together with their neighbor girl, computer whiz Amanda are visiting Mega Mountain amusement park when it is invaded by an army of ninjas led by evil Medusa, who wants to take over the park and hold the owners for ransom. Kids and retired TV star Dave Dragon, who made his farewell appearance at the park at the time the ninjas appeared, have to break Medusa's vicious plans.",
+    "popularity": 2.2621,
+    "poster_path": "/7jKefCfhcXLd1qVnmc1zBhSgPjh.jpg",
+    "release_date": "1998-03-26",
+    "title": "3 Ninjas: High Noon at Mega Mountain",
+    "video": false,
+    "vote_average": 4.8,
+    "vote_count": 216
+  },
+  "request": {
+    "query": "3 Ninjas: High Noon At Mega Mountain",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q7soebyjssEwNulE3SsWX96UfSb.jpg",
+        "genre_ids": [
+          10751,
+          28,
+          35
+        ],
+        "id": 32302,
+        "original_language": "en",
+        "original_title": "3 Ninjas: High Noon at Mega Mountain",
+        "overview": "Three young boys, Rocky, Colt and Tum Tum together with their neighbor girl, computer whiz Amanda are visiting Mega Mountain amusement park when it is invaded by an army of ninjas led by evil Medusa, who wants to take over the park and hold the owners for ransom. Kids and retired TV star Dave Dragon, who made his farewell appearance at the park at the time the ninjas appeared, have to break Medusa's vicious plans.",
+        "popularity": 2.2621,
+        "poster_path": "/7jKefCfhcXLd1qVnmc1zBhSgPjh.jpg",
+        "release_date": "1998-03-26",
+        "title": "3 Ninjas: High Noon at Mega Mountain",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 216
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

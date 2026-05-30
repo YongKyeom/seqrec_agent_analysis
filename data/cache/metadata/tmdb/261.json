@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:39.234856+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tTUOXTIKnBLOaoNbelpWomPKdho.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 20737,
+    "original_language": "en",
+    "original_title": "Air Bud",
+    "overview": "A lonely boy befriends a stray dog who has a natural talent for basketball and together they experience the highs and lows of life as their friendship remains solid through a series of escapades.",
+    "popularity": 3.3296,
+    "poster_path": "/kDfzh6QdX2tseTwwyB7lp2RP7iE.jpg",
+    "release_date": "1997-08-01",
+    "title": "Air Bud",
+    "video": false,
+    "vote_average": 5.572,
+    "vote_count": 506
+  },
+  "request": {
+    "query": "Air Bud",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tTUOXTIKnBLOaoNbelpWomPKdho.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 20737,
+        "original_language": "en",
+        "original_title": "Air Bud",
+        "overview": "A lonely boy befriends a stray dog who has a natural talent for basketball and together they experience the highs and lows of life as their friendship remains solid through a series of escapades.",
+        "popularity": 3.3296,
+        "poster_path": "/kDfzh6QdX2tseTwwyB7lp2RP7iE.jpg",
+        "release_date": "1997-08-01",
+        "title": "Air Bud",
+        "video": false,
+        "vote_average": 5.572,
+        "vote_count": 506
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

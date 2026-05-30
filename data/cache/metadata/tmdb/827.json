@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T16:20:19.739662+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9BQI665Vt8ib4X2HwC35XPn9ydo.jpg",
+    "genre_ids": [
+      28,
+      12,
+      53
+    ],
+    "id": 11228,
+    "original_language": "en",
+    "original_title": "Daylight",
+    "overview": "A group of armed robbers fleeing the police head for the New Jersey Tunnel and run right into trucks transporting toxic waste. The spectacular explosion that follows results in both ends of the tunnel collapsing and the handful of people who survived the explosion are now in peril. Kit Latura is the only man with the skill and knowledge to lead the band of survivors out of the tunnel before the structure collapses.",
+    "popularity": 8.9646,
+    "poster_path": "/bRWNxtm3q0QvIIM52uQqRIEvpl2.jpg",
+    "release_date": "1996-12-06",
+    "title": "Daylight",
+    "video": false,
+    "vote_average": 6.118,
+    "vote_count": 1658
+  },
+  "request": {
+    "query": "Daylight",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9BQI665Vt8ib4X2HwC35XPn9ydo.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 11228,
+        "original_language": "en",
+        "original_title": "Daylight",
+        "overview": "A group of armed robbers fleeing the police head for the New Jersey Tunnel and run right into trucks transporting toxic waste. The spectacular explosion that follows results in both ends of the tunnel collapsing and the handful of people who survived the explosion are now in peril. Kit Latura is the only man with the skill and knowledge to lead the band of survivors out of the tunnel before the structure collapses.",
+        "popularity": 8.9646,
+        "poster_path": "/bRWNxtm3q0QvIIM52uQqRIEvpl2.jpg",
+        "release_date": "1996-12-06",
+        "title": "Daylight",
+        "video": false,
+        "vote_average": 6.118,
+        "vote_count": 1658
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/riyJb8qPVQzk0RMHKw5kTCwY2MB.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 529886,
+        "original_language": "pl",
+        "original_title": "Noc poślubna w biały dzień",
+        "overview": "The end of the 70s of the last century. A team of surveyors goes to a small provincial town. Magister ( Jan Nowicki ) and the experts accompanying him plan to build a new road in the vicinity. The geodesists' projects arouse the indignation of one of the local farmers, Biernacki ( Wiesław Gołas ). The envisaged route is to run through the land belonging to it. To save his patrimony, Biernacki is ready to pay a bribe. The dispute between the host and the surveyors is cruelly resolved in front of the party dignitaries participating in the nearby banquet. Jerzy Gruza's painting is a sharp satire of manners, criticizing social relations from the end of the Gierek era.",
+        "popularity": 0.1851,
+        "poster_path": null,
+        "release_date": "1996-12-02",
+        "title": "The Wedding Night During the Daylight",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-03-10T14:27:04.931336+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oNSTjU6R8fl9G7oXHa25HNVqohx.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 713,
+    "original_language": "en",
+    "original_title": "The Piano",
+    "overview": "When an arranged marriage brings Ada and her spirited daughter to the wilderness of nineteenth-century New Zealand, she finds herself locked in a battle of wills with both her controlling husband and a rugged frontiersman to whom she develops a forbidden attraction.",
+    "popularity": 4.0212,
+    "poster_path": "/dUxjG6baSzGIgP7R8BQI5rpMuET.jpg",
+    "release_date": "1993-05-18",
+    "title": "The Piano",
+    "video": false,
+    "vote_average": 7.379,
+    "vote_count": 1622
+  },
+  "request": {
+    "query": "The Piano",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oNSTjU6R8fl9G7oXHa25HNVqohx.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 713,
+        "original_language": "en",
+        "original_title": "The Piano",
+        "overview": "When an arranged marriage brings Ada and her spirited daughter to the wilderness of nineteenth-century New Zealand, she finds herself locked in a battle of wills with both her controlling husband and a rugged frontiersman to whom she develops a forbidden attraction.",
+        "popularity": 4.0212,
+        "poster_path": "/dUxjG6baSzGIgP7R8BQI5rpMuET.jpg",
+        "release_date": "1993-05-18",
+        "title": "The Piano",
+        "video": false,
+        "vote_average": 7.379,
+        "vote_count": 1622
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1414634,
+        "original_language": "en",
+        "original_title": "Inside 'The Piano'",
+        "overview": "This 1993 program about the making of 'The Piano' features interviews with director Jane Campion; actors Holly Hunter, Harvey Keitel, and Sam Neill; and producer Jan Chapman.",
+        "popularity": 0.315,
+        "poster_path": "/39z0WCVxAwZUyY3TpB76NiIvjlH.jpg",
+        "release_date": "1993-01-01",
+        "title": "Inside 'The Piano'",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10402,
+          36
+        ],
+        "id": 312641,
+        "original_language": "en",
+        "original_title": "The Golden Age of the Piano",
+        "overview": "Academician and piano expert David Dubal narrates this absorbing documentary chronicling the instrument's history and featuring some of the 20th century's finest pianists via archival film clips. Among the keyboard virtuosos are Vladimir Horowitz, Claudio Arrau, Van Cliburn and Glenn Gould. Extras include Arrau's 1983 performance of Ludwig van Beethoven's Piano Concerto no. 4, accompanied by the Philadelphia Orchestra under maestro Riccardo Muti.",
+        "popularity": 0.4926,
+        "poster_path": "/9D9Lo87c8DdxnJKK3TYdzcWqM76.jpg",
+        "release_date": "1993-01-01",
+        "title": "The Golden Age of the Piano",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cot2CeGP8ir9CqBoatCmsUNOyIM.jpg",
+        "genre_ids": [
+          28,
+          12,
+          16
+        ],
+        "id": 652754,
+        "original_language": "ja",
+        "original_title": "ドラゴンボールZ外伝 サイヤ人絶滅計画",
+        "overview": "Dr. Raichi is one of the only survivors of the Tuffles, a race that once lived on Planet Plant before the coming of the Saiyans. The Saiyans not only massacred the entire Tuffle race, but also stole their technology and conquered the planet, renaming it Planet Vegeta in honor of their king. Raichi managed to escape with a capsule and found refuge on the Dark Planet, a world at the end of the universe. His only wish is to eradicate the last remaining Saiyans.",
+        "popularity": 1.637,
+        "poster_path": "/3sb7LPrIrNMp8ZlsUSEhNwhUpU0.jpg",
+        "release_date": "1993-09-23",
+        "title": "Dragon Ball Z Side Story: Plan to Eradicate the Saiyans",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 64
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

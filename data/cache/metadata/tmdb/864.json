@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:20:35.907179+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hrqORPlqj28fg2DIff9BG17dsCh.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 17795,
+    "original_language": "en",
+    "original_title": "My Fellow Americans",
+    "overview": "They used to run the country. Now they're running for their lives! Two on-the-lam former Presidents of the United States. Framed in a scandal by the current President and pursued by armed agents, the two squabbling political foes plunge into a desperately frantic search for the evidence that will establish their innocence.",
+    "popularity": 1.2333,
+    "poster_path": "/5odQxB2kTRyPOJiMjYY1SYHLVHs.jpg",
+    "release_date": "1996-12-20",
+    "title": "My Fellow Americans",
+    "video": false,
+    "vote_average": 5.994,
+    "vote_count": 169
+  },
+  "request": {
+    "query": "My Fellow Americans",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hrqORPlqj28fg2DIff9BG17dsCh.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 17795,
+        "original_language": "en",
+        "original_title": "My Fellow Americans",
+        "overview": "They used to run the country. Now they're running for their lives! Two on-the-lam former Presidents of the United States. Framed in a scandal by the current President and pursued by armed agents, the two squabbling political foes plunge into a desperately frantic search for the evidence that will establish their innocence.",
+        "popularity": 1.2333,
+        "poster_path": "/5odQxB2kTRyPOJiMjYY1SYHLVHs.jpg",
+        "release_date": "1996-12-20",
+        "title": "My Fellow Americans",
+        "video": false,
+        "vote_average": 5.994,
+        "vote_count": 169
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

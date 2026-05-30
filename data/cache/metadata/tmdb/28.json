@@ -1,0 +1,123 @@
+{
+  "fetched_at": "2026-03-10T14:23:51.060413+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 568,
+    "original_language": "en",
+    "original_title": "Apollo 13",
+    "overview": "The true story of technical troubles that scuttle the Apollo 13 lunar mission in 1970, risking the lives of astronaut Jim Lovell and his crew, with the failed journey turning into a thrilling saga of heroism. Drifting more than 200,000 miles from Earth, the astronauts work furiously with the ground crew to avert tragedy.",
+    "popularity": 7.6235,
+    "poster_path": "/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+    "release_date": "1995-06-30",
+    "title": "Apollo 13",
+    "video": false,
+    "vote_average": 7.452,
+    "vote_count": 5778
+  },
+  "request": {
+    "query": "Apollo 13",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 568,
+        "original_language": "en",
+        "original_title": "Apollo 13",
+        "overview": "The true story of technical troubles that scuttle the Apollo 13 lunar mission in 1970, risking the lives of astronaut Jim Lovell and his crew, with the failed journey turning into a thrilling saga of heroism. Drifting more than 200,000 miles from Earth, the astronauts work furiously with the ground crew to avert tragedy.",
+        "popularity": 7.6235,
+        "poster_path": "/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+        "release_date": "1995-06-30",
+        "title": "Apollo 13",
+        "video": false,
+        "vote_average": 7.452,
+        "vote_count": 5778
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 275435,
+        "original_language": "en",
+        "original_title": "Apollo 13: The Untold Story",
+        "overview": "This film tells the real story behind the unforgettable Ron Howard/Tom Hanks film. In this film we feature the real astronauts, the actual footage and real events of Apollo 13.",
+        "popularity": 0.0387,
+        "poster_path": "/x0YBavBVcQjCE4rxDWY8gKHinHD.jpg",
+        "release_date": "1995-09-23",
+        "title": "Apollo 13: The Untold Story",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 436085,
+        "original_language": "en",
+        "original_title": "Apollo 13: The True Story",
+        "overview": "Space exploration has always been a risky endeavor.",
+        "popularity": 0.0214,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Apollo 13: The True Story",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1198678,
+        "original_language": "en",
+        "original_title": "Doomed Mission: The True Story of Apollo 13",
+        "overview": "DOOMED MISSION: THE TRUE STORY OF APOLLO 13 is also the story of the highs and lows of the Apollo Space program. In man's quest to explore distant planets, many risks had to be taken. Some lives were lost in tragic accidents.\r On April 11, 1970, at 13:13 module after a military time the 13th Apollo 13 Mission was launched. On April 13th, at 9:07 p.m. oxygen tank two explodes. Minutes after the explosion, the crew evacuates the spacecraft and boards the lunar module. This tiny module has air for 2 men for 2 days. Now there are 3 men aboard and they are four days from home!\r Although the mission is a failure, the incredible rescue of the astronauts from certain death is one of the most exciting true stories ever told.",
+        "popularity": 1.5937,
+        "poster_path": "/91C1Lb7Km7vFVQEFn6pWzDGt6nw.jpg",
+        "release_date": "1995-04-10",
+        "title": "Doomed Mission: The True Story of Apollo 13",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1191601,
+        "original_language": "en",
+        "original_title": "Apollo 13: Houston, We've Had a Problem",
+        "overview": "Patrick Moore presents this documentary about the Apollo 13 space mission of April 1970. The video features the live TV coverage of the real-life drama from lift-off to splash-down in the Pacific Ocean.",
+        "popularity": 7.8578,
+        "poster_path": "/ypBN2cEDWmnBYVS8C0n4h4D0JFO.jpg",
+        "release_date": "1995-09-04",
+        "title": "Apollo 13: Houston, We've Had a Problem",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

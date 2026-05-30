@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:16.683822+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2G6nVbZPPMvrJCNHm3lbiWJp59v.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 9716,
+    "original_language": "en",
+    "original_title": "Everyone Says I Love You",
+    "overview": "A New York girl sets her father up with a beautiful woman in a shaky marriage while her half sister gets engaged.",
+    "popularity": 2.356,
+    "poster_path": "/cFOZ4bNbWtnIIboc43M86yhwPBX.jpg",
+    "release_date": "1996-12-06",
+    "title": "Everyone Says I Love You",
+    "video": false,
+    "vote_average": 6.442,
+    "vote_count": 703
+  },
+  "request": {
+    "query": "Everyone Says I Love You",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2G6nVbZPPMvrJCNHm3lbiWJp59v.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 9716,
+        "original_language": "en",
+        "original_title": "Everyone Says I Love You",
+        "overview": "A New York girl sets her father up with a beautiful woman in a shaky marriage while her half sister gets engaged.",
+        "popularity": 2.356,
+        "poster_path": "/cFOZ4bNbWtnIIboc43M86yhwPBX.jpg",
+        "release_date": "1996-12-06",
+        "title": "Everyone Says I Love You",
+        "video": false,
+        "vote_average": 6.442,
+        "vote_count": 703
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:32.331039+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cfWxR72RiA3cO9qurVaAAuFoNqk.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 43795,
+    "original_language": "en",
+    "original_title": "Penny Serenade",
+    "overview": "Julie and Roger are a love-struck married couple who desperately want to have a child. Tragedy after tragedy gets in their way, as the two attempt to rise above their troubles and fulfill their dreams of parenthood.",
+    "popularity": 5.3743,
+    "poster_path": "/7MC1fE5FSEIP9xf0N2VD68zRKv2.jpg",
+    "release_date": "1941-04-24",
+    "title": "Penny Serenade",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 119
+  },
+  "request": {
+    "query": "Penny Serenade",
+    "year": 1941
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cfWxR72RiA3cO9qurVaAAuFoNqk.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 43795,
+        "original_language": "en",
+        "original_title": "Penny Serenade",
+        "overview": "Julie and Roger are a love-struck married couple who desperately want to have a child. Tragedy after tragedy gets in their way, as the two attempt to rise above their troubles and fulfill their dreams of parenthood.",
+        "popularity": 5.3743,
+        "poster_path": "/7MC1fE5FSEIP9xf0N2VD68zRKv2.jpg",
+        "release_date": "1941-04-24",
+        "title": "Penny Serenade",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 119
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

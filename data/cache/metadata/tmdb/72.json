@@ -1,0 +1,146 @@
+{
+  "fetched_at": "2026-03-10T16:19:23.108045+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      80,
+      14
+    ],
+    "id": 854,
+    "original_language": "en",
+    "original_title": "The Mask",
+    "overview": "Stanley Ipkiss, an insecure banker who has lost his zest for life stumbles upon an ancient mask, that turns him into a confident suave cartoon-like character who upsets his ordinary life.",
+    "popularity": 17.6496,
+    "poster_path": "/jPC2eYub74zwf2tPGVtzSlBW6Oy.jpg",
+    "release_date": "1994-07-29",
+    "title": "The Mask",
+    "video": false,
+    "vote_average": 6.977,
+    "vote_count": 11071
+  },
+  "request": {
+    "query": "The Mask",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          80,
+          14
+        ],
+        "id": 854,
+        "original_language": "en",
+        "original_title": "The Mask",
+        "overview": "Stanley Ipkiss, an insecure banker who has lost his zest for life stumbles upon an ancient mask, that turns him into a confident suave cartoon-like character who upsets his ordinary life.",
+        "popularity": 17.6496,
+        "poster_path": "/jPC2eYub74zwf2tPGVtzSlBW6Oy.jpg",
+        "release_date": "1994-07-29",
+        "title": "The Mask",
+        "video": false,
+        "vote_average": 6.977,
+        "vote_count": 11071
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg",
+        "genre_ids": [
+          28,
+          16,
+          80,
+          9648,
+          10749
+        ],
+        "id": 14919,
+        "original_language": "en",
+        "original_title": "Batman: Mask of the Phantasm",
+        "overview": "Andrea Beaumont leaves her father to return to Gotham, rekindling an old romance with Bruce Wayne. At the same time, a mysterious figure begins to hunt down Gotham's criminals, wrongly implicating Batman in the murders. Now on the run from the law, Batman must find and stop the culprit, while also navigating his relationship with Andrea.",
+        "popularity": 4.9755,
+        "poster_path": "/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
+        "release_date": "1993-12-25",
+        "title": "Batman: Mask of the Phantasm",
+        "video": false,
+        "vote_average": 7.494,
+        "vote_count": 1224
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1142583,
+        "original_language": "it",
+        "original_title": "The Mask of Doom: Part I",
+        "overview": "",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1994-11-19",
+        "title": "The Mask of Doom: Part I",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1142588,
+        "original_language": "it",
+        "original_title": "The Mask of Doom: Part III",
+        "overview": "",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1994-11-19",
+        "title": "The Mask of Doom: Part III",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1142586,
+        "original_language": "it",
+        "original_title": "The Mask of Doom: Part II",
+        "overview": "",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1994-11-19",
+        "title": "The Mask of Doom: Part II",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cLOyix71NJwkfwt77bnmmy9ibJO.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 159,
+        "original_language": "de",
+        "original_title": "Der bewegte Mann",
+        "overview": "The heterosexual man Axel is thrown out of his girlfriends home for cheating and ends up moving in with a gay man. Axel learns the advantages of living with gay men even though they are attracted to him and when his girlfriend wants him back he must make a tough decision.",
+        "popularity": 1.2108,
+        "poster_path": "/2TcZBHcseRXLxNq2RXnKIsbKZwi.jpg",
+        "release_date": "1994-10-05",
+        "title": "Maybe... Maybe Not",
+        "video": false,
+        "vote_average": 6.233,
+        "vote_count": 118
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

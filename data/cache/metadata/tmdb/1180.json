@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:24.729355+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lnO0pcgCyzirR2QRt1XNPBTgjNB.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 10879,
+    "original_language": "en",
+    "original_title": "I Love Trouble",
+    "overview": "Rival Chicago reporters Sabrina Peterson and Peter Brackett join forces to uncover a train wreck conspiracy.",
+    "popularity": 1.9089,
+    "poster_path": "/2uyytK3XFRPFXoTchFDtsWiSujn.jpg",
+    "release_date": "1994-06-29",
+    "title": "I Love Trouble",
+    "video": false,
+    "vote_average": 5.482,
+    "vote_count": 224
+  },
+  "request": {
+    "query": "I Love Trouble",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lnO0pcgCyzirR2QRt1XNPBTgjNB.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 10879,
+        "original_language": "en",
+        "original_title": "I Love Trouble",
+        "overview": "Rival Chicago reporters Sabrina Peterson and Peter Brackett join forces to uncover a train wreck conspiracy.",
+        "popularity": 1.9089,
+        "poster_path": "/2uyytK3XFRPFXoTchFDtsWiSujn.jpg",
+        "release_date": "1994-06-29",
+        "title": "I Love Trouble",
+        "video": false,
+        "vote_average": 5.482,
+        "vote_count": 224
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

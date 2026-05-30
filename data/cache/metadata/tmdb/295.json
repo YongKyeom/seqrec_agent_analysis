@@ -1,0 +1,77 @@
+{
+  "fetched_at": "2026-03-10T14:24:00.731732+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/e86x1nXqfXRlqATuy60MmzFUFQr.jpg",
+    "genre_ids": [
+      80,
+      9648,
+      53,
+      18,
+      28
+    ],
+    "id": 2163,
+    "original_language": "en",
+    "original_title": "Breakdown",
+    "overview": "On their cross-country drive, a married couple, Jeff and Amy Taylor, experience car trouble after their SUV breaks down. Stranded in the New Mexico desert, the two catch a break when a passing truck driver offers Amy a ride to a nearby café to call for help. Meanwhile, Jeff is able to fix the car and make his way to the café, but Amy isn't there. He tracks down the trucker ― who tells the police he's never seen Jeff or his wife before. Jeff then begins a desperate, frenzied search for Amy.",
+    "popularity": 6.2719,
+    "poster_path": "/m3VB59ppr1RlpxNUYRUfZTgjgU.jpg",
+    "release_date": "1997-05-02",
+    "title": "Breakdown",
+    "video": false,
+    "vote_average": 6.902,
+    "vote_count": 1053
+  },
+  "request": {
+    "query": "Breakdown",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e86x1nXqfXRlqATuy60MmzFUFQr.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53,
+          18,
+          28
+        ],
+        "id": 2163,
+        "original_language": "en",
+        "original_title": "Breakdown",
+        "overview": "On their cross-country drive, a married couple, Jeff and Amy Taylor, experience car trouble after their SUV breaks down. Stranded in the New Mexico desert, the two catch a break when a passing truck driver offers Amy a ride to a nearby café to call for help. Meanwhile, Jeff is able to fix the car and make his way to the café, but Amy isn't there. He tracks down the trucker ― who tells the police he's never seen Jeff or his wife before. Jeff then begins a desperate, frenzied search for Amy.",
+        "popularity": 6.2719,
+        "poster_path": "/m3VB59ppr1RlpxNUYRUfZTgjgU.jpg",
+        "release_date": "1997-05-02",
+        "title": "Breakdown",
+        "video": false,
+        "vote_average": 6.902,
+        "vote_count": 1053
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 1441825,
+        "original_language": "en",
+        "original_title": "Rory McGrath's Commercial Breakdown",
+        "overview": "Rory McGrath takes a comical look at television commercials from around the world, ranging from the most bizarre to the most hilarious.",
+        "popularity": 0.0336,
+        "poster_path": "/duXJRkRcxTcbMpsy8K7uwutBpVF.jpg",
+        "release_date": "1997-09-15",
+        "title": "Rory McGrath's Commercial Breakdown",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

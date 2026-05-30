@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:25:42.697854+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qFvCT6nKMGGDBHaKw0XV1061VWH.jpg",
+    "genre_ids": [
+      53,
+      27
+    ],
+    "id": 17692,
+    "original_language": "en",
+    "original_title": "Jaws 3-D",
+    "overview": "A giant thirty-five-foot shark becomes trapped in a SeaWorld theme park and it's up to the sons of police chief Brody to rescue everyone.",
+    "popularity": 4.1616,
+    "poster_path": "/kqDXj53F9paqVGJLGfHtz7giJ3s.jpg",
+    "release_date": "1983-07-22",
+    "title": "Jaws 3-D",
+    "video": false,
+    "vote_average": 4.473,
+    "vote_count": 1396
+  },
+  "request": {
+    "query": "Jaws 3-D",
+    "year": 1983
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qFvCT6nKMGGDBHaKw0XV1061VWH.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 17692,
+        "original_language": "en",
+        "original_title": "Jaws 3-D",
+        "overview": "A giant thirty-five-foot shark becomes trapped in a SeaWorld theme park and it's up to the sons of police chief Brody to rescue everyone.",
+        "popularity": 4.1616,
+        "poster_path": "/kqDXj53F9paqVGJLGfHtz7giJ3s.jpg",
+        "release_date": "1983-07-22",
+        "title": "Jaws 3-D",
+        "video": false,
+        "vote_average": 4.473,
+        "vote_count": 1396
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 751375,
+        "original_language": "en",
+        "original_title": "The Making of Jaws 3-D: Sharks Don't Die",
+        "overview": "Academy Award winner Lou Gossett Jr. takes you underwater on the trail of the great white shark and behind the scenes on the production of Jaws 3-D.",
+        "popularity": 0.5023,
+        "poster_path": "/jOWLQPQiP86qXeEiSnImFakPTpF.jpg",
+        "release_date": "1983-07-15",
+        "title": "The Making of Jaws 3-D: Sharks Don't Die",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

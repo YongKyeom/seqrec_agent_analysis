@@ -1,0 +1,58 @@
+{
+  "fetched_at": "2026-03-10T14:20:55.944496+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Supercop",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8h7fl2pJ8NT83I7RXn3tqaiOkch.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 11134,
+        "original_language": "cn",
+        "original_title": "警察故事 III：超級警察",
+        "overview": "A Hong Kong detective teams up with his female Red Chinese counterpart to stop a Chinese drug czar.",
+        "popularity": 9.5202,
+        "poster_path": "/wHeJWZDXegVEiBGBfnc7LGffuF6.jpg",
+        "release_date": "1992-07-04",
+        "title": "Police Story 3: Super Cop",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 557
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gx5POm4v5uwres9jSM10Aq9BHyt.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80,
+          18,
+          53
+        ],
+        "id": 39448,
+        "original_language": "cn",
+        "original_title": "皇家師姐",
+        "overview": "Two unlucky thieves break into a just murdered man's hotel room and steal his passport, with a hidden microfilm, wanted by a triad boss. Two ass-kicking women cops—one Chinese, one British—are on the case.",
+        "popularity": 8.9526,
+        "poster_path": "/4KcufMSckdPInz4VAxg3VTpQtDo.jpg",
+        "release_date": "1985-11-30",
+        "title": "Yes, Madam!",
+        "video": false,
+        "vote_average": 7.123,
+        "vote_count": 110
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

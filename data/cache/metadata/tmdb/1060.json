@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:18:15.030142+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2qbHYBLD2mTjyySVWXuRJzwBfN6.jpg",
+    "genre_ids": [
+      10751,
+      14,
+      12,
+      18
+    ],
+    "id": 18975,
+    "original_language": "en",
+    "original_title": "The Adventures of Pinocchio",
+    "overview": "One of puppet-maker Geppetto's creations comes magically to life. This puppet, Pinocchio, has one major desire and that is to become a real boy someday. In order to accomplish this goal he has to learn to act responsibly. This film shows you the adventures on which he learns valuable lessons.",
+    "popularity": 1.2471,
+    "poster_path": "/rGPFPkUmPam6arT22ey8jWpKzL2.jpg",
+    "release_date": "1996-07-26",
+    "title": "The Adventures of Pinocchio",
+    "video": false,
+    "vote_average": 5.265,
+    "vote_count": 240
+  },
+  "request": {
+    "query": "The Adventures of Pinocchio",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2qbHYBLD2mTjyySVWXuRJzwBfN6.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          12,
+          18
+        ],
+        "id": 18975,
+        "original_language": "en",
+        "original_title": "The Adventures of Pinocchio",
+        "overview": "One of puppet-maker Geppetto's creations comes magically to life. This puppet, Pinocchio, has one major desire and that is to become a real boy someday. In order to accomplish this goal he has to learn to act responsibly. This film shows you the adventures on which he learns valuable lessons.",
+        "popularity": 1.2471,
+        "poster_path": "/rGPFPkUmPam6arT22ey8jWpKzL2.jpg",
+        "release_date": "1996-07-26",
+        "title": "The Adventures of Pinocchio",
+        "video": false,
+        "vote_average": 5.265,
+        "vote_count": 240
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

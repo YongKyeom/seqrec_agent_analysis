@@ -1,0 +1,182 @@
+{
+  "fetched_at": "2026-03-10T16:18:58.741805+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cLqvQbP2utIKHRonwXnDjY3l1kk.jpg",
+    "genre_ids": [
+      14,
+      28,
+      53
+    ],
+    "id": 9495,
+    "original_language": "en",
+    "original_title": "The Crow",
+    "overview": "Exactly one year after young rock guitarist Eric Draven and his fiancée are brutally killed by a ruthless gang of criminals, Draven, watched over by a hypnotic crow, returns from the grave to exact revenge.",
+    "popularity": 6.3828,
+    "poster_path": "/rMMB3v6jYHjsvXRNJYESacoTD7j.jpg",
+    "release_date": "1994-05-11",
+    "title": "The Crow",
+    "video": false,
+    "vote_average": 7.516,
+    "vote_count": 4440
+  },
+  "request": {
+    "query": "The Crow",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cLqvQbP2utIKHRonwXnDjY3l1kk.jpg",
+        "genre_ids": [
+          14,
+          28,
+          53
+        ],
+        "id": 9495,
+        "original_language": "en",
+        "original_title": "The Crow",
+        "overview": "Exactly one year after young rock guitarist Eric Draven and his fiancée are brutally killed by a ruthless gang of criminals, Draven, watched over by a hypnotic crow, returns from the grave to exact revenge.",
+        "popularity": 6.3828,
+        "poster_path": "/rMMB3v6jYHjsvXRNJYESacoTD7j.jpg",
+        "release_date": "1994-05-11",
+        "title": "The Crow",
+        "video": false,
+        "vote_average": 7.516,
+        "vote_count": 4440
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lZnrt1oKNnICQjJi8rsH56R5UDI.jpg",
+        "genre_ids": [
+          10752,
+          18
+        ],
+        "id": 270737,
+        "original_language": "pl",
+        "original_title": "Pierścionek z orłem w koronie",
+        "overview": "A Polish Resistance fighter who survived the Nazi years cannot accept the new Communist power.",
+        "popularity": 0.4404,
+        "poster_path": "/keCAhuevZUmPRqd7sS8u2QgXvcz.jpg",
+        "release_date": "1992-04-01",
+        "title": "The Ring with a Crowned Eagle",
+        "video": false,
+        "vote_average": 4.25,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 620105,
+        "original_language": "ja",
+        "original_title": "夢を冠に",
+        "overview": "",
+        "popularity": 1.8588,
+        "poster_path": "/fxr7tn9kIRHNBQR0dH4xQu6BpWG.jpg",
+        "release_date": "1994-12-31",
+        "title": "The Crown of Dreams",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 782485,
+        "original_language": "en",
+        "original_title": "WWF Countdown to The Crowning",
+        "overview": "Join your hosts Vince McMahon and \"The Macho Man\" Randy Savage for in-depth analysis of the 1994 WWF King of The Ring Tournament and a WWE World Tag Team Championship Match!",
+        "popularity": 0.1408,
+        "poster_path": "/ixFh5GCHaZMfNb2x7bWqSkBMxZ5.jpg",
+        "release_date": "1994-06-13",
+        "title": "WWF Countdown to The Crowning",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1646452,
+        "original_language": "en",
+        "original_title": "The King of Crown Heights",
+        "overview": "A film about the spiritual leader, M. Mendel Schneerson of the Hassidic Lubavich Community in Brooklyn.",
+        "popularity": 0.0588,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "The King of Crown Heights",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qrrAD4ADProjzGNXvxtTpqEy0Fb.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 82027,
+        "original_language": "pl",
+        "original_title": "Wrony",
+        "overview": "In a quiet, lonesome Polish city, a neglected ten year old girl kidnaps a pampered toddler and pretends to be her mother.",
+        "popularity": 0.1879,
+        "poster_path": "/3elu1rIwsViFgIaXyWzRvewDxwr.jpg",
+        "release_date": "1995-01-06",
+        "title": "Crows",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          28,
+          18
+        ],
+        "id": 742956,
+        "original_language": "ja",
+        "original_title": "高校武闘伝 クローズ",
+        "overview": "Bouya Harumichi is a new transfer student to Suzuran all-boys high school, a place where only the worst delinquents assemble. Due to its large amount of delinquents who are hated by the general people for their inauspiciousness, similarly to crows, it is also known as \"Crows High School.\"  Harumichi is an insanely strong fighter but has an irresponsible personality. How will he act in this new environment where everyone is a delinquent?",
+        "popularity": 2.7668,
+        "poster_path": "/3R4d5OeFu3R2OUTEvL7PyV7zOxI.jpg",
+        "release_date": "1994-01-28",
+        "title": "Crows",
+        "video": false,
+        "vote_average": 3.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/imfdOMgteopHr3xslvSMlBPnZ7k.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 23159,
+        "original_language": "en",
+        "original_title": "The Talk of the Town",
+        "overview": "Hilarity ensues when a falsely accused fugitive from justice hides at the house of his childhood friend, which she has recently rented to a high-principled law teacher.",
+        "popularity": 1.3724,
+        "poster_path": "/naMSxieb5cD1bGCu0rZ7zLJ6mtA.jpg",
+        "release_date": "1942-08-20",
+        "title": "The Talk of the Town",
+        "video": false,
+        "vote_average": 7.321,
+        "vote_count": 123
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

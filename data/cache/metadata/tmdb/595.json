@@ -1,0 +1,420 @@
+{
+  "fetched_at": "2026-03-10T16:18:06.714461+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dISWllRkiQ1l5Nbn5JMZbz6RHoh.jpg",
+    "genre_ids": [
+      53,
+      28,
+      18
+    ],
+    "id": 9566,
+    "original_language": "en",
+    "original_title": "The Fan",
+    "overview": "When the San Francisco Giants pay center-fielder, Bobby Rayburn $40 million to lead their team to the World Series, no one is happier or more supportive than #1 fan, Gil Renard.  When Rayburn becomes mired in the worst slump of his career, the obsessed Renard decides to stop at nothing to help his idol regain his former glory—not even murder.",
+    "popularity": 3.2731,
+    "poster_path": "/lu7CjP8YES5dJMCFg5O9o9jCkjl.jpg",
+    "release_date": "1996-08-15",
+    "title": "The Fan",
+    "video": false,
+    "vote_average": 6.004,
+    "vote_count": 841
+  },
+  "request": {
+    "query": "The Fan",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dISWllRkiQ1l5Nbn5JMZbz6RHoh.jpg",
+        "genre_ids": [
+          53,
+          28,
+          18
+        ],
+        "id": 9566,
+        "original_language": "en",
+        "original_title": "The Fan",
+        "overview": "When the San Francisco Giants pay center-fielder, Bobby Rayburn $40 million to lead their team to the World Series, no one is happier or more supportive than #1 fan, Gil Renard.  When Rayburn becomes mired in the worst slump of his career, the obsessed Renard decides to stop at nothing to help his idol regain his former glory—not even murder.",
+        "popularity": 3.2731,
+        "poster_path": "/lu7CjP8YES5dJMCFg5O9o9jCkjl.jpg",
+        "release_date": "1996-08-15",
+        "title": "The Fan",
+        "video": false,
+        "vote_average": 6.004,
+        "vote_count": 841
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4XVQboJRuc4B94paRWDe5PNe5zo.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 41668,
+        "original_language": "it",
+        "original_title": "Fantozzi - Il ritorno",
+        "overview": "Ugo Fantozzi has been ejected from Heaven and is sent back to Earth for a short period of time until the staff in Heaven can get Fantozzi a place there. Fantozzi goes through a variety of unfortunate experiences, such as rescuing his retro punk granddaughter Uga, and having to pay a vast telephone bill due to frequent chat line conversations. He ends up getting arrested instead of his ex-boss, who was originally charged with corruption. Just as he is about to enjoy the World Cup Final with Italy, he is called back into Heaven. Can he find peace once again?",
+        "popularity": 0.5418,
+        "poster_path": "/sL0Ay3GQZRup2xOPkL63qujgzgh.jpg",
+        "release_date": "1996-12-20",
+        "title": "Fantozzi The Return",
+        "video": false,
+        "vote_average": 5.766,
+        "vote_count": 394
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27
+        ],
+        "id": 466609,
+        "original_language": "en",
+        "original_title": "Limp Fangs: The Adventures of Count Malt Liquela",
+        "overview": "It's the late 20th Century. The streets are crawling with young, nubile women, ready to be \"consumed\"... But what can a 450 year-old blood-suckin' soul brother do if he has...",
+        "popularity": 0.4543,
+        "poster_path": "/ewHpQkzer8ZDCkJDTatZNz9gB6E.jpg",
+        "release_date": "1996-06-07",
+        "title": "Limp Fangs: The Adventures of Count Malt Liquela",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 309221,
+        "original_language": "en",
+        "original_title": "The Fantastic World of Michael Crawford",
+        "overview": "Though perhaps best known for his star turn in Broadway's \"The Phantom of the Opera,\" Michael Crawford has more than 30 years' worth of credits to his name. He also has plenty of stories to tell, as Tony Palmer's witty documentary reveals. Clips from rehearsals, performances, films and home movies illuminate Crawford's reflections on \"Phantom,\" the Vegas spectacle \"EFX,\" \"Barnum,\" his work with Benjamin Britten, international success and more.",
+        "popularity": 0.0646,
+        "poster_path": "/yrNUMwLT6Jm3hQoUe1V9qKlhGym.jpg",
+        "release_date": "1996-11-11",
+        "title": "The Fantastic World of Michael Crawford",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/AwrqoanoZVYoc0MRyE0RiHEKm71.jpg",
+        "genre_ids": [
+          16,
+          878
+        ],
+        "id": 16306,
+        "original_language": "fr",
+        "original_title": "La Planète sauvage",
+        "overview": "On the planet Ygam, the Draags, extremely technologically and spiritually advanced blue humanoids, consider the tiny Oms, human beings descendants of Terra's inhabitants, as ignorant animals. Those who live in slavery are treated as simple pets and used to entertain Draag children; those who live hidden in the hostile wilderness of the planet are periodically hunted and ruthlessly slaughtered as if they were vermin.",
+        "popularity": 2.154,
+        "poster_path": "/prq0j1S0K07UjwLZLF6oMGflRUI.jpg",
+        "release_date": "1973-12-01",
+        "title": "Fantastic Planet",
+        "video": false,
+        "vote_average": 7.63,
+        "vote_count": 1080
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
+        "genre_ids": [
+          14,
+          18,
+          9648
+        ],
+        "id": 5961,
+        "original_language": "sv",
+        "original_title": "Fanny och Alexander",
+        "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
+        "popularity": 4.6558,
+        "poster_path": "/q8jlA3Wc1Z987hNKRFA44g5OugC.jpg",
+        "release_date": "1982-12-17",
+        "title": "Fanny and Alexander",
+        "video": false,
+        "vote_average": 7.79,
+        "vote_count": 863
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vcRUsisc9yh7oO0W0lAdaGPXdaK.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 35043,
+        "original_language": "en",
+        "original_title": "Fantasy: Mariah Carey at Madison Square Garden",
+        "overview": "\"Fantasy: Mariah Carey at Madison Square Garden\" is Mariah Carey's fourth DVD/home video release. It presents Carey performing live at the Madison Square Garden on October 10, 1995. The home video was originally released in early 1996, and the DVD was released in late 2004. It was distributed by Columbia Pictures.",
+        "popularity": 1.6891,
+        "poster_path": "/z4V1QEeBjjU9mh07OkgNljhgOQT.jpg",
+        "release_date": "1995-11-29",
+        "title": "Fantasy: Mariah Carey at Madison Square Garden",
+        "video": false,
+        "vote_average": 8.1,
+        "vote_count": 23
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lwsm8akIZLwtircwHicapin7aSB.jpg",
+        "genre_ids": [
+          12,
+          16
+        ],
+        "id": 655697,
+        "original_language": "en",
+        "original_title": "White Fang",
+        "overview": "White Fang, part wold and part dog, is born in the wild where he spends his early months before becoming Grey Beaver's loyal and trusted dog. When the Indian is unable to trade his furs, he reluctantly accepts gold pieces from Beauty Smith in exchange for White Fang. Smith is an evil man who cages and torments White Fang so as to transform him into a hateful, fighting dog. Smith travels the Yukon staging dog fight and making substantial sums of money from White Fang's victories. After a particularly brutal fight in which White Fang is severely injured by a ferocious bull dog, an animal lover, Weedon Scott, stops the fight and carries White Fang off. White Fang recovers and becomes the Scott family pet.",
+        "popularity": 5.3849,
+        "poster_path": "/hbG8BWJApjiMdZ7dxLhyuoAdSMr.jpg",
+        "release_date": "1996-03-09",
+        "title": "White Fang",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/51ZP7JDZWrA43focfiduGG5aYBy.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 687285,
+        "original_language": "zh",
+        "original_title": "孔繁森",
+        "overview": "Biography of the beloved Kong Fan Sen, a government official of Ali, an outlying area of Tibet. Kong leads the people of Ali to build a better home, but unfortunately dies on the way of an investigation.",
+        "popularity": 0.5749,
+        "poster_path": "/6yWL30Z9gRHPcH6ByQijmAzRYs1.jpg",
+        "release_date": "1996-06-17",
+        "title": "Kong Fan Sen",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 1321730,
+        "original_language": "zh",
+        "original_title": "幻想曲",
+        "overview": "",
+        "popularity": 1.6965,
+        "poster_path": "/gcHY6TNKLCuCINHPLzUAmwREX9H.jpg",
+        "release_date": "1996-01-01",
+        "title": "Fantasia",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jIpagj2Dud9g3ZVJFvaWikEWsYz.jpg",
+        "genre_ids": [
+          28,
+          16,
+          878
+        ],
+        "id": 9323,
+        "original_language": "ja",
+        "original_title": "GHOST IN THE SHELL",
+        "overview": "In the year 2029, the barriers of our world have been broken down by the net and by cybernetics, but this brings new vulnerability to humans in the form of brain-hacking. When a highly-wanted hacker known as 'The Puppetmaster' begins involving them in politics, Section 9, a group of cybernetically enhanced cops, are called in to investigate and stop the Puppetmaster.",
+        "popularity": 11.3609,
+        "poster_path": "/9gC88zYUBARRSThcG93MvW14sqx.jpg",
+        "release_date": "1995-11-18",
+        "title": "Ghost in the Shell",
+        "video": false,
+        "vote_average": 7.924,
+        "vote_count": 3790
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6DjTcKckEaRV2AvUxjZ2lUsBy5c.jpg",
+        "genre_ids": [
+          12,
+          10751,
+          14
+        ],
+        "id": 173737,
+        "original_language": "it",
+        "original_title": "Fantaghirò 5",
+        "overview": "In this last film princess Fantaghirò ends up in a parallel dimension fairy land full of kids. Here the princess must fight against a villain called \"Nameless\".",
+        "popularity": 0.643,
+        "poster_path": "/4gKDuhYplSpDZPneKajPK89gFqC.jpg",
+        "release_date": "1996-12-20",
+        "title": "The Cave of the Golden Rose 5",
+        "video": false,
+        "vote_average": 5.638,
+        "vote_count": 69
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/krR08gys45BTnY3qXIfBJVDKrvK.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 10779,
+        "original_language": "en",
+        "original_title": "The Frighteners",
+        "overview": "Once an architect, Frank Bannister now passes himself off as an exorcist of evil spirits. To bolster his facade, he claims his \"special\" gift is the result of a car accident that killed his wife. But what he does not count on is more people dying in the small town where he lives. As he tries to piece together the supernatural mystery of these killings, he falls in love with the wife of one of the victims and deals with a crazy FBI agent.",
+        "popularity": 9.1114,
+        "poster_path": "/zcJbCMwFLJdn5OLjhYwMVaSB32R.jpg",
+        "release_date": "1996-07-19",
+        "title": "The Frighteners",
+        "video": false,
+        "vote_average": 6.919,
+        "vote_count": 1685
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jeVion38tN3JVaAB44EhiBSbXC1.jpg",
+        "genre_ids": [
+          12,
+          28
+        ],
+        "id": 9826,
+        "original_language": "en",
+        "original_title": "The Phantom",
+        "overview": "The 21st successor to the role of Bengalla's resident superhero must travel to New York to prevent a rich madman from obtaining three magic skulls that would give him the secret to ultimate power.",
+        "popularity": 8.2648,
+        "poster_path": "/8k8RSMkmGR9Lp6FbKtithM3KIQb.jpg",
+        "release_date": "1996-06-06",
+        "title": "The Phantom",
+        "video": false,
+        "vote_average": 5.279,
+        "vote_count": 603
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bBvgjco6bJYAsKBdjpjPIzAQI7X.jpg",
+        "genre_ids": [
+          878,
+          10749,
+          14
+        ],
+        "id": 334510,
+        "original_language": "en",
+        "original_title": "Dreammaster: The Erotic Invader",
+        "overview": "On a quest to unravel the mysteries of recurring nightmares, four college grad students experiment on each other, monitoring and attempting to manipulate their dreams.  Grant, the most troubled of the quartet, is disturbed by the sensual Devora, an erotic fantasy figure who torments and teases him in the most vivid of dreams.  Determined to help him, Grant's friends enter the twilight world of his sleeping mind, only to discover that Devora's curse of eternal pleasure is irresistible...",
+        "popularity": 0.4234,
+        "poster_path": "/oytiUBZtDqF56gcfnx47kPCLbQU.jpg",
+        "release_date": "1996-03-05",
+        "title": "Dreammaster: The Erotic Invader",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wpcClVxsbVGTmCvDOU0tvuPTvOg.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 31908,
+        "original_language": "en",
+        "original_title": "Ghosts of Mississippi",
+        "overview": "A Mississippi district attorney and the widow of Medgar Evers struggle to bring a white supremacist to justice for the 1963 murder of the civil rights leader.",
+        "popularity": 6.7219,
+        "poster_path": "/gu81MbuLTPbw95xWuDuM7ddcCir.jpg",
+        "release_date": "1996-12-20",
+        "title": "Ghosts of Mississippi",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 157
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kM2RkLCt3ElQ2NfHgw1CzZXRGfZ.jpg",
+        "genre_ids": [
+          12,
+          53,
+          36
+        ],
+        "id": 10586,
+        "original_language": "en",
+        "original_title": "The Ghost and the Darkness",
+        "overview": "Sir Robert Beaumont is behind schedule on a railroad in Africa. Enlisting noted engineer John Henry Patterson to right the ship, Beaumont expects results. Everything seems great until the crew discovers the mutilated corpse of the project's foreman, seemingly killed by a lion. After several more attacks, Patterson calls in famed hunter Charles Remington, who has finally met his match in the bloodthirsty lions.",
+        "popularity": 3.2015,
+        "poster_path": "/3KEPs6RKlin9pT9fqjtW7MSLC8H.jpg",
+        "release_date": "1996-10-11",
+        "title": "The Ghost and the Darkness",
+        "video": false,
+        "vote_average": 6.826,
+        "vote_count": 1121
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg",
+        "genre_ids": [
+          28,
+          16,
+          80,
+          9648,
+          10749
+        ],
+        "id": 14919,
+        "original_language": "en",
+        "original_title": "Batman: Mask of the Phantasm",
+        "overview": "Andrea Beaumont leaves her father to return to Gotham, rekindling an old romance with Bruce Wayne. At the same time, a mysterious figure begins to hunt down Gotham's criminals, wrongly implicating Batman in the murders. Now on the run from the law, Batman must find and stop the culprit, while also navigating his relationship with Andrea.",
+        "popularity": 4.9755,
+        "poster_path": "/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
+        "release_date": "1993-12-25",
+        "title": "Batman: Mask of the Phantasm",
+        "video": false,
+        "vote_average": 7.494,
+        "vote_count": 1224
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5ftRls3IbR1kXnasqJEJL63LVsc.jpg",
+        "genre_ids": [
+          80,
+          28,
+          35,
+          53
+        ],
+        "id": 33542,
+        "original_language": "cn",
+        "original_title": "紅番區",
+        "overview": "Keong comes from Hong Kong to visit New York for his uncle's wedding. His uncle runs a market in the Bronx and Keong offers to help out while Uncle is on his honeymoon. During his stay in the Bronx, Keong befriends a neighbor kid and beats up some neighborhood thugs who cause problems at the market. One of those petty thugs in the local gang stumbles into a criminal situation way over his head.",
+        "popularity": 7.3123,
+        "poster_path": "/1nAfchiXHQB3iyhK8fCJJEnNs5A.jpg",
+        "release_date": "1995-01-21",
+        "title": "Rumble in the Bronx",
+        "video": false,
+        "vote_average": 6.821,
+        "vote_count": 1127
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/leuav0ikW74sCZyuthKyvcKYVMP.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          12,
+          35
+        ],
+        "id": 27793,
+        "original_language": "de",
+        "original_title": "Die unendliche Geschichte III - Rettung aus Phantásien",
+        "overview": "A young boy must restore order when a group of bullies steal the magical book that acts as a portal between Earth and the imaginary world of Fantasia.",
+        "popularity": 3.9484,
+        "poster_path": "/o75HHfr23sgeqIeUPwjKY0V9Ppi.jpg",
+        "release_date": "1994-10-26",
+        "title": "The NeverEnding Story III",
+        "video": false,
+        "vote_average": 4.482,
+        "vote_count": 420
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 35
+  },
+  "status": "matched"
+}

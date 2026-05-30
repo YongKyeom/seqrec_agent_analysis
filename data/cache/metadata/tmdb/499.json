@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:26:11.411427+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3Yz8IcUBPZ8zDff0ktHZk24Rot0.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 261,
+    "original_language": "en",
+    "original_title": "Cat on a Hot Tin Roof",
+    "overview": "An alcoholic ex-football player drinks his days away, having failed to come to terms with his sexuality and his real feelings for his football buddy who died after an ambiguous accident. His wife is crucified by her desperation to make him desire her: but he resists the affections of his wife. His reunion with his father—who is dying of cancer—jogs a host of memories and revelations for both father and son.",
+    "popularity": 2.1875,
+    "poster_path": "/5djZZECgqDGuSI1INmrdAcGRBb0.jpg",
+    "release_date": "1958-08-29",
+    "title": "Cat on a Hot Tin Roof",
+    "video": false,
+    "vote_average": 7.632,
+    "vote_count": 823
+  },
+  "request": {
+    "query": "Cat on a Hot Tin Roof",
+    "year": 1958
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3Yz8IcUBPZ8zDff0ktHZk24Rot0.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 261,
+        "original_language": "en",
+        "original_title": "Cat on a Hot Tin Roof",
+        "overview": "An alcoholic ex-football player drinks his days away, having failed to come to terms with his sexuality and his real feelings for his football buddy who died after an ambiguous accident. His wife is crucified by her desperation to make him desire her: but he resists the affections of his wife. His reunion with his father—who is dying of cancer—jogs a host of memories and revelations for both father and son.",
+        "popularity": 2.1875,
+        "poster_path": "/5djZZECgqDGuSI1INmrdAcGRBb0.jpg",
+        "release_date": "1958-08-29",
+        "title": "Cat on a Hot Tin Roof",
+        "video": false,
+        "vote_average": 7.632,
+        "vote_count": 823
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

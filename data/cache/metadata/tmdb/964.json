@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:32.172467+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8KPKBnQV6fjLlH3BoMceoUNBvUb.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 41007,
+    "original_language": "en",
+    "original_title": "A Month by the Lake",
+    "overview": "For 16 years Miss Bentley has been spending April at an elegant hillside villa on Lake Como. This year, 1937, her London society artist father has recently died and the only other English-speaking guests are brash Americans. Then Major Wilshaw arrives. He suggests they meet for cocktails and Miss Bentley stands him up -- not even thinking about it -- as she helps the new nanny of an Italian family settle in. Miss Beaumont, a tall, young American who has dropped out of finishing school in Switzerland, is bored and finds some amusement in flirting with the major, whose libido is awakened for the first time since before the great war. And Miss Bentley now finds more about the major to admire than his ears.",
+    "popularity": 0.8773,
+    "poster_path": "/cgoiGvNffe4tZC33x6RIQQiKIp9.jpg",
+    "release_date": "1995-09-11",
+    "title": "A Month by the Lake",
+    "video": false,
+    "vote_average": 5.619,
+    "vote_count": 42
+  },
+  "request": {
+    "query": "A Month by the Lake",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8KPKBnQV6fjLlH3BoMceoUNBvUb.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 41007,
+        "original_language": "en",
+        "original_title": "A Month by the Lake",
+        "overview": "For 16 years Miss Bentley has been spending April at an elegant hillside villa on Lake Como. This year, 1937, her London society artist father has recently died and the only other English-speaking guests are brash Americans. Then Major Wilshaw arrives. He suggests they meet for cocktails and Miss Bentley stands him up -- not even thinking about it -- as she helps the new nanny of an Italian family settle in. Miss Beaumont, a tall, young American who has dropped out of finishing school in Switzerland, is bored and finds some amusement in flirting with the major, whose libido is awakened for the first time since before the great war. And Miss Bentley now finds more about the major to admire than his ears.",
+        "popularity": 0.8773,
+        "poster_path": "/cgoiGvNffe4tZC33x6RIQQiKIp9.jpg",
+        "release_date": "1995-09-11",
+        "title": "A Month by the Lake",
+        "video": false,
+        "vote_average": 5.619,
+        "vote_count": 42
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

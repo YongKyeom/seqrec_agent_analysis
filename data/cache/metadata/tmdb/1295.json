@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:20:29.006836+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/27K96VQqxNRHbaJSHBgirCz4u64.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18,
+      10749
+    ],
+    "id": 56651,
+    "original_language": "en",
+    "original_title": "Kicked in the Head",
+    "overview": "When Redmond finds himself out of home and job, his life becomes a series of unpredictable escapades - from dodging gunfire after his uncle makes him deliver a highly suspicious package to pursuing a moody stewardess he thinks has come to save him. Soon Redmond begins to suspect his road of mishap might actually be the path to the truth he has been seeking all along.",
+    "popularity": 4.6867,
+    "poster_path": "/jJVtdeWddiarPpWgSnEBXEJAsz4.jpg",
+    "release_date": "1997-09-26",
+    "title": "Kicked in the Head",
+    "video": false,
+    "vote_average": 3.5,
+    "vote_count": 10
+  },
+  "request": {
+    "query": "Kicked in the Head",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/27K96VQqxNRHbaJSHBgirCz4u64.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18,
+          10749
+        ],
+        "id": 56651,
+        "original_language": "en",
+        "original_title": "Kicked in the Head",
+        "overview": "When Redmond finds himself out of home and job, his life becomes a series of unpredictable escapades - from dodging gunfire after his uncle makes him deliver a highly suspicious package to pursuing a moody stewardess he thinks has come to save him. Soon Redmond begins to suspect his road of mishap might actually be the path to the truth he has been seeking all along.",
+        "popularity": 4.6867,
+        "poster_path": "/jJVtdeWddiarPpWgSnEBXEJAsz4.jpg",
+        "release_date": "1997-09-26",
+        "title": "Kicked in the Head",
+        "video": false,
+        "vote_average": 3.5,
+        "vote_count": 10
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

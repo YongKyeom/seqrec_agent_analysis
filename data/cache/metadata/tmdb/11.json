@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:04.102452+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iwgl8zlrrfvfWp9k9Paj8lvFEvS.jpg",
+    "genre_ids": [
+      80,
+      9648,
+      53
+    ],
+    "id": 807,
+    "original_language": "en",
+    "original_title": "Se7en",
+    "overview": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
+    "popularity": 24.6746,
+    "poster_path": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+    "release_date": "1995-09-22",
+    "title": "Se7en",
+    "video": false,
+    "vote_average": 8.379,
+    "vote_count": 22737
+  },
+  "request": {
+    "query": "Seven (Se7en)",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iwgl8zlrrfvfWp9k9Paj8lvFEvS.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53
+        ],
+        "id": 807,
+        "original_language": "en",
+        "original_title": "Se7en",
+        "overview": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
+        "popularity": 24.6746,
+        "poster_path": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+        "release_date": "1995-09-22",
+        "title": "Se7en",
+        "video": false,
+        "vote_average": 8.379,
+        "vote_count": 22737
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

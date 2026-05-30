@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:22:01.994658+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ovxdPoXYb3raXOAqokCqkCR83Jx.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 2469,
+    "original_language": "es",
+    "original_title": "¡Átame!",
+    "overview": "After being released from a mental hospital, a troubled young man tracks down an actress he once had sex with and forces her into captivity, determined to make her part of his life.",
+    "popularity": 4.3367,
+    "poster_path": "/4eNyqA543ixNCME8pcADgP9wb1i.jpg",
+    "release_date": "1990-01-22",
+    "title": "Tie Me Up! Tie Me Down!",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 681
+  },
+  "request": {
+    "query": "Tie Me Up! Tie Me Down!",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ovxdPoXYb3raXOAqokCqkCR83Jx.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 2469,
+        "original_language": "es",
+        "original_title": "¡Átame!",
+        "overview": "After being released from a mental hospital, a troubled young man tracks down an actress he once had sex with and forces her into captivity, determined to make her part of his life.",
+        "popularity": 4.3367,
+        "poster_path": "/4eNyqA543ixNCME8pcADgP9wb1i.jpg",
+        "release_date": "1990-01-22",
+        "title": "Tie Me Up! Tie Me Down!",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 681
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

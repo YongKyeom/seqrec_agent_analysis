@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:17.686900+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lnbI7n5B7uqmEfOJ6Iamfwt4O5g.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 31044,
+    "original_language": "en",
+    "original_title": "My Favorite Year",
+    "overview": "Fledgling comic Benjy Stone can't believe his luck when his childhood hero, the swashbuckling matinee idol Alan Swann, gets booked to appear on the variety show he writes for. But when Swann arrives, he fails to live up to his silver screen image. Instead, he's a drunken womanizer who suffers from stage fright. Benjy is assigned to look after him before the show, and it's all he can do to keep his former idol from going completely off the rails.",
+    "popularity": 1.1994,
+    "poster_path": "/xksAhZJx1WmHM03OaePNe9IiEBt.jpg",
+    "release_date": "1982-10-01",
+    "title": "My Favorite Year",
+    "video": false,
+    "vote_average": 6.591,
+    "vote_count": 116
+  },
+  "request": {
+    "query": "My Favorite Year",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lnbI7n5B7uqmEfOJ6Iamfwt4O5g.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 31044,
+        "original_language": "en",
+        "original_title": "My Favorite Year",
+        "overview": "Fledgling comic Benjy Stone can't believe his luck when his childhood hero, the swashbuckling matinee idol Alan Swann, gets booked to appear on the variety show he writes for. But when Swann arrives, he fails to live up to his silver screen image. Instead, he's a drunken womanizer who suffers from stage fright. Benjy is assigned to look after him before the show, and it's all he can do to keep his former idol from going completely off the rails.",
+        "popularity": 1.1994,
+        "poster_path": "/xksAhZJx1WmHM03OaePNe9IiEBt.jpg",
+        "release_date": "1982-10-01",
+        "title": "My Favorite Year",
+        "video": false,
+        "vote_average": 6.591,
+        "vote_count": 116
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

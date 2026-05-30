@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:24.375070+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xfK1dvRMcxkUx6UtAqywsUqSIOQ.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 52038,
+    "original_language": "en",
+    "original_title": "A Man of No Importance",
+    "overview": "Alfie Byrne is a middle-aged bus conductor in Dublin in 1963. He would appear to live a life of quiet desperation: he's gay, but firmly closeted, and his sister is always trying to find him \"the right girl\". His passion is Oscar Wilde, his hobby is putting on amateur theatre productions in the local church hall. We follow him as he struggles with temptation, friendship, disapproval, and the conservative yet oddly lyrical world of Ireland in the early 1960s.",
+    "popularity": 6.3329,
+    "poster_path": "/zKHmxia0cdXMmNu5LUEwiJQJQoa.jpg",
+    "release_date": "1994-12-24",
+    "title": "A Man of No Importance",
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 19
+  },
+  "request": {
+    "query": "A Man of No Importance",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xfK1dvRMcxkUx6UtAqywsUqSIOQ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 52038,
+        "original_language": "en",
+        "original_title": "A Man of No Importance",
+        "overview": "Alfie Byrne is a middle-aged bus conductor in Dublin in 1963. He would appear to live a life of quiet desperation: he's gay, but firmly closeted, and his sister is always trying to find him \"the right girl\". His passion is Oscar Wilde, his hobby is putting on amateur theatre productions in the local church hall. We follow him as he struggles with temptation, friendship, disapproval, and the conservative yet oddly lyrical world of Ireland in the early 1960s.",
+        "popularity": 6.3329,
+        "poster_path": "/zKHmxia0cdXMmNu5LUEwiJQJQoa.jpg",
+        "release_date": "1994-12-24",
+        "title": "A Man of No Importance",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 19
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

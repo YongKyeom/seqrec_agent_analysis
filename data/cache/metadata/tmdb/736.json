@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:19:27.572237+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nna1FWMle9WUd0lg3qJWog1NBbe.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 10445,
+    "original_language": "en",
+    "original_title": "Shadowlands",
+    "overview": "C.S. Lewis, a world-renowned writer and professor, leads a passionless life until he meets spirited poet Joy Gresham.",
+    "popularity": 2.8239,
+    "poster_path": "/5jTWY1M2O4Zhid4rLOpftzazRGn.jpg",
+    "release_date": "1993-12-25",
+    "title": "Shadowlands",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 302
+  },
+  "request": {
+    "query": "Shadowlands",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nna1FWMle9WUd0lg3qJWog1NBbe.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 10445,
+        "original_language": "en",
+        "original_title": "Shadowlands",
+        "overview": "C.S. Lewis, a world-renowned writer and professor, leads a passionless life until he meets spirited poet Joy Gresham.",
+        "popularity": 2.8239,
+        "poster_path": "/5jTWY1M2O4Zhid4rLOpftzazRGn.jpg",
+        "release_date": "1993-12-25",
+        "title": "Shadowlands",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 302
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4GmYzImDse4SJVV8v4SJysueLZO.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 1248759,
+        "original_language": "nl",
+        "original_title": "Het schaduwrijk",
+        "overview": "When Laura was six, her parents got divorced and her father disappeared from her life. The happiness she experienced on her final journey with her father, when he danced with her at a flea market in Brussels, holds a special place in Laura's memory. When Laura finds the shadow puppets her father once bought for her in the attic, these open up a portal to the past for her.",
+        "popularity": 0.3316,
+        "poster_path": "/3LvxO8bLOFl07Nb4oep2m3ysPfT.jpg",
+        "release_date": "1993-10-21",
+        "title": "Shadowland",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

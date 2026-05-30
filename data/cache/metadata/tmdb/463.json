@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:49.323174+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4kdjUgayHYUgsQlr2TsMzDHC2At.jpg",
+    "genre_ids": [
+      12,
+      14,
+      10751,
+      18
+    ],
+    "id": 14334,
+    "original_language": "en",
+    "original_title": "The Secret of Roan Inish",
+    "overview": "Ten-year-old Fiona is sent to live with her grandparents in a small fishing village in Donegal, Ireland. She soon learns the local legend that an ancestor of hers married a Selkie – a seal who can turn into a human. Years earlier, her baby brother was washed out to sea and never seen again, so when Fiona spies a naked little boy on the abandoned Isle of Roan Inish, she is compelled to investigate.",
+    "popularity": 2.0988,
+    "poster_path": "/jjYHAhscWp3uWutHSvFaLC3vEEW.jpg",
+    "release_date": "1994-05-14",
+    "title": "The Secret of Roan Inish",
+    "video": false,
+    "vote_average": 6.693,
+    "vote_count": 96
+  },
+  "request": {
+    "query": "The Secret of Roan Inish",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4kdjUgayHYUgsQlr2TsMzDHC2At.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10751,
+          18
+        ],
+        "id": 14334,
+        "original_language": "en",
+        "original_title": "The Secret of Roan Inish",
+        "overview": "Ten-year-old Fiona is sent to live with her grandparents in a small fishing village in Donegal, Ireland. She soon learns the local legend that an ancestor of hers married a Selkie – a seal who can turn into a human. Years earlier, her baby brother was washed out to sea and never seen again, so when Fiona spies a naked little boy on the abandoned Isle of Roan Inish, she is compelled to investigate.",
+        "popularity": 2.0988,
+        "poster_path": "/jjYHAhscWp3uWutHSvFaLC3vEEW.jpg",
+        "release_date": "1994-05-14",
+        "title": "The Secret of Roan Inish",
+        "video": false,
+        "vote_average": 6.693,
+        "vote_count": 96
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

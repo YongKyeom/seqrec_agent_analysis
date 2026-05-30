@@ -1,0 +1,235 @@
+{
+  "fetched_at": "2026-03-10T14:26:46.176805+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tEHmWaIzM0nuFi1CKQL8mJdJZsT.jpg",
+    "genre_ids": [
+      878,
+      27,
+      28
+    ],
+    "id": 9348,
+    "original_language": "en",
+    "original_title": "Species",
+    "overview": "In 1993, the Search for Extra Terrestrial Intelligence Project receives a transmission detailing an alien DNA structure, along with instructions on how to splice it with human DNA. The result is Sil, a sensual but deadly creature who can change from a beautiful woman to an armour-plated killing machine in the blink of an eye.",
+    "popularity": 8.6299,
+    "poster_path": "/cT5wdyo8kT7dycqjrolJ2sHWkFx.jpg",
+    "release_date": "1995-07-07",
+    "title": "Species",
+    "video": false,
+    "vote_average": 5.971,
+    "vote_count": 1808
+  },
+  "request": {
+    "query": "Species",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tEHmWaIzM0nuFi1CKQL8mJdJZsT.jpg",
+        "genre_ids": [
+          878,
+          27,
+          28
+        ],
+        "id": 9348,
+        "original_language": "en",
+        "original_title": "Species",
+        "overview": "In 1993, the Search for Extra Terrestrial Intelligence Project receives a transmission detailing an alien DNA structure, along with instructions on how to splice it with human DNA. The result is Sil, a sensual but deadly creature who can change from a beautiful woman to an armour-plated killing machine in the blink of an eye.",
+        "popularity": 8.6299,
+        "poster_path": "/cT5wdyo8kT7dycqjrolJ2sHWkFx.jpg",
+        "release_date": "1995-07-07",
+        "title": "Species",
+        "video": false,
+        "vote_average": 5.971,
+        "vote_count": 1808
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/g8k7pZBGlg6mmUDg9wMj3e5mwGm.jpg",
+        "genre_ids": [
+          16,
+          28,
+          14
+        ],
+        "id": 1185781,
+        "original_language": "ja",
+        "original_title": "美少女戦士セーラームーンSuperS スペシャル!",
+        "overview": "A 50-minute special of the anime featuring three mini-episodes. It premiered shortly after the beginning of Sailor Moon SuperS and took place in the storyline directly after Usagi and Chibiusa received their new transformation brooches from Pegasus. This special included a compilation episode focusing on the story of how Usagi became Sailor Moon, an original episode featuring the first appearances of Sailor Uranus and Sailor Neptune in this season, and an episode adapted from the manga side-story \"Chibiusa's Picture Diary Chapter 1 - Beware of the Transfer Student\").",
+        "popularity": 3.7076,
+        "poster_path": "/iui4wlY5PKaIMwKacSCIL83QG5S.jpg",
+        "release_date": "1995-08-04",
+        "title": "Sailor Moon SuperS: Special",
+        "video": false,
+        "vote_average": 8.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wwV0b72NVusjJzf1Zsna7W6aXD7.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 114540,
+        "original_language": "en",
+        "original_title": "Mutant Species",
+        "overview": "A rocket containing bio-hazardous material to be disposed of by launching into space crashes in a remote wooded area. An army team is sent to recover it. One of the men is infected and mutates into a monster, killing most of the rest of the team. One man escapes with the help of a brother &amp; sister who live in the woods. He then tries to stop his former buddy, while also fighting against another army team sent in to destroy everything. The bio-material was supposed to create a super-soldier, was banned, and the crash of the rocket appears to have been deliberate so the experiment could proceed. But who is behind it all? And will others be infected?",
+        "popularity": 1.7874,
+        "poster_path": "/wdWit3RNCo90HrwiNAGlHo0W5h6.jpg",
+        "release_date": "1995-01-19",
+        "title": "Mutant Species",
+        "video": false,
+        "vote_average": 3.7,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1123634,
+        "original_language": "ja",
+        "original_title": "ゴト師株式会社スペシャル　警視庁防犯課第５１０４号事件",
+        "overview": "The fourth 'Gotoshi' film.",
+        "popularity": 5.6959,
+        "poster_path": "/pvExQu26P8ArvH6FOu8XVYxgZtc.jpg",
+        "release_date": "1995-09-09",
+        "title": "Gotoshi Co. Ltd. Special Police Department Crime Prevention Division No. 5104 Case",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 1107396,
+        "original_language": "en",
+        "original_title": "Vanishing Species",
+        "overview": "A book opens up, revealing extinct and potentially endangered species.",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Vanishing Species",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1155274,
+        "original_language": "en",
+        "original_title": "飛虎雄風II搶灘行動",
+        "overview": "Hong Kong movie",
+        "popularity": 3.7012,
+        "poster_path": "/3eGxwupEnjXWOUYy1FWoPhT2ldd.jpg",
+        "release_date": "1995-01-01",
+        "title": "Special Duties Unit 1996",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kemG8Dp60afGLrc3wVgMPTxf0hf.jpg",
+        "genre_ids": [],
+        "id": 1003089,
+        "original_language": "ja",
+        "original_title": "難波金融伝ミナミの帝王 スペシャル劇場版 ローンシャーク追い込み",
+        "overview": "When aspiring businessman Chiwaki borrows money from the LA mafia and flees to Japan to escape his debt, he soon finds himself being chased throughout Osaka by the local yakuza and a mafia loan shark. Chiwaki plans to get out of debt by investing in a high-end beauty salon, with a loan from Ginjiro Manda. Soon, Chiwaki finds himself pursued by Manda as well, who is willing to go up against the mafia to get his money back.",
+        "popularity": 4.6903,
+        "poster_path": "/f5CljyHXYMiNBIT8Oy3HJlEjGzc.jpg",
+        "release_date": "1995-07-01",
+        "title": "The King of Minami: The Special Movie",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878,
+          28,
+          14
+        ],
+        "id": 1534400,
+        "original_language": "ja",
+        "original_title": "ウルトラ戦士スペシャルビデオ",
+        "overview": "A short film seeing Ultraman Neos and Ultraseven 21 talk with and review past battles of Ultraman Great and Ultraman Powered by Ultraman's instruction (and reusing footage of the unreleased Ultraman Neos Pilot). It was first sold on VHS exclusively by applying through a TV Magazine campaign in July 1995, then released as a bonus on the Ultraman Neos Blu-ray in 2018.",
+        "popularity": 0.0589,
+        "poster_path": "/AouN8DecOUraBJA7e2f13aa9p14.jpg",
+        "release_date": "1995-07-01",
+        "title": "Ultra Warriors Special Video",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1541199,
+        "original_language": "uk",
+        "original_title": "Люди спеціального призначення",
+        "overview": "A short documentary.",
+        "popularity": 0.0379,
+        "poster_path": "/phNmRXq3G7myxNVK7nduHSQrNFG.jpg",
+        "release_date": "1995-01-01",
+        "title": "Special Purpose Personnel",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1499618,
+        "original_language": "zh",
+        "original_title": "女特警雷敏",
+        "overview": "A short documentary about Lei Min, who was among the first generation of women trained as special police officers in China.",
+        "popularity": 0.0618,
+        "poster_path": "/nHL3CrGnS2x4kbSq8BDPLzvXI5Y.jpg",
+        "release_date": "1995-06-13",
+        "title": "Special Policewoman Lei Min",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9L21PeX8Sl79svpf0zgMhgLC3rV.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 133360,
+        "original_language": "en",
+        "original_title": "Alien Terminator",
+        "overview": "Five miles below the Earth's surface, a group of scientists is working in self-imposed isolation, perfecting a series of DNA experiments that could literally change the world. But when one of those experiments goes awry, it unleashes a nearly immortal organism--one capable of instant regeneration, and with an insatiable appetite for living flesh. Soon, nothing can contain the creature, and with the lab's life support systems quickly shutting down, the scientists grimly prepare for their final battle...  A small group of scientists are working in self-imposed isolation below the Earth's surface. They are all working to create DNA which could change the world, but one of the scientists have been given an secret assignment, and when the assignment goes wrong, all hell breaks lose. The new creation is now aboard the ship and will destroy anyone who gets in its way, as it moves towards the surface.",
+        "popularity": 6.5957,
+        "poster_path": "/onYNCujqToCWgPsYgu451oTlwrH.jpg",
+        "release_date": "1996-10-09",
+        "title": "Alien Terminator",
+        "video": false,
+        "vote_average": 3.9,
+        "vote_count": 28
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 11
+  },
+  "status": "matched"
+}

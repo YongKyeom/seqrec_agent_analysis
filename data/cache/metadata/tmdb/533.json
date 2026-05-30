@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:26:33.755361+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Daytrippers",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jcybjAhhzJYgacSx3DOrtAXOwzR.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 49806,
+        "original_language": "en",
+        "original_title": "The Daytrippers",
+        "overview": "Eliza D'Amico thinks her marriage to Louis is going great until she finds a mysterious love note to her husband. Concerned, she goes to her mother for advice. Eliza, her parents, her sister Jo, and Jo's boyfriend all pile into the station wagon and go to the city to confront Louis with the letter. On the way, the five explore their relations with each other and meet many interesting people.",
+        "popularity": 0.9375,
+        "poster_path": "/bDmconT9Fj0dnXdV5LaGAxXrVFN.jpg",
+        "release_date": "1997-03-05",
+        "title": "The Daytrippers",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 101
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

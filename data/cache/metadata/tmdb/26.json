@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:38.706422+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/FMzWki3kw14V8SzQjFaAmR4AWR.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 16388,
+    "original_language": "en",
+    "original_title": "The Brothers McMullen",
+    "overview": "Deals with the lives of the three Irish Catholic McMullen brothers from Long Island, New York, over three months, as they grapple with basic ideas and values — love, sex, marriage, religion and family — in the 1990s.",
+    "popularity": 0.6552,
+    "poster_path": "/6oWsOJP0ed5gs8n2UywcailoxFN.jpg",
+    "release_date": "1995-08-11",
+    "title": "The Brothers McMullen",
+    "video": false,
+    "vote_average": 6.025,
+    "vote_count": 99
+  },
+  "request": {
+    "query": "The Brothers McMullen",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/FMzWki3kw14V8SzQjFaAmR4AWR.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 16388,
+        "original_language": "en",
+        "original_title": "The Brothers McMullen",
+        "overview": "Deals with the lives of the three Irish Catholic McMullen brothers from Long Island, New York, over three months, as they grapple with basic ideas and values — love, sex, marriage, religion and family — in the 1990s.",
+        "popularity": 0.6552,
+        "poster_path": "/6oWsOJP0ed5gs8n2UywcailoxFN.jpg",
+        "release_date": "1995-08-11",
+        "title": "The Brothers McMullen",
+        "video": false,
+        "vote_average": 6.025,
+        "vote_count": 99
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

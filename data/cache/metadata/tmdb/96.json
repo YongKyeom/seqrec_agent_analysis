@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:21:47.659419+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ztBeLd2UCbUATJ1cXwwHev3G3xX.jpg",
+    "genre_ids": [
+      28,
+      53,
+      878
+    ],
+    "id": 280,
+    "original_language": "en",
+    "original_title": "Terminator 2: Judgment Day",
+    "overview": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+    "popularity": 15.2385,
+    "poster_path": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+    "release_date": "1991-07-03",
+    "title": "Terminator 2: Judgment Day",
+    "video": false,
+    "vote_average": 8.14,
+    "vote_count": 14011
+  },
+  "request": {
+    "query": "Terminator 2: Judgment Day",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ztBeLd2UCbUATJ1cXwwHev3G3xX.jpg",
+        "genre_ids": [
+          28,
+          53,
+          878
+        ],
+        "id": 280,
+        "original_language": "en",
+        "original_title": "Terminator 2: Judgment Day",
+        "overview": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+        "popularity": 15.2385,
+        "poster_path": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+        "release_date": "1991-07-03",
+        "title": "Terminator 2: Judgment Day",
+        "video": false,
+        "vote_average": 8.14,
+        "vote_count": 14011
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kWH43qHgNatlZ1DEpuxqNqiRbbO.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 473793,
+        "original_language": "en",
+        "original_title": "The Making of 'Terminator 2: Judgment Day'",
+        "overview": "Documentary of the making of the sequel to the popular Schwarzenegger film, The Terminator.",
+        "popularity": 0.722,
+        "poster_path": "/m0k3vRqh4eVZONufDahNufHi8Em.jpg",
+        "release_date": "1991-09-10",
+        "title": "The Making of 'Terminator 2: Judgment Day'",
+        "video": false,
+        "vote_average": 7.023,
+        "vote_count": 44
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

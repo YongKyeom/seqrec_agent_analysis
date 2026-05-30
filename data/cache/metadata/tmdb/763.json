@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:44.376204+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/As7NuiDRM4EO7LlJn2u8JWWsABp.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 9614,
+    "original_language": "en",
+    "original_title": "Happy Gilmore",
+    "overview": "Failed hockey player-turned-golf whiz Happy Gilmore — whose unconventional approach and antics on the green courts the ire of rival Shooter McGavin — is determined to win a PGA tournament so he can save his granny's house with the prize money. Meanwhile, an attractive tour publicist tries to soften Happy's image.",
+    "popularity": 14.432,
+    "poster_path": "/4RnCeRzvI1xk5tuNWjpDKzSnJDk.jpg",
+    "release_date": "1996-02-16",
+    "title": "Happy Gilmore",
+    "video": false,
+    "vote_average": 6.67,
+    "vote_count": 3258
+  },
+  "request": {
+    "query": "Happy Gilmore",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/As7NuiDRM4EO7LlJn2u8JWWsABp.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 9614,
+        "original_language": "en",
+        "original_title": "Happy Gilmore",
+        "overview": "Failed hockey player-turned-golf whiz Happy Gilmore — whose unconventional approach and antics on the green courts the ire of rival Shooter McGavin — is determined to win a PGA tournament so he can save his granny's house with the prize money. Meanwhile, an attractive tour publicist tries to soften Happy's image.",
+        "popularity": 14.432,
+        "poster_path": "/4RnCeRzvI1xk5tuNWjpDKzSnJDk.jpg",
+        "release_date": "1996-02-16",
+        "title": "Happy Gilmore",
+        "video": false,
+        "vote_average": 6.67,
+        "vote_count": 3258
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

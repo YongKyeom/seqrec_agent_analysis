@@ -1,0 +1,225 @@
+{
+  "fetched_at": "2026-03-10T16:19:15.054589+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2g58NnfO9ecZc0VcP0i0EVyKV7m.jpg",
+    "genre_ids": [
+      18,
+      35,
+      80
+    ],
+    "id": 577,
+    "original_language": "en",
+    "original_title": "To Die For",
+    "overview": "Suzanne Stone wants to be a world-famous news anchor and she is willing to do anything to get what she wants. What she lacks in intelligence, she makes up for in cold determination and diabolical wiles. As she pursues her goal with relentless focus, she is forced to destroy anything and anyone that may stand in her way, regardless of the ultimate cost or means necessary.",
+    "popularity": 2.7399,
+    "poster_path": "/whz4bwvqE1OmQHIyqHdZD8jU9CO.jpg",
+    "release_date": "1995-09-22",
+    "title": "To Die For",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 861
+  },
+  "request": {
+    "query": "To Die For",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2g58NnfO9ecZc0VcP0i0EVyKV7m.jpg",
+        "genre_ids": [
+          18,
+          35,
+          80
+        ],
+        "id": 577,
+        "original_language": "en",
+        "original_title": "To Die For",
+        "overview": "Suzanne Stone wants to be a world-famous news anchor and she is willing to do anything to get what she wants. What she lacks in intelligence, she makes up for in cold determination and diabolical wiles. As she pursues her goal with relentless focus, she is forced to destroy anything and anyone that may stand in her way, regardless of the ultimate cost or means necessary.",
+        "popularity": 2.7399,
+        "poster_path": "/whz4bwvqE1OmQHIyqHdZD8jU9CO.jpg",
+        "release_date": "1995-09-22",
+        "title": "To Die For",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 861
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6ztDuHd9hrlLftrmeicR0AOJcFe.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 72368,
+        "original_language": "fr",
+        "original_title": "N'oublie pas que tu vas mourir",
+        "overview": "Benoit has his life all planned out before him. Unfortunately, he had totally forgotten to include his military service. Inevitably called into duty, he tries everything he can to avoid it, eventually launching into a hedonistic lifestyle—out of control with drugs, alcohol, and nightclubs.",
+        "popularity": 8.0564,
+        "poster_path": "/aoS7TUKnZDNXP4atxFoMtcXvmrk.jpg",
+        "release_date": "1996-01-03",
+        "title": "Don't Forget You're Going to Die",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 23
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10770,
+          99
+        ],
+        "id": 480404,
+        "original_language": "en",
+        "original_title": "A Night to Die For",
+        "overview": "TV special featuring interviews with Wayne Newton, Wayne Gretzky, Kareem Abdul Jabar, Rudolph Giuliani, Mike Ditka, and Ice-T. Aired on CBS ahead of a screening of Die Hard 2, the day before the third film was released.",
+        "popularity": 1.5196,
+        "poster_path": "/i1rVhnOgIyGaCU7sixQ9W2KQHoR.jpg",
+        "release_date": "1995-05-18",
+        "title": "A Night to Die For",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          28,
+          18
+        ],
+        "id": 279788,
+        "original_language": "en",
+        "original_title": "Someone to Die For",
+        "overview": "A policeman on the skids faces another tragedy when his daughter dies. When other police in his unit are being murdered, the viewer must decide which one of the suspects is responsible.",
+        "popularity": 0.3222,
+        "poster_path": "/jKPfOgUiKG2en9kYobDcQL7bjfb.jpg",
+        "release_date": "1995-01-01",
+        "title": "Someone to Die For",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hWGLz3dxRyUuVocOP32GbxC3VJj.jpg",
+        "genre_ids": [
+          80,
+          28
+        ],
+        "id": 652704,
+        "original_language": "cn",
+        "original_title": "黃大仙烏鼠",
+        "overview": "After corrupt police officer Fu escapes to mainland China, officer Sonia Chan defies her boss' orders and goes after him.",
+        "popularity": 6.4163,
+        "poster_path": "/cqp49jYFTWRh9BxmWLm6nilGLya.jpg",
+        "release_date": "1995-05-25",
+        "title": "Die Harder",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/q6kXmx7nJsB0jTZkAGh7xFu9HhM.jpg",
+        "genre_ids": [
+          18,
+          28,
+          36,
+          10752
+        ],
+        "id": 278730,
+        "original_language": "lt",
+        "original_title": "Niekas nenorėjo mirti",
+        "overview": "The film is set in Lithuania after the Second World War. It shows dramatic events in a small Lithuanian farming community, where people are split between the Soviets and the \"brothers in the woods\", who are fighting to defend their land from the Soviets after the end of the Second World War.",
+        "popularity": 0.2308,
+        "poster_path": "/jXaWQ7SBn5qRqXTu3IP06ZroMaL.jpg",
+        "release_date": "1966-04-18",
+        "title": "Nobody Wanted to Die",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 915894,
+        "original_language": "ja",
+        "original_title": "チンピラ・ドリーム　チャラで死ねるか！",
+        "overview": "Three men and a woman are connected by a strange encounter.",
+        "popularity": 2.6073,
+        "poster_path": "/vPI9WF12Jz7LRp1WaNi7Ono0Mqt.jpg",
+        "release_date": "1995-08-04",
+        "title": "Will You Die in the Chinpira Dream Chara!",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vFA8411iNLiewQTMMKoDGPLCIN7.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1478003,
+        "original_language": "ru",
+        "original_title": "Буду погибать молодым",
+        "overview": "The painting tells the story of young people from St. Petersburg whose lives have been disrupted by the economic and political upheavals of our time.",
+        "popularity": 0.0764,
+        "poster_path": "/irSwDAIDXhyxFaOt76xMcqghCxS.jpg",
+        "release_date": "1995-03-01",
+        "title": "I Will Die Young",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/giVxwO2qoc5j8BmlDwvZp04Pgda.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 32121,
+        "original_language": "no",
+        "original_title": "Ti kniver i hjertet",
+        "overview": "A story about a young boy, Otto, whose childhood is brought to an abrupt end when Frank, an older boy, suddenly enters his life.",
+        "popularity": 0.1799,
+        "poster_path": "/2hbe1T0AvLwlkuJkG23MTNoSN0a.jpg",
+        "release_date": "1994-08-05",
+        "title": "Cross My Heart and Hope to Die",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gZj3uSAOHSAu1QQ0llcCZRMHxRl.jpg",
+        "genre_ids": [
+          18,
+          14,
+          10749
+        ],
+        "id": 63004,
+        "original_language": "es",
+        "original_title": "No te mueras sin decirme adónde vas",
+        "overview": "A lonely film projectionist through a series of odd events, discovers that he is the reincarnation of one of the inventors of cinema, and that a woman he sees in his dreams is his eternal companion on a trip through centuries.",
+        "popularity": 0.8392,
+        "poster_path": "/nrECi6T4U0IfE6nFzjjKvw3qklS.jpg",
+        "release_date": "1995-05-04",
+        "title": "Don't Die Without Telling Me Where You're Going",
+        "video": false,
+        "vote_average": 5.938,
+        "vote_count": 16
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 10
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:08.841917+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lNvlerKoYwboltmK7hQfgxsYtNP.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 8291,
+    "original_language": "en",
+    "original_title": "Poetic Justice",
+    "overview": "Still grieving after the murder of her boyfriend, hairdresser Justice writes poetry to deal with the pain of her loss. Unable to get to Oakland to attend a convention because of her broken-down car, Justice gets a lift with her friend, Iesha, and Iesha's postal worker boyfriend, Chicago. Along for the ride is Chicago's co-worker, Lucky, to whom Justice grows close after some initial problems. But is she ready to open her heart again?",
+    "popularity": 5.7213,
+    "poster_path": "/6jE7Vzh3edBQtbbDcF4AC5gMX2g.jpg",
+    "release_date": "1993-07-23",
+    "title": "Poetic Justice",
+    "video": false,
+    "vote_average": 6.782,
+    "vote_count": 271
+  },
+  "request": {
+    "query": "Poetic Justice",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lNvlerKoYwboltmK7hQfgxsYtNP.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 8291,
+        "original_language": "en",
+        "original_title": "Poetic Justice",
+        "overview": "Still grieving after the murder of her boyfriend, hairdresser Justice writes poetry to deal with the pain of her loss. Unable to get to Oakland to attend a convention because of her broken-down car, Justice gets a lift with her friend, Iesha, and Iesha's postal worker boyfriend, Chicago. Along for the ride is Chicago's co-worker, Lucky, to whom Justice grows close after some initial problems. But is she ready to open her heart again?",
+        "popularity": 5.7213,
+        "poster_path": "/6jE7Vzh3edBQtbbDcF4AC5gMX2g.jpg",
+        "release_date": "1993-07-23",
+        "title": "Poetic Justice",
+        "video": false,
+        "vote_average": 6.782,
+        "vote_count": 271
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

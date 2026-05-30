@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:21:20.121268+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Beat the Devil",
+    "year": 1954
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mGn28CazoJCNkrxxkCWKXHpmVXM.jpg",
+        "genre_ids": [
+          12,
+          35
+        ],
+        "id": 22733,
+        "original_language": "en",
+        "original_title": "Beat the Devil",
+        "overview": "A group of con artists stake their claim on a bogus uranium mine.",
+        "popularity": 1.0197,
+        "poster_path": "/yBg55pY6WYPqzZuQ1rJ4Cjj5nOG.jpg",
+        "release_date": "1953-11-24",
+        "title": "Beat the Devil",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 164
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

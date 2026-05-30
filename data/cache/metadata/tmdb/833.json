@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:22.402595+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ifOEPOHMnoT9YRu8dcvf26HsW47.jpg",
+    "genre_ids": [
+      35,
+      80,
+      28
+    ],
+    "id": 10723,
+    "original_language": "en",
+    "original_title": "Bulletproof",
+    "overview": "An undercover police officer named Rock Keats befriends a drug dealer and car thief named Archie Moses in a bid to catch the villainous drug lord Frank Coltan. But the only problem is that Keats is a cop, his real name is Jack Carter, and he is working undercover with the LAPD to bust Moses and Colton at a sting operation the LAPD has set up.",
+    "popularity": 6.9675,
+    "poster_path": "/iI7G9YXxodrqkQPKis1y3EKP8wJ.jpg",
+    "release_date": "1996-09-06",
+    "title": "Bulletproof",
+    "video": false,
+    "vote_average": 5.726,
+    "vote_count": 623
+  },
+  "request": {
+    "query": "Bulletproof",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ifOEPOHMnoT9YRu8dcvf26HsW47.jpg",
+        "genre_ids": [
+          35,
+          80,
+          28
+        ],
+        "id": 10723,
+        "original_language": "en",
+        "original_title": "Bulletproof",
+        "overview": "An undercover police officer named Rock Keats befriends a drug dealer and car thief named Archie Moses in a bid to catch the villainous drug lord Frank Coltan. But the only problem is that Keats is a cop, his real name is Jack Carter, and he is working undercover with the LAPD to bust Moses and Colton at a sting operation the LAPD has set up.",
+        "popularity": 6.9675,
+        "poster_path": "/iI7G9YXxodrqkQPKis1y3EKP8wJ.jpg",
+        "release_date": "1996-09-06",
+        "title": "Bulletproof",
+        "video": false,
+        "vote_average": 5.726,
+        "vote_count": 623
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

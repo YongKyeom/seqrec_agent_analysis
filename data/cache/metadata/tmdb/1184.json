@@ -1,0 +1,34 @@
+{
+  "fetched_at": "2026-03-10T14:19:26.899893+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Endless Summer 2",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tnETQoBKEf638Jgg5kRZgw1Q7Jb.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 24257,
+        "original_language": "en",
+        "original_title": "The Endless Summer II",
+        "overview": "Bruce Brown, king of surfing documentaries, returns after nearly thirty years to trace the steps of two young surfers to top surfing spots around the world. Along the way we see many of the people and locales Bruce visited during the filming of Endless Summer (1966).",
+        "popularity": 0.2666,
+        "poster_path": "/89y5faI7wXFghUcsMtwfcVS6JBZ.jpg",
+        "release_date": "1994-06-03",
+        "title": "The Endless Summer II",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 25
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

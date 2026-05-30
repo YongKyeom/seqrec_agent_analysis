@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:18:38.307012+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Rosencrantz and Guildenstern Are Dead",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9FwYdx0XiAIFWQQ4vWoHrVYVfkH.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 18971,
+        "original_language": "en",
+        "original_title": "Rosencrantz & Guildenstern Are Dead",
+        "overview": "Rosencrantz and Guildensterm, minor characters from the play 'Hamlet', find themselves on the road to Elsinore Castle at the behest of the King of Denmark. The duo encounter a band of players before arriving to find that they are needed to try to discern what troubles the prince Hamlet. Meanwhile, they ponder the meaning of their existence.",
+        "popularity": 1.2937,
+        "poster_path": "/6RI9sYpRxIdqlmsF6kBOiF7Bxug.jpg",
+        "release_date": "1991-02-08",
+        "title": "Rosencrantz & Guildenstern Are Dead",
+        "video": false,
+        "vote_average": 6.903,
+        "vote_count": 315
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

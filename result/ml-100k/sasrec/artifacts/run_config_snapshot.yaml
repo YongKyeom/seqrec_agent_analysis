@@ -1,0 +1,63 @@
+data_settings:
+  dataset: ml-100k
+  path: data/ml-100k.txt
+  split:
+    strategy: ratio
+    ratio:
+    - 8
+    - 1
+    - 1
+    min_interactions: 5
+    min_item_interactions: 5
+  sequence:
+    max_len: 50
+    pad_id: 0
+  negative_sampling:
+    train_per_positive: 0
+    eval_candidates_valid: 0
+    eval_candidates_test: 0
+  metrics:
+    topk:
+    - 10
+    - 20
+  evaluation:
+    mask_seen_items: true
+  loader:
+    train_batch_size: 512
+    eval_batch_size: 512
+    num_workers: 6
+  early_stopping:
+    patience: 10
+    min_delta: 0.0
+sasrec_settings:
+  model:
+    name: sasrec
+    loader_type: sequence
+    loss_type: full_ce
+    full_negative_sampling: true
+    hidden_units: 128
+    num_heads: 1
+    num_layers: 2
+    dropout: 0.1
+    l2_emb: 0.0
+    scale_embedding: true
+    norm_first: true
+  optimization:
+    optimizer: adam
+    lr: 0.001
+    betas:
+    - 0.9
+    - 0.98
+    eps: 1.0e-08
+    weight_decay: 0.0
+    max_grad_norm: 5.0
+    num_epochs: 100
+  scheduler:
+    name: none
+    t_max: 100
+    eta_min: 0.0
+cli_overrides:
+  device: cpu
+  checkpoint_path: /Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/checkpoints/best_model.pt
+  num_workers: 0
+created_at: '2026-03-11T13:17:09.919887+00:00'

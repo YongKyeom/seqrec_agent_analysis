@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:19.952593+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hGnJhGSeyWlerHcLNnD06sbX5wU.jpg",
+    "genre_ids": [
+      18,
+      53,
+      9648
+    ],
+    "id": 638,
+    "original_language": "en",
+    "original_title": "Lost Highway",
+    "overview": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
+    "popularity": 11.1227,
+    "poster_path": "/fdTtij6H0sX9AzIjUeynh5zbfm7.jpg",
+    "release_date": "1997-01-15",
+    "title": "Lost Highway",
+    "video": false,
+    "vote_average": 7.539,
+    "vote_count": 2891
+  },
+  "request": {
+    "query": "Lost Highway",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hGnJhGSeyWlerHcLNnD06sbX5wU.jpg",
+        "genre_ids": [
+          18,
+          53,
+          9648
+        ],
+        "id": 638,
+        "original_language": "en",
+        "original_title": "Lost Highway",
+        "overview": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
+        "popularity": 11.1227,
+        "poster_path": "/fdTtij6H0sX9AzIjUeynh5zbfm7.jpg",
+        "release_date": "1997-01-15",
+        "title": "Lost Highway",
+        "video": false,
+        "vote_average": 7.539,
+        "vote_count": 2891
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

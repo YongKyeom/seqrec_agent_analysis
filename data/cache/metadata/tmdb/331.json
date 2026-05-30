@@ -1,0 +1,108 @@
+{
+  "fetched_at": "2026-03-10T14:24:24.298966+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yU3nJxP2vNy8OQdDsfV09elG4k9.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18
+    ],
+    "id": 9433,
+    "original_language": "en",
+    "original_title": "The Edge",
+    "overview": "The plane carrying wealthy Charles Morse crashes down in the Alaskan wilderness. Together with the two other passengers, photographer Robert and assistant Stephen, Charles devises a plan to help them reach civilization. However, his biggest obstacle might not be the elements, or even the Kodiak bear stalking them -- it could be Robert, whom Charles suspects is having an affair with his wife and would not mind seeing him dead.",
+    "popularity": 8.9086,
+    "poster_path": "/zplJqfuUyqzW0D4jX3W1afl0d7b.jpg",
+    "release_date": "1997-09-06",
+    "title": "The Edge",
+    "video": false,
+    "vote_average": 6.844,
+    "vote_count": 1290
+  },
+  "request": {
+    "query": "The Edge",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yU3nJxP2vNy8OQdDsfV09elG4k9.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18
+        ],
+        "id": 9433,
+        "original_language": "en",
+        "original_title": "The Edge",
+        "overview": "The plane carrying wealthy Charles Morse crashes down in the Alaskan wilderness. Together with the two other passengers, photographer Robert and assistant Stephen, Charles devises a plan to help them reach civilization. However, his biggest obstacle might not be the elements, or even the Kodiak bear stalking them -- it could be Robert, whom Charles suspects is having an affair with his wife and would not mind seeing him dead.",
+        "popularity": 8.9086,
+        "poster_path": "/zplJqfuUyqzW0D4jX3W1afl0d7b.jpg",
+        "release_date": "1997-09-06",
+        "title": "The Edge",
+        "video": false,
+        "vote_average": 6.844,
+        "vote_count": 1290
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zdgR0lfhuWjv1KSpRLJyVRTMN99.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 262755,
+        "original_language": "en",
+        "original_title": "The Edge",
+        "overview": "A troubled antiwar activist plans to assassinate the President of the United States. His resolve forces others in a fragmented and disillusioned group of political allies to face the threat of government counterintelligence and the temptations of middle-age security, and to reexamine their commitment to radical action.",
+        "popularity": 0.1517,
+        "poster_path": "/c5uLlEp9ZX0HlRXkFr8UPEweuMt.jpg",
+        "release_date": "1968-03-26",
+        "title": "The Edge",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 224367,
+        "original_language": "en",
+        "original_title": "On the Edge of Innocence",
+        "overview": "Teenage Zoe Tyler suffers from manic-depression. With a musician father who is never around life seems hard. Zoe eventually lands up in a psychiatric ward for treatment. There she meets Jake, an unstable teenager with an anger problem. They fall in love and are soon separated by their doctors, psychiatrists and parents. Fuming, Jake suddenly sees a chance for escape and takes Zoe with him, along with a few other patients. After a trip around the country, Jake and Zoe must face up to their illness and their crime.",
+        "popularity": 3.7064,
+        "poster_path": "/lmCKGY9BLY3K93Vz6sqHEo6XbnQ.jpg",
+        "release_date": "1997-04-20",
+        "title": "On the Edge of Innocence",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1617411,
+        "original_language": "en",
+        "original_title": "The Edge of the World",
+        "overview": "THE EDGE OF THE WORLD gives a unique insight into the work of Tim Winton, one of Australia’s finest authors. By 1998, when this film was made, Winton had already won the Miles Franklin Award twice (for Shallows, 1984 and  Cloudstreet, 1992) and been shortlisted for the Booker Prize for The Riders (1995). In THE EDGE OF THE WORLD, shot partly on the magnificent coast and hinterland of Australia’s north-west, Winton talks frankly about his work, his influences and what drives him.",
+        "popularity": 0.0362,
+        "poster_path": null,
+        "release_date": "1997-06-07",
+        "title": "The Edge of the World",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

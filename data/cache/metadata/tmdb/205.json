@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:02.519420+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/txXPooNu7fr4YhLwx7AlXkU0PnN.jpg",
+    "genre_ids": [
+      10752,
+      18,
+      36
+    ],
+    "id": 11202,
+    "original_language": "en",
+    "original_title": "Patton",
+    "overview": "\"Patton\" tells the tale of General George S. Patton, famous tank commander of World War II. The film begins with Patton's career in North Africa and progresses through the invasion of Germany and the fall of the Third Reich. Side plots also speak of Patton's numerous faults such his temper and habit towards insubordination.",
+    "popularity": 5.7419,
+    "poster_path": "/rLM7jIEPTjj4CF7F1IrzzNjLUCu.jpg",
+    "release_date": "1970-01-25",
+    "title": "Patton",
+    "video": false,
+    "vote_average": 7.477,
+    "vote_count": 1190
+  },
+  "request": {
+    "query": "Patton",
+    "year": 1970
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/txXPooNu7fr4YhLwx7AlXkU0PnN.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          36
+        ],
+        "id": 11202,
+        "original_language": "en",
+        "original_title": "Patton",
+        "overview": "\"Patton\" tells the tale of General George S. Patton, famous tank commander of World War II. The film begins with Patton's career in North Africa and progresses through the invasion of Germany and the fall of the Third Reich. Side plots also speak of Patton's numerous faults such his temper and habit towards insubordination.",
+        "popularity": 5.7419,
+        "poster_path": "/rLM7jIEPTjj4CF7F1IrzzNjLUCu.jpg",
+        "release_date": "1970-01-25",
+        "title": "Patton",
+        "video": false,
+        "vote_average": 7.477,
+        "vote_count": 1190
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:26:09.252497+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lj7aURTTktw8IRXiV1WYCxdEBKX.jpg",
+    "genre_ids": [
+      12,
+      35,
+      10751,
+      14,
+      10749
+    ],
+    "id": 2897,
+    "original_language": "en",
+    "original_title": "Around the World in 80 Days",
+    "overview": "Based on the famous book by Jules Verne the movie follows Phileas Fogg on his journey around the world. Which has to be completed within 80 days, a very short period for those days.",
+    "popularity": 9.5728,
+    "poster_path": "/kk6Rrwh0toMz9tjuUHdS4O3v2Rk.jpg",
+    "release_date": "1956-10-17",
+    "title": "Around the World in 80 Days",
+    "video": false,
+    "vote_average": 6.631,
+    "vote_count": 560
+  },
+  "request": {
+    "query": "Around the World in 80 Days",
+    "year": 1956
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lj7aURTTktw8IRXiV1WYCxdEBKX.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10751,
+          14,
+          10749
+        ],
+        "id": 2897,
+        "original_language": "en",
+        "original_title": "Around the World in 80 Days",
+        "overview": "Based on the famous book by Jules Verne the movie follows Phileas Fogg on his journey around the world. Which has to be completed within 80 days, a very short period for those days.",
+        "popularity": 9.5728,
+        "poster_path": "/kk6Rrwh0toMz9tjuUHdS4O3v2Rk.jpg",
+        "release_date": "1956-10-17",
+        "title": "Around the World in 80 Days",
+        "video": false,
+        "vote_average": 6.631,
+        "vote_count": 560
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

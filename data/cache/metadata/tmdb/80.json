@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:20:12.528702+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lKoEEg7Nf1FUPSzRR0oMtPIqiyX.jpg",
+    "genre_ids": [
+      28,
+      35,
+      10752
+    ],
+    "id": 9255,
+    "original_language": "en",
+    "original_title": "Hot Shots! Part Deux",
+    "overview": "Topper Harley is found to be working as an odd-job-man in a monastery. The CIA want him to lead a rescue mission into Iraq, to rescue the last rescue team, who went in to rescue the last rescue team—who went in to rescue hostages left behind after Desert Storm.",
+    "popularity": 4.362,
+    "poster_path": "/zh9EGK970GHo10ETclWBOjZVUOK.jpg",
+    "release_date": "1993-05-21",
+    "title": "Hot Shots! Part Deux",
+    "video": false,
+    "vote_average": 6.537,
+    "vote_count": 2022
+  },
+  "request": {
+    "query": "Hot Shots! Part Deux",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lKoEEg7Nf1FUPSzRR0oMtPIqiyX.jpg",
+        "genre_ids": [
+          28,
+          35,
+          10752
+        ],
+        "id": 9255,
+        "original_language": "en",
+        "original_title": "Hot Shots! Part Deux",
+        "overview": "Topper Harley is found to be working as an odd-job-man in a monastery. The CIA want him to lead a rescue mission into Iraq, to rescue the last rescue team, who went in to rescue the last rescue team—who went in to rescue hostages left behind after Desert Storm.",
+        "popularity": 4.362,
+        "poster_path": "/zh9EGK970GHo10ETclWBOjZVUOK.jpg",
+        "release_date": "1993-05-21",
+        "title": "Hot Shots! Part Deux",
+        "video": false,
+        "vote_average": 6.537,
+        "vote_count": 2022
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 228939,
+        "original_language": "en",
+        "original_title": "Hearts of Hot Shots! Part Deux—A Filmmaker's Apology",
+        "overview": "As part of the film's promotion, a mockumentary was aired on HBO. Titled Hearts of Hot Shots! Part Deux—A Filmmaker's Apology, the mockumentary parodied Hearts of Darkness: A Filmmaker's Apocalypse, the 1991 documentary about the making of the film Apocalypse Now (which starred Charlie Sheen's father, Martin Sheen).",
+        "popularity": 3.3922,
+        "poster_path": "/vKQrj5WHCMpJYinTiw2WBxSRwkv.jpg",
+        "release_date": "1993-05-20",
+        "title": "Hearts of Hot Shots! Part Deux—A Filmmaker's Apology",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

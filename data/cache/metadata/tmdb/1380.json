@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:20:51.615598+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aAI4YGDAWWLk4FVzCjMXtrTXVE7.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 93946,
+    "original_language": "en",
+    "original_title": "Hollow Reed",
+    "overview": "Following the break-up of his marriage after revealing his homosexuality, GP Martin Wyatt loses custody of his son Oliver to his now ex-wife Hannah and her new partner Frank. It is not long, however, until Oliver appears at the house of Martin and his new lover Tom claiming to have been beaten up by boys in the park. After another incident, Martin puts two and two together and comes to the conclusion that Frank has been beating Oliver without Hannah's knowledge. Martin then begins a long courtroom custody battle to win back his son.",
+    "popularity": 3.0674,
+    "poster_path": "/rNnCJn5xtoQegE9mvOAxqQhmSIB.jpg",
+    "release_date": "1996-06-24",
+    "title": "Hollow Reed",
+    "video": false,
+    "vote_average": 5.533,
+    "vote_count": 15
+  },
+  "request": {
+    "query": "Hollow Reed",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aAI4YGDAWWLk4FVzCjMXtrTXVE7.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 93946,
+        "original_language": "en",
+        "original_title": "Hollow Reed",
+        "overview": "Following the break-up of his marriage after revealing his homosexuality, GP Martin Wyatt loses custody of his son Oliver to his now ex-wife Hannah and her new partner Frank. It is not long, however, until Oliver appears at the house of Martin and his new lover Tom claiming to have been beaten up by boys in the park. After another incident, Martin puts two and two together and comes to the conclusion that Frank has been beating Oliver without Hannah's knowledge. Martin then begins a long courtroom custody battle to win back his son.",
+        "popularity": 3.0674,
+        "poster_path": "/rNnCJn5xtoQegE9mvOAxqQhmSIB.jpg",
+        "release_date": "1996-06-24",
+        "title": "Hollow Reed",
+        "video": false,
+        "vote_average": 5.533,
+        "vote_count": 15
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

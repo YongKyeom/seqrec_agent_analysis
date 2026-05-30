@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:04.571915+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jheoT7wkWeWrhVTquAZIwulvBy6.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 9024,
+    "original_language": "en",
+    "original_title": "For Love or Money",
+    "overview": "New York concierge Doug Ireland wants to go into business for himself and refurbish a hotel on Roosevelt Island, N.Y., but he needs an investor. With a few weeks left before his option on the site runs out, Doug agrees to help wealthy Christian Hanover conceal his affair with salesgirl Andy Hart from his wife. Despite his own attraction to Andy, Doug tries to stay focused on getting Christian to invest $3 million in his project.",
+    "popularity": 1.688,
+    "poster_path": "/6qjr1LWkoJQJ1HXwYJj0edPk9EW.jpg",
+    "release_date": "1993-10-01",
+    "title": "For Love or Money",
+    "video": false,
+    "vote_average": 6.184,
+    "vote_count": 388
+  },
+  "request": {
+    "query": "For Love or Money",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jheoT7wkWeWrhVTquAZIwulvBy6.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 9024,
+        "original_language": "en",
+        "original_title": "For Love or Money",
+        "overview": "New York concierge Doug Ireland wants to go into business for himself and refurbish a hotel on Roosevelt Island, N.Y., but he needs an investor. With a few weeks left before his option on the site runs out, Doug agrees to help wealthy Christian Hanover conceal his affair with salesgirl Andy Hart from his wife. Despite his own attraction to Andy, Doug tries to stay focused on getting Christian to invest $3 million in his project.",
+        "popularity": 1.688,
+        "poster_path": "/6qjr1LWkoJQJ1HXwYJj0edPk9EW.jpg",
+        "release_date": "1993-10-01",
+        "title": "For Love or Money",
+        "video": false,
+        "vote_average": 6.184,
+        "vote_count": 388
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

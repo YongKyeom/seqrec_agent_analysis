@@ -1,0 +1,184 @@
+{
+  "fetched_at": "2026-03-10T16:20:11.474583+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jvTfDcBfhq5aSTp1jG9abW62cVD.jpg",
+    "genre_ids": [
+      10751,
+      12,
+      35
+    ],
+    "id": 21352,
+    "original_language": "en",
+    "original_title": "Andre",
+    "overview": "The true story of how a marine seal named Andre befriended a little girl and her family, circa 1962.",
+    "popularity": 5.6948,
+    "poster_path": "/uo5BozBpQfKXGLPUeUkwBGLG0XW.jpg",
+    "release_date": "1994-08-17",
+    "title": "Andre",
+    "video": false,
+    "vote_average": 5.355,
+    "vote_count": 121
+  },
+  "request": {
+    "query": "Andre",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jvTfDcBfhq5aSTp1jG9abW62cVD.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          35
+        ],
+        "id": 21352,
+        "original_language": "en",
+        "original_title": "Andre",
+        "overview": "The true story of how a marine seal named Andre befriended a little girl and her family, circa 1962.",
+        "popularity": 5.6948,
+        "poster_path": "/uo5BozBpQfKXGLPUeUkwBGLG0XW.jpg",
+        "release_date": "1994-08-17",
+        "title": "Andre",
+        "video": false,
+        "vote_average": 5.355,
+        "vote_count": 121
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1u3yIvWFZaNDSSXmWYCYaNpCBBu.jpg",
+        "genre_ids": [
+          28,
+          16,
+          878
+        ],
+        "id": 39104,
+        "original_language": "ja",
+        "original_title": "ドラゴンボールＺ 極限バトル！三大超サイヤ人",
+        "overview": "Dr. Gero's Androids #13, #14, and #15 are awakened by the laboratory computers and immediately head to the mall where Goku is shopping. After Goku, Trunks, and Vegeta defeat #14 and #15, #13 absorbs their inner computers and becomes a super being greater than the original three separately were. Now it is up to Goku to stop him.",
+        "popularity": 20.9381,
+        "poster_path": "/pIwjWaEuCcT3QVBd9Ng9wG3kbpU.jpg",
+        "release_date": "1992-07-11",
+        "title": "Dragon Ball Z: Super Android 13!",
+        "video": false,
+        "vote_average": 6.924,
+        "vote_count": 601
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 1581449,
+        "original_language": "nl",
+        "original_title": "André Hazes: Jubileumconcert '94",
+        "overview": "André Hazes: Jubileumconcert '94",
+        "popularity": 0.0214,
+        "poster_path": "/ujHB0hEq7bLJsjhZ9ncZ53ZOWxa.jpg",
+        "release_date": "1994-10-10",
+        "title": "André Hazes: Jubileumconcert '94",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10402
+        ],
+        "id": 64279,
+        "original_language": "da",
+        "original_title": "Linie 3: Hvor er de 2 andre?",
+        "overview": "",
+        "popularity": 0.1701,
+        "poster_path": "/lOxP1Zy10VHRvUqdWCWm9jIoECB.jpg",
+        "release_date": "1994-04-17",
+        "title": "Linie 3: Hvor er de 2 andre?",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          12,
+          99
+        ],
+        "id": 1523517,
+        "original_language": "ru",
+        "original_title": "Andrei Tarkovsky's Taiga Summer",
+        "overview": "Documentary and dramatization of Tarkovsky's time in Siberia hunting for diamonds with a secret scientific expedition, which led to his desire to become a filmmaker. Includes an adaptation of his unpublished film script \"The Concentrate\".",
+        "popularity": 0.1424,
+        "poster_path": "/fTmgF8EbKvozBYotGhmqdoI8wRu.jpg",
+        "release_date": "1994-01-01",
+        "title": "Andrei Tarkovsky's Taiga Summer",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8JH91QQkgqPD6uxWB4PkuFs1I6i.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 352740,
+        "original_language": "de",
+        "original_title": "Andreas Vitasek - Bilanz",
+        "overview": "",
+        "popularity": 0.058,
+        "poster_path": "/6iZrPyUpkz8asRiNrrNtPBet81v.jpg",
+        "release_date": "1994-01-01",
+        "title": "Andreas Vitasek - Bilanz",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 601276,
+        "original_language": "fr",
+        "original_title": "André Almuró, du sensationnisme au Dual-art",
+        "overview": "",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "André Almuró, du sensationnisme au Dual-art",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wN5EnpDUmrusp73qD0fZsOXtqVh.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 10438,
+        "original_language": "en",
+        "original_title": "Beethoven's 2nd",
+        "overview": "Beethoven is back -- and this time, he has a whole brood with him now that he's met his canine match, Missy, and fathered a family. The only problem is that Missy's owner, Regina, wants to sell the puppies and tear the clan apart. It's up to Beethoven and the Newton kids to save the day and keep everyone together.",
+        "popularity": 1.9817,
+        "poster_path": "/biH5hW1BRfEr13oCizuAzpdBf2l.jpg",
+        "release_date": "1993-12-14",
+        "title": "Beethoven's 2nd",
+        "video": false,
+        "vote_average": 5.549,
+        "vote_count": 1049
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:10.109768+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aKKJttuN9RD8yTU8NHL9UkdJwip.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      10749
+    ],
+    "id": 9066,
+    "original_language": "en",
+    "original_title": "The Brady Bunch Movie",
+    "overview": "The original '70s TV family is now placed in the 1990s, where they're even more square and out of place than ever.",
+    "popularity": 2.1124,
+    "poster_path": "/kbJfBJh5vEf5356Jlm6P37H48hD.jpg",
+    "release_date": "1995-02-16",
+    "title": "The Brady Bunch Movie",
+    "video": false,
+    "vote_average": 6.078,
+    "vote_count": 308
+  },
+  "request": {
+    "query": "The Brady Bunch Movie",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aKKJttuN9RD8yTU8NHL9UkdJwip.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          10749
+        ],
+        "id": 9066,
+        "original_language": "en",
+        "original_title": "The Brady Bunch Movie",
+        "overview": "The original '70s TV family is now placed in the 1990s, where they're even more square and out of place than ever.",
+        "popularity": 2.1124,
+        "poster_path": "/kbJfBJh5vEf5356Jlm6P37H48hD.jpg",
+        "release_date": "1995-02-16",
+        "title": "The Brady Bunch Movie",
+        "video": false,
+        "vote_average": 6.078,
+        "vote_count": 308
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

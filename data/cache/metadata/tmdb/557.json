@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:26:48.823357+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Farinelli: il castrato",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mYWxd7i6qsFK6TyDjMquSGwjo69.jpg",
+        "genre_ids": [
+          36,
+          18,
+          10402
+        ],
+        "id": 10954,
+        "original_language": "fr",
+        "original_title": "Farinelli",
+        "overview": "The life and career of Italian opera singer Farinelli, considered one of the greatest castrato singers of all time.",
+        "popularity": 1.6865,
+        "poster_path": "/i5h0ZjYobco5HRPaAU6QTlrMYw0.jpg",
+        "release_date": "1994-12-01",
+        "title": "Farinelli",
+        "video": false,
+        "vote_average": 6.561,
+        "vote_count": 189
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:22:06.971805+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mW6XzxelLY8T2oW2NjciG9LpZT5.jpg",
+    "genre_ids": [
+      12,
+      53,
+      878
+    ],
+    "id": 2756,
+    "original_language": "en",
+    "original_title": "The Abyss",
+    "overview": "A civilian oil rig crew is recruited to conduct a search and rescue effort when a nuclear submarine mysteriously sinks. One diver soon finds himself on a spectacular odyssey 25,000 feet below the ocean's surface where he confronts a mysterious force that has the power to change the world or destroy it.",
+    "popularity": 12.6499,
+    "poster_path": "/2dCit3XAtv9KWCJvRKdPkJ0FAkH.jpg",
+    "release_date": "1989-08-09",
+    "title": "The Abyss",
+    "video": false,
+    "vote_average": 7.338,
+    "vote_count": 3354
+  },
+  "request": {
+    "query": "The Abyss",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mW6XzxelLY8T2oW2NjciG9LpZT5.jpg",
+        "genre_ids": [
+          12,
+          53,
+          878
+        ],
+        "id": 2756,
+        "original_language": "en",
+        "original_title": "The Abyss",
+        "overview": "A civilian oil rig crew is recruited to conduct a search and rescue effort when a nuclear submarine mysteriously sinks. One diver soon finds himself on a spectacular odyssey 25,000 feet below the ocean's surface where he confronts a mysterious force that has the power to change the world or destroy it.",
+        "popularity": 12.6499,
+        "poster_path": "/2dCit3XAtv9KWCJvRKdPkJ0FAkH.jpg",
+        "release_date": "1989-08-09",
+        "title": "The Abyss",
+        "video": false,
+        "vote_average": 7.338,
+        "vote_count": 3354
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aIWxdB9N1a1ELdtzYkahpkSVceY.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 27909,
+        "original_language": "it",
+        "original_title": "Alien degli abissi",
+        "overview": "Two members of Greenpeace discover that a local factory sheds radioactive waste into an active volcano, which has created a terrifying creature that wreaks havoc in the area.",
+        "popularity": 0.7135,
+        "poster_path": "/xqYOY76qUL0XVcUy12GlTreqk3F.jpg",
+        "release_date": "1989-10-15",
+        "title": "Alien from the Deep",
+        "video": false,
+        "vote_average": 3.922,
+        "vote_count": 32
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

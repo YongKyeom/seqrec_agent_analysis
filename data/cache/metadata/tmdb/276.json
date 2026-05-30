@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:47.860112+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uqYjy4MwB4vZScpUPGdINVaSeTd.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 451,
+    "original_language": "en",
+    "original_title": "Leaving Las Vegas",
+    "overview": "Ben Sanderson, an alcoholic Hollywood screenwriter who lost everything because of his drinking, arrives in Las Vegas to drink himself to death. There, he meets and forms an uneasy friendship and non-interference pact with prostitute Sera.",
+    "popularity": 11.591,
+    "poster_path": "/wTrFpGe3U65kXTldIUxuM2hmOAK.jpg",
+    "release_date": "1995-10-27",
+    "title": "Leaving Las Vegas",
+    "video": false,
+    "vote_average": 7.247,
+    "vote_count": 1608
+  },
+  "request": {
+    "query": "Leaving Las Vegas",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uqYjy4MwB4vZScpUPGdINVaSeTd.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 451,
+        "original_language": "en",
+        "original_title": "Leaving Las Vegas",
+        "overview": "Ben Sanderson, an alcoholic Hollywood screenwriter who lost everything because of his drinking, arrives in Las Vegas to drink himself to death. There, he meets and forms an uneasy friendship and non-interference pact with prostitute Sera.",
+        "popularity": 11.591,
+        "poster_path": "/wTrFpGe3U65kXTldIUxuM2hmOAK.jpg",
+        "release_date": "1995-10-27",
+        "title": "Leaving Las Vegas",
+        "video": false,
+        "vote_average": 7.247,
+        "vote_count": 1608
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

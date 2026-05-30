@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:12.587863+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wFZzg9PFqZHd5HhACbUIt1z7YAK.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 78406,
+    "original_language": "en",
+    "original_title": "Steal Big Steal Little",
+    "overview": "Ruben and Robby are twin brothers, adopted by Mona, one of the wealthiest - and most eccentric - women in Santa Barbara. Ruben is devoted to Mona, but Robby is more devoted to her money. So when Mona leaves her fortune and estate to Ruben it starts a battle between brothers that soon leads to madness, mayhem, and even attempted murder. On Ruben's side is Lou Perilli an ex-Chicago cop and used car dealer who knows the law - and how to get around it. On Robby's side is ruthless businessman Reed Tyler, who is out to turn a swift profit on Mona's property. Walking a shifty line between them is Eddie Agopian, the family lawyer, who doesn't care which side wins as long as he's on the winner's side. But whether they're stealing big or stealing little, they're all stealing in this hilarious comedy about greed, power... and brotherly love.",
+    "popularity": 0.7622,
+    "poster_path": "/83TvBaWt8wZHUZo8MKwE2cLRBiT.jpg",
+    "release_date": "1995-09-29",
+    "title": "Steal Big Steal Little",
+    "video": false,
+    "vote_average": 4.3,
+    "vote_count": 22
+  },
+  "request": {
+    "query": "Steal Big, Steal Little",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wFZzg9PFqZHd5HhACbUIt1z7YAK.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 78406,
+        "original_language": "en",
+        "original_title": "Steal Big Steal Little",
+        "overview": "Ruben and Robby are twin brothers, adopted by Mona, one of the wealthiest - and most eccentric - women in Santa Barbara. Ruben is devoted to Mona, but Robby is more devoted to her money. So when Mona leaves her fortune and estate to Ruben it starts a battle between brothers that soon leads to madness, mayhem, and even attempted murder. On Ruben's side is Lou Perilli an ex-Chicago cop and used car dealer who knows the law - and how to get around it. On Robby's side is ruthless businessman Reed Tyler, who is out to turn a swift profit on Mona's property. Walking a shifty line between them is Eddie Agopian, the family lawyer, who doesn't care which side wins as long as he's on the winner's side. But whether they're stealing big or stealing little, they're all stealing in this hilarious comedy about greed, power... and brotherly love.",
+        "popularity": 0.7622,
+        "poster_path": "/83TvBaWt8wZHUZo8MKwE2cLRBiT.jpg",
+        "release_date": "1995-09-29",
+        "title": "Steal Big Steal Little",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 22
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

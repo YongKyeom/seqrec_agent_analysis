@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:12.492797+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iVweNwFhEtlJlPxOkaDh8VboE9b.jpg",
+    "genre_ids": [
+      35,
+      80,
+      10749
+    ],
+    "id": 10442,
+    "original_language": "en",
+    "original_title": "So I Married an Axe Murderer",
+    "overview": "Just after a bad breakup, Charlie MacKenzie falls for lovely butcher Harriet Michaels and introduces her to his parents. But, as voracious consumers of sensational tabloids, his parents soon come to suspect that Harriet is actually a notorious serial killer -- \"Mrs. X\" -- wanted in connection with a string of bizarre honeymoon killings. Thinking his parents foolish, Charlie proposes to Harriet. But while on his honeymoon with her, he begins to fear they were right.",
+    "popularity": 2.9673,
+    "poster_path": "/zQlpQDKDADKlgqfMs1E191ofDJU.jpg",
+    "release_date": "1993-07-30",
+    "title": "So I Married an Axe Murderer",
+    "video": false,
+    "vote_average": 6.101,
+    "vote_count": 466
+  },
+  "request": {
+    "query": "So I Married an Axe Murderer",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iVweNwFhEtlJlPxOkaDh8VboE9b.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10749
+        ],
+        "id": 10442,
+        "original_language": "en",
+        "original_title": "So I Married an Axe Murderer",
+        "overview": "Just after a bad breakup, Charlie MacKenzie falls for lovely butcher Harriet Michaels and introduces her to his parents. But, as voracious consumers of sensational tabloids, his parents soon come to suspect that Harriet is actually a notorious serial killer -- \"Mrs. X\" -- wanted in connection with a string of bizarre honeymoon killings. Thinking his parents foolish, Charlie proposes to Harriet. But while on his honeymoon with her, he begins to fear they were right.",
+        "popularity": 2.9673,
+        "poster_path": "/zQlpQDKDADKlgqfMs1E191ofDJU.jpg",
+        "release_date": "1993-07-30",
+        "title": "So I Married an Axe Murderer",
+        "video": false,
+        "vote_average": 6.101,
+        "vote_count": 466
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

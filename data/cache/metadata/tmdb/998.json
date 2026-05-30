@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:21:50.280313+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fTvDZ46fRW9zcz5myEBuE5Dp6SS.jpg",
+    "genre_ids": [
+      35,
+      14,
+      12,
+      10749
+    ],
+    "id": 26391,
+    "original_language": "en",
+    "original_title": "Cabin Boy",
+    "overview": "A foul-mouthed finishing school graduate mistakenly winds up on an ill-fated fishing boat, and faces the wrath of a crew that considers him bad luck.",
+    "popularity": 2.1733,
+    "poster_path": "/xy2BzE3siqU67VQCQ2k4xideNNM.jpg",
+    "release_date": "1994-01-07",
+    "title": "Cabin Boy",
+    "video": false,
+    "vote_average": 5.182,
+    "vote_count": 110
+  },
+  "request": {
+    "query": "Cabin Boy",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fTvDZ46fRW9zcz5myEBuE5Dp6SS.jpg",
+        "genre_ids": [
+          35,
+          14,
+          12,
+          10749
+        ],
+        "id": 26391,
+        "original_language": "en",
+        "original_title": "Cabin Boy",
+        "overview": "A foul-mouthed finishing school graduate mistakenly winds up on an ill-fated fishing boat, and faces the wrath of a crew that considers him bad luck.",
+        "popularity": 2.1733,
+        "poster_path": "/xy2BzE3siqU67VQCQ2k4xideNNM.jpg",
+        "release_date": "1994-01-07",
+        "title": "Cabin Boy",
+        "video": false,
+        "vote_average": 5.182,
+        "vote_count": 110
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:36.547100+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/32l2szM3oY7kdI3TMBral5dsc2E.jpg",
+    "genre_ids": [
+      27,
+      878
+    ],
+    "id": 8851,
+    "original_language": "en",
+    "original_title": "The Blob",
+    "overview": "A drive-in favorite, this sci-fi classic follows teenagers Steve and his best girl, Jane, as they try to protect their hometown from a gelatinous alien life form that engulfs everything it touches. The first to discover the substance and live to tell about it, Steve and Jane witness the blob destroying an elderly man, then it growing to a terrifying size. But no one else has seen the goo, and policeman Dave refuses to believe the kids without proof.",
+    "popularity": 10.1663,
+    "poster_path": "/ctOwn1Ibg3SjDG4WulvFvSH0PRT.jpg",
+    "release_date": "1958-09-10",
+    "title": "The Blob",
+    "video": false,
+    "vote_average": 6.216,
+    "vote_count": 648
+  },
+  "request": {
+    "query": "The Blob",
+    "year": 1958
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/32l2szM3oY7kdI3TMBral5dsc2E.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 8851,
+        "original_language": "en",
+        "original_title": "The Blob",
+        "overview": "A drive-in favorite, this sci-fi classic follows teenagers Steve and his best girl, Jane, as they try to protect their hometown from a gelatinous alien life form that engulfs everything it touches. The first to discover the substance and live to tell about it, Steve and Jane witness the blob destroying an elderly man, then it growing to a terrifying size. But no one else has seen the goo, and policeman Dave refuses to believe the kids without proof.",
+        "popularity": 10.1663,
+        "poster_path": "/ctOwn1Ibg3SjDG4WulvFvSH0PRT.jpg",
+        "release_date": "1958-09-10",
+        "title": "The Blob",
+        "video": false,
+        "vote_average": 6.216,
+        "vote_count": 648
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

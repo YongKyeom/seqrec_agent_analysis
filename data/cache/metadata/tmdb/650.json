@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:18:37.204872+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Seventh Seal, The (Sjunde inseglet, Det)",
+    "year": 1957
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6s2BqtDvp1BMiP70zCDU5OW6hMy.jpg",
+        "genre_ids": [
+          14,
+          18
+        ],
+        "id": 490,
+        "original_language": "sv",
+        "original_title": "Det sjunde inseglet",
+        "overview": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief that God does not exist, Block sets off on a journey, meeting up with traveling players Jof and his wife, Mia, and becoming determined to evade Death long enough to commit one redemptive act while he still lives.",
+        "popularity": 3.9619,
+        "poster_path": "/wcZ21zrOsy0b52AfAF50XpTiv75.jpg",
+        "release_date": "1957-02-16",
+        "title": "The Seventh Seal",
+        "video": false,
+        "vote_average": 8.163,
+        "vote_count": 3292
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

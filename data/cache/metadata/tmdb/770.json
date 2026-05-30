@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:48.572724+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
+    "genre_ids": [
+      53,
+      80,
+      9648
+    ],
+    "id": 8512,
+    "original_language": "en",
+    "original_title": "Devil in a Blue Dress",
+    "overview": "In late 1940s Los Angeles, Easy Rawlins is an unemployed black World War II veteran with few job prospects. At a bar, Easy meets DeWitt Albright, a mysterious white man looking for someone to investigate the disappearance of a missing white woman named Daphne Monet, who he suspects is hiding out in one of the city's black jazz clubs. Strapped for money and facing house payments, Easy takes the job, but soon finds himself in over his head.",
+    "popularity": 1.8302,
+    "poster_path": "/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
+    "release_date": "1995-09-29",
+    "title": "Devil in a Blue Dress",
+    "video": false,
+    "vote_average": 6.457,
+    "vote_count": 446
+  },
+  "request": {
+    "query": "Devil in a Blue Dress",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
+        "genre_ids": [
+          53,
+          80,
+          9648
+        ],
+        "id": 8512,
+        "original_language": "en",
+        "original_title": "Devil in a Blue Dress",
+        "overview": "In late 1940s Los Angeles, Easy Rawlins is an unemployed black World War II veteran with few job prospects. At a bar, Easy meets DeWitt Albright, a mysterious white man looking for someone to investigate the disappearance of a missing white woman named Daphne Monet, who he suspects is hiding out in one of the city's black jazz clubs. Strapped for money and facing house payments, Easy takes the job, but soon finds himself in over his head.",
+        "popularity": 1.8302,
+        "poster_path": "/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
+        "release_date": "1995-09-29",
+        "title": "Devil in a Blue Dress",
+        "video": false,
+        "vote_average": 6.457,
+        "vote_count": 446
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

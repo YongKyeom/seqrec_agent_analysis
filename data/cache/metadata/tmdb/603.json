@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:09.250812+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zGs5tZOlvc9cprdcU6kDOVNpujf.jpg",
+    "genre_ids": [
+      53,
+      9648
+    ],
+    "id": 567,
+    "original_language": "en",
+    "original_title": "Rear Window",
+    "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+    "popularity": 8.7607,
+    "poster_path": "/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+    "release_date": "1954-08-01",
+    "title": "Rear Window",
+    "video": false,
+    "vote_average": 8.342,
+    "vote_count": 7046
+  },
+  "request": {
+    "query": "Rear Window",
+    "year": 1954
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zGs5tZOlvc9cprdcU6kDOVNpujf.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 567,
+        "original_language": "en",
+        "original_title": "Rear Window",
+        "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+        "popularity": 8.7607,
+        "poster_path": "/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+        "release_date": "1954-08-01",
+        "title": "Rear Window",
+        "video": false,
+        "vote_average": 8.342,
+        "vote_count": 7046
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

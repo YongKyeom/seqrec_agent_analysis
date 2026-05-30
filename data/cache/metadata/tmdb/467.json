@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:51.430137+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/daS0GUqP6YwLz3BFdgbdwpcPZxl.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 1607,
+    "original_language": "en",
+    "original_title": "A Bronx Tale",
+    "overview": "Set in the Bronx during the tumultuous 1960s, an adolescent boy is torn between his honest, working-class father and a violent yet charismatic crime boss. Complicating matters is the youngster's growing attraction - forbidden in his neighborhood - for a beautiful black girl.",
+    "popularity": 7.8259,
+    "poster_path": "/sDbO6LmLYtyqAoFTPpRcMgPSCEO.jpg",
+    "release_date": "1993-10-01",
+    "title": "A Bronx Tale",
+    "video": false,
+    "vote_average": 7.869,
+    "vote_count": 2776
+  },
+  "request": {
+    "query": "A Bronx Tale",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/daS0GUqP6YwLz3BFdgbdwpcPZxl.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 1607,
+        "original_language": "en",
+        "original_title": "A Bronx Tale",
+        "overview": "Set in the Bronx during the tumultuous 1960s, an adolescent boy is torn between his honest, working-class father and a violent yet charismatic crime boss. Complicating matters is the youngster's growing attraction - forbidden in his neighborhood - for a beautiful black girl.",
+        "popularity": 7.8259,
+        "poster_path": "/sDbO6LmLYtyqAoFTPpRcMgPSCEO.jpg",
+        "release_date": "1993-10-01",
+        "title": "A Bronx Tale",
+        "video": false,
+        "vote_average": 7.869,
+        "vote_count": 2776
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

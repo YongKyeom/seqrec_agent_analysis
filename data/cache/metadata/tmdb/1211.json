@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:41.650041+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mcFAhNqy9N2EkHAHcPOUfEEvomJ.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 57834,
+    "original_language": "en",
+    "original_title": "Blue Sky",
+    "overview": "Hank Marshall is a tough, square-jawed, straitlaced Army engineer and nuclear science expert, assigned to help conduct weapons testing in 1950s America. Hank has become a thorn in the side of the Army, though, for a couple of very different reasons. He is an outspoken opponent of atmospheric testing, though his superiors hold contrary views and want to squelch his concerns...and his reports. The other problem is his wife, Carly. She is voluptuous and volatile, wreaking havoc in his personal life and stirring up intrigue at each new Army base.",
+    "popularity": 1.2444,
+    "poster_path": "/zG40OnO4Y98lo1iDHyFo5TaZyP1.jpg",
+    "release_date": "1994-09-16",
+    "title": "Blue Sky",
+    "video": false,
+    "vote_average": 6.067,
+    "vote_count": 149
+  },
+  "request": {
+    "query": "Blue Sky",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mcFAhNqy9N2EkHAHcPOUfEEvomJ.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 57834,
+        "original_language": "en",
+        "original_title": "Blue Sky",
+        "overview": "Hank Marshall is a tough, square-jawed, straitlaced Army engineer and nuclear science expert, assigned to help conduct weapons testing in 1950s America. Hank has become a thorn in the side of the Army, though, for a couple of very different reasons. He is an outspoken opponent of atmospheric testing, though his superiors hold contrary views and want to squelch his concerns...and his reports. The other problem is his wife, Carly. She is voluptuous and volatile, wreaking havoc in his personal life and stirring up intrigue at each new Army base.",
+        "popularity": 1.2444,
+        "poster_path": "/zG40OnO4Y98lo1iDHyFo5TaZyP1.jpg",
+        "release_date": "1994-09-16",
+        "title": "Blue Sky",
+        "video": false,
+        "vote_average": 6.067,
+        "vote_count": 149
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

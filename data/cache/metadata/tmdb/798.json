@@ -1,0 +1,77 @@
+{
+  "fetched_at": "2026-03-10T16:20:03.488406+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nJx6Wkfz6zVNxBok9UYl4hddr8W.jpg",
+    "genre_ids": [
+      28,
+      80,
+      10749,
+      53
+    ],
+    "id": 40480,
+    "original_language": "en",
+    "original_title": "Bad Company",
+    "overview": "CIA operative Nelson Crowe is tasked with a deadly assignment: infiltrate a highly secret industrial espionage firm. Once inside, he teams with Margaret Wells, a master spy and seductive manipulator, in a plot to overthrow the organization's sinister president, which leads them into a darkly mysterious web of intrigue -- and shocking murder!",
+    "popularity": 1.2963,
+    "poster_path": "/5q5r3cpaTDByz4qko9ZWHlK3gMF.jpg",
+    "release_date": "1995-01-20",
+    "title": "Bad Company",
+    "video": false,
+    "vote_average": 4.9,
+    "vote_count": 69
+  },
+  "request": {
+    "query": "Bad Company",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nJx6Wkfz6zVNxBok9UYl4hddr8W.jpg",
+        "genre_ids": [
+          28,
+          80,
+          10749,
+          53
+        ],
+        "id": 40480,
+        "original_language": "en",
+        "original_title": "Bad Company",
+        "overview": "CIA operative Nelson Crowe is tasked with a deadly assignment: infiltrate a highly secret industrial espionage firm. Once inside, he teams with Margaret Wells, a master spy and seductive manipulator, in a plot to overthrow the organization's sinister president, which leads them into a darkly mysterious web of intrigue -- and shocking murder!",
+        "popularity": 1.2963,
+        "poster_path": "/5q5r3cpaTDByz4qko9ZWHlK3gMF.jpg",
+        "release_date": "1995-01-20",
+        "title": "Bad Company",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 69
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4XpX8FhFBu7pDoAnVPu19eEmwQY.jpg",
+        "genre_ids": [
+          80,
+          53,
+          9648
+        ],
+        "id": 85564,
+        "original_language": "en",
+        "original_title": "Nature of the Beast",
+        "overview": "Two men, both hiding a deadly secret, are on a murderous rampage through the desert.",
+        "popularity": 0.8969,
+        "poster_path": "/l633GuQGaHJFfNhQg2cEBZHoVjI.jpg",
+        "release_date": "1995-10-23",
+        "title": "Nature of the Beast",
+        "video": false,
+        "vote_average": 5.91,
+        "vote_count": 67
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

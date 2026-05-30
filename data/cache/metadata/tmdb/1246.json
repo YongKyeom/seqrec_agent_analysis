@@ -1,0 +1,76 @@
+{
+  "fetched_at": "2026-03-10T14:20:02.366616+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fyy4NAy6D9AdGomxGdtdg7vrQex.jpg",
+    "genre_ids": [
+      12,
+      10751,
+      35,
+      28
+    ],
+    "id": 26258,
+    "original_language": "en",
+    "original_title": "Bushwhacked",
+    "overview": "A inept courier realises he has been used by criminals to deliver money. On the run from both the criminals and police, he poses as a Scout leader and leads a scout group on a hike through the mountains.",
+    "popularity": 1.1045,
+    "poster_path": "/j3H0POtvl0Tt4Meesvp7HX6JxAv.jpg",
+    "release_date": "1995-08-04",
+    "title": "Bushwhacked",
+    "video": false,
+    "vote_average": 5.355,
+    "vote_count": 128
+  },
+  "request": {
+    "query": "Bushwhacked",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fyy4NAy6D9AdGomxGdtdg7vrQex.jpg",
+        "genre_ids": [
+          12,
+          10751,
+          35,
+          28
+        ],
+        "id": 26258,
+        "original_language": "en",
+        "original_title": "Bushwhacked",
+        "overview": "A inept courier realises he has been used by criminals to deliver money. On the run from both the criminals and police, he poses as a Scout leader and leads a scout group on a hike through the mountains.",
+        "popularity": 1.1045,
+        "poster_path": "/j3H0POtvl0Tt4Meesvp7HX6JxAv.jpg",
+        "release_date": "1995-08-04",
+        "title": "Bushwhacked",
+        "video": false,
+        "vote_average": 5.355,
+        "vote_count": 128
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eAexMnPNZG0Q9QNHNWWfr9iHLMf.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 4482,
+        "original_language": "fr",
+        "original_title": "Gazon maudit",
+        "overview": "After learning of her husband's infidelities, a housewife invites an itinerant lesbian to move in with them. None of their lives will ever be the same again.",
+        "popularity": 1.776,
+        "poster_path": "/xlLnHizshGBwMiNrnop2kg2nYzE.jpg",
+        "release_date": "1995-01-18",
+        "title": "French Twist",
+        "video": false,
+        "vote_average": 6.063,
+        "vote_count": 319
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

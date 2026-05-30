@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:19:07.369011+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yowGMmlfVvqwPZWiZJrG1fBaa6V.jpg",
+    "genre_ids": [
+      28,
+      18,
+      80,
+      53
+    ],
+    "id": 40507,
+    "original_language": "en",
+    "original_title": "Original Gangstas",
+    "overview": "The Rebels rule the streets of Gary, Indiana. They shoot storekeeper Marvin Bookman for giving the police information about a drive-by shooting they committed. Marvin’s son, former NFL star and Rebel founder John returns to be with his father and, with a little help from some friends, to destroy the gang his way.",
+    "popularity": 1.8814,
+    "poster_path": "/uirrsTZmoPmscHZdyWz4tiXVqHE.jpg",
+    "release_date": "1996-05-10",
+    "title": "Original Gangstas",
+    "video": false,
+    "vote_average": 5.629,
+    "vote_count": 35
+  },
+  "request": {
+    "query": "Original Gangstas",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yowGMmlfVvqwPZWiZJrG1fBaa6V.jpg",
+        "genre_ids": [
+          28,
+          18,
+          80,
+          53
+        ],
+        "id": 40507,
+        "original_language": "en",
+        "original_title": "Original Gangstas",
+        "overview": "The Rebels rule the streets of Gary, Indiana. They shoot storekeeper Marvin Bookman for giving the police information about a drive-by shooting they committed. Marvin’s son, former NFL star and Rebel founder John returns to be with his father and, with a little help from some friends, to destroy the gang his way.",
+        "popularity": 1.8814,
+        "poster_path": "/uirrsTZmoPmscHZdyWz4tiXVqHE.jpg",
+        "release_date": "1996-05-10",
+        "title": "Original Gangstas",
+        "video": false,
+        "vote_average": 5.629,
+        "vote_count": 35
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

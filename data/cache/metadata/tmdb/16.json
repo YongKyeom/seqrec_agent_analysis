@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:04.718351+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eAexMnPNZG0Q9QNHNWWfr9iHLMf.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 4482,
+    "original_language": "fr",
+    "original_title": "Gazon maudit",
+    "overview": "After learning of her husband's infidelities, a housewife invites an itinerant lesbian to move in with them. None of their lives will ever be the same again.",
+    "popularity": 1.776,
+    "poster_path": "/xlLnHizshGBwMiNrnop2kg2nYzE.jpg",
+    "release_date": "1995-01-18",
+    "title": "French Twist",
+    "video": false,
+    "vote_average": 6.063,
+    "vote_count": 319
+  },
+  "request": {
+    "query": "French Twist (Gazon maudit)",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eAexMnPNZG0Q9QNHNWWfr9iHLMf.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 4482,
+        "original_language": "fr",
+        "original_title": "Gazon maudit",
+        "overview": "After learning of her husband's infidelities, a housewife invites an itinerant lesbian to move in with them. None of their lives will ever be the same again.",
+        "popularity": 1.776,
+        "poster_path": "/xlLnHizshGBwMiNrnop2kg2nYzE.jpg",
+        "release_date": "1995-01-18",
+        "title": "French Twist",
+        "video": false,
+        "vote_average": 6.063,
+        "vote_count": 319
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

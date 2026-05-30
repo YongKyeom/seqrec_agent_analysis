@@ -1,0 +1,417 @@
+{
+  "fetched_at": "2026-03-10T14:25:10.624817+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6nLdSON3ErniBZTXWG7WRqs5jGz.jpg",
+    "genre_ids": [
+      14,
+      53,
+      10749
+    ],
+    "id": 251,
+    "original_language": "en",
+    "original_title": "Ghost",
+    "overview": "After a young man is murdered, his spirit stays behind to warn his lover of impending danger, with the help of a reluctant psychic.",
+    "popularity": 14.8607,
+    "poster_path": "/w9RaPHov8oM5cnzeE27isnFMsvS.jpg",
+    "release_date": "1990-07-13",
+    "title": "Ghost",
+    "video": false,
+    "vote_average": 7.23,
+    "vote_count": 5928
+  },
+  "request": {
+    "query": "Ghost",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6nLdSON3ErniBZTXWG7WRqs5jGz.jpg",
+        "genre_ids": [
+          14,
+          53,
+          10749
+        ],
+        "id": 251,
+        "original_language": "en",
+        "original_title": "Ghost",
+        "overview": "After a young man is murdered, his spirit stays behind to warn his lover of impending danger, with the help of a reluctant psychic.",
+        "popularity": 14.8607,
+        "poster_path": "/w9RaPHov8oM5cnzeE27isnFMsvS.jpg",
+        "release_date": "1990-07-13",
+        "title": "Ghost",
+        "video": false,
+        "vote_average": 7.23,
+        "vote_count": 5928
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/g1AaLgimGY34x6Jv7seYPYKOJfk.jpg",
+        "genre_ids": [
+          14,
+          27
+        ],
+        "id": 258570,
+        "original_language": "ja",
+        "original_title": "Ghost",
+        "overview": "Haunting light and haunted spaces, otherworldly movement and abstracted time. A ghost visits an apartment complex.",
+        "popularity": 0.1984,
+        "poster_path": "/QHgVY4xHduDZyXRU6yU7VvAXrj.jpg",
+        "release_date": "1990-11-07",
+        "title": "Ghost",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 30
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bZsATFS6wg6L45ele7Ve4ogGkUT.jpg",
+        "genre_ids": [
+          14,
+          18,
+          27
+        ],
+        "id": 60898,
+        "original_language": "cn",
+        "original_title": "聊齋艷譚",
+        "overview": "After one thousand years, three vixens transform into humans. They seduce a poor young scholar who soon finds himself in a horrifying situation.",
+        "popularity": 11.9903,
+        "poster_path": "/fTUCwsxVoLFuodAtlL6aITP1B45.jpg",
+        "release_date": "1990-05-19",
+        "title": "Erotic Ghost Story",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 93
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9c7riUPW9E8HhybB2In62yzPdLE.jpg",
+        "genre_ids": [
+          14,
+          28,
+          35
+        ],
+        "id": 9050,
+        "original_language": "cn",
+        "original_title": "倩女幽魂II人間道",
+        "overview": "After escaping false imprisonment, Ling Choi-San crosses paths with a pair of rebellious women. Though mourning the loss of his ghostly love, his broken heart must heal in a hurry in order to face a new series of paranormal encounters and adventures.",
+        "popularity": 2.0237,
+        "poster_path": "/uh9xhW3OX77fisjYNhhy4hrUtRZ.jpg",
+        "release_date": "1990-07-13",
+        "title": "A Chinese Ghost Story II",
+        "video": false,
+        "vote_average": 6.739,
+        "vote_count": 140
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tgHO1DdnaS0xHcRxBHxE4kOQeIm.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 2978,
+        "original_language": "en",
+        "original_title": "Ghostbusters II",
+        "overview": "The discovery of a massive river of ectoplasm and a resurgence of spectral activity allows the staff of Ghostbusters to revive the business.",
+        "popularity": 10.0324,
+        "poster_path": "/yObYPMA58DnTMvJooFW7GG6jWAt.jpg",
+        "release_date": "1989-06-16",
+        "title": "Ghostbusters II",
+        "video": false,
+        "vote_average": 6.593,
+        "vote_count": 4767
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/r8GeqsKTLh9dX0EmE3sS3xPoNeb.jpg",
+        "genre_ids": [
+          35,
+          14,
+          27
+        ],
+        "id": 154531,
+        "original_language": "cn",
+        "original_title": "開心鬼救開心鬼",
+        "overview": "A group of college kids discovers the remains of an evil warlord from an old cave and brings it to their dormitory, which ultimately awakens the warlord's ghost. It is seeking to avenge his killer, who has since reincarnated as Mr. Hong's snobby girlfriend Annie. With Hong and Annie endangered, Hong's reincarnated spirit takes over to save him and Annie, and defeat the demon.",
+        "popularity": 5.2142,
+        "poster_path": "/stDAXKGuNrVygILnwgO0dOBhafx.jpg",
+        "release_date": "1990-06-30",
+        "title": "Happy Ghost IV",
+        "video": false,
+        "vote_average": 5.929,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8zWfNhb1tEBg9HavZrbfECJuRG5.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 228048,
+        "original_language": "zh",
+        "original_title": "阿嬰",
+        "overview": "A story of a girl haunted by the ghost of her mother, after witnessing her murder.",
+        "popularity": 5.1759,
+        "poster_path": "/mb0qGsEry2iV9Lyalgf798lesBk.jpg",
+        "release_date": "1990-12-29",
+        "title": "Ming Ghost",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wP37Wqxmd3Gnv4b9GHH2yEoH9PA.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 173123,
+        "original_language": "cn",
+        "original_title": "天師捉姦",
+        "overview": "Amy plays Evil Girl, who must suck the sperm of 100 virgin boys born at 10 o'clock in order to become immortal. When we first see her, she is stalking victim number 98, whilst being stalked herself by a wizard who seeks to destroy her.",
+        "popularity": 4.1522,
+        "poster_path": "/y1j8a5qZ5fB29kWPcZaksQNXimM.jpg",
+        "release_date": "1990-05-10",
+        "title": "Ghostly Vixen",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9CycX5Y7zbSqgQqkOGaY3uxgKkg.jpg",
+        "genre_ids": [
+          14,
+          27
+        ],
+        "id": 173118,
+        "original_language": "zh",
+        "original_title": "聊斋之鬼狐",
+        "overview": "The story is a folk-tale, about the spirit daughter of the god of foxes, forced into service to the god of snakes, falling in love with a human scholar/ priest who happens to know a warrior/ priest who is dedicated to destruction of all such spirits.",
+        "popularity": 3.0103,
+        "poster_path": "/psTuuJ2OrDfPTXPh9F5Ql4J42Hq.jpg",
+        "release_date": "1990-01-01",
+        "title": "Ghost of the Fox",
+        "video": false,
+        "vote_average": 3.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 108367,
+        "original_language": "zh",
+        "original_title": "麻衣传奇",
+        "overview": "Early nineties ACGS knock-off with Wu Ma as an expert demon hunter and Joey Wong reprising her role as the otherwordly enchantress falling in love with a human.",
+        "popularity": 4.4883,
+        "poster_path": "/5fbJqtahcSIrCxVxt9FkhR5CFw6.jpg",
+        "release_date": "1990-11-16",
+        "title": "Ghost Legend",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/An2PDfFceBSO7KHtOceOO2VmRkB.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 95994,
+        "original_language": "es",
+        "original_title": "Don Juan, mi querido fantasma",
+        "overview": "Seville, November 1, 1990. Tenorio goes out of his grave, as every year. Similarly, Juan Marquina, a great actor, makes the general rehearsal of a musical version of the play. Since that moment, two worlds come together in a circle of adventures, facing both Don Juans, helped by four beautiful women with decisive influence on their destinies.",
+        "popularity": 0.4452,
+        "poster_path": "/6w0dJXZ3UTcKX2iWSUN9C9J3stF.jpg",
+        "release_date": "1990-08-24",
+        "title": "Don Juan, My Dear Ghost",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/t2HeRN3mkIqEVe8IKtsqSG3iPWY.jpg",
+        "genre_ids": [
+          878,
+          27,
+          28
+        ],
+        "id": 108561,
+        "original_language": "ja",
+        "original_title": "妖怪天国・ゴーストヒーロー",
+        "overview": "A major electronics company on the verge of developing technology to create a 3D image that can be physically handled is thrown into turmoil when a murderous demon is unleashed in the headquarters office. Can the slow witted son of the company founder and a punk rock band of monsters (don’t ask) stop the evil forces before the employees are butchered?",
+        "popularity": 6.0495,
+        "poster_path": "/abnybpbnCbEOMHnDJGmY3bJqHIr.jpg",
+        "release_date": "1990-07-28",
+        "title": "Monster Heaven: Ghost Hero",
+        "video": false,
+        "vote_average": 5.333,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zSfhbdZdDrdF4o5xkVqev5EEwdN.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 729591,
+        "original_language": "zh",
+        "original_title": "鬼楼",
+        "overview": "In Japanese-occupied Harbin, young officer Feng Jiangchu investigates a mysterious \"Ghost House\" after a thief is found dead inside. Undeterred by warnings, he delves deeper into the case, uncovering a complex web of intrigue involving the Japanese forces and resistance fighters.",
+        "popularity": 0.1859,
+        "poster_path": "/vDnL2HGvChVVgQSNlDiuKrz1GSn.jpg",
+        "release_date": "1990-12-01",
+        "title": "The Ghost Building",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27
+        ],
+        "id": 378315,
+        "original_language": "zh",
+        "original_title": "鄭進一的鬼故事",
+        "overview": "Taiwanese horror anthology film.",
+        "popularity": 0.2578,
+        "poster_path": "/zUHCWUc7BJSZkQGRMk38AJzh0sa.jpg",
+        "release_date": "1990-01-01",
+        "title": "Cheng Chin-i's Ghost Story",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 1213299,
+        "original_language": "tl",
+        "original_title": "Multo",
+        "overview": "Newlyweds Cathy and Mari spend their honeymoon at a rural vacation house in Baguio. They are less welcomed by the old caretaker who gives them a tour, including a locked room.",
+        "popularity": 0.9393,
+        "poster_path": "/4xQvYclB5f6GmnSdyBxPdfVRNbK.jpg",
+        "release_date": "1990-12-25",
+        "title": "Ghost",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          14,
+          27
+        ],
+        "id": 421163,
+        "original_language": "th",
+        "original_title": "นางพญางูผี 2",
+        "overview": "Though a sequel to the 1984 film นางพญางูผี (\"Snake Queen's Ghost\"), this is essentially a remake of the movie งูผี aka \"Phantom Snake\" (1966). A snake hunter and his pregnant wife are both killed by an ancient snake spirit, with only a baby girl surviving, who's adopted by a nice couple. Once the baby has grown up, mysterious deaths plague their village.",
+        "popularity": 1.4432,
+        "poster_path": null,
+        "release_date": "1990-01-01",
+        "title": "Queen of Ghost Snakes 2",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/43e9qKr3s84KyJ1mSycD0QbwgDc.jpg",
+        "genre_ids": [
+          14,
+          10751
+        ],
+        "id": 640372,
+        "original_language": "ru",
+        "original_title": "Принц-привидение",
+        "overview": "A tale about prince Ahmet and his adventures.",
+        "popularity": 0.0837,
+        "poster_path": "/ywEqqCKtc4RelCY83mGl1zDHeWr.jpg",
+        "release_date": "1990-11-17",
+        "title": "The Ghost Prince",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          14,
+          27
+        ],
+        "id": 1110939,
+        "original_language": "th",
+        "original_title": "ปลุกมันขึ้นมาฆ่า 3 ตอน จ๊ะเอ๋ผีหัวขาด",
+        "overview": "Final entry in the Wake Up to Kill trilogy.",
+        "popularity": 1.83,
+        "poster_path": "/zx2zJgVpGRsPI7E1ifJDIOmpgSc.jpg",
+        "release_date": "1990-10-20",
+        "title": "Wake Up to Kill 3: Peekaboo Headless Ghost",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/irYNMDx7cKuYdTfHXpgp6jdwEDm.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 421140,
+        "original_language": "th",
+        "original_title": "ปอบผีเฮี้ยน",
+        "overview": "A young woman and her undead mother take on some greedy real estate developers who will stop at nothing to get their land.",
+        "popularity": 2.9321,
+        "poster_path": "/2yA8rMkfEuOK79lSiNI592M8qkI.jpg",
+        "release_date": "1990-01-01",
+        "title": "Ghoulish Ghost Mother",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27
+        ],
+        "id": 421466,
+        "original_language": "th",
+        "original_title": "พรายคะนอง",
+        "overview": "Ghost story.",
+        "popularity": 0.1538,
+        "poster_path": null,
+        "release_date": "1990-01-01",
+        "title": "Fiery Ghost Story",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 3,
+    "total_results": 41
+  },
+  "status": "matched"
+}

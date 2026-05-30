@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:34.290828+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/m8hzP0azCnfEjapY9UMfnIWiG7x.jpg",
+    "genre_ids": [
+      35,
+      10402,
+      10749
+    ],
+    "id": 40206,
+    "original_language": "en",
+    "original_title": "The Inspector General",
+    "overview": "An illiterate stooge in a traveling medicine show wanders into a strange town and is picked up on a vagrancy charge. The town's corrupt officials mistake him for the inspector general whom they think is traveling in disguise. Fearing he will discover they've been pocketing tax money, they make several bungled attempts to kill him.",
+    "popularity": 7.5759,
+    "poster_path": "/pEseNGrq1lSdomjayEflNn0xjaZ.jpg",
+    "release_date": "1949-12-31",
+    "title": "The Inspector General",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 56
+  },
+  "request": {
+    "query": "The Inspector General",
+    "year": 1949
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m8hzP0azCnfEjapY9UMfnIWiG7x.jpg",
+        "genre_ids": [
+          35,
+          10402,
+          10749
+        ],
+        "id": 40206,
+        "original_language": "en",
+        "original_title": "The Inspector General",
+        "overview": "An illiterate stooge in a traveling medicine show wanders into a strange town and is picked up on a vagrancy charge. The town's corrupt officials mistake him for the inspector general whom they think is traveling in disguise. Fearing he will discover they've been pocketing tax money, they make several bungled attempts to kill him.",
+        "popularity": 7.5759,
+        "poster_path": "/pEseNGrq1lSdomjayEflNn0xjaZ.jpg",
+        "release_date": "1949-12-31",
+        "title": "The Inspector General",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 56
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

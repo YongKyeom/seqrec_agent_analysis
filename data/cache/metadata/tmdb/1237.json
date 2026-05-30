@@ -1,0 +1,162 @@
+{
+  "fetched_at": "2026-03-10T14:19:56.792430+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tBu0Ajs6sFYTarN72RCY8jdhpsQ.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 52537,
+    "original_language": "en",
+    "original_title": "Twisted",
+    "overview": "This retelling of Charles Dickens's Oliver Twist may be populated by drug pushers, pimps and prostitutes, but the book's classic themes remain the same. Caught under the thumb of a lecherous brothel owner, 10-year-old Lee befriends an aspiring musician named Angel who helps him escape his servitude and sends a maternal drag queen to vanquish the boy's enemies.",
+    "popularity": 0.4762,
+    "poster_path": "/mPV5mGjbUtTZ9EDMB9o9GOvz1c7.jpg",
+    "release_date": "1996-11-14",
+    "title": "Twisted",
+    "video": false,
+    "vote_average": 2.8,
+    "vote_count": 6
+  },
+  "request": {
+    "query": "Twisted",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tBu0Ajs6sFYTarN72RCY8jdhpsQ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 52537,
+        "original_language": "en",
+        "original_title": "Twisted",
+        "overview": "This retelling of Charles Dickens's Oliver Twist may be populated by drug pushers, pimps and prostitutes, but the book's classic themes remain the same. Caught under the thumb of a lecherous brothel owner, 10-year-old Lee befriends an aspiring musician named Angel who helps him escape his servitude and sends a maternal drag queen to vanquish the boy's enemies.",
+        "popularity": 0.4762,
+        "poster_path": "/mPV5mGjbUtTZ9EDMB9o9GOvz1c7.jpg",
+        "release_date": "1996-11-14",
+        "title": "Twisted",
+        "video": false,
+        "vote_average": 2.8,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          80
+        ],
+        "id": 1069480,
+        "original_language": "ja",
+        "original_title": "どチンピラ15 歪んだ欲望",
+        "overview": "The 15th in a live-action adaptation of the manga of the same name by Makio Hara and Tetsumi Doko. Jin has hooked up with a beautiful woman, Kaori, but is surprised to learn that the person he's making him orgasm with is his older sister, Tomoko. Tomoko suffers from multiple personality disorder because of the shock of seeing her former lover killed in front of her eyes.",
+        "popularity": 1.3366,
+        "poster_path": "/1JBv9F7YdhbQDV47H9gO8xEBqL3.jpg",
+        "release_date": "1996-01-01",
+        "title": "Dochinpira 15: Twisted Desires",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8vE2Niddr5MllRFMJKTz9nlyqvk.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10770
+        ],
+        "id": 75471,
+        "original_language": "en",
+        "original_title": "Twisted Desire",
+        "overview": "A teenage girl convinces a young, love-struck ex-con that the only way they can be together is to do away with her domineering parents.",
+        "popularity": 0.7084,
+        "poster_path": "/u5oYWIKUxSM20xKQsjG5gfX0JKq.jpg",
+        "release_date": "1996-05-13",
+        "title": "Twisted Desire",
+        "video": false,
+        "vote_average": 4.75,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eAexMnPNZG0Q9QNHNWWfr9iHLMf.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 4482,
+        "original_language": "fr",
+        "original_title": "Gazon maudit",
+        "overview": "After learning of her husband's infidelities, a housewife invites an itinerant lesbian to move in with them. None of their lives will ever be the same again.",
+        "popularity": 1.776,
+        "poster_path": "/xlLnHizshGBwMiNrnop2kg2nYzE.jpg",
+        "release_date": "1995-01-18",
+        "title": "French Twist",
+        "video": false,
+        "vote_average": 6.063,
+        "vote_count": 319
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 273790,
+        "original_language": "en",
+        "original_title": "Hanged on a Twisted Cross",
+        "overview": "Biblical theologian Dietrich Bonheoffer was executed by the Nazis just days before the Allies defeated Germany in World War II. This gripping documentary narrated by Ed Asner captures the life, times, and thought of Bonheoffer.",
+        "popularity": 0.1433,
+        "poster_path": null,
+        "release_date": "1996-05-05",
+        "title": "Hanged on a Twisted Cross",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 309132,
+        "original_language": "en",
+        "original_title": "Hanged on a Twisted Cross: The Life, Convictions and Martyrdom of Dietrich Bonhoeffer",
+        "overview": "Ed Asner narrates this documentary about German theologian Dietrich Bonhoeffer, who condemned the atrocities of the Nazi party and was executed just days before the end of World War II. Rare archival footage, documents and footage of original locations paint a portrait of Bonhoeffer's life and times. The program examines questions still very relevant today, such as how a man of peace can accept the use of violence in order to combat evil.",
+        "popularity": 0.0261,
+        "poster_path": "/bjOQl0LBzPFyP2hDIWmloRRWqYW.jpg",
+        "release_date": "1996-01-01",
+        "title": "Hanged on a Twisted Cross: The Life, Convictions and Martyrdom of Dietrich Bonhoeffer",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          99
+        ],
+        "id": 17992,
+        "original_language": "en",
+        "original_title": "Crusty Demons of Dirt 2",
+        "overview": "Crusty Demons of Dirt, Vol. 2 features many of the top riders in motocross performing some of their riskiest jumps and tricks. Seth Enslow, Joel Albrecht, Jeff Emig, and Ryan Hughes all ride their favorite bikes in such locales as California, Oregon, Nevada, South Africa, and Namibia. Additional stunts and skits are also performed by Jeff Matiasevich, Brian Deegan, and Mike Metzger. The cameras ar",
+        "popularity": 0.1021,
+        "poster_path": "/eOwaDD3x7vWH3b8cJZKEFsL7B8W.jpg",
+        "release_date": "1996-01-01",
+        "title": "Crusty Demons of Dirt 2",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "status": "matched"
+}

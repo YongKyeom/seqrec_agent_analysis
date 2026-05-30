@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:19:02.492662+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3n3Wo9hPpipFqUXCNiftVyXSw13.jpg",
+    "genre_ids": [
+      99,
+      10770,
+      36,
+      10402
+    ],
+    "id": 10548,
+    "original_language": "en",
+    "original_title": "When We Were Kings",
+    "overview": "It's 1974. Muhammad Ali is 32 and thought by many to be past his prime. George Foreman is ten years younger and the heavyweight champion of the world. Promoter Don King wants to make a name for himself and offers both fighters five million dollars apiece to fight one another, and when they accept, King has only to come up with the money. He finds a willing backer in Mobutu Sese Suko, the dictator of Zaire, and the \"Rumble in the Jungle\" is set, including a musical festival featuring some of America's top black performers, like James Brown and B.B. King.",
+    "popularity": 4.2525,
+    "poster_path": "/yBkZK1JZOOJ3q5Jj1H9UP9T8YuV.jpg",
+    "release_date": "1996-10-25",
+    "title": "When We Were Kings",
+    "video": false,
+    "vote_average": 7.551,
+    "vote_count": 247
+  },
+  "request": {
+    "query": "When We Were Kings",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3n3Wo9hPpipFqUXCNiftVyXSw13.jpg",
+        "genre_ids": [
+          99,
+          10770,
+          36,
+          10402
+        ],
+        "id": 10548,
+        "original_language": "en",
+        "original_title": "When We Were Kings",
+        "overview": "It's 1974. Muhammad Ali is 32 and thought by many to be past his prime. George Foreman is ten years younger and the heavyweight champion of the world. Promoter Don King wants to make a name for himself and offers both fighters five million dollars apiece to fight one another, and when they accept, King has only to come up with the money. He finds a willing backer in Mobutu Sese Suko, the dictator of Zaire, and the \"Rumble in the Jungle\" is set, including a musical festival featuring some of America's top black performers, like James Brown and B.B. King.",
+        "popularity": 4.2525,
+        "poster_path": "/yBkZK1JZOOJ3q5Jj1H9UP9T8YuV.jpg",
+        "release_date": "1996-10-25",
+        "title": "When We Were Kings",
+        "video": false,
+        "vote_average": 7.551,
+        "vote_count": 247
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

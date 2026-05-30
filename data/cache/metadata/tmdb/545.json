@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:26:41.843781+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ApVoaz7bRhymILlbHCoL3k3EFxC.jpg",
+    "genre_ids": [
+      35,
+      27,
+      10749,
+      14
+    ],
+    "id": 12158,
+    "original_language": "en",
+    "original_title": "Vampire in Brooklyn",
+    "overview": "Detective Rita Veder is assigned to a baffling serial murder case. After examining the crime scene — a corpse-filled ship found adrift at sea — she meets Maximilian, a smooth-talking Caribbean playboy determined to romance her.",
+    "popularity": 1.8524,
+    "poster_path": "/fodPA5x3REtOwColG17CucreZqM.jpg",
+    "release_date": "1995-10-26",
+    "title": "Vampire in Brooklyn",
+    "video": false,
+    "vote_average": 5.073,
+    "vote_count": 622
+  },
+  "request": {
+    "query": "Vampire in Brooklyn",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ApVoaz7bRhymILlbHCoL3k3EFxC.jpg",
+        "genre_ids": [
+          35,
+          27,
+          10749,
+          14
+        ],
+        "id": 12158,
+        "original_language": "en",
+        "original_title": "Vampire in Brooklyn",
+        "overview": "Detective Rita Veder is assigned to a baffling serial murder case. After examining the crime scene — a corpse-filled ship found adrift at sea — she meets Maximilian, a smooth-talking Caribbean playboy determined to romance her.",
+        "popularity": 1.8524,
+        "poster_path": "/fodPA5x3REtOwColG17CucreZqM.jpg",
+        "release_date": "1995-10-26",
+        "title": "Vampire in Brooklyn",
+        "video": false,
+        "vote_average": 5.073,
+        "vote_count": 622
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

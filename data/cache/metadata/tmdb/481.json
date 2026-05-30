@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-03-10T14:25:59.925556+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2L8U8rUyWeFTb6n1egTNeJsEsvj.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 284,
+    "original_language": "en",
+    "original_title": "The Apartment",
+    "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve.",
+    "popularity": 10.5907,
+    "poster_path": "/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+    "release_date": "1960-06-21",
+    "title": "The Apartment",
+    "video": false,
+    "vote_average": 8.188,
+    "vote_count": 2593
+  },
+  "request": {
+    "query": "The Apartment",
+    "year": 1960
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2L8U8rUyWeFTb6n1egTNeJsEsvj.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 284,
+        "original_language": "en",
+        "original_title": "The Apartment",
+        "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve.",
+        "popularity": 10.5907,
+        "poster_path": "/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+        "release_date": "1960-06-21",
+        "title": "The Apartment",
+        "video": false,
+        "vote_average": 8.188,
+        "vote_count": 2593
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3HqqAevm33wUI1ZohNAt298QmYZ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 364520,
+        "original_language": "it",
+        "original_title": "La garçonnière",
+        "overview": "A building instructor cheats on his wife with a young fashion model.",
+        "popularity": 0.3537,
+        "poster_path": "/rSHMN03fKbmJUGNsQsAwjpn6kfA.jpg",
+        "release_date": "1960-01-01",
+        "title": "The Apartment",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          9648
+        ],
+        "id": 946039,
+        "original_language": "cn",
+        "original_title": "公寓謀殺案",
+        "overview": "Yim Tai-hung stages a diamond heist but one of his men slips away with a diamond necklace. Sustaining a fatal wound, the betrayer gives the necklace to his friend Chow Ping at Rose Apartment before he expires. Chow calls her cousin Wu Nga for help. But Wu, Wong Ang and Heung At come too late. She however manages to reveal the whereabouts of the necklace at her last breath. The trio is framed for the murder but is later acquitted. Striving to crack the case, Wong infiltrates the apartment at night and uncovers the necklace, which is then used to lure the real culprit out. But her plan is foiled by a young and reckless Wu who falls into Yim's trap. Luckily Wong and Heung deliver the hostage to safety while the police arrest Yim's accomplices and kill the ringleader in the ensuing shootout.",
+        "popularity": 5.346,
+        "poster_path": null,
+        "release_date": "1960-07-23",
+        "title": "Apartment Murder",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 265704,
+        "original_language": "sh",
+        "original_title": "Zajednički stan",
+        "overview": "A group of people move to a half-finished building, but soon a Cold War occurs between some of them. Based on a play.",
+        "popularity": 2.2117,
+        "poster_path": "/kGZZn70NUdj8h8BnwGpS2JjDRZN.jpg",
+        "release_date": "1960-12-09",
+        "title": "Shared Apartment",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3AkBjy3sqsvh4MeOKPDfrJj1sXS.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 93175,
+        "original_language": "en",
+        "original_title": "The Man Who Wouldn't Talk",
+        "overview": "American scientist Dr. Frank Smith is brought to Britain to help the C.I.A. There is a defecting East block scientist they want him to debrief. The commies are less than amused and set Dr. Smith up for a murder.",
+        "popularity": 6.1999,
+        "poster_path": "/ywthU8LWSPae589Bxr9sMrwBRXR.jpg",
+        "release_date": "1958-01-21",
+        "title": "The Man Who Wouldn't Talk",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

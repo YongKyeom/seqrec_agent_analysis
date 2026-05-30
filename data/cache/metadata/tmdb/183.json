@@ -1,0 +1,173 @@
+{
+  "fetched_at": "2026-03-10T14:22:47.512692+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AmR3JG1VQVxU8TfAvljUhfSFUOx.jpg",
+    "genre_ids": [
+      27,
+      878
+    ],
+    "id": 348,
+    "original_language": "en",
+    "original_title": "Alien",
+    "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+    "popularity": 18.583,
+    "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+    "release_date": "1979-05-25",
+    "title": "Alien",
+    "video": false,
+    "vote_average": 8.167,
+    "vote_count": 16091
+  },
+  "request": {
+    "query": "Alien",
+    "year": 1979
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AmR3JG1VQVxU8TfAvljUhfSFUOx.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 348,
+        "original_language": "en",
+        "original_title": "Alien",
+        "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+        "popularity": 18.583,
+        "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+        "release_date": "1979-05-25",
+        "title": "Alien",
+        "video": false,
+        "vote_average": 8.167,
+        "vote_count": 16091
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 820362,
+        "original_language": "en",
+        "original_title": "Alien Portrait",
+        "overview": "Filmed at CBGB’s, New York City at a Teenage Jesus & The Jerks concert on January 13th, 1978. The film shows the band members’ heads in slow motion over a live concert soundtrack.",
+        "popularity": 0.1184,
+        "poster_path": null,
+        "release_date": "1979-01-01",
+        "title": "Alien Portrait",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878
+        ],
+        "id": 98401,
+        "original_language": "en",
+        "original_title": "The Alien Encounters",
+        "overview": "Investigator searches for probe sent to Earth by aliens.",
+        "popularity": 0.3391,
+        "poster_path": "/ZTg0qakePuhc4uru8RChsUNXzj.jpg",
+        "release_date": "1979-01-01",
+        "title": "The Alien Encounters",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 454788,
+        "original_language": "en",
+        "original_title": "Giger's Alien",
+        "overview": "Documentary about Giger's work for the movie Alien (1979).",
+        "popularity": 0.2061,
+        "poster_path": "/dnfPMkMbrPBAmhL4jbjDtQg2KWm.jpg",
+        "release_date": "1979-05-25",
+        "title": "Giger's Alien",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27
+        ],
+        "id": 1309211,
+        "original_language": "en",
+        "original_title": "The Alien",
+        "overview": "The alien invader has came from a can and goes to terminate one small village.",
+        "popularity": 0.0286,
+        "poster_path": null,
+        "release_date": "1979-01-01",
+        "title": "The Alien",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1167579,
+        "original_language": "en",
+        "original_title": "Alien: Experience in Terror",
+        "overview": "This featurette is included on The Alien Anthology Archives disc in the Alien Anthology blu-ray box set, released in 2013.",
+        "popularity": 0.0214,
+        "poster_path": "/nM8isWIVbdn0OYNzksySP6XH3a2.jpg",
+        "release_date": "1979-12-31",
+        "title": "Alien: Experience in Terror",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1289080,
+        "original_language": "en",
+        "original_title": "AlienNATION",
+        "overview": "“Mining an ironic vein by turning technology against itself, AlienNATION undercuts the sociological ramifications of modern living. It is an astounding compendium of sci-fi images, textbook diagrams, special effects, and studio props, which together build multiple readings of the alien, the mysterious, and the obscure in American culture. From spaceships to tinker toys, porno pin-ups to modern office furniture, AlienNATION uses expert editing and a wonderfully kitsch soundtrack to examine the dizzying effect of ‘the future’ on mankind, including the pressure toward corporate conformity placed upon the average worker adrift in the workplace of tomorrow.\"",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1979-10-18",
+        "title": "AlienNATION",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hppV5aaptBLd4mZAQzFzgtXft40.jpg",
+        "genre_ids": [
+          878
+        ],
+        "id": 42542,
+        "original_language": "en",
+        "original_title": "Starship Invasions",
+        "overview": "Captain Rameses and his Legion of the Winged Serpent brigade are out to claim Earth for their dying race. Out to save Earth is an alien guard patrol located in the Bermuda Triangle, the League of Races. LOR leaders warn Rameses that he's breaking galactic treaty rules. The alien villain responds by launching an invasion which telepathically drives Earthlings to suicide. The LOR implore UFO expert Professor Duncan to help them. Eventually, the two alien forces battle. Will the Earth be saved?",
+        "popularity": 1.3632,
+        "poster_path": "/3NWchZ7g8auDsuPR9fJoNmPs8QD.jpg",
+        "release_date": "1977-10-14",
+        "title": "Starship Invasions",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 23
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

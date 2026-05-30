@@ -1,0 +1,34 @@
+{
+  "fetched_at": "2026-03-10T14:25:24.575479+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Children of the Corn: The Gathering",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n07PCzyoELbSB397OBEesvdvnat.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 25750,
+        "original_language": "en",
+        "original_title": "Children of the Corn IV: The Gathering",
+        "overview": "A bright young medical student must solve the frightening mystery that plagues the children of a small Midwestern town.",
+        "popularity": 4.3027,
+        "poster_path": "/tRjeV9AZgCXGTqyvlp7Ui55Yb3l.jpg",
+        "release_date": "1996-10-08",
+        "title": "Children of the Corn IV: The Gathering",
+        "video": false,
+        "vote_average": 4.457,
+        "vote_count": 173
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

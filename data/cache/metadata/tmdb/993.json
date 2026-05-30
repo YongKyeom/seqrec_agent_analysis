@@ -1,0 +1,228 @@
+{
+  "fetched_at": "2026-03-10T16:21:47.125409+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oG9dcGSSu13fjFp1Uly15ZXjRKV.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      14,
+      12,
+      35,
+      10749
+    ],
+    "id": 11970,
+    "original_language": "en",
+    "original_title": "Hercules",
+    "overview": "Bestowed with superhuman strength, a young mortal named Hercules sets out to prove himself a hero in the eyes of his father, the great god Zeus. Along with his friends Pegasus, a flying horse, and Phil, a personal trainer, Hercules is tricked by the hilarious, hotheaded villain Hades, who's plotting to take over Mount Olympus!",
+    "popularity": 11.3616,
+    "poster_path": "/dK9rNoC97tgX3xXg5zdxFisdfcp.jpg",
+    "release_date": "1997-06-13",
+    "title": "Hercules",
+    "video": false,
+    "vote_average": 7.491,
+    "vote_count": 7842
+  },
+  "request": {
+    "query": "Hercules",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oG9dcGSSu13fjFp1Uly15ZXjRKV.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          14,
+          12,
+          35,
+          10749
+        ],
+        "id": 11970,
+        "original_language": "en",
+        "original_title": "Hercules",
+        "overview": "Bestowed with superhuman strength, a young mortal named Hercules sets out to prove himself a hero in the eyes of his father, the great god Zeus. Along with his friends Pegasus, a flying horse, and Phil, a personal trainer, Hercules is tricked by the hilarious, hotheaded villain Hades, who's plotting to take over Mount Olympus!",
+        "popularity": 11.3616,
+        "poster_path": "/dK9rNoC97tgX3xXg5zdxFisdfcp.jpg",
+        "release_date": "1997-06-13",
+        "title": "Hercules",
+        "video": false,
+        "vote_average": 7.491,
+        "vote_count": 7842
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zPHxNzzwfx8az0pPf4Q3W1RtUSL.jpg",
+        "genre_ids": [
+          16,
+          28
+        ],
+        "id": 347266,
+        "original_language": "en",
+        "original_title": "Hercules",
+        "overview": "Hercules, when returning to the city of Thebes, finds his home devastated and his family missing. After cursing the gods, they send him on the most impossible of journeys where he must battle mythical creatures and monsters of legends.",
+        "popularity": 0.1398,
+        "poster_path": "/4yeuhqmOSlseU3O4HNH6g5lDdxI.jpg",
+        "release_date": "1997-07-02",
+        "title": "Hercules",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xwquAT75NhkhRvTosIhX42wX29T.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          12
+        ],
+        "id": 378135,
+        "original_language": "en",
+        "original_title": "Hercules",
+        "overview": "Journey back in time to an age of ancient mysteries, superhuman deeds and breathtaking, mythical adventures in this thrillingly animated story of the most powerful hero to walk the earth!",
+        "popularity": 6.9307,
+        "poster_path": "/ncUSZtKYnhZ9S3wqpccpPQ5KXxf.jpg",
+        "release_date": "1997-02-11",
+        "title": "Hercules",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1VfxuQvbc56lbM1iYawd6V1GmkR.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          14
+        ],
+        "id": 299466,
+        "original_language": "de",
+        "original_title": "Herkules",
+        "overview": "A long time ago, when monsters and ogres lived around the world, Zeus decided to make his son Hercules immortal so he could rule over Greece. But Hera, Zeus' wife, doesn't like the idea. Now, Hercules must prove he's worthy of being called a hero.",
+        "popularity": 2.4026,
+        "poster_path": "/hGRNcIc7xZtn5vMayrzd0laR8u2.jpg",
+        "release_date": "1997-12-31",
+        "title": "Hercules",
+        "video": false,
+        "vote_average": 2.955,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rkKLnIdjcg63ztGEkZfSC5VaHXZ.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10770,
+          28
+        ],
+        "id": 75826,
+        "original_language": "en",
+        "original_title": "Hercules and the Lost Kingdom",
+        "overview": "Hercules comes to the aid of a young woman who is seeking the lost city of Troy. Eventually, Hercules leads her to a camp of refugees from the city, which has been taken over by Hera's Blue Priests. Hercules helps the refugees take back the city. \"Hercules and the Lost Kingdom\" is the second movie-length pilot episode of the television series \"Hercules: The Legendary Journeys\".",
+        "popularity": 0.7371,
+        "poster_path": "/1ZeDv8ffdIqLxTV1glIKCTC1xLX.jpg",
+        "release_date": "1994-05-02",
+        "title": "Hercules and the Lost Kingdom",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 132
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28
+        ],
+        "id": 541410,
+        "original_language": "en",
+        "original_title": "Hercules & Xena: Wizards of the Screen",
+        "overview": "Members of the audience fight against stage performers set to a specially created Xena/Hercules movie.",
+        "popularity": 1.1433,
+        "poster_path": "/ngBdDV72vRHSQjzlSEWVbnlEUKi.jpg",
+        "release_date": "1997-06-01",
+        "title": "Hercules & Xena: Wizards of the Screen",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 207449,
+        "original_language": "en",
+        "original_title": "The Amazing Feats of Young Hercules",
+        "overview": "When Hercules misuses his might, Zeus banishes him from Mt. Olympus. In order to return home, he must prove his worth by facing four perilous tasks on earth. Follow the perils and adventures of Hercules and his sidekick Falina, a princess who's been turned into a sable. Hercules defeats the Stymphalian birds, which are drawn as robots, and the Hydra, a clumsy three-headed dragon. He also tangles with a Gorgon (borrowed from the legend of Perseus) and goes after some golden apples.",
+        "popularity": 0.1924,
+        "poster_path": "/apSdx4QMPCidc4ZvkuQeb0q31Ut.jpg",
+        "release_date": "1997-07-15",
+        "title": "The Amazing Feats of Young Hercules",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1436119,
+        "original_language": "en",
+        "original_title": "Hercules Strikes Manhattan",
+        "overview": "Hercules and friends take over New York City in this magical Disney movie premiere celebration.",
+        "popularity": 0.0168,
+        "poster_path": "/dMJ5I2m2gtV19GsW6Fl73MbLSsg.jpg",
+        "release_date": "1997-06-15",
+        "title": "Hercules Strikes Manhattan",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 370054,
+        "original_language": "en",
+        "original_title": "Disney Sing-Along Songs from Hercules",
+        "overview": "Disney Sing Along Songs: From Hercules is a Disney Sing Along Songs video released in 1997 in countries outside of the United States such as the United Kingdom, Spain, and Australia.",
+        "popularity": 0.0388,
+        "poster_path": "/eINqzNlVzVjv2MrM77usnX4tvCG.jpg",
+        "release_date": "1997-06-02",
+        "title": "Disney Sing-Along Songs from Hercules",
+        "video": true,
+        "vote_average": 10.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 672607,
+        "original_language": "el",
+        "original_title": "Ο Ηρακλής, ο Αχελώος και η γιαγιά μου",
+        "overview": "Dimitra Koutsiabassakos is 88 years old and lives alone in the village of Armatoliko in the Pindos mountain range, on the banks of the ancient river Acheloos, named after the mythical river god who fought Heracles for the favors of a woman and who could take on many forms. Dimitra’s home is located near the place where a great dam is being built and lies right in the middle of the area destined to become a lake after construction is completed. By a strange quirk of fate, the materials used in the construction of the dam are a product of a cement company named “Heracles”, so that it seems that the age-old contest between Acheloos and Heracles continues to the present day! Dimitris, Costas and Petros decide to pay their grandmother a visit and make a documentary.",
+        "popularity": 0.05,
+        "poster_path": "/iajmxpC20XXuDPRw86YeTicUERc.jpg",
+        "release_date": "1997-11-15",
+        "title": "Heracles, Acheloos And My Granny",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 10
+  },
+  "status": "matched"
+}

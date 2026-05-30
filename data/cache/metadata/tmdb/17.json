@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:22:10.785224+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/phiRQhfwZZeMMn3osvQUmGYmJbp.jpg",
+    "genre_ids": [
+      27,
+      28,
+      53,
+      80
+    ],
+    "id": 755,
+    "original_language": "en",
+    "original_title": "From Dusk Till Dawn",
+    "overview": "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious vampire clientele.",
+    "popularity": 9.3014,
+    "poster_path": "/sV3kIAmvJ9tPz4Lq5fuf9LLMxte.jpg",
+    "release_date": "1996-01-19",
+    "title": "From Dusk Till Dawn",
+    "video": false,
+    "vote_average": 7.037,
+    "vote_count": 6397
+  },
+  "request": {
+    "query": "From Dusk Till Dawn",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/phiRQhfwZZeMMn3osvQUmGYmJbp.jpg",
+        "genre_ids": [
+          27,
+          28,
+          53,
+          80
+        ],
+        "id": 755,
+        "original_language": "en",
+        "original_title": "From Dusk Till Dawn",
+        "overview": "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious vampire clientele.",
+        "popularity": 9.3014,
+        "poster_path": "/sV3kIAmvJ9tPz4Lq5fuf9LLMxte.jpg",
+        "release_date": "1996-01-19",
+        "title": "From Dusk Till Dawn",
+        "video": false,
+        "vote_average": 7.037,
+        "vote_count": 6397
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

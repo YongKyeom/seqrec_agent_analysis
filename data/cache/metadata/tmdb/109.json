@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:57.900501+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hXD4z5xykt9G7SLXstUB96RFflh.jpg",
+    "genre_ids": [
+      35,
+      878
+    ],
+    "id": 3065,
+    "original_language": "en",
+    "original_title": "Mystery Science Theater 3000: The Movie",
+    "overview": "Dr. Clayton Forrester figures he can rule the world if he deadens his subjects' brains by making them endure terrible movies. Exploiting his access to nearby satellite-dwellers Mike Nelson and his robot pals, Crow T. Robot and Tom Servo, Forrester makes them watch \"This Island Earth\", a cheesy 1950s spaceship film. But when Mike and friends make funny comments throughout the movie and others that follow, Forrester's plan looks increasingly flimsy.",
+    "popularity": 2.3437,
+    "poster_path": "/tlakU3uwNiUgd7aOlb2RoAsGTnY.jpg",
+    "release_date": "1996-04-19",
+    "title": "Mystery Science Theater 3000: The Movie",
+    "video": false,
+    "vote_average": 6.516,
+    "vote_count": 222
+  },
+  "request": {
+    "query": "Mystery Science Theater 3000: The Movie",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hXD4z5xykt9G7SLXstUB96RFflh.jpg",
+        "genre_ids": [
+          35,
+          878
+        ],
+        "id": 3065,
+        "original_language": "en",
+        "original_title": "Mystery Science Theater 3000: The Movie",
+        "overview": "Dr. Clayton Forrester figures he can rule the world if he deadens his subjects' brains by making them endure terrible movies. Exploiting his access to nearby satellite-dwellers Mike Nelson and his robot pals, Crow T. Robot and Tom Servo, Forrester makes them watch \"This Island Earth\", a cheesy 1950s spaceship film. But when Mike and friends make funny comments throughout the movie and others that follow, Forrester's plan looks increasingly flimsy.",
+        "popularity": 2.3437,
+        "poster_path": "/tlakU3uwNiUgd7aOlb2RoAsGTnY.jpg",
+        "release_date": "1996-04-19",
+        "title": "Mystery Science Theater 3000: The Movie",
+        "video": false,
+        "vote_average": 6.516,
+        "vote_count": 222
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

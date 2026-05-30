@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:43.267577+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mQzeocOItlHOf26UQeYEFgAvNaJ.jpg",
+    "genre_ids": [
+      14,
+      35,
+      10751
+    ],
+    "id": 11511,
+    "original_language": "en",
+    "original_title": "Kazaam",
+    "overview": "When Max fools a gang of local toughs, he finds himself in big trouble. Fleeing from the thugs, Max runs into an old warehouse and bumps into a boom box. By doing that, he manages to release Kazaam, a genie who has been held captive for thousands of years.",
+    "popularity": 2.1819,
+    "poster_path": "/k6kXq27UVxf7zGCWSvygYYIp9eP.jpg",
+    "release_date": "1996-07-17",
+    "title": "Kazaam",
+    "video": false,
+    "vote_average": 4.14,
+    "vote_count": 299
+  },
+  "request": {
+    "query": "Kazaam",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mQzeocOItlHOf26UQeYEFgAvNaJ.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10751
+        ],
+        "id": 11511,
+        "original_language": "en",
+        "original_title": "Kazaam",
+        "overview": "When Max fools a gang of local toughs, he finds himself in big trouble. Fleeing from the thugs, Max runs into an old warehouse and bumps into a boom box. By doing that, he manages to release Kazaam, a genie who has been held captive for thousands of years.",
+        "popularity": 2.1819,
+        "poster_path": "/k6kXq27UVxf7zGCWSvygYYIp9eP.jpg",
+        "release_date": "1996-07-17",
+        "title": "Kazaam",
+        "video": false,
+        "vote_average": 4.14,
+        "vote_count": 299
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

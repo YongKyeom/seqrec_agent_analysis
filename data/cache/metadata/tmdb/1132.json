@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:18:55.891059+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pWQccERGRrNRJTEK9cOLV8M4Efx.jpg",
+    "genre_ids": [
+      35,
+      18,
+      53,
+      80,
+      10749
+    ],
+    "id": 12656,
+    "original_language": "en",
+    "original_title": "Feeling Minnesota",
+    "overview": "Sam Clayton's marriage to ex-stripper Freddie comes about when she's strong-armed into the match by Red, a club proprietor who once did her a favor. But Freddie falls in love with Jjaks, Sam's brother, and the pair tries to escape the situation together. It isn't long before both Sam and Red catch up with them, resulting in threats against the two of them -- although tension also starts to build between Sam and Red.",
+    "popularity": 6.5468,
+    "poster_path": "/fCJ5eUZw6mGS53spQxGUu7rzFm1.jpg",
+    "release_date": "1996-09-13",
+    "title": "Feeling Minnesota",
+    "video": false,
+    "vote_average": 5.407,
+    "vote_count": 177
+  },
+  "request": {
+    "query": "Feeling Minnesota",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pWQccERGRrNRJTEK9cOLV8M4Efx.jpg",
+        "genre_ids": [
+          35,
+          18,
+          53,
+          80,
+          10749
+        ],
+        "id": 12656,
+        "original_language": "en",
+        "original_title": "Feeling Minnesota",
+        "overview": "Sam Clayton's marriage to ex-stripper Freddie comes about when she's strong-armed into the match by Red, a club proprietor who once did her a favor. But Freddie falls in love with Jjaks, Sam's brother, and the pair tries to escape the situation together. It isn't long before both Sam and Red catch up with them, resulting in threats against the two of them -- although tension also starts to build between Sam and Red.",
+        "popularity": 6.5468,
+        "poster_path": "/fCJ5eUZw6mGS53spQxGUu7rzFm1.jpg",
+        "release_date": "1996-09-13",
+        "title": "Feeling Minnesota",
+        "video": false,
+        "vote_average": 5.407,
+        "vote_count": 177
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

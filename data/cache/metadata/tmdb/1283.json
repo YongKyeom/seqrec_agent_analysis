@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:22.979075+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dTPGduoNN2h9kQdetddVOo8tfKt.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 18080,
+    "original_language": "en",
+    "original_title": "Out to Sea",
+    "overview": "Care-free Charlie cons his widower brother-in-law Herb into an expenses-paid luxury cruise in search of rich, lonely ladies. The catch is that they are required to be dance hosts! With a tyrannical cruise director, and the luscious Liz and lovely Vivian, our heroes have lots of mis-adventures before they finally return to port.",
+    "popularity": 1.9613,
+    "poster_path": "/de3GHQy3TJAVhgF6ys1aWpe5jWK.jpg",
+    "release_date": "1997-07-02",
+    "title": "Out to Sea",
+    "video": false,
+    "vote_average": 5.798,
+    "vote_count": 114
+  },
+  "request": {
+    "query": "Out to Sea",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dTPGduoNN2h9kQdetddVOo8tfKt.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 18080,
+        "original_language": "en",
+        "original_title": "Out to Sea",
+        "overview": "Care-free Charlie cons his widower brother-in-law Herb into an expenses-paid luxury cruise in search of rich, lonely ladies. The catch is that they are required to be dance hosts! With a tyrannical cruise director, and the luscious Liz and lovely Vivian, our heroes have lots of mis-adventures before they finally return to port.",
+        "popularity": 1.9613,
+        "poster_path": "/de3GHQy3TJAVhgF6ys1aWpe5jWK.jpg",
+        "release_date": "1997-07-02",
+        "title": "Out to Sea",
+        "video": false,
+        "vote_average": 5.798,
+        "vote_count": 114
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

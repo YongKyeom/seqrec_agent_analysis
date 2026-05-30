@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:06.856668+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tnWk1Kued91e3OFgVoxE0bz34Oj.jpg",
+    "genre_ids": [
+      53,
+      80
+    ],
+    "id": 79593,
+    "original_language": "en",
+    "original_title": "The Tie That Binds",
+    "overview": "A young couple adopts a traumatized child, unaware that her parents are fugitives and murderers who will do anything to get her back.",
+    "popularity": 1.2754,
+    "poster_path": "/xwrY46PITbSoCiKm9gTnDWP47Kh.jpg",
+    "release_date": "1995-09-08",
+    "title": "The Tie That Binds",
+    "video": false,
+    "vote_average": 4.8,
+    "vote_count": 26
+  },
+  "request": {
+    "query": "The Tie That Binds",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tnWk1Kued91e3OFgVoxE0bz34Oj.jpg",
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 79593,
+        "original_language": "en",
+        "original_title": "The Tie That Binds",
+        "overview": "A young couple adopts a traumatized child, unaware that her parents are fugitives and murderers who will do anything to get her back.",
+        "popularity": 1.2754,
+        "poster_path": "/xwrY46PITbSoCiKm9gTnDWP47Kh.jpg",
+        "release_date": "1995-09-08",
+        "title": "The Tie That Binds",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 26
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

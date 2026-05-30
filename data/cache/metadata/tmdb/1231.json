@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:19:54.541839+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rCTf5W1531LiFxJzUhdAcV9EDav.jpg",
+    "genre_ids": [
+      28,
+      80,
+      18,
+      53
+    ],
+    "id": 10173,
+    "original_language": "en",
+    "original_title": "Marked for Death",
+    "overview": "Just retired from the Drug Enforcement Agency, John Hatcher returns to his hometown and quickly discovers that drugs have infiltrated his old neighborhood. Determined to drive the dealers out, Hatcher crosses paths with a ferocious Jamaican drug lord who vows that Hatcher and his family are now marked for death.",
+    "popularity": 3.8786,
+    "poster_path": "/xYaetJsSm5FC1zxhdW8UR1NVXzc.jpg",
+    "release_date": "1990-10-05",
+    "title": "Marked for Death",
+    "video": false,
+    "vote_average": 6.11,
+    "vote_count": 578
+  },
+  "request": {
+    "query": "Marked for Death",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rCTf5W1531LiFxJzUhdAcV9EDav.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 10173,
+        "original_language": "en",
+        "original_title": "Marked for Death",
+        "overview": "Just retired from the Drug Enforcement Agency, John Hatcher returns to his hometown and quickly discovers that drugs have infiltrated his old neighborhood. Determined to drive the dealers out, Hatcher crosses paths with a ferocious Jamaican drug lord who vows that Hatcher and his family are now marked for death.",
+        "popularity": 3.8786,
+        "poster_path": "/xYaetJsSm5FC1zxhdW8UR1NVXzc.jpg",
+        "release_date": "1990-10-05",
+        "title": "Marked for Death",
+        "video": false,
+        "vote_average": 6.11,
+        "vote_count": 578
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

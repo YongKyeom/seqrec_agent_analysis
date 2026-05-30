@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:21:55.470242+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Waiting for Guffman",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7nNAyGnKvTXKFwRk1EivuPKW6xF.jpg",
+        "genre_ids": [
+          35,
+          10402
+        ],
+        "id": 16448,
+        "original_language": "en",
+        "original_title": "Waiting for Guffman",
+        "overview": "Aspiring director Corky St. Clair and the marginally talented amateur cast of his hokey small-town musical production go overboard when they learn that Broadway theater agent Mort Guffman will be in attendance.",
+        "popularity": 1.8641,
+        "poster_path": "/zuArI6EBpV6mExrvfnyidoOtzdf.jpg",
+        "release_date": "1997-01-31",
+        "title": "Waiting for Guffman",
+        "video": false,
+        "vote_average": 7.002,
+        "vote_count": 267
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:11.713014+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sO2R3spdsK7GcAa8qyUnOGw7Ns4.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 45609,
+    "original_language": "en",
+    "original_title": "The Wings of the Dove",
+    "overview": "Kate is secretly betrothed to a struggling journalist, Merton Densher. But she knows her Aunt Maude will never approve of the match, since Kate's deceased mother has lost all her money in a marriage to a degenerate opium addict. When Kate meets a terminally ill American heiress named Millie traveling through Europe, she comes up with a conniving plan to have both love and wealth.",
+    "popularity": 2.8251,
+    "poster_path": "/eb1ZnIEC8LMmMgwD2fIAmQOkcd.jpg",
+    "release_date": "1997-09-04",
+    "title": "The Wings of the Dove",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 122
+  },
+  "request": {
+    "query": "The Wings of the Dove",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sO2R3spdsK7GcAa8qyUnOGw7Ns4.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 45609,
+        "original_language": "en",
+        "original_title": "The Wings of the Dove",
+        "overview": "Kate is secretly betrothed to a struggling journalist, Merton Densher. But she knows her Aunt Maude will never approve of the match, since Kate's deceased mother has lost all her money in a marriage to a degenerate opium addict. When Kate meets a terminally ill American heiress named Millie traveling through Europe, she comes up with a conniving plan to have both love and wealth.",
+        "popularity": 2.8251,
+        "poster_path": "/eb1ZnIEC8LMmMgwD2fIAmQOkcd.jpg",
+        "release_date": "1997-09-04",
+        "title": "The Wings of the Dove",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 122
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

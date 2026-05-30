@@ -1,0 +1,95 @@
+{
+  "fetched_at": "2026-03-10T14:22:51.307332+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uAIsWqlLwsL5YN40HYce04wz7Xb.jpg",
+    "genre_ids": [
+      10752,
+      18,
+      36
+    ],
+    "id": 10705,
+    "original_language": "en",
+    "original_title": "Henry V",
+    "overview": "In 1415, in the midst of the Hundred Years' War, the young King Henry V of England embarks on the conquest of France.",
+    "popularity": 1.5418,
+    "poster_path": "/w9R2HsYNnfF3m9uEo2UAmPNJr8a.jpg",
+    "release_date": "1989-10-05",
+    "title": "Henry V",
+    "video": false,
+    "vote_average": 7.133,
+    "vote_count": 403
+  },
+  "request": {
+    "query": "Henry V",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uAIsWqlLwsL5YN40HYce04wz7Xb.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          36
+        ],
+        "id": 10705,
+        "original_language": "en",
+        "original_title": "Henry V",
+        "overview": "In 1415, in the midst of the Hundred Years' War, the young King Henry V of England embarks on the conquest of France.",
+        "popularity": 1.5418,
+        "poster_path": "/w9R2HsYNnfF3m9uEo2UAmPNJr8a.jpg",
+        "release_date": "1989-10-05",
+        "title": "Henry V",
+        "video": false,
+        "vote_average": 7.133,
+        "vote_count": 403
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2UhalMXEOcBE93EK5dojQkO75fC.jpg",
+        "genre_ids": [
+          80,
+          27,
+          53,
+          18
+        ],
+        "id": 10692,
+        "original_language": "en",
+        "original_title": "Henry: Portrait of a Serial Killer",
+        "overview": "Arriving in Chicago, Henry moves in with ex-con acquaintance Otis and starts schooling him in the ways of the serial killer.",
+        "popularity": 3.3371,
+        "poster_path": "/diVMzTarVLgjc3jyODyhZMadfwD.jpg",
+        "release_date": "1986-09-24",
+        "title": "Henry: Portrait of a Serial Killer",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 767
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 1202373,
+        "original_language": "en",
+        "original_title": "Jimmy Valentine",
+        "overview": "A professional safe cracker finds love in while in search of riches.",
+        "popularity": 0.2031,
+        "poster_path": null,
+        "release_date": "1989-05-24",
+        "title": "Jimmy Valentine",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

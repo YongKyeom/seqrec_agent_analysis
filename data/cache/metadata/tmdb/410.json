@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:14.917843+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/t8HtbS9tWWUbqI5J7hIYCspgkGI.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 11543,
+    "original_language": "en",
+    "original_title": "Kingpin",
+    "overview": "After bowler Roy Munson swindles the wrong crowd and is left with a hook for a hand, he settles into impoverished obscurity. That is, until he uncovers the next big thing: an Amish kid named Ishmael. So, the corrupt and the hopelessly naive hit the circuit intent on settling an old score with Big Ern.",
+    "popularity": 3.8436,
+    "poster_path": "/rBA9UsiZ4SsBvJ7WmoO0WwNPiyg.jpg",
+    "release_date": "1996-07-04",
+    "title": "Kingpin",
+    "video": false,
+    "vote_average": 6.531,
+    "vote_count": 956
+  },
+  "request": {
+    "query": "Kingpin",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t8HtbS9tWWUbqI5J7hIYCspgkGI.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 11543,
+        "original_language": "en",
+        "original_title": "Kingpin",
+        "overview": "After bowler Roy Munson swindles the wrong crowd and is left with a hook for a hand, he settles into impoverished obscurity. That is, until he uncovers the next big thing: an Amish kid named Ishmael. So, the corrupt and the hopelessly naive hit the circuit intent on settling an old score with Big Ern.",
+        "popularity": 3.8436,
+        "poster_path": "/rBA9UsiZ4SsBvJ7WmoO0WwNPiyg.jpg",
+        "release_date": "1996-07-04",
+        "title": "Kingpin",
+        "video": false,
+        "vote_average": 6.531,
+        "vote_count": 956
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

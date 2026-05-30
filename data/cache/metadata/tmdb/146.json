@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:54.977760+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/srmVuvqEDS1LNobNqGgEZCY9gyI.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 48862,
+    "original_language": "en",
+    "original_title": "Unhook the Stars",
+    "overview": "Widowed mother Mildred must suddenly redefine herself and find an outlet for her nurturing side when her adult daughter moves out of the family home. Though Mildred thinks she's found her purpose when her neighbor, overworked single mother Monica, asks her to look after her little boy, she has great difficulty learning to strike a healthy balance between giving selflessly to others and remembering to take care of herself.",
+    "popularity": 0.9068,
+    "poster_path": "/xDa7qRS8iOY5XDvt0DRpwlAJO6H.jpg",
+    "release_date": "1996-09-04",
+    "title": "Unhook the Stars",
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 42
+  },
+  "request": {
+    "query": "Unhook the Stars",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/srmVuvqEDS1LNobNqGgEZCY9gyI.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 48862,
+        "original_language": "en",
+        "original_title": "Unhook the Stars",
+        "overview": "Widowed mother Mildred must suddenly redefine herself and find an outlet for her nurturing side when her adult daughter moves out of the family home. Though Mildred thinks she's found her purpose when her neighbor, overworked single mother Monica, asks her to look after her little boy, she has great difficulty learning to strike a healthy balance between giving selflessly to others and remembering to take care of herself.",
+        "popularity": 0.9068,
+        "poster_path": "/xDa7qRS8iOY5XDvt0DRpwlAJO6H.jpg",
+        "release_date": "1996-09-04",
+        "title": "Unhook the Stars",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 42
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

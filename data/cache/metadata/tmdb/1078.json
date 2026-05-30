@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:26.528513+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k18aKqDPrbTsijtN9jRpnTHxQks.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751
+    ],
+    "id": 12233,
+    "original_language": "en",
+    "original_title": "Oliver & Company",
+    "overview": "A young cat named Oliver is left alone in a kitten box, while all the other young cats have new owners. A big dog named Dodger shows him how to get food and later Oliver lives with him, his owner Fagin and Fagin's other dogs Tito, Rita, Einstein, and Francis. Fagin has one problem besides being broke he owes a nasty man named Sykes a lot of money. If he can't pay it back he's in big trouble. While Oliver runs into a little girl named Jenny who becomes his new owner which he is happy with and later Sykes sees Jenny as the key for him to get his money.",
+    "popularity": 8.2938,
+    "poster_path": "/x8XqdiZ0Oxu5iXF9SiFub9Lae8J.jpg",
+    "release_date": "1988-11-18",
+    "title": "Oliver & Company",
+    "video": false,
+    "vote_average": 6.728,
+    "vote_count": 1677
+  },
+  "request": {
+    "query": "Oliver & Company",
+    "year": 1988
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k18aKqDPrbTsijtN9jRpnTHxQks.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751
+        ],
+        "id": 12233,
+        "original_language": "en",
+        "original_title": "Oliver & Company",
+        "overview": "A young cat named Oliver is left alone in a kitten box, while all the other young cats have new owners. A big dog named Dodger shows him how to get food and later Oliver lives with him, his owner Fagin and Fagin's other dogs Tito, Rita, Einstein, and Francis. Fagin has one problem besides being broke he owes a nasty man named Sykes a lot of money. If he can't pay it back he's in big trouble. While Oliver runs into a little girl named Jenny who becomes his new owner which he is happy with and later Sykes sees Jenny as the key for him to get his money.",
+        "popularity": 8.2938,
+        "poster_path": "/x8XqdiZ0Oxu5iXF9SiFub9Lae8J.jpg",
+        "release_date": "1988-11-18",
+        "title": "Oliver & Company",
+        "video": false,
+        "vote_average": 6.728,
+        "vote_count": 1677
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

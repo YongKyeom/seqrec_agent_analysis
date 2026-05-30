@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:56.645337+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bJFapHYlJIhXpfqH8uaNLtUxHwD.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 14553,
+    "original_language": "en",
+    "original_title": "Stealing Beauty",
+    "overview": "Lucy Harmon, an American teenager is arriving in the lush Tuscan countryside to be sculpted by a family friend who lives in a beautiful villa. Lucy visited there four years earlier and exchanged a kiss with an Italian boy with whom she hopes to become reacquainted.",
+    "popularity": 6.1116,
+    "poster_path": "/5ugxnyVmBK952bwOcE4M0szNimx.jpg",
+    "release_date": "1996-03-29",
+    "title": "Stealing Beauty",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 599
+  },
+  "request": {
+    "query": "Stealing Beauty",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bJFapHYlJIhXpfqH8uaNLtUxHwD.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 14553,
+        "original_language": "en",
+        "original_title": "Stealing Beauty",
+        "overview": "Lucy Harmon, an American teenager is arriving in the lush Tuscan countryside to be sculpted by a family friend who lives in a beautiful villa. Lucy visited there four years earlier and exchanged a kiss with an Italian boy with whom she hopes to become reacquainted.",
+        "popularity": 6.1116,
+        "poster_path": "/5ugxnyVmBK952bwOcE4M0szNimx.jpg",
+        "release_date": "1996-03-29",
+        "title": "Stealing Beauty",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 599
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

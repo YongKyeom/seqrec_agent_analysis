@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:34.396520+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vsZUdpngUDvPfFjixjdSJR2OI0H.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 16235,
+    "original_language": "en",
+    "original_title": "Amityville II: The Possession",
+    "overview": "Anthony and Dolores Montelli, along with their four children, move into their dream house in Amityville and are immediately plagued by a string of paranormal experiences. When the abusive Anthony wrongly places the blame on their children, Dolores recruits a local Catholic priest to exorcise the house.",
+    "popularity": 1.6076,
+    "poster_path": "/xx9K2m2Arr5EZUQtmggKtEK1f2a.jpg",
+    "release_date": "1982-09-24",
+    "title": "Amityville II: The Possession",
+    "video": false,
+    "vote_average": 5.768,
+    "vote_count": 396
+  },
+  "request": {
+    "query": "Amityville II: The Possession",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vsZUdpngUDvPfFjixjdSJR2OI0H.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 16235,
+        "original_language": "en",
+        "original_title": "Amityville II: The Possession",
+        "overview": "Anthony and Dolores Montelli, along with their four children, move into their dream house in Amityville and are immediately plagued by a string of paranormal experiences. When the abusive Anthony wrongly places the blame on their children, Dolores recruits a local Catholic priest to exorcise the house.",
+        "popularity": 1.6076,
+        "poster_path": "/xx9K2m2Arr5EZUQtmggKtEK1f2a.jpg",
+        "release_date": "1982-09-24",
+        "title": "Amityville II: The Possession",
+        "video": false,
+        "vote_average": 5.768,
+        "vote_count": 396
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

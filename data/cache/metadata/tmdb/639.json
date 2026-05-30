@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T16:18:31.103684+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Tin Drum, The (Blechtrommel, Die)",
+    "year": 1979
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uZJjc4hMgckb3H3tVkTmbmcBhIT.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 659,
+        "original_language": "de",
+        "original_title": "Die Blechtrommel",
+        "overview": "In 1924, Oskar Matzerath is born in the Free City of Danzig. At age three, he falls down a flight of stairs and stops growing. In 1939, World War II breaks out.",
+        "popularity": 5.5282,
+        "poster_path": "/tm408GMyQqfqFJ7MKCkwc5uQ3wi.jpg",
+        "release_date": "1979-05-02",
+        "title": "The Tin Drum",
+        "video": false,
+        "vote_average": 6.948,
+        "vote_count": 522
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

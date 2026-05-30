@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:20.974345+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iZ9ssYStIgQ9NQQJCEX0XLt38mo.jpg",
+    "genre_ids": [
+      35,
+      80,
+      53
+    ],
+    "id": 18395,
+    "original_language": "en",
+    "original_title": "Exit to Eden",
+    "overview": "Photographer Elliot Slater has inadvertently snapped the only existing photos of elusive jewel thief Omar. When Elliot leaves for a private vacation on an S&M island, he is followed by Omar, Omar's partner, Nina, and undercover police officers Fred and Sheila. Unaware of the number of people chasing him, Elliot enjoys his stay at the resort, and finds himself falling in love with head dominatrix Lisa.",
+    "popularity": 6.3372,
+    "poster_path": "/dUtpplO9K03uYCA71Vqj9ZRkVyA.jpg",
+    "release_date": "1994-10-14",
+    "title": "Exit to Eden",
+    "video": false,
+    "vote_average": 4.1,
+    "vote_count": 95
+  },
+  "request": {
+    "query": "Exit to Eden",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iZ9ssYStIgQ9NQQJCEX0XLt38mo.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53
+        ],
+        "id": 18395,
+        "original_language": "en",
+        "original_title": "Exit to Eden",
+        "overview": "Photographer Elliot Slater has inadvertently snapped the only existing photos of elusive jewel thief Omar. When Elliot leaves for a private vacation on an S&M island, he is followed by Omar, Omar's partner, Nina, and undercover police officers Fred and Sheila. Unaware of the number of people chasing him, Elliot enjoys his stay at the resort, and finds himself falling in love with head dominatrix Lisa.",
+        "popularity": 6.3372,
+        "poster_path": "/dUtpplO9K03uYCA71Vqj9ZRkVyA.jpg",
+        "release_date": "1994-10-14",
+        "title": "Exit to Eden",
+        "video": false,
+        "vote_average": 4.1,
+        "vote_count": 95
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

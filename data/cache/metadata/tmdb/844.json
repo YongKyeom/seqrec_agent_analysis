@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T16:20:27.734354+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/q86f264W90GIUeg1Ovf4T1PIBA.jpg",
+    "genre_ids": [
+      35,
+      80,
+      53,
+      18
+    ],
+    "id": 11229,
+    "original_language": "en",
+    "original_title": "Freeway",
+    "overview": "Following the arrest of her mother, Ramona, young Vanessa Lutz decides to go in search of her estranged grandmother. On the way, she is given a ride by school counselor Bob Wolverton. During the journey, Lutz begins to realize that Bob is the notorious I-5 Killer and manages to escape by shooting him several times. Wounded but still very much alive, Bob pursues Lutz across the state in this modern retelling of Little Red Riding Hood.",
+    "popularity": 4.9309,
+    "poster_path": "/m0pAARUq3foDWFsrUmlYDHtNPE9.jpg",
+    "release_date": "1996-08-23",
+    "title": "Freeway",
+    "video": false,
+    "vote_average": 6.441,
+    "vote_count": 418
+  },
+  "request": {
+    "query": "Freeway",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q86f264W90GIUeg1Ovf4T1PIBA.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53,
+          18
+        ],
+        "id": 11229,
+        "original_language": "en",
+        "original_title": "Freeway",
+        "overview": "Following the arrest of her mother, Ramona, young Vanessa Lutz decides to go in search of her estranged grandmother. On the way, she is given a ride by school counselor Bob Wolverton. During the journey, Lutz begins to realize that Bob is the notorious I-5 Killer and manages to escape by shooting him several times. Wounded but still very much alive, Bob pursues Lutz across the state in this modern retelling of Little Red Riding Hood.",
+        "popularity": 4.9309,
+        "poster_path": "/m0pAARUq3foDWFsrUmlYDHtNPE9.jpg",
+        "release_date": "1996-08-23",
+        "title": "Freeway",
+        "video": false,
+        "vote_average": 6.441,
+        "vote_count": 418
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28
+        ],
+        "id": 108657,
+        "original_language": "ja",
+        "original_title": "首都高速トライアルMAX",
+        "overview": "Sendo, champion of the Osaka Expressway is challenged to a race by Tatsuya Shikiba, champion racer of the Metropolitan Expressway. During their race, Sendo crashes and injures himself. Two months later, when Sendo is released from the hospital, je looks to find Tatsuya for a rematch. Tatsuya has given up racing after the death of his friend Kazuki during a race, but Sendo wants his rematch. Kazuki’s sister, though distraught with the loss of her brother, decides to help Tatsuya get over his fear of racing and get back on the road to live out his and Kazuki’s dream of being a race car driver.",
+        "popularity": 0.2945,
+        "poster_path": "/ew5SfSLA5bzzeeKc6YHmxhakB7d.jpg",
+        "release_date": "1996-02-09",
+        "title": "Megalopolis Express Way Trial Max",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

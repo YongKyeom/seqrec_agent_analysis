@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:06.244848+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uA5GfPzRU1vRVY7pDfqXQmjRTPI.jpg",
+    "genre_ids": [
+      12,
+      18
+    ],
+    "id": 36040,
+    "original_language": "en",
+    "original_title": "Walkabout",
+    "overview": "Under the pretense of having a picnic, a geologist takes his teenage daughter and 6-year-old son into the Australian outback and attempts to shoot them. When he fails, he turns the gun on himself, and the two city-bred children must contend with harsh wilderness alone. They are saved by a chance encounter with an Aboriginal boy who shows them how to survive, and in the process underscores the disharmony between nature and modern life.",
+    "popularity": 6.3129,
+    "poster_path": "/24vooYt5StgtgcQObVr1GHuM5gy.jpg",
+    "release_date": "1971-07-01",
+    "title": "Walkabout",
+    "video": false,
+    "vote_average": 7.295,
+    "vote_count": 431
+  },
+  "request": {
+    "query": "Walkabout",
+    "year": 1971
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uA5GfPzRU1vRVY7pDfqXQmjRTPI.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 36040,
+        "original_language": "en",
+        "original_title": "Walkabout",
+        "overview": "Under the pretense of having a picnic, a geologist takes his teenage daughter and 6-year-old son into the Australian outback and attempts to shoot them. When he fails, he turns the gun on himself, and the two city-bred children must contend with harsh wilderness alone. They are saved by a chance encounter with an Aboriginal boy who shows them how to survive, and in the process underscores the disharmony between nature and modern life.",
+        "popularity": 6.3129,
+        "poster_path": "/24vooYt5StgtgcQObVr1GHuM5gy.jpg",
+        "release_date": "1971-07-01",
+        "title": "Walkabout",
+        "video": false,
+        "vote_average": 7.295,
+        "vote_count": 431
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

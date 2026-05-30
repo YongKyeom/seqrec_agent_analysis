@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:18:28.664714+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Albino Alligator",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vcafO6dnQT9bCXRwwZijkYHW9Q0.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 8744,
+        "original_language": "en",
+        "original_title": "Albino Alligator",
+        "overview": "While escaping from a foiled robbery attempt, three thieves find themselves surrounded by police at a New Orleans bar--only they're not the people the police are searching for.",
+        "popularity": 3.9249,
+        "poster_path": "/jOyV5Rb1MaMUl6XrWWossVTm7BA.jpg",
+        "release_date": "1997-01-17",
+        "title": "Albino Alligator",
+        "video": false,
+        "vote_average": 5.739,
+        "vote_count": 161
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

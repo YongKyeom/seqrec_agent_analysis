@@ -1,0 +1,34 @@
+{
+  "fetched_at": "2026-03-10T14:24:01.262440+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Promesse, La",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1B5aXOwtCGicwd2gEiH45flqtrW.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 24183,
+        "original_language": "fr",
+        "original_title": "La Promesse",
+        "overview": "Igor, aged 15, and his father Roger deal in housing and peddling illicit labor in the outlying districts of Liege, Belgium. Scams, lies and swindling rule their lives. When one of his father’s illegal workers gets injured on the job and asks Igor to promise to take care of his wife and baby, Igor finds himself at a crossroad. He wants to keep the promise, but the price would be to betray his father.",
+        "popularity": 3.5217,
+        "poster_path": "/pmGx73cJ3gVCCli1JAVQOaLbdnY.jpg",
+        "release_date": "1996-08-07",
+        "title": "La Promesse",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 176
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

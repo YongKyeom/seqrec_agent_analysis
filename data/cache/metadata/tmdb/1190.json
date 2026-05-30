@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:29.082762+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kwqj7mRe6svkavr0ID9kjF6X8Rs.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 25796,
+    "original_language": "en",
+    "original_title": "That Old Feeling",
+    "overview": "A bride's divorced parents find their old feelings for each other during the wedding reception and over the course of the next few days upsetting the newlywed's honeymoon.",
+    "popularity": 0.8939,
+    "poster_path": "/seeCorvsPL07f3Ga4RKqzzg8BBk.jpg",
+    "release_date": "1997-04-04",
+    "title": "That Old Feeling",
+    "video": false,
+    "vote_average": 6.2,
+    "vote_count": 65
+  },
+  "request": {
+    "query": "That Old Feeling",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kwqj7mRe6svkavr0ID9kjF6X8Rs.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 25796,
+        "original_language": "en",
+        "original_title": "That Old Feeling",
+        "overview": "A bride's divorced parents find their old feelings for each other during the wedding reception and over the course of the next few days upsetting the newlywed's honeymoon.",
+        "popularity": 0.8939,
+        "poster_path": "/seeCorvsPL07f3Ga4RKqzzg8BBk.jpg",
+        "release_date": "1997-04-04",
+        "title": "That Old Feeling",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 65
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

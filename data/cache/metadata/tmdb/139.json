@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:21:50.553879+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Love Bug",
+    "year": 1969
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n50UJwtcvrkXLGIzhiV2onmOZzH.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 14136,
+        "original_language": "en",
+        "original_title": "The Love Bug",
+        "overview": "Down-on-his-luck race car driver Jim Douglas teams up with a little VW Bug that has a mind of its own, not realizing Herbie's worth until a sneaky rival plots to steal him.",
+        "popularity": 1.9864,
+        "poster_path": "/9Lc1efdYZUZia2zsRWcUkiD1KdN.jpg",
+        "release_date": "1968-12-23",
+        "title": "The Love Bug",
+        "video": false,
+        "vote_average": 6.567,
+        "vote_count": 635
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

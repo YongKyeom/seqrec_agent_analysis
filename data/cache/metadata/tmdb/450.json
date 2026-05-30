@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:40.174562+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/y0klN15XPVyYtd4P7HYecgJXSsZ.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12,
+      53
+    ],
+    "id": 172,
+    "original_language": "en",
+    "original_title": "Star Trek V: The Final Frontier",
+    "overview": "A renegade Vulcan with a startling secret hijacks the U.S.S. Enterprise in order to find a mythical planet.",
+    "popularity": 11.6469,
+    "poster_path": "/uiXr41VLYsuug3CZbFrKLSNahuZ.jpg",
+    "release_date": "1989-06-09",
+    "title": "Star Trek V: The Final Frontier",
+    "video": false,
+    "vote_average": 5.733,
+    "vote_count": 1283
+  },
+  "request": {
+    "query": "Star Trek V: The Final Frontier",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y0klN15XPVyYtd4P7HYecgJXSsZ.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12,
+          53
+        ],
+        "id": 172,
+        "original_language": "en",
+        "original_title": "Star Trek V: The Final Frontier",
+        "overview": "A renegade Vulcan with a startling secret hijacks the U.S.S. Enterprise in order to find a mythical planet.",
+        "popularity": 11.6469,
+        "poster_path": "/uiXr41VLYsuug3CZbFrKLSNahuZ.jpg",
+        "release_date": "1989-06-09",
+        "title": "Star Trek V: The Final Frontier",
+        "video": false,
+        "vote_average": 5.733,
+        "vote_count": 1283
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

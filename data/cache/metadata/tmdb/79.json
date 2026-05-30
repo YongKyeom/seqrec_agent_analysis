@@ -1,0 +1,94 @@
+{
+  "fetched_at": "2026-03-10T16:20:06.135174+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7WVRxZ7KZmzoHnUkAjnEFT4o6Dw.jpg",
+    "genre_ids": [
+      28,
+      53,
+      18
+    ],
+    "id": 5503,
+    "original_language": "en",
+    "original_title": "The Fugitive",
+    "overview": "Wrongfully convicted of murdering his wife and sentenced to death, Richard Kimble escapes from the law in an attempt to find the real killer and clear his name.",
+    "popularity": 9.5779,
+    "poster_path": "/b3rEtLKyOnF89mcK75GXDXdmOEf.jpg",
+    "release_date": "1993-08-06",
+    "title": "The Fugitive",
+    "video": false,
+    "vote_average": 7.471,
+    "vote_count": 4689
+  },
+  "request": {
+    "query": "The Fugitive",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7WVRxZ7KZmzoHnUkAjnEFT4o6Dw.jpg",
+        "genre_ids": [
+          28,
+          53,
+          18
+        ],
+        "id": 5503,
+        "original_language": "en",
+        "original_title": "The Fugitive",
+        "overview": "Wrongfully convicted of murdering his wife and sentenced to death, Richard Kimble escapes from the law in an attempt to find the real killer and clear his name.",
+        "popularity": 9.5779,
+        "poster_path": "/b3rEtLKyOnF89mcK75GXDXdmOEf.jpg",
+        "release_date": "1993-08-06",
+        "title": "The Fugitive",
+        "video": false,
+        "vote_average": 7.471,
+        "vote_count": 4689
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/c5V0EiYIHES5TEN3K9eaR4bi6wS.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 746213,
+        "original_language": "ar",
+        "original_title": "الهاربان",
+        "overview": "Mahrous is wrongfully accused of a murder case and flees his village with his wife. When the two save a married woman from some men 's attempt to assault her, the husband rewards them by giving them a job.",
+        "popularity": 3.2236,
+        "poster_path": "/61nB9k5WNoHMXmOCA0cAWEt8XPH.jpg",
+        "release_date": "1993-04-26",
+        "title": "The Two Fugitives",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hKZLdddFXOtKrm6inXu6rggpGwG.jpg",
+        "genre_ids": [
+          35,
+          9648,
+          53,
+          10770
+        ],
+        "id": 292113,
+        "original_language": "en",
+        "original_title": "Fugitive Nights: Danger in the Desert",
+        "overview": "A lady private eye on her first job working a routine divorce case teams up with a cynical, heavy-drinking police detective after inadvertently stumbling upon a much bigger caper involving a mysterious fugitive.",
+        "popularity": 7.4896,
+        "poster_path": "/eIfvQQnJ6nzXoQpuDCTdYof0aE1.jpg",
+        "release_date": "1993-11-19",
+        "title": "Fugitive Nights: Danger in the Desert",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

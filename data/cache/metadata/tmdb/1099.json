@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:18:38.866009+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vI9sI7DFIs78uXfcqqsLsdUMmTy.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 159185,
+    "original_language": "zh",
+    "original_title": "炮打双灯",
+    "overview": "A woman inherits her father's fireworks factory, as he had no son. The business does well and everything works in an orderly fashion until one day, an itinerant painter is hired to decorate the doors and vases at the factory. The woman, forbidden to marry and thereby involve outsiders in the factory ownership, finds herself drawn to the headstrong painter. When they fall in love, the situation throws her entire life into disarray",
+    "popularity": 0.4552,
+    "poster_path": "/wmW9WnTTBib4XTiLOYtLOlxvh5G.jpg",
+    "release_date": "1994-10-14",
+    "title": "Red Firecracker, Green Firecracker",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 11
+  },
+  "request": {
+    "query": "Red Firecracker, Green Firecracker",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vI9sI7DFIs78uXfcqqsLsdUMmTy.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 159185,
+        "original_language": "zh",
+        "original_title": "炮打双灯",
+        "overview": "A woman inherits her father's fireworks factory, as he had no son. The business does well and everything works in an orderly fashion until one day, an itinerant painter is hired to decorate the doors and vases at the factory. The woman, forbidden to marry and thereby involve outsiders in the factory ownership, finds herself drawn to the headstrong painter. When they fall in love, the situation throws her entire life into disarray",
+        "popularity": 0.4552,
+        "poster_path": "/wmW9WnTTBib4XTiLOYtLOlxvh5G.jpg",
+        "release_date": "1994-10-14",
+        "title": "Red Firecracker, Green Firecracker",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 11
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

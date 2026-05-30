@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:18.075877+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5KtmBSqFtHY3I9t8lgH27Mc0bqY.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 10331,
+    "original_language": "en",
+    "original_title": "Night of the Living Dead",
+    "overview": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
+    "popularity": 6.8555,
+    "poster_path": "/rb2NWyb008u1EcKCOyXs2Nmj0ra.jpg",
+    "release_date": "1968-10-04",
+    "title": "Night of the Living Dead",
+    "video": false,
+    "vote_average": 7.613,
+    "vote_count": 2680
+  },
+  "request": {
+    "query": "Night of the Living Dead",
+    "year": 1968
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5KtmBSqFtHY3I9t8lgH27Mc0bqY.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10331,
+        "original_language": "en",
+        "original_title": "Night of the Living Dead",
+        "overview": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
+        "popularity": 6.8555,
+        "poster_path": "/rb2NWyb008u1EcKCOyXs2Nmj0ra.jpg",
+        "release_date": "1968-10-04",
+        "title": "Night of the Living Dead",
+        "video": false,
+        "vote_average": 7.613,
+        "vote_count": 2680
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

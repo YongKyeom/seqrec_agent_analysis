@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:21.064560+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bs65jUGHevSDmfKF5LgVyWtPK4o.jpg",
+    "genre_ids": [
+      28,
+      18,
+      10752
+    ],
+    "id": 4421,
+    "original_language": "en",
+    "original_title": "G.I. Jane",
+    "overview": "In response to political pressure from Senator Lillian DeHaven, the U.S. Navy begins a program that would allow for the eventual integration of women into its combat services. The program begins with a single trial candidate, Lieutenant Jordan O'Neil, who is chosen specifically for her femininity. O'Neil enters the grueling Navy SEAL training program under the command of Master Chief John James Urgayle, who unfairly pushes O'Neil until her determination wins his respect.",
+    "popularity": 5.2533,
+    "poster_path": "/6yBgZJYqaR4XkxwjsB9tS4GK1ZN.jpg",
+    "release_date": "1997-08-19",
+    "title": "G.I. Jane",
+    "video": false,
+    "vote_average": 6.463,
+    "vote_count": 1817
+  },
+  "request": {
+    "query": "G.I. Jane",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bs65jUGHevSDmfKF5LgVyWtPK4o.jpg",
+        "genre_ids": [
+          28,
+          18,
+          10752
+        ],
+        "id": 4421,
+        "original_language": "en",
+        "original_title": "G.I. Jane",
+        "overview": "In response to political pressure from Senator Lillian DeHaven, the U.S. Navy begins a program that would allow for the eventual integration of women into its combat services. The program begins with a single trial candidate, Lieutenant Jordan O'Neil, who is chosen specifically for her femininity. O'Neil enters the grueling Navy SEAL training program under the command of Master Chief John James Urgayle, who unfairly pushes O'Neil until her determination wins his respect.",
+        "popularity": 5.2533,
+        "poster_path": "/6yBgZJYqaR4XkxwjsB9tS4GK1ZN.jpg",
+        "release_date": "1997-08-19",
+        "title": "G.I. Jane",
+        "video": false,
+        "vote_average": 6.463,
+        "vote_count": 1817
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

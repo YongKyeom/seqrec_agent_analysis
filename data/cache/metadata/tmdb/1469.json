@@ -1,0 +1,76 @@
+{
+  "fetched_at": "2026-03-10T14:21:24.149034+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jP8lHNHD89xaRPfAdyz5KEVYcSb.jpg",
+    "genre_ids": [
+      10751,
+      28,
+      12,
+      18
+    ],
+    "id": 45325,
+    "original_language": "en",
+    "original_title": "Tom and Huck",
+    "overview": "A mischievous young boy, Tom Sawyer, witnesses a murder by the deadly Injun Joe. Tom becomes friends with Huckleberry Finn, a boy with no future and no family. Tom has to choose between honoring a friendship or honoring an oath because the town alcoholic is accused of the murder. Tom and Huck go through several adventures trying to retrieve evidence.",
+    "popularity": 1.2316,
+    "poster_path": "/bMY31ikEOIPOHqQwhPhII8UVBln.jpg",
+    "release_date": "1995-12-22",
+    "title": "Tom and Huck",
+    "video": false,
+    "vote_average": 5.3,
+    "vote_count": 205
+  },
+  "request": {
+    "query": "Tom and Huck",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jP8lHNHD89xaRPfAdyz5KEVYcSb.jpg",
+        "genre_ids": [
+          10751,
+          28,
+          12,
+          18
+        ],
+        "id": 45325,
+        "original_language": "en",
+        "original_title": "Tom and Huck",
+        "overview": "A mischievous young boy, Tom Sawyer, witnesses a murder by the deadly Injun Joe. Tom becomes friends with Huckleberry Finn, a boy with no future and no family. Tom has to choose between honoring a friendship or honoring an oath because the town alcoholic is accused of the murder. Tom and Huck go through several adventures trying to retrieve evidence.",
+        "popularity": 1.2316,
+        "poster_path": "/bMY31ikEOIPOHqQwhPhII8UVBln.jpg",
+        "release_date": "1995-12-22",
+        "title": "Tom and Huck",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 205
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 353845,
+        "original_language": "en",
+        "original_title": "Huck and Tom's Mississippi Adventure",
+        "overview": "We begin our adventure by the banks of the Mississippi River, where we see life through the eyes of a young boy named Huck Finn. Huck is a resourceful and spirited lad who knows how to survive on his own. He flees his father, and travels with Jim (a runaway boy). He learns much about life from Jim.  Tom Sawyer is a mischevieous adventure hungry boy who has a zest for life. He's a true romantic at heart, but not above a little trickery to get his own way, or to get out of work.  Tom's life really starts to become complicated when he meets Huck. Together with Jim, they begin a series of adventures.",
+        "popularity": 4.5363,
+        "poster_path": "/uNay4L4zpKrQySjaj7qKFrMSPH1.jpg",
+        "release_date": "1995-01-01",
+        "title": "Huck and Tom's Mississippi Adventure",
+        "video": true,
+        "vote_average": 9.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:26:35.537221+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jH0AM4Z928cDooUTtIXjXUveGAe.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 38523,
+    "original_language": "fr",
+    "original_title": "Ponette",
+    "overview": "After losing her mother in a car accident that leaves her with a broken arm, 4-year-old Ponette struggles with anguish and fear. Left by her father with a caring aunt and her children, Ponette grieves, secretly hoping her mother will somehow come back. Confused by the religious explanations provided by adults, and challenged by the cruel taunts of a few children at school, little Ponette must make her way through her emotional turmoil.",
+    "popularity": 0.5102,
+    "poster_path": "/p6ZlnYATJvYZtcQr6RDmzplq3hX.jpg",
+    "release_date": "1996-09-25",
+    "title": "Ponette",
+    "video": false,
+    "vote_average": 7.4,
+    "vote_count": 56
+  },
+  "request": {
+    "query": "Ponette",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jH0AM4Z928cDooUTtIXjXUveGAe.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 38523,
+        "original_language": "fr",
+        "original_title": "Ponette",
+        "overview": "After losing her mother in a car accident that leaves her with a broken arm, 4-year-old Ponette struggles with anguish and fear. Left by her father with a caring aunt and her children, Ponette grieves, secretly hoping her mother will somehow come back. Confused by the religious explanations provided by adults, and challenged by the cruel taunts of a few children at school, little Ponette must make her way through her emotional turmoil.",
+        "popularity": 0.5102,
+        "poster_path": "/p6ZlnYATJvYZtcQr6RDmzplq3hX.jpg",
+        "release_date": "1996-09-25",
+        "title": "Ponette",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 56
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

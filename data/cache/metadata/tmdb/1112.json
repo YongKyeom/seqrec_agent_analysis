@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T14:18:45.769970+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1ZpyiQWRS95hixy6ajtJk4WVduZ.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 29973,
+    "original_language": "en",
+    "original_title": "Cobb",
+    "overview": "Al Stump is a famous sports-writer chosen by Ty Cobb to co-write his official, authorized 'autobiography' before his death. Cobb, widely feared and despised, feels misunderstood and wants to set the record straight about 'the greatest ball-player ever,' in his words.",
+    "popularity": 1.3038,
+    "poster_path": "/clOqh9is8vWZvX6AUjF4HtLdQMj.jpg",
+    "release_date": "1994-12-02",
+    "title": "Cobb",
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 95
+  },
+  "request": {
+    "query": "Cobb",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1ZpyiQWRS95hixy6ajtJk4WVduZ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 29973,
+        "original_language": "en",
+        "original_title": "Cobb",
+        "overview": "Al Stump is a famous sports-writer chosen by Ty Cobb to co-write his official, authorized 'autobiography' before his death. Cobb, widely feared and despised, feels misunderstood and wants to set the record straight about 'the greatest ball-player ever,' in his words.",
+        "popularity": 1.3038,
+        "poster_path": "/clOqh9is8vWZvX6AUjF4HtLdQMj.jpg",
+        "release_date": "1994-12-02",
+        "title": "Cobb",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 95
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hS9mrMykDJQ413nyjZJJc8w3BwE.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          14,
+          10749
+        ],
+        "id": 26672,
+        "original_language": "en",
+        "original_title": "The Thief and the Cobbler",
+        "overview": "Princess Yum Yum falls in love with Tack and saves him from being executed. Later, when the protective orbs of the palace get stolen, Tacka and Yum Yum set out to find them and save the kingdom.",
+        "popularity": 1.833,
+        "poster_path": "/3OKtFuTxahr7hokPB9aO38qgOfc.jpg",
+        "release_date": "1993-09-23",
+        "title": "The Thief and the Cobbler",
+        "video": false,
+        "vote_average": 7.071,
+        "vote_count": 134
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

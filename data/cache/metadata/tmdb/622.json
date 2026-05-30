@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:21.358350+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vNijAksUUekLP0sMuuGctkSFK2L.jpg",
+    "genre_ids": [
+      12,
+      10751
+    ],
+    "id": 18444,
+    "original_language": "en",
+    "original_title": "Swiss Family Robinson",
+    "overview": "After being shipwrecked, the Robinson family is marooned on an island inhabited only by an impressive array of wildlife. In true pioneer spirit, they quickly make themselves at home but soon face a danger even greater than nature: dastardly pirates.",
+    "popularity": 3.0346,
+    "poster_path": "/3ZItm1RcdwNuPnCaaqEFGrbVlcO.jpg",
+    "release_date": "1960-12-21",
+    "title": "Swiss Family Robinson",
+    "video": false,
+    "vote_average": 6.858,
+    "vote_count": 344
+  },
+  "request": {
+    "query": "Swiss Family Robinson",
+    "year": 1960
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vNijAksUUekLP0sMuuGctkSFK2L.jpg",
+        "genre_ids": [
+          12,
+          10751
+        ],
+        "id": 18444,
+        "original_language": "en",
+        "original_title": "Swiss Family Robinson",
+        "overview": "After being shipwrecked, the Robinson family is marooned on an island inhabited only by an impressive array of wildlife. In true pioneer spirit, they quickly make themselves at home but soon face a danger even greater than nature: dastardly pirates.",
+        "popularity": 3.0346,
+        "poster_path": "/3ZItm1RcdwNuPnCaaqEFGrbVlcO.jpg",
+        "release_date": "1960-12-21",
+        "title": "Swiss Family Robinson",
+        "video": false,
+        "vote_average": 6.858,
+        "vote_count": 344
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

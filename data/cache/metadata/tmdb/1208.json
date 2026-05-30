@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:40.032770+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/p9PdDRIiQfjGtg21xHOPVD7jZyy.jpg",
+    "genre_ids": [
+      80,
+      53,
+      18
+    ],
+    "id": 6071,
+    "original_language": "en",
+    "original_title": "Kiss of Death",
+    "overview": "Jimmy Kilmartin's an ex-con who's trying to go straight. But he can't say no to a quick driving job because his so-called friend's life is threatened. The job is for Little Junior Brown, a violent and powerful villain. When things go wrong, Jimmy is left to do the time, and his whole life is turned upside-down, but if that wasn't enough, the cops won't leave Jimmy alone when he gets out... They want Little Junior Brown.",
+    "popularity": 1.5914,
+    "poster_path": "/2cCxEqeIy6Q8HgVjfT7obOnF5Zi.jpg",
+    "release_date": "1995-04-21",
+    "title": "Kiss of Death",
+    "video": false,
+    "vote_average": 5.687,
+    "vote_count": 351
+  },
+  "request": {
+    "query": "Kiss of Death",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p9PdDRIiQfjGtg21xHOPVD7jZyy.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 6071,
+        "original_language": "en",
+        "original_title": "Kiss of Death",
+        "overview": "Jimmy Kilmartin's an ex-con who's trying to go straight. But he can't say no to a quick driving job because his so-called friend's life is threatened. The job is for Little Junior Brown, a violent and powerful villain. When things go wrong, Jimmy is left to do the time, and his whole life is turned upside-down, but if that wasn't enough, the cops won't leave Jimmy alone when he gets out... They want Little Junior Brown.",
+        "popularity": 1.5914,
+        "poster_path": "/2cCxEqeIy6Q8HgVjfT7obOnF5Zi.jpg",
+        "release_date": "1995-04-21",
+        "title": "Kiss of Death",
+        "video": false,
+        "vote_average": 5.687,
+        "vote_count": 351
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

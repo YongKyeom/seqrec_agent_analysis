@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:14.158998+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6aIpiwQB2qvVHSlhsXYZD3lmmSV.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 17281,
+    "original_language": "en",
+    "original_title": "Gigi",
+    "overview": "A home, a motorcar, servants, the latest fashions: the most eligible and most finicky bachelor in Paris offers them all to Gigi. But she, who's gone from girlish gawkishness to cultured glamour before our eyes, yearns for that wonderful something money can't buy.",
+    "popularity": 1.9787,
+    "poster_path": "/3GSuecnDr4N5ZaqTrwElSzt6eC2.jpg",
+    "release_date": "1958-05-15",
+    "title": "Gigi",
+    "video": false,
+    "vote_average": 6.228,
+    "vote_count": 340
+  },
+  "request": {
+    "query": "Gigi",
+    "year": 1958
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6aIpiwQB2qvVHSlhsXYZD3lmmSV.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 17281,
+        "original_language": "en",
+        "original_title": "Gigi",
+        "overview": "A home, a motorcar, servants, the latest fashions: the most eligible and most finicky bachelor in Paris offers them all to Gigi. But she, who's gone from girlish gawkishness to cultured glamour before our eyes, yearns for that wonderful something money can't buy.",
+        "popularity": 1.9787,
+        "poster_path": "/3GSuecnDr4N5ZaqTrwElSzt6eC2.jpg",
+        "release_date": "1958-05-15",
+        "title": "Gigi",
+        "video": false,
+        "vote_average": 6.228,
+        "vote_count": 340
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

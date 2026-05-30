@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:21:59.336225+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aYcnDyLMnpKce1FOYUpZrXtgUye.jpg",
+    "genre_ids": [
+      80,
+      53,
+      18
+    ],
+    "id": 274,
+    "original_language": "en",
+    "original_title": "The Silence of the Lambs",
+    "overview": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out.",
+    "popularity": 4.6437,
+    "poster_path": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+    "release_date": "1991-02-14",
+    "title": "The Silence of the Lambs",
+    "video": false,
+    "vote_average": 8.346,
+    "vote_count": 17666
+  },
+  "request": {
+    "query": "The Silence of the Lambs",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aYcnDyLMnpKce1FOYUpZrXtgUye.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 274,
+        "original_language": "en",
+        "original_title": "The Silence of the Lambs",
+        "overview": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out.",
+        "popularity": 4.6437,
+        "poster_path": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+        "release_date": "1991-02-14",
+        "title": "The Silence of the Lambs",
+        "video": false,
+        "vote_average": 8.346,
+        "vote_count": 17666
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 692291,
+        "original_language": "en",
+        "original_title": "The Making of 'The Silence of the Lambs'",
+        "overview": "This brief throwback piece focused on interview snippets from Hopkins, Demme, Glenn, Foster, FBI agent John Douglas and another unnamed FBI agent.",
+        "popularity": 0.3541,
+        "poster_path": "/1e23ofpVd8ZVQvZZ17NKnSIjvIR.jpg",
+        "release_date": "1991-08-20",
+        "title": "The Making of 'The Silence of the Lambs'",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

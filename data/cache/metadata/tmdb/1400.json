@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:59.229830+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/27isI5pxtk6b04G3nfCVzLfgEyG.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 30304,
+    "original_language": "en",
+    "original_title": "Picture Bride",
+    "overview": "Riyo, an orphaned 17-year old, sails from Yokohama to Hawaii in 1918 to marry Matsuji, a man she has never met. Hoping to escape a troubled past and start anew, Riyo is bitterly disappointed upon her arrival: her husband is twice her age. The miserable girl finds solace with her new friend Kana, a young mother who helps Riyo accept her new life.",
+    "popularity": 0.8476,
+    "poster_path": "/s1lUr4NWgOi4ftXLrUWGI49IvKK.jpg",
+    "release_date": "1995-05-05",
+    "title": "Picture Bride",
+    "video": false,
+    "vote_average": 6.4,
+    "vote_count": 24
+  },
+  "request": {
+    "query": "Picture Bride",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/27isI5pxtk6b04G3nfCVzLfgEyG.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 30304,
+        "original_language": "en",
+        "original_title": "Picture Bride",
+        "overview": "Riyo, an orphaned 17-year old, sails from Yokohama to Hawaii in 1918 to marry Matsuji, a man she has never met. Hoping to escape a troubled past and start anew, Riyo is bitterly disappointed upon her arrival: her husband is twice her age. The miserable girl finds solace with her new friend Kana, a young mother who helps Riyo accept her new life.",
+        "popularity": 0.8476,
+        "poster_path": "/s1lUr4NWgOi4ftXLrUWGI49IvKK.jpg",
+        "release_date": "1995-05-05",
+        "title": "Picture Bride",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 24
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

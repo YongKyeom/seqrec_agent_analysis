@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:37.305252+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/A8LD1YGgPo4mHgjwxug9puXpqxv.jpg",
+    "genre_ids": [
+      27,
+      14,
+      53
+    ],
+    "id": 9033,
+    "original_language": "en",
+    "original_title": "The Prophecy II",
+    "overview": "The archangel Gabriel returns to try to destroy the human race he despises so much, with the help of a suicidal teen and the opposition of the angel Danyael.",
+    "popularity": 1.2814,
+    "poster_path": "/paHyRgF3uBMvK3i4YRjJ9wwFxbH.jpg",
+    "release_date": "1998-01-20",
+    "title": "The Prophecy II",
+    "video": false,
+    "vote_average": 6.01,
+    "vote_count": 240
+  },
+  "request": {
+    "query": "The Prophecy II",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A8LD1YGgPo4mHgjwxug9puXpqxv.jpg",
+        "genre_ids": [
+          27,
+          14,
+          53
+        ],
+        "id": 9033,
+        "original_language": "en",
+        "original_title": "The Prophecy II",
+        "overview": "The archangel Gabriel returns to try to destroy the human race he despises so much, with the help of a suicidal teen and the opposition of the angel Danyael.",
+        "popularity": 1.2814,
+        "poster_path": "/paHyRgF3uBMvK3i4YRjJ9wwFxbH.jpg",
+        "release_date": "1998-01-20",
+        "title": "The Prophecy II",
+        "video": false,
+        "vote_average": 6.01,
+        "vote_count": 240
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

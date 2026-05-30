@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:01.434778+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/62BnXyJtVEq4WKNSpnPG7QPYYDI.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 9087,
+    "original_language": "en",
+    "original_title": "The American President",
+    "overview": "Widowed U.S. president Andrew Shepherd, one of the world's most powerful men, can have anything he wants -- and what he covets most is Sydney Ellen Wade, a Washington lobbyist. But Shepherd's attempts at courting her spark wild rumors and decimate his approval ratings.",
+    "popularity": 6.9281,
+    "poster_path": "/yObOAYFIHXHkFPQ3jhgkN2ezaD.jpg",
+    "release_date": "1995-11-17",
+    "title": "The American President",
+    "video": false,
+    "vote_average": 6.536,
+    "vote_count": 769
+  },
+  "request": {
+    "query": "The American President",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/62BnXyJtVEq4WKNSpnPG7QPYYDI.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 9087,
+        "original_language": "en",
+        "original_title": "The American President",
+        "overview": "Widowed U.S. president Andrew Shepherd, one of the world's most powerful men, can have anything he wants -- and what he covets most is Sydney Ellen Wade, a Washington lobbyist. But Shepherd's attempts at courting her spark wild rumors and decimate his approval ratings.",
+        "popularity": 6.9281,
+        "poster_path": "/yObOAYFIHXHkFPQ3jhgkN2ezaD.jpg",
+        "release_date": "1995-11-17",
+        "title": "The American President",
+        "video": false,
+        "vote_average": 6.536,
+        "vote_count": 769
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

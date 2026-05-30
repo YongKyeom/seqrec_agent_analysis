@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:24:46.175626+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k28lTv01nuncbs9Y2WZh6FQunqv.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 9909,
+    "original_language": "en",
+    "original_title": "Dangerous Minds",
+    "overview": "Former Marine Louanne Johnson lands a gig teaching in a pilot program for bright but underachieving teens at a notorious inner-city high school. After having a terrible first day, she decides she must throw decorum to the wind. When Johnson returns to the classroom, she does so armed with a no-nonsense attitude informed by her military training and a fearless determination to better the lives of her students -- no matter what the cost.",
+    "popularity": 3.4682,
+    "poster_path": "/yWHWC8fJRp2kLgiFrEa8o3krOH9.jpg",
+    "release_date": "1995-08-11",
+    "title": "Dangerous Minds",
+    "video": false,
+    "vote_average": 6.961,
+    "vote_count": 1238
+  },
+  "request": {
+    "query": "Dangerous Minds",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k28lTv01nuncbs9Y2WZh6FQunqv.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 9909,
+        "original_language": "en",
+        "original_title": "Dangerous Minds",
+        "overview": "Former Marine Louanne Johnson lands a gig teaching in a pilot program for bright but underachieving teens at a notorious inner-city high school. After having a terrible first day, she decides she must throw decorum to the wind. When Johnson returns to the classroom, she does so armed with a no-nonsense attitude informed by her military training and a fearless determination to better the lives of her students -- no matter what the cost.",
+        "popularity": 3.4682,
+        "poster_path": "/yWHWC8fJRp2kLgiFrEa8o3krOH9.jpg",
+        "release_date": "1995-08-11",
+        "title": "Dangerous Minds",
+        "video": false,
+        "vote_average": 6.961,
+        "vote_count": 1238
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-03-10T14:22:42.361333+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9IYyCLf5NNAQFK9pNtqzEU9HWzM.jpg",
+    "genre_ids": [
+      35,
+      878
+    ],
+    "id": 68,
+    "original_language": "en",
+    "original_title": "Brazil",
+    "overview": "Low-level bureaucrat Sam Lowry escapes the monotony of his day-to-day life through a recurring daydream of himself as a virtuous hero saving a beautiful damsel. Investigating a case that led to the wrongful arrest and eventual death of an innocent man instead of wanted terrorist Harry Tuttle, he meets the woman from his daydream, and in trying to help her gets caught in a web of mistaken identities, mindless bureaucracy and lies.",
+    "popularity": 4.6585,
+    "poster_path": "/aewan59WcFThBimkTVVoNf2o5Vb.jpg",
+    "release_date": "1985-02-20",
+    "title": "Brazil",
+    "video": false,
+    "vote_average": 7.667,
+    "vote_count": 3630
+  },
+  "request": {
+    "query": "Brazil",
+    "year": 1985
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9IYyCLf5NNAQFK9pNtqzEU9HWzM.jpg",
+        "genre_ids": [
+          35,
+          878
+        ],
+        "id": 68,
+        "original_language": "en",
+        "original_title": "Brazil",
+        "overview": "Low-level bureaucrat Sam Lowry escapes the monotony of his day-to-day life through a recurring daydream of himself as a virtuous hero saving a beautiful damsel. Investigating a case that led to the wrongful arrest and eventual death of an innocent man instead of wanted terrorist Harry Tuttle, he meets the woman from his daydream, and in trying to help her gets caught in a web of mistaken identities, mindless bureaucracy and lies.",
+        "popularity": 4.6585,
+        "poster_path": "/aewan59WcFThBimkTVVoNf2o5Vb.jpg",
+        "release_date": "1985-02-20",
+        "title": "Brazil",
+        "video": false,
+        "vote_average": 7.667,
+        "vote_count": 3630
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iLRsNlnk8yoJB0ox4j1ER1XZiuz.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          878
+        ],
+        "id": 16241,
+        "original_language": "en",
+        "original_title": "The Boys from Brazil",
+        "overview": "Nazi hunter Ezra Lieberman discovers a sinister and bizarre plot, masterminded by Dr. Josef Mengele, to rekindle the Third Reich.",
+        "popularity": 3.5584,
+        "poster_path": "/w7IZT1HJNmWcEj3Axwlwhya02OX.jpg",
+        "release_date": "1978-10-05",
+        "title": "The Boys from Brazil",
+        "video": false,
+        "vote_average": 6.715,
+        "vote_count": 434
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3dDZksRhe0BCVq7jgAKZ78vhkvA.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 71932,
+        "original_language": "en",
+        "original_title": "What Is Brazil?",
+        "overview": "Rob Hedden's witty on-set documentary captures the revolutionary air that had begun to swirl around Brazil even before the controversy surrounding its U.S. release. It features footage of director Terry Gilliam; actors Michael Palin, Jonathan Pryce, and Kim Geist; screenwriters Tom Stoppard and Charles McKeown; and other key members of Brazil's cast and crew.",
+        "popularity": 1.6433,
+        "poster_path": "/F5RrTpe8qenSqRAfFKCxWp47fc.jpg",
+        "release_date": "2008-04-16",
+        "title": "What Is Brazil?",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          878
+        ],
+        "id": 445904,
+        "original_language": "pt",
+        "original_title": "Made in Brazil",
+        "overview": "Segment 1: \"Impossible Weekend.\" Desperate to attract the attention of a sexy teacher, a young man steals an experimental aphrodisiac from the laboratory and mixes it into the teacher's lunch. The result exceeds all expectations. ******** Segment 2: \"A Chained Hurricane.\" A humble clerk, tired of enduring the ridicule of colleagues and mistresses about his sexual failure, decides to end his life; just then, hidden reserves awaken in him. Segment 3: ******** \"Brazilian Miracle.\" Scientists create a robot indistinguishable from a person in the image of a sexy girl. However, the program crashes and the robot leaves obedience and sets off on an independent journey.",
+        "popularity": 0.1525,
+        "poster_path": "/pbCrjG1D11x53WaJBWOG76g10jg.jpg",
+        "release_date": "1985-03-09",
+        "title": "Made in Brazil",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 268474,
+        "original_language": "pt",
+        "original_title": "Um Filme 100% Brasileiro",
+        "overview": "French poet Blaise Cendrars arrives by sea on the city of Rio de Janeiro and lives s life of bohemian parties during the celebration of carnaval.",
+        "popularity": 0.0613,
+        "poster_path": "/fwQUJHQdOG0E03Dor1mfEDMllYD.jpg",
+        "release_date": "1985-01-01",
+        "title": "Um Filme 100% Brasileiro",
+        "video": false,
+        "vote_average": 9.5,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

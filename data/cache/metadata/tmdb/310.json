@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:10.563377+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/c9RwZm40IizTKwWPO933SyDufHS.jpg",
+    "genre_ids": [
+      18,
+      80,
+      53
+    ],
+    "id": 11975,
+    "original_language": "en",
+    "original_title": "The Rainmaker",
+    "overview": "Fresh out of law school and desperate for work, idealistic rookie Rudy Baylor takes on a powerful insurance company accused of denying a dying boy’s claim. Teaming up with a scrappy, unlicensed paralegal, he finds himself in a David-versus-Goliath courtroom battle that tests his ethics, courage, and belief in justice.",
+    "popularity": 3.929,
+    "poster_path": "/twLGHXPjQtS8UyVGp5GXmhJiTM7.jpg",
+    "release_date": "1997-11-18",
+    "title": "The Rainmaker",
+    "video": false,
+    "vote_average": 7.015,
+    "vote_count": 1441
+  },
+  "request": {
+    "query": "The Rainmaker",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c9RwZm40IizTKwWPO933SyDufHS.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 11975,
+        "original_language": "en",
+        "original_title": "The Rainmaker",
+        "overview": "Fresh out of law school and desperate for work, idealistic rookie Rudy Baylor takes on a powerful insurance company accused of denying a dying boy’s claim. Teaming up with a scrappy, unlicensed paralegal, he finds himself in a David-versus-Goliath courtroom battle that tests his ethics, courage, and belief in justice.",
+        "popularity": 3.929,
+        "poster_path": "/twLGHXPjQtS8UyVGp5GXmhJiTM7.jpg",
+        "release_date": "1997-11-18",
+        "title": "The Rainmaker",
+        "video": false,
+        "vote_average": 7.015,
+        "vote_count": 1441
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

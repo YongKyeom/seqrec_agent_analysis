@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:36.713197+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9riMLH4EOw6PZzeCDnPlIGSyiEu.jpg",
+    "genre_ids": [
+      10402,
+      35,
+      10749
+    ],
+    "id": 3080,
+    "original_language": "en",
+    "original_title": "Top Hat",
+    "overview": "Showman Jerry Travers is working for producer Horace Hardwick in London. Jerry demonstrates his new dance steps late one night in Horace's hotel room, much to the annoyance of sleeping Dale Tremont below. She goes upstairs to complain and the two are immediately attracted to each other. Complications arise when Dale mistakes Jerry for Horace.",
+    "popularity": 1.9612,
+    "poster_path": "/qoPBiN6PBs2NsP7BNOJGCnmwruG.jpg",
+    "release_date": "1935-08-29",
+    "title": "Top Hat",
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 323
+  },
+  "request": {
+    "query": "Top Hat",
+    "year": 1935
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9riMLH4EOw6PZzeCDnPlIGSyiEu.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          10749
+        ],
+        "id": 3080,
+        "original_language": "en",
+        "original_title": "Top Hat",
+        "overview": "Showman Jerry Travers is working for producer Horace Hardwick in London. Jerry demonstrates his new dance steps late one night in Horace's hotel room, much to the annoyance of sleeping Dale Tremont below. She goes upstairs to complain and the two are immediately attracted to each other. Complications arise when Dale mistakes Jerry for Horace.",
+        "popularity": 1.9612,
+        "poster_path": "/qoPBiN6PBs2NsP7BNOJGCnmwruG.jpg",
+        "release_date": "1935-08-29",
+        "title": "Top Hat",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 323
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

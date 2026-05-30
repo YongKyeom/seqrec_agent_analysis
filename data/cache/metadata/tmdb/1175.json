@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:21.503030+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8xMW9xmQFEyn76EfmrSUhHoZL47.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 32332,
+    "original_language": "en",
+    "original_title": "Hugo Pool",
+    "overview": "Hugo Pool is a quirky tale of a Los Angeles pool cleaner who falls in love with a young man dying of Lou Gerhig's Disease.",
+    "popularity": 1.0532,
+    "poster_path": "/sVVdjinglTAShsEYlYkPNQ0SQGv.jpg",
+    "release_date": "1997-12-12",
+    "title": "Hugo Pool",
+    "video": false,
+    "vote_average": 5.045,
+    "vote_count": 55
+  },
+  "request": {
+    "query": "Hugo Pool",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8xMW9xmQFEyn76EfmrSUhHoZL47.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 32332,
+        "original_language": "en",
+        "original_title": "Hugo Pool",
+        "overview": "Hugo Pool is a quirky tale of a Los Angeles pool cleaner who falls in love with a young man dying of Lou Gerhig's Disease.",
+        "popularity": 1.0532,
+        "poster_path": "/sVVdjinglTAShsEYlYkPNQ0SQGv.jpg",
+        "release_date": "1997-12-12",
+        "title": "Hugo Pool",
+        "video": false,
+        "vote_average": 5.045,
+        "vote_count": 55
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:20:24.603775+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4YfMzsgqWIGVQoVKPzqAReWVEqz.jpg",
+    "genre_ids": [
+      35,
+      18,
+      36,
+      9648
+    ],
+    "id": 37345,
+    "original_language": "en",
+    "original_title": "Princess Caraboo",
+    "overview": "Bristol, England, early 19th century. A beautiful young stranger who speaks a weird language is tried for the crime of begging. But when a man claims that he can translate her dialect, it is understood that the woman is a princess from a far away land. She is then welcomed by a family of haughty aristocrats that only wants to heighten their prestige. However, the local reporter is not at all convinced she is what she claims to be and investigates. Is Caraboo really a princess?",
+    "popularity": 1.1298,
+    "poster_path": "/a3Fw33tSGdO2eV8SULQigOITzH4.jpg",
+    "release_date": "1994-09-16",
+    "title": "Princess Caraboo",
+    "video": false,
+    "vote_average": 5.4,
+    "vote_count": 27
+  },
+  "request": {
+    "query": "Princess Caraboo",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4YfMzsgqWIGVQoVKPzqAReWVEqz.jpg",
+        "genre_ids": [
+          35,
+          18,
+          36,
+          9648
+        ],
+        "id": 37345,
+        "original_language": "en",
+        "original_title": "Princess Caraboo",
+        "overview": "Bristol, England, early 19th century. A beautiful young stranger who speaks a weird language is tried for the crime of begging. But when a man claims that he can translate her dialect, it is understood that the woman is a princess from a far away land. She is then welcomed by a family of haughty aristocrats that only wants to heighten their prestige. However, the local reporter is not at all convinced she is what she claims to be and investigates. Is Caraboo really a princess?",
+        "popularity": 1.1298,
+        "poster_path": "/a3Fw33tSGdO2eV8SULQigOITzH4.jpg",
+        "release_date": "1994-09-16",
+        "title": "Princess Caraboo",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 27
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

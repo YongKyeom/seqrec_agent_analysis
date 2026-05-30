@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:36.787136+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fesAgiKA0pc04vScDTAQe1f9nd4.jpg",
+    "genre_ids": [
+      12,
+      28,
+      53
+    ],
+    "id": 714,
+    "original_language": "en",
+    "original_title": "Tomorrow Never Dies",
+    "overview": "A deranged media mogul is staging international incidents to pit the world's superpowers against each other. Now James Bond must take on this evil mastermind in an adrenaline-charged battle to end his reign of terror and prevent global pandemonium.",
+    "popularity": 6.2685,
+    "poster_path": "/gZm002w7q9yLOkltxT76TWGfdZX.jpg",
+    "release_date": "1997-12-11",
+    "title": "Tomorrow Never Dies",
+    "video": false,
+    "vote_average": 6.377,
+    "vote_count": 3369
+  },
+  "request": {
+    "query": "Tomorrow Never Dies",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fesAgiKA0pc04vScDTAQe1f9nd4.jpg",
+        "genre_ids": [
+          12,
+          28,
+          53
+        ],
+        "id": 714,
+        "original_language": "en",
+        "original_title": "Tomorrow Never Dies",
+        "overview": "A deranged media mogul is staging international incidents to pit the world's superpowers against each other. Now James Bond must take on this evil mastermind in an adrenaline-charged battle to end his reign of terror and prevent global pandemonium.",
+        "popularity": 6.2685,
+        "poster_path": "/gZm002w7q9yLOkltxT76TWGfdZX.jpg",
+        "release_date": "1997-12-11",
+        "title": "Tomorrow Never Dies",
+        "video": false,
+        "vote_average": 6.377,
+        "vote_count": 3369
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

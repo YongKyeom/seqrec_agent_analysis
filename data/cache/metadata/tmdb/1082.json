@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:18:28.083589+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rARL8L9J1m114szR9nhn50tD4Yx.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 41801,
+    "original_language": "en",
+    "original_title": "Female Perversions",
+    "overview": "An ambitious female attorney wallows in excess and meaningless sex with both male and female partners, while dealing with her personal life problems including helping her kleptomaniac sister.",
+    "popularity": 1.2727,
+    "poster_path": "/5vqRaOZBqBL1YXukRv6zI6Y4pxC.jpg",
+    "release_date": "1996-11-21",
+    "title": "Female Perversions",
+    "video": false,
+    "vote_average": 5.0,
+    "vote_count": 59
+  },
+  "request": {
+    "query": "Female Perversions",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rARL8L9J1m114szR9nhn50tD4Yx.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 41801,
+        "original_language": "en",
+        "original_title": "Female Perversions",
+        "overview": "An ambitious female attorney wallows in excess and meaningless sex with both male and female partners, while dealing with her personal life problems including helping her kleptomaniac sister.",
+        "popularity": 1.2727,
+        "poster_path": "/5vqRaOZBqBL1YXukRv6zI6Y4pxC.jpg",
+        "release_date": "1996-11-21",
+        "title": "Female Perversions",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 59
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

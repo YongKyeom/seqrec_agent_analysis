@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:35.527099+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gN5OCSeJTJcsYWlQBjJVKwV3zBS.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 11449,
+    "original_language": "en",
+    "original_title": "The Amityville Horror",
+    "overview": "George Lutz, his wife Kathy, and their three children have just moved into a beautiful, and improbably cheap, Victorian mansion nestled in the sleepy coastal town of Amityville, Long Island. However, their dream home is concealing a horrific past and soon each member of the Lutz family is plagued with increasingly strange and violent visions and impulses.",
+    "popularity": 4.9103,
+    "poster_path": "/7VMscq0659xKmcXzd86de1DGV4W.jpg",
+    "release_date": "1979-07-27",
+    "title": "The Amityville Horror",
+    "video": false,
+    "vote_average": 6.284,
+    "vote_count": 1017
+  },
+  "request": {
+    "query": "The Amityville Horror",
+    "year": 1979
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gN5OCSeJTJcsYWlQBjJVKwV3zBS.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 11449,
+        "original_language": "en",
+        "original_title": "The Amityville Horror",
+        "overview": "George Lutz, his wife Kathy, and their three children have just moved into a beautiful, and improbably cheap, Victorian mansion nestled in the sleepy coastal town of Amityville, Long Island. However, their dream home is concealing a horrific past and soon each member of the Lutz family is plagued with increasingly strange and violent visions and impulses.",
+        "popularity": 4.9103,
+        "poster_path": "/7VMscq0659xKmcXzd86de1DGV4W.jpg",
+        "release_date": "1979-07-27",
+        "title": "The Amityville Horror",
+        "video": false,
+        "vote_average": 6.284,
+        "vote_count": 1017
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:18:15.264137+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fi7ZCnJ6TeZTFf4NHnz8ns3SW6.jpg",
+    "genre_ids": [
+      12,
+      14,
+      18,
+      10749
+    ],
+    "id": 3598,
+    "original_language": "en",
+    "original_title": "Lost Horizon",
+    "overview": "British diplomat Robert Conway and a small group of civilians crash-land in the Himalayas, where they are rescued by the inhabitants of the hidden, idyllic valley of Shangri-La. Protected by the mountains from the world outside, where the clouds of World War II are gathering, Shangri-La provides a seductive escape for the world-weary Conway.",
+    "popularity": 4.5789,
+    "poster_path": "/jCY8uJ80xlO2ApfrsB8s2gzyiBX.jpg",
+    "release_date": "1937-03-03",
+    "title": "Lost Horizon",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 237
+  },
+  "request": {
+    "query": "Lost Horizon",
+    "year": 1937
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fi7ZCnJ6TeZTFf4NHnz8ns3SW6.jpg",
+        "genre_ids": [
+          12,
+          14,
+          18,
+          10749
+        ],
+        "id": 3598,
+        "original_language": "en",
+        "original_title": "Lost Horizon",
+        "overview": "British diplomat Robert Conway and a small group of civilians crash-land in the Himalayas, where they are rescued by the inhabitants of the hidden, idyllic valley of Shangri-La. Protected by the mountains from the world outside, where the clouds of World War II are gathering, Shangri-La provides a seductive escape for the world-weary Conway.",
+        "popularity": 4.5789,
+        "poster_path": "/jCY8uJ80xlO2ApfrsB8s2gzyiBX.jpg",
+        "release_date": "1937-03-03",
+        "title": "Lost Horizon",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 237
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

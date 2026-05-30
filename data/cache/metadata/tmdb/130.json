@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:09.152732+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/caeaH63bqRSwz2BvDbZLf2srdNP.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 22479,
+    "original_language": "en",
+    "original_title": "Kansas City",
+    "overview": "A pair of kidnappings expose the complex power dynamics within the corrupt and unpredictable workings of 1930s Kansas City.",
+    "popularity": 1.085,
+    "poster_path": "/deD8SAbQYGvzcpRr50HUb9uj8xJ.jpg",
+    "release_date": "1996-08-16",
+    "title": "Kansas City",
+    "video": false,
+    "vote_average": 6.065,
+    "vote_count": 92
+  },
+  "request": {
+    "query": "Kansas City",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/caeaH63bqRSwz2BvDbZLf2srdNP.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 22479,
+        "original_language": "en",
+        "original_title": "Kansas City",
+        "overview": "A pair of kidnappings expose the complex power dynamics within the corrupt and unpredictable workings of 1930s Kansas City.",
+        "popularity": 1.085,
+        "poster_path": "/deD8SAbQYGvzcpRr50HUb9uj8xJ.jpg",
+        "release_date": "1996-08-16",
+        "title": "Kansas City",
+        "video": false,
+        "vote_average": 6.065,
+        "vote_count": 92
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:22:09.672548+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9AbessEz2YKjmPtYKATDeYRW3Px.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751
+    ],
+    "id": 531,
+    "original_language": "en",
+    "original_title": "The Wrong Trousers",
+    "overview": "Wallace rents out Gromit's former bedroom to a penguin, who takes up an interest in the techno trousers created by Wallace. However, Gromit later learns that the penguin is a wanted criminal.",
+    "popularity": 3.1108,
+    "poster_path": "/mV8SDTjkxrDxu0a0egvFz1lRPU7.jpg",
+    "release_date": "1993-12-17",
+    "title": "The Wrong Trousers",
+    "video": false,
+    "vote_average": 7.805,
+    "vote_count": 1134
+  },
+  "request": {
+    "query": "The Wrong Trousers",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9AbessEz2YKjmPtYKATDeYRW3Px.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751
+        ],
+        "id": 531,
+        "original_language": "en",
+        "original_title": "The Wrong Trousers",
+        "overview": "Wallace rents out Gromit's former bedroom to a penguin, who takes up an interest in the techno trousers created by Wallace. However, Gromit later learns that the penguin is a wanted criminal.",
+        "popularity": 3.1108,
+        "poster_path": "/mV8SDTjkxrDxu0a0egvFz1lRPU7.jpg",
+        "release_date": "1993-12-17",
+        "title": "The Wrong Trousers",
+        "video": false,
+        "vote_average": 7.805,
+        "vote_count": 1134
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4lUSyC7PBPeSu8rmNss0dRbF5Sk.jpg",
+        "genre_ids": [
+          10770,
+          99
+        ],
+        "id": 645801,
+        "original_language": "en",
+        "original_title": "Inside the Wrong Trousers",
+        "overview": "Documentary about the making of The Wrong Trousers.",
+        "popularity": 0.8809,
+        "poster_path": "/z4wz0PVqHIsqKSHMoWw7MAxCZ4p.jpg",
+        "release_date": "1993-12-26",
+        "title": "Inside the Wrong Trousers",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

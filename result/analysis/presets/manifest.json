@@ -1,0 +1,129 @@
+{
+  "candidate_users": [
+    {
+      "full_length": 19,
+      "preset_user_id": "preset_user_01",
+      "raw_user_id": "242",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 2,
+      "train_length": 15,
+      "user_group": "short",
+      "user_index": 45,
+      "valid_length": 2
+    },
+    {
+      "full_length": 24,
+      "preset_user_id": "preset_user_02",
+      "raw_user_id": "688",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 2,
+      "train_length": 20,
+      "user_group": "short",
+      "user_index": 687,
+      "valid_length": 2
+    },
+    {
+      "full_length": 33,
+      "preset_user_id": "preset_user_03",
+      "raw_user_id": "377",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 3,
+      "train_length": 27,
+      "user_group": "short",
+      "user_index": 372,
+      "valid_length": 3
+    },
+    {
+      "full_length": 46,
+      "preset_user_id": "preset_user_04",
+      "raw_user_id": "869",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 5,
+      "train_length": 36,
+      "user_group": "medium",
+      "user_index": 878,
+      "valid_length": 5
+    },
+    {
+      "full_length": 64,
+      "preset_user_id": "preset_user_05",
+      "raw_user_id": "768",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 6,
+      "train_length": 52,
+      "user_group": "medium",
+      "user_index": 765,
+      "valid_length": 6
+    },
+    {
+      "full_length": 102,
+      "preset_user_id": "preset_user_06",
+      "raw_user_id": "499",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 10,
+      "train_length": 82,
+      "user_group": "medium",
+      "user_index": 495,
+      "valid_length": 10
+    },
+    {
+      "full_length": 147,
+      "preset_user_id": "preset_user_07",
+      "raw_user_id": "654",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 15,
+      "train_length": 117,
+      "user_group": "long",
+      "user_index": 649,
+      "valid_length": 15
+    },
+    {
+      "full_length": 224,
+      "preset_user_id": "preset_user_08",
+      "raw_user_id": "500",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 22,
+      "train_length": 180,
+      "user_group": "long",
+      "user_index": 497,
+      "valid_length": 22
+    },
+    {
+      "full_length": 648,
+      "preset_user_id": "preset_user_09",
+      "raw_user_id": "405",
+      "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+      "test_length": 65,
+      "train_length": 518,
+      "user_group": "long",
+      "user_index": 403,
+      "valid_length": 65
+    }
+  ],
+  "created_at": "2026-03-11T17:50:15.840589+00:00",
+  "dataset": "ml-100k",
+  "families": [
+    {
+      "case_schema_version": 1,
+      "description": "최근성 변화 시나리오",
+      "family_id": "recency",
+      "path": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/analysis/presets/recency"
+    },
+    {
+      "case_schema_version": 1,
+      "description": "순서 변경 시나리오",
+      "family_id": "reorder",
+      "path": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/analysis/presets/reorder"
+    },
+    {
+      "case_schema_version": 1,
+      "description": "장르 제거 시나리오",
+      "family_id": "genre_removal",
+      "path": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/analysis/presets/genre_removal"
+    }
+  ],
+  "model": "sasrec",
+  "source_inference_bundle_manifest": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/bundle_manifest.json",
+  "source_sequence_summary": "/Users/admin/Documents/02_education/대학원/2026/데이터분석언어/프로젝트/seqrec_agent_analysis/result/ml-100k/sasrec/artifacts/inference_bundle/sequence_summary.json",
+  "status": "ready_for_case_generation"
+}

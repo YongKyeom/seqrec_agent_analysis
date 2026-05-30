@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:38.875552+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ousBoWTm1CltjAGSYOELYP0jFFC.jpg",
+    "genre_ids": [
+      80,
+      53,
+      18
+    ],
+    "id": 1480,
+    "original_language": "en",
+    "original_title": "Touch of Evil",
+    "overview": "A border-town bombing draws Mexican investigator Miguel Vargas into a corruption-ridden police investigation led by crooked captain Hank Quinlan, setting off a deadly struggle over power, justice, and truth.",
+    "popularity": 3.306,
+    "poster_path": "/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg",
+    "release_date": "1958-03-30",
+    "title": "Touch of Evil",
+    "video": false,
+    "vote_average": 7.75,
+    "vote_count": 1565
+  },
+  "request": {
+    "query": "Touch of Evil",
+    "year": 1958
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ousBoWTm1CltjAGSYOELYP0jFFC.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 1480,
+        "original_language": "en",
+        "original_title": "Touch of Evil",
+        "overview": "A border-town bombing draws Mexican investigator Miguel Vargas into a corruption-ridden police investigation led by crooked captain Hank Quinlan, setting off a deadly struggle over power, justice, and truth.",
+        "popularity": 3.306,
+        "poster_path": "/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg",
+        "release_date": "1958-03-30",
+        "title": "Touch of Evil",
+        "video": false,
+        "vote_average": 7.75,
+        "vote_count": 1565
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

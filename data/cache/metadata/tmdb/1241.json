@@ -1,0 +1,423 @@
+{
+  "fetched_at": "2026-03-10T14:19:59.530539+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1uf6ybrvTzx1hs64Phr5HOw4T2N.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 11844,
+    "original_language": "en",
+    "original_title": "The Van",
+    "overview": "In a working-class quarter of Dublin, 'Bimbo' Reeves gets laid off from his job and, with his redundancy payout, buys a van and sells fish and chips with his buddy, Larry. Due to Ireland's surprising success at the 1990 FIFA World Cup, their business starts off well, but the relationship between the two friends soon becomes strained as Bimbo behaves more like a typical boss.",
+    "popularity": 6.9044,
+    "poster_path": "/2TdHo37gBCZFT613VcLMbP5eM65.jpg",
+    "release_date": "1996-11-29",
+    "title": "The Van",
+    "video": false,
+    "vote_average": 6.4,
+    "vote_count": 74
+  },
+  "request": {
+    "query": "The Van",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1uf6ybrvTzx1hs64Phr5HOw4T2N.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 11844,
+        "original_language": "en",
+        "original_title": "The Van",
+        "overview": "In a working-class quarter of Dublin, 'Bimbo' Reeves gets laid off from his job and, with his redundancy payout, buys a van and sells fish and chips with his buddy, Larry. Due to Ireland's surprising success at the 1990 FIFA World Cup, their business starts off well, but the relationship between the two friends soon becomes strained as Bimbo behaves more like a typical boss.",
+        "popularity": 6.9044,
+        "poster_path": "/2TdHo37gBCZFT613VcLMbP5eM65.jpg",
+        "release_date": "1996-11-29",
+        "title": "The Van",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 74
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 832187,
+        "original_language": "km",
+        "original_title": "Heritier d'un secessioniste vaincu",
+        "overview": "The Cambodian government of centuries ago must put an end to attempted secession.",
+        "popularity": 0.0502,
+        "poster_path": "/88K3IKQH9DwYj2sq2mwVzRppi4e.jpg",
+        "release_date": "1996-01-01",
+        "title": "The Heir of a Vanquished Secessionist",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1323975,
+        "original_language": "en",
+        "original_title": "Club Vanessa (The London Tape)",
+        "overview": "'Club Vanessa' is a video about \"real love\" in the form of a sex tape.  \"Club Vanessa, a video about the present, begins with me fantasizing about what our lives will be like in the future. That we would have a lot of lovers, that there would be real love, but no jealousy. We were trying to reinvest ourselves in this 60s utopian vision and explore in which ways these ideals have affected us. Also, we were reinvesting ourselves in the feminist history of body performance, reanalyzing the female experience as an object of sexual desire.\" — Ellen Cantor",
+        "popularity": 0.0,
+        "poster_path": "/dz1OchMPrxkif0DDIONEDXuIe75.jpg",
+        "release_date": "1996-01-01",
+        "title": "Club Vanessa (The London Tape)",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751
+        ],
+        "id": 279478,
+        "original_language": "te",
+        "original_title": "ఇంట్లో ఇల్లాలు వంటింట్లో ప్రియురాలు",
+        "overview": "When Sriram learns that his wife, Seeta, cannot bear a child, he keeps it hidden from his father. However, he marries Manisha under dire circumstances during his trip to Nepal and soon learns that she is pregnant. They have a son and Seeta, after much reluctance, accepts Manisha as Sriram's wife.",
+        "popularity": 0.2758,
+        "poster_path": "/zgIW99rx8O5qNozKTDhpo1Uf8UI.jpg",
+        "release_date": "1996-05-23",
+        "title": "Intlo Illalu Vantintlo Priyuralu",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+        "genre_ids": [
+          27,
+          53,
+          12
+        ],
+        "id": 578,
+        "original_language": "en",
+        "original_title": "Jaws",
+        "overview": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
+        "popularity": 15.0765,
+        "poster_path": "/tjbLSFwi0I3phZwh8zoHWNfbsEp.jpg",
+        "release_date": "1975-06-20",
+        "title": "Jaws",
+        "video": false,
+        "vote_average": 7.679,
+        "vote_count": 11357
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3fChciF2G1wXHsyTfJD9y7uN6Il.jpg",
+        "genre_ids": [
+          27,
+          18,
+          14
+        ],
+        "id": 628,
+        "original_language": "en",
+        "original_title": "Interview with the Vampire",
+        "overview": "A vampire relates his epic life story of love, betrayal, loneliness, and dark hunger to an over-curious reporter.",
+        "popularity": 14.6902,
+        "poster_path": "/2162lAT2MP36MyJd2sttmj5du5T.jpg",
+        "release_date": "1994-11-11",
+        "title": "Interview with the Vampire",
+        "video": false,
+        "vote_average": 7.384,
+        "vote_count": 6324
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lNmIAX1IuPIEPMHhLBEm4wmhYX0.jpg",
+        "genre_ids": [
+          12,
+          16,
+          18,
+          10751
+        ],
+        "id": 10948,
+        "original_language": "en",
+        "original_title": "The Fox and the Hound",
+        "overview": "When a feisty little fox named Tod is adopted into a farm family, he quickly becomes friends with a fun and adorable hound puppy named Copper. Life is full of hilarious adventures until Copper is expected to take on his role as a hunting dog -- and the object of his search is his best friend!",
+        "popularity": 8.2396,
+        "poster_path": "/aC3k6XBaYnulGSkK8263ABjU3Md.jpg",
+        "release_date": "1981-07-10",
+        "title": "The Fox and the Hound",
+        "video": false,
+        "vote_average": 7.137,
+        "vote_count": 3435
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10751
+        ],
+        "id": 630,
+        "original_language": "en",
+        "original_title": "The Wizard of Oz",
+        "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+        "popularity": 12.1009,
+        "poster_path": "/hpjssLLLrYuefDqR2iAl8wYUxy9.jpg",
+        "release_date": "1939-08-15",
+        "title": "The Wizard of Oz",
+        "video": false,
+        "vote_average": 7.586,
+        "vote_count": 6030
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oslaee3VX9kJAjVezbjZKlEJDzn.jpg",
+        "genre_ids": [
+          18,
+          16,
+          10751
+        ],
+        "id": 10545,
+        "original_language": "en",
+        "original_title": "The Hunchback of Notre Dame",
+        "overview": "Isolated bell-ringer Quasimodo wishes to leave Notre Dame tower against the wishes of Judge Claude Frollo, his stern guardian and Paris' strait-laced Minister of Justice. His first venture to the outside world finds him Esmeralda, a kind-hearted and fearless Romani woman who openly stands up to Frollo's tyranny.",
+        "popularity": 5.9815,
+        "poster_path": "/hImMgT9B27evYSRmfztqdDtX6qi.jpg",
+        "release_date": "1996-06-21",
+        "title": "The Hunchback of Notre Dame",
+        "video": false,
+        "vote_average": 7.125,
+        "vote_count": 5302
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yaIu82UiD9QZEkKCGrAd8VAmc0V.jpg",
+        "genre_ids": [
+          12,
+          28,
+          878
+        ],
+        "id": 9804,
+        "original_language": "en",
+        "original_title": "Waterworld",
+        "overview": "In a futuristic world where the polar ice caps have melted and made Earth a liquid planet, a beautiful barmaid rescues a mutant seafarer from a floating island prison. They escape, along with her young charge, Enola, and sail off aboard his ship. But the trio soon becomes the target of a menacing pirate who covets the map to 'Dryland'—which is tattooed on Enola's back.",
+        "popularity": 13.7395,
+        "poster_path": "/X4UyUO5jgzs3c5YafnmYKLKKYw.jpg",
+        "release_date": "1995-07-28",
+        "title": "Waterworld",
+        "video": false,
+        "vote_average": 6.217,
+        "vote_count": 3989
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rzjexcxnYvATkfeyRE7ujpiA7Al.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10751,
+          12
+        ],
+        "id": 47168,
+        "original_language": "en",
+        "original_title": "The Wind in the Willows",
+        "overview": "Jailed for his reckless driving, rambunctious Mr. Toad has to escape from prison when his beloved Toad Hall comes under threat from the wily weasels, who plan to build a dog food factory on the very meadow sold to them by Toad himself.",
+        "popularity": 6.9745,
+        "poster_path": "/nsOM52BsDeHzc0yI27bah2OWems.jpg",
+        "release_date": "1996-10-16",
+        "title": "The Wind in the Willows",
+        "video": false,
+        "vote_average": 5.698,
+        "vote_count": 58
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mcI5QGUNncahaDqsIJKmoPuGywY.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 9560,
+        "original_language": "en",
+        "original_title": "A Walk in the Clouds",
+        "overview": "World War II vet Paul Sutton falls for a pregnant and unwed woman who persuades him -- during their first encounter -- to pose as her husband so she can face her family.",
+        "popularity": 2.2965,
+        "poster_path": "/xencQzZnUWDRAOUydjf9PWet8Ae.jpg",
+        "release_date": "1995-05-27",
+        "title": "A Walk in the Clouds",
+        "video": false,
+        "vote_average": 7.357,
+        "vote_count": 1104
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/srCUjSUPXaMad9X3Zz3XlMBlS6A.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 23570,
+        "original_language": "en",
+        "original_title": "The Pallbearer",
+        "overview": "Aspiring architect Tom Thompson is told by mysterious Ruth Abernathy that his best friend, \"Bill,\" has taken his own life. Except that Tom has never met Bill and neither have his incredulous friends. So when Tom foolishly agrees to give the eulogy at Bill's funeral, it sets him on a collision course with Ruth -- who is revealed to be Bill's oversexed mother -- and Julie DeMarco, the longtime crush Tom hasn't seen since they were teens.",
+        "popularity": 1.2626,
+        "poster_path": "/zwHI9B3kcj3WqZoE2LaLDi6ZeAO.jpg",
+        "release_date": "1996-05-03",
+        "title": "The Pallbearer",
+        "video": false,
+        "vote_average": 4.925,
+        "vote_count": 129
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qzTpE5azprNoBbfaKkoYDj4YxZS.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80,
+          9648
+        ],
+        "id": 228432,
+        "original_language": "sv",
+        "original_title": "Hundarna i Riga",
+        "overview": "A lifeboat floats ashore at the coast of Skåne. Inside are two dead men who who've been murdered. Policeman Kurt Wallander is assigned to the case. The men are identified with the help of the police in Latvia. One of their officers travel to Sweden to to help but when he returns to his home country he is mysteriously murdered. Kurt flies to Riga to find out why and is drawn into complex conspiracy.",
+        "popularity": 0.5192,
+        "poster_path": "/nMQXeylkTAfoCI3ZjZmJt9hHNRX.jpg",
+        "release_date": "1995-11-09",
+        "title": "The Dogs of Riga",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iH3w4JwrsslnDKkNi5kLtiNh7DN.jpg",
+        "genre_ids": [
+          16,
+          12,
+          10751
+        ],
+        "id": 19004,
+        "original_language": "en",
+        "original_title": "The Land Before Time III: The Time of the Great Giving",
+        "overview": "When a sudden shortage of water threatens all life in the great valley, The gang of young dinosaur must cooperate with a group of bullies to make a risky journey outside the valley and find the cause.",
+        "popularity": 6.9783,
+        "poster_path": "/abcJUBDHi6hxibSgm2bxYK1wAZK.jpg",
+        "release_date": "1995-03-16",
+        "title": "The Land Before Time III: The Time of the Great Giving",
+        "video": false,
+        "vote_average": 6.173,
+        "vote_count": 404
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ylBiGZhgBsly0frseG2PvqoYM4o.jpg",
+        "genre_ids": [
+          18,
+          12
+        ],
+        "id": 49964,
+        "original_language": "fa",
+        "original_title": "خانه‌ی دوست کجاست؟",
+        "overview": "An 8-year-old boy must return his friend's notebook he took by mistake, lest his friend be punished by expulsion from school.",
+        "popularity": 1.7053,
+        "poster_path": "/2rTW4s1kgvoqVs0Kv8ARle1SrkF.jpg",
+        "release_date": "1987-07-01",
+        "title": "Where Is The Friend's House?",
+        "video": false,
+        "vote_average": 7.892,
+        "vote_count": 422
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          35,
+          10751
+        ],
+        "id": 728101,
+        "original_language": "nl",
+        "original_title": "De Thuiskomst van Odysseus",
+        "overview": "Frank Groothof tells and sings the story of Ulysses' homecoming. He is accompanied musically by the saxphone ensemble Sax et Plus. The Dutch peninsula of Schiermonnikoog forms the backdrop for the story, in which Groothof himself plays almost all carachters.",
+        "popularity": 0.1059,
+        "poster_path": "/uXMwQBSpwyw5x9FLGjJCb8P08xO.jpg",
+        "release_date": "1996-12-26",
+        "title": "The Homecoming of Ulysses",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iH3rqrkCYON8wFwptIBiNCAetSF.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 565783,
+        "original_language": "sv",
+        "original_title": "Väninnor: berättelser från garderoben",
+        "overview": "A heartwarming and humorous documentary about lesbian love. Five elderly Swedish women discuss their lives during a period when homosexuality was considered a perversion. They trace their personal development from self-loathing and forbidden love to a hard-won sense of emotional liberation and social openness. An internationally acclaimed and awarded documentary.",
+        "popularity": 0.0,
+        "poster_path": "/L39WGAbVNWCROXKs3KaE9uV8G2.jpg",
+        "release_date": "1996-10-25",
+        "title": "Companions: Tales from the Closet",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2qbHYBLD2mTjyySVWXuRJzwBfN6.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          12,
+          18
+        ],
+        "id": 18975,
+        "original_language": "en",
+        "original_title": "The Adventures of Pinocchio",
+        "overview": "One of puppet-maker Geppetto's creations comes magically to life. This puppet, Pinocchio, has one major desire and that is to become a real boy someday. In order to accomplish this goal he has to learn to act responsibly. This film shows you the adventures on which he learns valuable lessons.",
+        "popularity": 1.2471,
+        "poster_path": "/rGPFPkUmPam6arT22ey8jWpKzL2.jpg",
+        "release_date": "1996-07-26",
+        "title": "The Adventures of Pinocchio",
+        "video": false,
+        "vote_average": 5.265,
+        "vote_count": 240
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 612816,
+        "original_language": "vi",
+        "original_title": "Ai xuôi vạn lý",
+        "overview": "In 1981, six years after the withdrawal of US troops from Vietnam, Tan, a young former Vietcong officer, goes to take the ashes of his dead comrade, Thai, to his family in a remote area. On the overcrowded train out of Ho Chi Min City, he meets Mien, a former female soldier and witness to Thai's death.",
+        "popularity": 0.1307,
+        "poster_path": "/sDVnI7AJgmBveQWJYT10iaDmfTm.jpg",
+        "release_date": "1996-01-01",
+        "title": "The Long Journey",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 27
+  },
+  "status": "matched"
+}

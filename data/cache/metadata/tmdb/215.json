@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:08.500775+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/g5gwbwR98yN1TvycqHCJZhCPa7O.jpg",
+    "genre_ids": [
+      18,
+      14
+    ],
+    "id": 2323,
+    "original_language": "en",
+    "original_title": "Field of Dreams",
+    "overview": "Ray Kinsella is an Iowa farmer who hears a mysterious voice telling him to turn his cornfield into a baseball diamond. He does, but the voice's directions don't stop -- even after the spirits of deceased ballplayers turn up to play.",
+    "popularity": 4.1248,
+    "poster_path": "/oeM7nAw6FVFICwUaXKCRkDsKjqO.jpg",
+    "release_date": "1989-04-21",
+    "title": "Field of Dreams",
+    "video": false,
+    "vote_average": 7.113,
+    "vote_count": 1638
+  },
+  "request": {
+    "query": "Field of Dreams",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g5gwbwR98yN1TvycqHCJZhCPa7O.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 2323,
+        "original_language": "en",
+        "original_title": "Field of Dreams",
+        "overview": "Ray Kinsella is an Iowa farmer who hears a mysterious voice telling him to turn his cornfield into a baseball diamond. He does, but the voice's directions don't stop -- even after the spirits of deceased ballplayers turn up to play.",
+        "popularity": 4.1248,
+        "poster_path": "/oeM7nAw6FVFICwUaXKCRkDsKjqO.jpg",
+        "release_date": "1989-04-21",
+        "title": "Field of Dreams",
+        "video": false,
+        "vote_average": 7.113,
+        "vote_count": 1638
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

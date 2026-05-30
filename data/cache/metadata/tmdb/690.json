@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:00.363771+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/athnSvS41TEHOSK2Ax0LAM0ulDp.jpg",
+    "genre_ids": [
+      12,
+      18,
+      36
+    ],
+    "id": 978,
+    "original_language": "en",
+    "original_title": "Seven Years in Tibet",
+    "overview": "Austrian mountaineer Heinrich Harrer journeys to the Himalayas without his family to head an expedition in 1939. But when World War II breaks out, the arrogant Harrer falls into Allied forces' hands as a prisoner of war. He escapes with a fellow detainee and makes his way to Lhasa, Tibet, where he meets the 14-year-old Dalai Lama, whose friendship ultimately transforms his outlook on life.",
+    "popularity": 18.1272,
+    "poster_path": "/5euQXAgJ34TdUFl1t3O6Jw2lJAs.jpg",
+    "release_date": "1997-09-12",
+    "title": "Seven Years in Tibet",
+    "video": false,
+    "vote_average": 7.16,
+    "vote_count": 3062
+  },
+  "request": {
+    "query": "Seven Years in Tibet",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/athnSvS41TEHOSK2Ax0LAM0ulDp.jpg",
+        "genre_ids": [
+          12,
+          18,
+          36
+        ],
+        "id": 978,
+        "original_language": "en",
+        "original_title": "Seven Years in Tibet",
+        "overview": "Austrian mountaineer Heinrich Harrer journeys to the Himalayas without his family to head an expedition in 1939. But when World War II breaks out, the arrogant Harrer falls into Allied forces' hands as a prisoner of war. He escapes with a fellow detainee and makes his way to Lhasa, Tibet, where he meets the 14-year-old Dalai Lama, whose friendship ultimately transforms his outlook on life.",
+        "popularity": 18.1272,
+        "poster_path": "/5euQXAgJ34TdUFl1t3O6Jw2lJAs.jpg",
+        "release_date": "1997-09-12",
+        "title": "Seven Years in Tibet",
+        "video": false,
+        "vote_average": 7.16,
+        "vote_count": 3062
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

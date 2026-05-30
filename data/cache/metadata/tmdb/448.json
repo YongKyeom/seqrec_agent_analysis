@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:38.690341+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5sfbPsenSrbH8pzVMjEd0LUu50Y.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 794,
+    "original_language": "en",
+    "original_title": "The Omen",
+    "overview": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil.",
+    "popularity": 9.2684,
+    "poster_path": "/mDcjjEu1fMNmsXi4l4D8IftlTix.jpg",
+    "release_date": "1976-06-25",
+    "title": "The Omen",
+    "video": false,
+    "vote_average": 7.409,
+    "vote_count": 2347
+  },
+  "request": {
+    "query": "The Omen",
+    "year": 1976
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5sfbPsenSrbH8pzVMjEd0LUu50Y.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 794,
+        "original_language": "en",
+        "original_title": "The Omen",
+        "overview": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil.",
+        "popularity": 9.2684,
+        "poster_path": "/mDcjjEu1fMNmsXi4l4D8IftlTix.jpg",
+        "release_date": "1976-06-25",
+        "title": "The Omen",
+        "video": false,
+        "vote_average": 7.409,
+        "vote_count": 2347
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

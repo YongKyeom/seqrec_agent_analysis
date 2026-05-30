@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:38.940251+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/MPkbcY7CXGXkyNGrqshcF0NYVp.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "id": 31000,
+    "original_language": "en",
+    "original_title": "Amos & Andrew",
+    "overview": "When Andrew Sterling, a successful black urbanite writer, buys a vacation home on a resort in New England the police mistake him for a burglar. After surrounding his home with armed men, Chief Tolliver realizes his mistake and to avoid the bad publicity offers a thief in his jail, Amos Odell a deal.",
+    "popularity": 1.7301,
+    "poster_path": "/zD2fem9pVsODpUQUgWgoEfdNZyD.jpg",
+    "release_date": "1993-03-05",
+    "title": "Amos & Andrew",
+    "video": false,
+    "vote_average": 5.452,
+    "vote_count": 170
+  },
+  "request": {
+    "query": "Amos & Andrew",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/MPkbcY7CXGXkyNGrqshcF0NYVp.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 31000,
+        "original_language": "en",
+        "original_title": "Amos & Andrew",
+        "overview": "When Andrew Sterling, a successful black urbanite writer, buys a vacation home on a resort in New England the police mistake him for a burglar. After surrounding his home with armed men, Chief Tolliver realizes his mistake and to avoid the bad publicity offers a thief in his jail, Amos Odell a deal.",
+        "popularity": 1.7301,
+        "poster_path": "/zD2fem9pVsODpUQUgWgoEfdNZyD.jpg",
+        "release_date": "1993-03-05",
+        "title": "Amos & Andrew",
+        "video": false,
+        "vote_average": 5.452,
+        "vote_count": 170
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

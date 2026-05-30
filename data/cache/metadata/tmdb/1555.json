@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:21:43.920426+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yJ4PMGCOSIi69GqIYXa4Ll7X7DP.jpg",
+    "genre_ids": [
+      16,
+      878,
+      12,
+      27
+    ],
+    "id": 18242,
+    "original_language": "en",
+    "original_title": "The Secret Adventures of Tom Thumb",
+    "overview": "A boy born the size of a small doll is kidnapped by a genetic lab and must find a way back to his father in this inventive adventure filmed using stop motion animation techniques.",
+    "popularity": 0.2206,
+    "poster_path": "/98yogK8pBvjqpQ7mtohuaBMLUJv.jpg",
+    "release_date": "1993-12-10",
+    "title": "The Secret Adventures of Tom Thumb",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 36
+  },
+  "request": {
+    "query": "The Secret Adventures of Tom Thumb",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yJ4PMGCOSIi69GqIYXa4Ll7X7DP.jpg",
+        "genre_ids": [
+          16,
+          878,
+          12,
+          27
+        ],
+        "id": 18242,
+        "original_language": "en",
+        "original_title": "The Secret Adventures of Tom Thumb",
+        "overview": "A boy born the size of a small doll is kidnapped by a genetic lab and must find a way back to his father in this inventive adventure filmed using stop motion animation techniques.",
+        "popularity": 0.2206,
+        "poster_path": "/98yogK8pBvjqpQ7mtohuaBMLUJv.jpg",
+        "release_date": "1993-12-10",
+        "title": "The Secret Adventures of Tom Thumb",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 36
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:10.732901+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Independence Day (ID4)",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878,
+          28
+        ],
+        "id": 579480,
+        "original_language": "en",
+        "original_title": "Independence Day: The ID4 Invasion",
+        "overview": "A \"mockumentary\" of the alien invasion during Independence Day. Barry Nolan hosts the programme, the first 9 minutes of which are a spoof news report of the events of the film. The middle bit is a discussion of the film by cast and crew, and at the end various scientists and politicians discuss what would happen if real aliens arrive on Earth.",
+        "popularity": 1.0219,
+        "poster_path": "/gw01HpYoNXZbhG6GBQq8yGYPxnL.jpg",
+        "release_date": "1996-06-30",
+        "title": "Independence Day: The ID4 Invasion",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kFI1oF6KVnLEbUT7yLIbKXeyvu.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 602,
+        "original_language": "en",
+        "original_title": "Independence Day",
+        "overview": "Strange phenomena surface around the globe. The skies ignite. Terror races through the world's major cities. As these extraordinary events unfold, it becomes increasingly clear that a force of incredible magnitude has arrived. Its mission: total annihilation over the Fourth of July weekend. The last hope to stop the destruction is an unlikely group of people united by fate and unimaginable circumstances.",
+        "popularity": 13.3947,
+        "poster_path": "/p0BPQGSPoSa8Ml0DAf2mB2kCU0R.jpg",
+        "release_date": "1996-06-25",
+        "title": "Independence Day",
+        "video": false,
+        "vote_average": 6.899,
+        "vote_count": 10248
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "no_match"
+}

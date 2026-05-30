@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:21:45.552366+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lKdpaG0G9kXU1wXcZm21FLiyTTQ.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751,
+      10402
+    ],
+    "id": 24662,
+    "original_language": "en",
+    "original_title": "Cats Don't Dance",
+    "overview": "An ambitious singing and dancing cat in 1939 Hollywood overcomes several obstacles to fulfill his dream of becoming a movie star.",
+    "popularity": 1.6759,
+    "poster_path": "/6CrgfB0dNUsanaMWHTv0Y6AFeNd.jpg",
+    "release_date": "1997-03-26",
+    "title": "Cats Don't Dance",
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 199
+  },
+  "request": {
+    "query": "Cats Don't Dance",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lKdpaG0G9kXU1wXcZm21FLiyTTQ.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751,
+          10402
+        ],
+        "id": 24662,
+        "original_language": "en",
+        "original_title": "Cats Don't Dance",
+        "overview": "An ambitious singing and dancing cat in 1939 Hollywood overcomes several obstacles to fulfill his dream of becoming a movie star.",
+        "popularity": 1.6759,
+        "poster_path": "/6CrgfB0dNUsanaMWHTv0Y6AFeNd.jpg",
+        "release_date": "1997-03-26",
+        "title": "Cats Don't Dance",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 199
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

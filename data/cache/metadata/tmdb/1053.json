@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:10.832506+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ic529Vlnxmp2ArVSYr5vBLoNFEK.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 9263,
+    "original_language": "en",
+    "original_title": "Now and Then",
+    "overview": "Waxing nostalgic about the bittersweet passage from childhood to puberty, four childhood girlfriends — Teeny, Chrissy, Samantha and Roberta — recall the magical summer of 1970. During their walk down memory lane, they reconcile experiences with boys, secrets, bullies and more.",
+    "popularity": 1.8049,
+    "poster_path": "/q31Ks8oAmM4Nq2CcGjyYYpdBAmh.jpg",
+    "release_date": "1995-10-20",
+    "title": "Now and Then",
+    "video": false,
+    "vote_average": 6.877,
+    "vote_count": 468
+  },
+  "request": {
+    "query": "Now and Then",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ic529Vlnxmp2ArVSYr5vBLoNFEK.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 9263,
+        "original_language": "en",
+        "original_title": "Now and Then",
+        "overview": "Waxing nostalgic about the bittersweet passage from childhood to puberty, four childhood girlfriends — Teeny, Chrissy, Samantha and Roberta — recall the magical summer of 1970. During their walk down memory lane, they reconcile experiences with boys, secrets, bullies and more.",
+        "popularity": 1.8049,
+        "poster_path": "/q31Ks8oAmM4Nq2CcGjyYYpdBAmh.jpg",
+        "release_date": "1995-10-20",
+        "title": "Now and Then",
+        "video": false,
+        "vote_average": 6.877,
+        "vote_count": 468
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

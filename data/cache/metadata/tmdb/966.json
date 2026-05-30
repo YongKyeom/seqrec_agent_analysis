@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:33.238480+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/coEqWrercSh1vwbuLGgxHD0kgWo.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 8356,
+    "original_language": "en",
+    "original_title": "An Affair to Remember",
+    "overview": "A couple falls in love and agrees to meet in six months at the Empire State Building - but will it happen?",
+    "popularity": 3.5881,
+    "poster_path": "/jwbWglYHbjqUu8M9DjTYzTOFklt.jpg",
+    "release_date": "1957-07-11",
+    "title": "An Affair to Remember",
+    "video": false,
+    "vote_average": 7.361,
+    "vote_count": 500
+  },
+  "request": {
+    "query": "An Affair to Remember",
+    "year": 1957
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/coEqWrercSh1vwbuLGgxHD0kgWo.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 8356,
+        "original_language": "en",
+        "original_title": "An Affair to Remember",
+        "overview": "A couple falls in love and agrees to meet in six months at the Empire State Building - but will it happen?",
+        "popularity": 3.5881,
+        "poster_path": "/jwbWglYHbjqUu8M9DjTYzTOFklt.jpg",
+        "release_date": "1957-07-11",
+        "title": "An Affair to Remember",
+        "video": false,
+        "vote_average": 7.361,
+        "vote_count": 500
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

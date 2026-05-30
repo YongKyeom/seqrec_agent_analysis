@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:32.977983+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9o30KaejWBVXdyt5otvbMtD5DkE.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "id": 867,
+    "original_language": "en",
+    "original_title": "Sliver",
+    "overview": "A woman moves into a Manhattan apartment, where she learns that the previous tenant's life ended under mysterious circumstances.",
+    "popularity": 2.9322,
+    "poster_path": "/g7PC2e2KqDkIfOoJx9iXJJez99d.jpg",
+    "release_date": "1993-05-21",
+    "title": "Sliver",
+    "video": false,
+    "vote_average": 5.551,
+    "vote_count": 781
+  },
+  "request": {
+    "query": "Sliver",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9o30KaejWBVXdyt5otvbMtD5DkE.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 867,
+        "original_language": "en",
+        "original_title": "Sliver",
+        "overview": "A woman moves into a Manhattan apartment, where she learns that the previous tenant's life ended under mysterious circumstances.",
+        "popularity": 2.9322,
+        "poster_path": "/g7PC2e2KqDkIfOoJx9iXJJez99d.jpg",
+        "release_date": "1993-05-21",
+        "title": "Sliver",
+        "video": false,
+        "vote_average": 5.551,
+        "vote_count": 781
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

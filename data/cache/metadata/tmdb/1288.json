@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:20:26.488122+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/r8WcJH9jVkzdYVA94UWzxHQp7JM.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 47449,
+    "original_language": "en",
+    "original_title": "Denise Calls Up",
+    "overview": "A group of friends in New York, working away at their PCs and laptops, keep in touch exclusively by phone and fax. They are all too busy to meet face to face. Gale plays matchmaker, by phone, to Jerry and Barbara who, in turn, hit it off beautifully – via phone and fax. Martin gets a telephone call from someone he's never met. It's Denise, with some extraordinary news. Tapping away at his computer all the while, he develops a sort of friendship with Denise – via phone. And so it goes as the friends, tap, tap, tapping away, share news, hopes, and dreams – via phone and fax. Finally Gale has an unfortunate encounter with a phone, Denise has some more news for Martin, and Frank plans a gala New Year's Eve party, but will he answer the door?",
+    "popularity": 3.8531,
+    "poster_path": "/ab8iYcRfEAFwzcrkYP8tJBISX1E.jpg",
+    "release_date": "1995-05-17",
+    "title": "Denise Calls Up",
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 23
+  },
+  "request": {
+    "query": "Denise Calls Up",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r8WcJH9jVkzdYVA94UWzxHQp7JM.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 47449,
+        "original_language": "en",
+        "original_title": "Denise Calls Up",
+        "overview": "A group of friends in New York, working away at their PCs and laptops, keep in touch exclusively by phone and fax. They are all too busy to meet face to face. Gale plays matchmaker, by phone, to Jerry and Barbara who, in turn, hit it off beautifully – via phone and fax. Martin gets a telephone call from someone he's never met. It's Denise, with some extraordinary news. Tapping away at his computer all the while, he develops a sort of friendship with Denise – via phone. And so it goes as the friends, tap, tap, tapping away, share news, hopes, and dreams – via phone and fax. Finally Gale has an unfortunate encounter with a phone, Denise has some more news for Martin, and Frank plans a gala New Year's Eve party, but will he answer the door?",
+        "popularity": 3.8531,
+        "poster_path": "/ab8iYcRfEAFwzcrkYP8tJBISX1E.jpg",
+        "release_date": "1995-05-17",
+        "title": "Denise Calls Up",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 23
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

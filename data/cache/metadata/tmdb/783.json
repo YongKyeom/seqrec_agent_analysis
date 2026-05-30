@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:55.673409+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/A0rgmDhySzeYibyjUzC6NjtML7f.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "id": 8986,
+    "original_language": "en",
+    "original_title": "Milk Money",
+    "overview": "Three young boys pool their money and pay V, a kindhearted prostitute, to strip for them. Afterward, she drives them home to the suburbs -- but then her car breaks down. It's just as well, though, because a mobster named Waltzer is after her, and V realizes the suburbs are the perfect place to hide. But things get a lot more complicated when V falls in love with Tom, a single father who is unaware of her real profession.",
+    "popularity": 5.1016,
+    "poster_path": "/od8SCOMLDq4iRYaHNqihQVn1SNE.jpg",
+    "release_date": "1994-08-31",
+    "title": "Milk Money",
+    "video": false,
+    "vote_average": 6.379,
+    "vote_count": 301
+  },
+  "request": {
+    "query": "Milk Money",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A0rgmDhySzeYibyjUzC6NjtML7f.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 8986,
+        "original_language": "en",
+        "original_title": "Milk Money",
+        "overview": "Three young boys pool their money and pay V, a kindhearted prostitute, to strip for them. Afterward, she drives them home to the suburbs -- but then her car breaks down. It's just as well, though, because a mobster named Waltzer is after her, and V realizes the suburbs are the perfect place to hide. But things get a lot more complicated when V falls in love with Tom, a single father who is unaware of her real profession.",
+        "popularity": 5.1016,
+        "poster_path": "/od8SCOMLDq4iRYaHNqihQVn1SNE.jpg",
+        "release_date": "1994-08-31",
+        "title": "Milk Money",
+        "video": false,
+        "vote_average": 6.379,
+        "vote_count": 301
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

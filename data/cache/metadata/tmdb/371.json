@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:50.153032+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 688,
+    "original_language": "en",
+    "original_title": "The Bridges of Madison County",
+    "overview": "Photographer Robert Kincaid wanders into the life of housewife Francesca Johnson for four days in the 1960s.",
+    "popularity": 5.1308,
+    "poster_path": "/aCBrhOQjhG397GLkEZ49zReQEKX.jpg",
+    "release_date": "1995-06-02",
+    "title": "The Bridges of Madison County",
+    "video": false,
+    "vote_average": 7.702,
+    "vote_count": 2331
+  },
+  "request": {
+    "query": "The Bridges of Madison County",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 688,
+        "original_language": "en",
+        "original_title": "The Bridges of Madison County",
+        "overview": "Photographer Robert Kincaid wanders into the life of housewife Francesca Johnson for four days in the 1960s.",
+        "popularity": 5.1308,
+        "poster_path": "/aCBrhOQjhG397GLkEZ49zReQEKX.jpg",
+        "release_date": "1995-06-02",
+        "title": "The Bridges of Madison County",
+        "video": false,
+        "vote_average": 7.702,
+        "vote_count": 2331
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

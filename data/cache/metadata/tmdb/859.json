@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T16:20:33.716437+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lLxz3D3LBhyO3q9F0eBqSjepoD4.jpg",
+    "genre_ids": [
+      27,
+      9648
+    ],
+    "id": 24913,
+    "original_language": "en",
+    "original_title": "April Fool's Day",
+    "overview": "As soon as Muffy St. John and her college friends arrive on her parents' secluded island, someone starts trimming the guest list... one murder at a time.",
+    "popularity": 1.2641,
+    "poster_path": "/zNx2tNRzRyPsBSHX1VF2c7U0UyW.jpg",
+    "release_date": "1986-03-27",
+    "title": "April Fool's Day",
+    "video": false,
+    "vote_average": 6.036,
+    "vote_count": 377
+  },
+  "request": {
+    "query": "April Fool's Day",
+    "year": 1986
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lLxz3D3LBhyO3q9F0eBqSjepoD4.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 24913,
+        "original_language": "en",
+        "original_title": "April Fool's Day",
+        "overview": "As soon as Muffy St. John and her college friends arrive on her parents' secluded island, someone starts trimming the guest list... one murder at a time.",
+        "popularity": 1.2641,
+        "poster_path": "/zNx2tNRzRyPsBSHX1VF2c7U0UyW.jpg",
+        "release_date": "1986-03-27",
+        "title": "April Fool's Day",
+        "video": false,
+        "vote_average": 6.036,
+        "vote_count": 377
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/h4sfaayNQ97lIrOlKx72oNV8Pmj.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 27886,
+        "original_language": "en",
+        "original_title": "Slaughter High",
+        "overview": "Eight different people are invited to their 10-year high school reunion at their now-closed down high school where a former student, disfigured from a prank gone wrong, is there to seek revenge.",
+        "popularity": 0.7634,
+        "poster_path": "/n6FWYMoU7Plpz4In9AtYdla5HAT.jpg",
+        "release_date": "1986-11-14",
+        "title": "Slaughter High",
+        "video": false,
+        "vote_average": 5.82,
+        "vote_count": 150
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

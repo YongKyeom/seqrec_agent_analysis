@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:20.818300+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pQqDcWx07WDzDS0mRCfQ3XgffP.jpg",
+    "genre_ids": [
+      12,
+      35,
+      10751
+    ],
+    "id": 38225,
+    "original_language": "en",
+    "original_title": "Wild America",
+    "overview": "Three brothers - Marshall, Marty and Mark dream of becoming naturalists and portraying animal life of America. One summer their dream comes true, they travel through America, filming alligators, bears and moose.",
+    "popularity": 7.4891,
+    "poster_path": "/m9VIy9qtq49EDwgYFg07ganUYg.jpg",
+    "release_date": "1997-07-02",
+    "title": "Wild America",
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 107
+  },
+  "request": {
+    "query": "Wild America",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pQqDcWx07WDzDS0mRCfQ3XgffP.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10751
+        ],
+        "id": 38225,
+        "original_language": "en",
+        "original_title": "Wild America",
+        "overview": "Three brothers - Marshall, Marty and Mark dream of becoming naturalists and portraying animal life of America. One summer their dream comes true, they travel through America, filming alligators, bears and moose.",
+        "popularity": 7.4891,
+        "poster_path": "/m9VIy9qtq49EDwgYFg07ganUYg.jpg",
+        "release_date": "1997-07-02",
+        "title": "Wild America",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 107
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

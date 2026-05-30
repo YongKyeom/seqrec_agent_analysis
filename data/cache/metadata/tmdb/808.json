@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T16:20:09.384658+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xuUDm3AGTaCxN9I8x6GxKtBlYfO.jpg",
+    "genre_ids": [
+      18,
+      28,
+      10749
+    ],
+    "id": 18133,
+    "original_language": "en",
+    "original_title": "The Program",
+    "overview": "Several players from different backgrounds try to cope with the pressures of playing football at a major university. Each deals with the pressure differently, some turn to drinking, others to drugs, and some to studying.",
+    "popularity": 1.2171,
+    "poster_path": "/4pdbutHc9SLEPmdLKtlVffiLByP.jpg",
+    "release_date": "1993-09-24",
+    "title": "The Program",
+    "video": false,
+    "vote_average": 6.399,
+    "vote_count": 104
+  },
+  "request": {
+    "query": "The Program",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xuUDm3AGTaCxN9I8x6GxKtBlYfO.jpg",
+        "genre_ids": [
+          18,
+          28,
+          10749
+        ],
+        "id": 18133,
+        "original_language": "en",
+        "original_title": "The Program",
+        "overview": "Several players from different backgrounds try to cope with the pressures of playing football at a major university. Each deals with the pressure differently, some turn to drinking, others to drugs, and some to studying.",
+        "popularity": 1.2171,
+        "poster_path": "/4pdbutHc9SLEPmdLKtlVffiLByP.jpg",
+        "release_date": "1993-09-24",
+        "title": "The Program",
+        "video": false,
+        "vote_average": 6.399,
+        "vote_count": 104
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qOpmqE0cGwj6tXt21jbXlpY0GBW.jpg",
+        "genre_ids": [
+          27,
+          28,
+          878
+        ],
+        "id": 258157,
+        "original_language": "en",
+        "original_title": "Programmed to Kill",
+        "overview": "A middle eastern female terrorist is captured by the CIA in Greece, after an attack on a marketplace. Transported back to the USA, the terrorist undergoes an operation where she is transformed into a cybernetic killing machine. Now the CIA have a secret weapon to send back to the Middle East, but how long can they control her?",
+        "popularity": 1.8494,
+        "poster_path": "/wjqgwl9PktkzQPTPNKdHafsoVTg.jpg",
+        "release_date": "1987-04-05",
+        "title": "Programmed to Kill",
+        "video": false,
+        "vote_average": 3.4,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

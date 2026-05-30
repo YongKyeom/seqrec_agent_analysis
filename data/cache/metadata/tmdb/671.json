@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:49.588426+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hrED8MSOn4xJP9Cpk7WomUcFKGI.jpg",
+    "genre_ids": [
+      27,
+      878
+    ],
+    "id": 229,
+    "original_language": "en",
+    "original_title": "Bride of Frankenstein",
+    "overview": "Dr. Frankenstein and his monster both turn out to be alive after being attacked by an angry mob. The now-chastened scientist attempts to escape his past, but a former mentor forces him to assist with the creation of a new creature.",
+    "popularity": 4.5712,
+    "poster_path": "/5241zUwe7rC17MNc2QpCBKKdp1N.jpg",
+    "release_date": "1935-04-20",
+    "title": "Bride of Frankenstein",
+    "video": false,
+    "vote_average": 7.514,
+    "vote_count": 1082
+  },
+  "request": {
+    "query": "Bride of Frankenstein",
+    "year": 1935
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hrED8MSOn4xJP9Cpk7WomUcFKGI.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 229,
+        "original_language": "en",
+        "original_title": "Bride of Frankenstein",
+        "overview": "Dr. Frankenstein and his monster both turn out to be alive after being attacked by an angry mob. The now-chastened scientist attempts to escape his past, but a former mentor forces him to assist with the creation of a new creature.",
+        "popularity": 4.5712,
+        "poster_path": "/5241zUwe7rC17MNc2QpCBKKdp1N.jpg",
+        "release_date": "1935-04-20",
+        "title": "Bride of Frankenstein",
+        "video": false,
+        "vote_average": 7.514,
+        "vote_count": 1082
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

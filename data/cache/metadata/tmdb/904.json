@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:58.992336+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nfj0CWrBw6lRjPb1yUSqxGjgudt.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "id": 27103,
+    "original_language": "fr",
+    "original_title": "Ma vie en rose",
+    "overview": "Ludovic is waiting for a miracle. With six-year-old certainty, she believes she was meant to be a little girl -- and that the mistake will soon be corrected. But where she expects the miraculous, Ludo finds only rejection, isolation, and guilt -- as the intense reactions of family, friends, and neighbors strip away every innocent lace and bauble.",
+    "popularity": 2.0005,
+    "poster_path": "/4SwZaSDy1DR80QXKdvp6iSTawK2.jpg",
+    "release_date": "1997-05-28",
+    "title": "My Life in Pink",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 106
+  },
+  "request": {
+    "query": "Ma vie en rose (My Life in Pink)",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nfj0CWrBw6lRjPb1yUSqxGjgudt.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 27103,
+        "original_language": "fr",
+        "original_title": "Ma vie en rose",
+        "overview": "Ludovic is waiting for a miracle. With six-year-old certainty, she believes she was meant to be a little girl -- and that the mistake will soon be corrected. But where she expects the miraculous, Ludo finds only rejection, isolation, and guilt -- as the intense reactions of family, friends, and neighbors strip away every innocent lace and bauble.",
+        "popularity": 2.0005,
+        "poster_path": "/4SwZaSDy1DR80QXKdvp6iSTawK2.jpg",
+        "release_date": "1997-05-28",
+        "title": "My Life in Pink",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 106
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

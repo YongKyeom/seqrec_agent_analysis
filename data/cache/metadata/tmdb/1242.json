@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:20:00.135223+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Old Lady Who Walked in the Sea, The (Vieille qui marchait dans la mer, La)",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2vGTqhWKhJwyXJc7uSrxYjO3taB.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 78285,
+        "original_language": "fr",
+        "original_title": "La Vieille qui marchait dans la mer",
+        "overview": "A con artist couple takes a young, handsome petty thief under their wing, but jealousies flare when the woman develops an interest in him.",
+        "popularity": 0.3154,
+        "poster_path": "/1neWsF03Ret9dSjF0wsKF7mZpKn.jpg",
+        "release_date": "1991-09-18",
+        "title": "The Old Lady Who Walked in the Sea",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 23
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:21:04.287246+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5EkowLSlfQT50KbeHzhvbdyaIoI.jpg",
+    "genre_ids": [
+      28,
+      80,
+      18,
+      53
+    ],
+    "id": 8838,
+    "original_language": "en",
+    "original_title": "Mercury Rising",
+    "overview": "Renegade FBI agent Art Jeffries protects a nine-year-old autistic boy who has cracked the government's new \"unbreakable\" code.",
+    "popularity": 10.5055,
+    "poster_path": "/60AAso6I2TzQCy2SjqtzPni8csA.jpg",
+    "release_date": "1998-04-03",
+    "title": "Mercury Rising",
+    "video": false,
+    "vote_average": 6.289,
+    "vote_count": 1629
+  },
+  "request": {
+    "query": "Mercury Rising",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5EkowLSlfQT50KbeHzhvbdyaIoI.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 8838,
+        "original_language": "en",
+        "original_title": "Mercury Rising",
+        "overview": "Renegade FBI agent Art Jeffries protects a nine-year-old autistic boy who has cracked the government's new \"unbreakable\" code.",
+        "popularity": 10.5055,
+        "poster_path": "/60AAso6I2TzQCy2SjqtzPni8csA.jpg",
+        "release_date": "1998-04-03",
+        "title": "Mercury Rising",
+        "video": false,
+        "vote_average": 6.289,
+        "vote_count": 1629
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,105 @@
+{
+  "fetched_at": "2026-03-10T14:21:32.107504+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6xK19gQx5H1QjcLZZ197SRJKC3Q.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 46986,
+    "original_language": "en",
+    "original_title": "Flirt",
+    "overview": "The same situation is played out in different cities (New York, Berlin and Tokyo). A lover has to choose whether to commit to a partner who is returning home. In each case there are other people involved, an ex-partner and someone else in a \"permanent\" relationship, what do they choose to do?",
+    "popularity": 0.7769,
+    "poster_path": "/6DGq5lReLwfrfaeidNeHpYtAZ9Q.jpg",
+    "release_date": "1995-09-14",
+    "title": "Flirt",
+    "video": false,
+    "vote_average": 6.056,
+    "vote_count": 27
+  },
+  "request": {
+    "query": "Flirt",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6xK19gQx5H1QjcLZZ197SRJKC3Q.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 46986,
+        "original_language": "en",
+        "original_title": "Flirt",
+        "overview": "The same situation is played out in different cities (New York, Berlin and Tokyo). A lover has to choose whether to commit to a partner who is returning home. In each case there are other people involved, an ex-partner and someone else in a \"permanent\" relationship, what do they choose to do?",
+        "popularity": 0.7769,
+        "poster_path": "/6DGq5lReLwfrfaeidNeHpYtAZ9Q.jpg",
+        "release_date": "1995-09-14",
+        "title": "Flirt",
+        "video": false,
+        "vote_average": 6.056,
+        "vote_count": 27
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 941607,
+        "original_language": "ko",
+        "original_title": "젖소부인 바람났네2",
+        "overview": "",
+        "popularity": 0.0541,
+        "poster_path": "/vZvTgV6mvzMk8SySq9p0nxbcemd.jpg",
+        "release_date": "1995-01-01",
+        "title": "Cow Wife Flirt 2",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x5nQR992nfbroPdvjCSG3OO8puL.jpg",
+        "genre_ids": [
+          10749
+        ],
+        "id": 335145,
+        "original_language": "en",
+        "original_title": "Let It Be Me",
+        "overview": "Right after getting engaged, a man starts taking dance lessons.",
+        "popularity": 0.7997,
+        "poster_path": "/1qtbNeTKp97YqZpoiaAQm3BOcLI.jpg",
+        "release_date": "1995-11-17",
+        "title": "Let It Be Me",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8PdAVZrTRRWKEHsMOGjftB7xVo5.jpg",
+        "genre_ids": [
+          53
+        ],
+        "id": 74575,
+        "original_language": "en",
+        "original_title": "Bodily Harm",
+        "overview": "Homicide cop Rita Cates takes a murder case where the victim is a Las Vegas stripper. The investigation immediately takes a perverse turn when she discovers the prime suspect: a psychotic ex-cop with whom she once had a torrid affair. That initial affair drove Cates' husband to suicide, but it doesn't stop her from picking up where she left off. In the heat of passion, she jeopardizes the case, her career and her life.",
+        "popularity": 0.6978,
+        "poster_path": "/y3oj2KSeMv6xiP39lOVDxmNN7nV.jpg",
+        "release_date": "1995-04-21",
+        "title": "Bodily Harm",
+        "video": false,
+        "vote_average": 3.375,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

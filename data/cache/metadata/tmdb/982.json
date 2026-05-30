@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:42.329018+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ksFqZgH0bt9VQxRgAJ66dzYxdD9.jpg",
+    "genre_ids": [
+      28,
+      53,
+      80
+    ],
+    "id": 10861,
+    "original_language": "en",
+    "original_title": "Maximum Risk",
+    "overview": "Alain Moreau's investigation into the death of his identical twin brother leads him from the beauty of the south of France to the mean streets of New York City and into the arms of his brother's beautiful girlfriend. Pursued by ruthless Russian mobsters and renegade FBI agents, the duo race against time to solve his brother's murder and expose an international conspiracy.",
+    "popularity": 10.4288,
+    "poster_path": "/18HVWwyLihWJPzGpSVl3omRRMyL.jpg",
+    "release_date": "1996-09-13",
+    "title": "Maximum Risk",
+    "video": false,
+    "vote_average": 5.791,
+    "vote_count": 550
+  },
+  "request": {
+    "query": "Maximum Risk",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ksFqZgH0bt9VQxRgAJ66dzYxdD9.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 10861,
+        "original_language": "en",
+        "original_title": "Maximum Risk",
+        "overview": "Alain Moreau's investigation into the death of his identical twin brother leads him from the beauty of the south of France to the mean streets of New York City and into the arms of his brother's beautiful girlfriend. Pursued by ruthless Russian mobsters and renegade FBI agents, the duo race against time to solve his brother's murder and expose an international conspiracy.",
+        "popularity": 10.4288,
+        "poster_path": "/18HVWwyLihWJPzGpSVl3omRRMyL.jpg",
+        "release_date": "1996-09-13",
+        "title": "Maximum Risk",
+        "video": false,
+        "vote_average": 5.791,
+        "vote_count": 550
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

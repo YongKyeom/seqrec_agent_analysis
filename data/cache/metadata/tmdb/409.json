@@ -1,0 +1,399 @@
+{
+  "fetched_at": "2026-03-10T14:25:14.361596+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/v9wC8Rf3RHYQ6yKO4yQAlQLHSA6.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      18
+    ],
+    "id": 7095,
+    "original_language": "en",
+    "original_title": "Jack",
+    "overview": "Born with a rare condition that makes him age four times faster than normal, ten-year-old Jack Powell looks like a forty-year-old man. After years of homeschooling, he enters public school for the first time, eager to make friends and live like any other kid—only to discover that growing up too fast means learning some of life’s hardest lessons early.",
+    "popularity": 2.9707,
+    "poster_path": "/9W6UI8UQ4YdLCAaPFd0lcKJ1tX4.jpg",
+    "release_date": "1996-08-09",
+    "title": "Jack",
+    "video": false,
+    "vote_average": 6.287,
+    "vote_count": 1346
+  },
+  "request": {
+    "query": "Jack",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v9wC8Rf3RHYQ6yKO4yQAlQLHSA6.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          18
+        ],
+        "id": 7095,
+        "original_language": "en",
+        "original_title": "Jack",
+        "overview": "Born with a rare condition that makes him age four times faster than normal, ten-year-old Jack Powell looks like a forty-year-old man. After years of homeschooling, he enters public school for the first time, eager to make friends and live like any other kid—only to discover that growing up too fast means learning some of life’s hardest lessons early.",
+        "popularity": 2.9707,
+        "poster_path": "/9W6UI8UQ4YdLCAaPFd0lcKJ1tX4.jpg",
+        "release_date": "1996-08-09",
+        "title": "Jack",
+        "video": false,
+        "vote_average": 6.287,
+        "vote_count": 1346
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 600,
+        "original_language": "en",
+        "original_title": "Full Metal Jacket",
+        "overview": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+        "popularity": 9.9391,
+        "poster_path": "/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+        "release_date": "1987-06-26",
+        "title": "Full Metal Jacket",
+        "video": false,
+        "vote_average": 8.12,
+        "vote_count": 11278
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5SBZ9xzrgdNLv9a28Vkd5EFqGLC.jpg",
+        "genre_ids": [
+          16,
+          18,
+          53,
+          9648
+        ],
+        "id": 27213,
+        "original_language": "ja",
+        "original_title": "ブラック・ジャック",
+        "overview": "Black Jack is a master surgeon who possesses impeccable skills, enabling him to perform operations that are impossible for even the finest surgeons. He now is faced with his most difficult task to date and must challenge the limits of medical science...before it's too late!",
+        "popularity": 4.3845,
+        "poster_path": "/6iceZCYdSExrLuUotkU9XJUWiU5.jpg",
+        "release_date": "1996-11-29",
+        "title": "Black Jack: The Movie",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 44
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yxVI7Zr4roGgkTTpsjWp9Ciabuc.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 295625,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory Tour Live in Brunei",
+        "overview": "The HIStory World Tour was the third and final worldwide solo concert tour by American artist Michael Jackson, covering Europe, Africa, Asia, Oceania and North America. The tour included a total of 82 concerts and was attended by approximately 4.5 million fans, beating his previous Bad World Tour with 4.4 million. The HIStory World Tour spanned the globe with stops in 58 cities, 35 countries on 5 continents. Unlike the Bad and Dangerous World Tours, the History World Tour has never been released on DVD, despite many fans requesting it. However, there have been several full concerts leaked on the internet.",
+        "popularity": 0.3086,
+        "poster_path": "/a36j2teps3wRMaGpc2dO1JzBoiN.jpg",
+        "release_date": "1996-12-31",
+        "title": "Michael Jackson: HIStory World Tour - Live in Brunei",
+        "video": false,
+        "vote_average": 8.4,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1123344,
+        "original_language": "cn",
+        "original_title": "天下无敌",
+        "overview": "The setting is Hong Kong and the hero of the film is Jackie Chan. This documentary chronicles the life and entertainment career of the star of Hong Kong action films. Archival photographs and the personal recollections of family and friends paint a portrait of the private life of the film star. Clips from movies, such as Top Fighter and Rush Hour, as well as the television series Jackie Chan's Adventures show the martial artist's prowess and skill. Interviews with Chanand his colleagues give viewers an inside look at how some of the stunts are set up and carried out, as they put the action in action films.",
+        "popularity": 0.3481,
+        "poster_path": "/pZ1C7QIspPCYD66ixkKi8hbO9m7.jpg",
+        "release_date": "1996-06-25",
+        "title": "The Invincible Fighter: The Jackie Chan Story",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 975712,
+        "original_language": "ja",
+        "original_title": "ブラック・ジャック",
+        "overview": "Tatsumi, a young doctor who works at Teito University Hospital, will be witnessing the operation of Black Jack, who does not have a doctor's license. Osamu Tezuka's comic of the same name was made into a series with an original video.",
+        "popularity": 2.2563,
+        "poster_path": "/kojAqeaMQ3NxCC5jA00c8jpYUen.jpg",
+        "release_date": "1996-04-25",
+        "title": "Black Jack",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 975733,
+        "original_language": "ja",
+        "original_title": "ブラック・ジャック３　ふたりの黒い医者",
+        "overview": "Blackjack's surgery was to save Dr. Summit, a surgeon infected with a mysterious infectious disease. However, there appears Dr. Kiriko, who demands extraordinary money like Black Jack, but undertakes euthanasia instead of treatment.",
+        "popularity": 2.6326,
+        "poster_path": "/qTvufxTkRostn1GcOHvvoY2gmjl.jpg",
+        "release_date": "1996-06-25",
+        "title": "Black Jack 3: Black Mirror Image",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 975720,
+        "original_language": "ja",
+        "original_title": "ブラック・ジャック２　ピノコ愛してる",
+        "overview": "A difficult request brought to the unlicensed genius surgeon Black Jack. It was supposed to be born as twins, but it was an operation to separate what had been taken into another body. The second in a series depicting the episode of the birth of Pinoko.",
+        "popularity": 3.3229,
+        "poster_path": "/s5k4p1MN9rPM9AtEOQ067rjxSdI.jpg",
+        "release_date": "1996-05-25",
+        "title": "Black Jack 2: Pinoko I Love You",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pAHWyuP7UKDRaEr08hgUzery9cH.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 423726,
+        "original_language": "en",
+        "original_title": "마이클 잭슨 내한공연",
+        "overview": "Olympic Stadium - Seoul, South Korea 11/10/1996 HIStory World Tour was Michael Jackson's third solo concert tour worldwide, spanning Europe, Africa, Asia, Oceania and Hawaii that began on September 7, 1996 in Prague, Czech Republic and ended on October 15, 1997 at Kings Park Stadium, Durban. The tour, which grossed a total of $163.5 million, included a total of 82 concerts attended by 4.5 million fans. This would be the singer's last tour. During the performance of Earth Song, Jackson, (who was hanging from a crane) was interfered with by a Korean fan who climbed the crane just to meet Jackson. Michael stayed with the man because there was a risk of falling. The man was taken away by security after the crane was lowered. This concert was released commercially on VHS in Korea. Before the release of the 1992 Dangerous Tour in Bucharest, this concert was the only commercially released concert.",
+        "popularity": 0.3615,
+        "poster_path": "/nprHLDVMAxxMxeZ4w1ccPuXlC7l.jpg",
+        "release_date": "1996-10-11",
+        "title": "Michael Jackson: HIStory World Tour - Live in Seoul",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 1162010,
+        "original_language": "xx",
+        "original_title": "Jackpot",
+        "overview": "A beachcomber walks a beach with a metal detector. After some minor finds, he detects something big. Has he hit the jackpot?",
+        "popularity": 0.0962,
+        "poster_path": null,
+        "release_date": "1996-01-01",
+        "title": "Jackpot",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 468299,
+        "original_language": "en",
+        "original_title": "Jackie Chan - From Stuntman to Superstar",
+        "overview": "Jackie Chan - From Stuntman to Superstar is a documentary on Jackie Chan.",
+        "popularity": 4.5812,
+        "poster_path": "/iVRYqQeud5Qonn2CPFMkqkGBEPS.jpg",
+        "release_date": "1996-08-30",
+        "title": "Jackie Chan - From Stuntman to Superstar",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1gcuV5IYlHyFKHx0DWxDCLd5Xle.jpg",
+        "genre_ids": [
+          18,
+          53,
+          10770
+        ],
+        "id": 103634,
+        "original_language": "en",
+        "original_title": "Jack Reed: Death and Vengeance",
+        "overview": "Jack Reed is investigating a mass murder that occurred in a cemetery in broad daylight. Most individuals at the cemetery and the victims are Russian immigrants and they either fear or don't trust the police, because they have complaining about other problems to the police but they don't care or think it warrants investigating. Reed still investigates and it leads to a devious Russian who has turned some young Russians into his private army. Reed's friend, Charles Silvera, also has a problem. The son of an old friend and mayoral candidate, Gordon Thomas, has been arrested for killing someone while driving under the influence. Some of the people on Thomas' staff are afraid that this might jeopardize Thomas' bid for mayor, so they are pressuring Silvera to make it go away but Silvera relents so they threaten him to.",
+        "popularity": 6.4814,
+        "poster_path": "/lSUrL1aFnoysWYFSB54wYRKHukS.jpg",
+        "release_date": "1996-11-17",
+        "title": "Jack Reed: Death and Vengeance",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          18,
+          10770
+        ],
+        "id": 760908,
+        "original_language": "en",
+        "original_title": "Jack Reed: A Killer Among Us",
+        "overview": "Jack Reed is sent to investigate a strange drive-by shooting which doesn't resemble a gang M.O..",
+        "popularity": 0.6068,
+        "poster_path": "/mJ7PgI5LjgIoGNMlMaG4yz0jfSi.jpg",
+        "release_date": "1996-01-07",
+        "title": "Jack Reed: A Killer Among Us",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zOdcys6mGRANhzbJ4Eh7roFveMd.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 401331,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Auckland 1996",
+        "overview": "Television Broadcast of Michael Jackson's HIStory Tour Live at the Ericsson Stadium, Auckland, New Zealand 1996",
+        "popularity": 0.5276,
+        "poster_path": "/dH9C59NQzSRgIEzN9QzYArFE9T4.jpg",
+        "release_date": "1996-11-11",
+        "title": "Michael Jackson: HIStory World Tour - Live in Auckland 1996",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9YpgeN3IgSvHmvo0zZaFt2eT8Ny.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 56332,
+        "original_language": "it",
+        "original_title": "Jack Frusciante è uscito dal gruppo",
+        "overview": "Alex, a high-school boy fond of rock and punk music, falls in love with Adelaide, who shares his feelings but doesn't want to get too involved because she will soon leave for studying in America. Alex gets relief in music and his friend Martino who leads what looks to him as a more complete life.",
+        "popularity": 2.2751,
+        "poster_path": "/h3grYuiU0dqoJ8pjqx64APXoUS3.jpg",
+        "release_date": "1996-04-02",
+        "title": "Jack Frusciante è uscito dal gruppo",
+        "video": false,
+        "vote_average": 5.835,
+        "vote_count": 100
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 1336658,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Manila",
+        "overview": "Michael Jackson holds a concert in Manila, Philippines on 8 December 1996 during the HIStory World Tour. The concert was attended by 55,000 people and broadcast by the local TV channels.",
+        "popularity": 0.3989,
+        "poster_path": "/eO9OQwnOkpTvOQtmaSpcpIZ7La7.jpg",
+        "release_date": "1996-12-08",
+        "title": "Michael Jackson: HIStory World Tour - Live in Manila",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 631802,
+        "original_language": "en",
+        "original_title": "Jack Lemmon: America's Everyman",
+        "overview": "Jack Lemmon made over 60 films and received numerous awards, including eight Academy Award Nominations and two Oscars. Later in life, his achievement was enriched by new challenges in which he exposed the vulnerability and emotion of the later years as few had dared. He reveled in his ongoing screen partnerships with directors like Billy Wilder and stars like Walter Matthau. Narrated on-camera by Jack Lemmon, this documentary includes interviews with Lemmon's son, the actor Chris Lemmon. Also appearing are such legends as Jack's life-long friend, the writer and director Billy Wilder, writer-director Garson Kanin, drama teacher Uta Hagen and actor Gregory Peck.",
+        "popularity": 2.1203,
+        "poster_path": "/fPyjoVFurWrgfJp04N6O6G0NjQH.jpg",
+        "release_date": "1996-11-25",
+        "title": "Jack Lemmon: America's Everyman",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vbb4bsUfUJR1tQ599sjhgFlnwR1.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 155559,
+        "original_language": "en",
+        "original_title": "Michael Jackson: Live in Brunei Royal Concert 1996",
+        "overview": "Prior to the HISTory World Tour, Jackson performed a free concert at the Jerudong Park Amphitheatre in Bandar Seri Begawan, Brunei on 16 July 1996, attended by 60,000 throughout the park. The concert was in celebration of the fiftieth birthday of Hassanal Bolkiah, the Sultan of Brunei and was attended by the Brunei royal family.  Much of the concert resembled Jackson's Dangerous World Tour, including his outfit, stage, and the setlist, keeping the details of the upcoming HIStory Tour a close secret. This concert was not part of the Dangerous World Tour nor the History World Tour. The concert also marked the debut live performance of \"You Are Not Alone\" and \"Earth Song\" as well as the last performances of \"Jam\", \"Human Nature\", \"I Just Can't Stop Loving You\" and \"She's Out of My Life\" at a Jackson concert. This concert was also among the last performances of \"Billie Jean\" and \"Beat It\" being sung fully live; most subsequent performances have been partially lip-synched.",
+        "popularity": 0.3328,
+        "poster_path": "/wh0EWNj12AecV2zHOZj2Rf8wY36.jpg",
+        "release_date": "1996-07-16",
+        "title": "Michael Jackson: Live in Brunei Royal Concert 1996",
+        "video": false,
+        "vote_average": 7.9,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 200705,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live at Jerudong Park Garden",
+        "overview": "01. Jam  02. Wanna Be Startin Something  03. Human Nature  04. Smooth Criminal  05. I Just Cant Sot Loving You  06. Shes Out Of My Life  07. I Want You Back / The Love You  08. Ill Be There  09. Thriller  10. Billie Jean  11. The Way You Make Me Feel  12. Beat It  13. You Are Not Alone  14. Dangerous  15. Black Or White  16. Man In the mirror  17. Earth Song",
+        "popularity": 0.1636,
+        "poster_path": "/enxVOTsKoRm7tbcexNcQKbDX8IF.jpg",
+        "release_date": "1996-01-01",
+        "title": "Michael Jackson: HIStory World Tour - Live at Jerudong Park Garden",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 327446,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Sydney",
+        "overview": "Michael Jackson makes a stop in Australia during his HIStory World Tour to perform in Syndey on 14 and 16 November 1996. The concerts were attended by 86,000 people.",
+        "popularity": 0.2466,
+        "poster_path": "/y5PAsYPRpfkyx7ISfTwJRgFRaiF.jpg",
+        "release_date": "1996-11-16",
+        "title": "Michael Jackson: HIStory World Tour - Live in Sydney",
+        "video": true,
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 40
+  },
+  "status": "matched"
+}

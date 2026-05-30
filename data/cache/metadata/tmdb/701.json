@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:19:06.787217+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aIDwNw6aGjwAkqNlUlUirCftaNx.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 41647,
+    "original_language": "de",
+    "original_title": "Die Macht der Bilder: Leni Riefenstahl",
+    "overview": "This documentary recounts the life and work of one of most famous, and yet reviled, German film directors in history, Leni Riefenstahl. The film recounts the rise of her career from a dancer, to a movie actor to the most important film director in Nazi Germany who directed such famous propaganda films as Triumph of the Will and Olympiad. The film also explores her later activities after Nazi Germany's defeat in 1945 and her disgrace for being so associated with it which includes her amazingly active life over the age of 90.",
+    "popularity": 0.602,
+    "poster_path": "/pZnBH4ZJnHcVFgeuK81w2tcHvRD.jpg",
+    "release_date": "1993-09-11",
+    "title": "The Wonderful Horrible Life of Leni Riefenstahl",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 32
+  },
+  "request": {
+    "query": "The Wonderful, Horrible Life of Leni Riefenstahl",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aIDwNw6aGjwAkqNlUlUirCftaNx.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 41647,
+        "original_language": "de",
+        "original_title": "Die Macht der Bilder: Leni Riefenstahl",
+        "overview": "This documentary recounts the life and work of one of most famous, and yet reviled, German film directors in history, Leni Riefenstahl. The film recounts the rise of her career from a dancer, to a movie actor to the most important film director in Nazi Germany who directed such famous propaganda films as Triumph of the Will and Olympiad. The film also explores her later activities after Nazi Germany's defeat in 1945 and her disgrace for being so associated with it which includes her amazingly active life over the age of 90.",
+        "popularity": 0.602,
+        "poster_path": "/pZnBH4ZJnHcVFgeuK81w2tcHvRD.jpg",
+        "release_date": "1993-09-11",
+        "title": "The Wonderful Horrible Life of Leni Riefenstahl",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 32
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,92 @@
+{
+  "fetched_at": "2026-03-10T16:20:24.535336+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mzFjAVLdZAD6UDT5BMRItHL5IVf.jpg",
+    "genre_ids": [
+      12,
+      878
+    ],
+    "id": 329,
+    "original_language": "en",
+    "original_title": "Jurassic Park",
+    "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
+    "popularity": 10.2132,
+    "poster_path": "/maFjKnJ62hDQ9E66dKqDZgbUy0H.jpg",
+    "release_date": "1993-06-11",
+    "title": "Jurassic Park",
+    "video": false,
+    "vote_average": 7.966,
+    "vote_count": 17602
+  },
+  "request": {
+    "query": "Jurassic Park",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mzFjAVLdZAD6UDT5BMRItHL5IVf.jpg",
+        "genre_ids": [
+          12,
+          878
+        ],
+        "id": 329,
+        "original_language": "en",
+        "original_title": "Jurassic Park",
+        "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
+        "popularity": 10.2132,
+        "poster_path": "/maFjKnJ62hDQ9E66dKqDZgbUy0H.jpg",
+        "release_date": "1993-06-11",
+        "title": "Jurassic Park",
+        "video": false,
+        "vote_average": 7.966,
+        "vote_count": 17602
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yftxycsUOH7Qy3cmFcjL6iiUyA3.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 331984,
+        "original_language": "en",
+        "original_title": "The Real Jurassic Park",
+        "overview": "Could scientists recreate Hollywood's Jurassic Park using 100-million-year-old dinosaur DNA? Director Steven Spielberg, author Michael Crichton, actor Jeff Goldblum, and a host of scientific experts answer this compelling question in the award-winning Nova documentary, The Real Jurassic Park. Behind-the-scenes clips, interviews, and demonstrations with leading paleontologists investigate the viability of reviving the extinct species. All phases of logistics are addressed, including extracting prehistoric insect DNA, creating embryos for placement in host eggs, and more. The scientific analysis of the process leads to the examination of the ethics of recreating a vanished life form.",
+        "popularity": 0.7189,
+        "poster_path": "/vdH1Gk5V5R9cXILsoLmYol6OYLW.jpg",
+        "release_date": "1993-11-09",
+        "title": "The Real Jurassic Park",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qmvT44mdN8gcTuZZYxoKSghvmyI.jpg",
+        "genre_ids": [
+          10751,
+          18,
+          14,
+          35
+        ],
+        "id": 79500,
+        "original_language": "en",
+        "original_title": "Prehysteria!",
+        "overview": "A young boy and his family embark on a series of adventures when the boy finds some mysterious eggs which hatch to reveal a brood of baby dinosaurs.",
+        "popularity": 2.6645,
+        "poster_path": "/uZ70Mx9Psd0ciVJvTnuQxqNy4bZ.jpg",
+        "release_date": "1993-06-30",
+        "title": "Prehysteria!",
+        "video": false,
+        "vote_average": 4.845,
+        "vote_count": 55
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

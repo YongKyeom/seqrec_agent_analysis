@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:54.602308+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vuglA60RqvpHK9rIcG8sXaiWw1L.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "id": 11104,
+    "original_language": "cn",
+    "original_title": "重慶森林",
+    "overview": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.",
+    "popularity": 10.7998,
+    "poster_path": "/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg",
+    "release_date": "1994-07-14",
+    "title": "Chungking Express",
+    "video": false,
+    "vote_average": 7.964,
+    "vote_count": 2130
+  },
+  "request": {
+    "query": "Chungking Express",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vuglA60RqvpHK9rIcG8sXaiWw1L.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 11104,
+        "original_language": "cn",
+        "original_title": "重慶森林",
+        "overview": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.",
+        "popularity": 10.7998,
+        "poster_path": "/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg",
+        "release_date": "1994-07-14",
+        "title": "Chungking Express",
+        "video": false,
+        "vote_average": 7.964,
+        "vote_count": 2130
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

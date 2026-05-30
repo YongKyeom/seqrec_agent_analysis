@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:49.155461+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/78fqm4OGHe4a1Sl1WhX12pV8Ocr.jpg",
+    "genre_ids": [
+      14,
+      35,
+      10749
+    ],
+    "id": 8067,
+    "original_language": "en",
+    "original_title": "A Life Less Ordinary",
+    "overview": "A couple of angels, O'Reilly and Jackson, are sent to Earth to make sure that their next supervised love-connection succeeds. They follow Celine, a spoiled rich girl who has just accidentally shot a suitor and, due to a misunderstanding, is kidnapped by janitor Robert. Although Celine quickly frees herself, she stays with Robert for thrills. O'Reilly and Jackson pursue, hoping to unite the prospective lovers.",
+    "popularity": 11.3036,
+    "poster_path": "/tk7WNEwLZepFU2yPIIkRuQOO0Q9.jpg",
+    "release_date": "1997-10-24",
+    "title": "A Life Less Ordinary",
+    "video": false,
+    "vote_average": 6.127,
+    "vote_count": 486
+  },
+  "request": {
+    "query": "A Life Less Ordinary",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/78fqm4OGHe4a1Sl1WhX12pV8Ocr.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10749
+        ],
+        "id": 8067,
+        "original_language": "en",
+        "original_title": "A Life Less Ordinary",
+        "overview": "A couple of angels, O'Reilly and Jackson, are sent to Earth to make sure that their next supervised love-connection succeeds. They follow Celine, a spoiled rich girl who has just accidentally shot a suitor and, due to a misunderstanding, is kidnapped by janitor Robert. Although Celine quickly frees herself, she stays with Robert for thrills. O'Reilly and Jackson pursue, hoping to unite the prospective lovers.",
+        "popularity": 11.3036,
+        "poster_path": "/tk7WNEwLZepFU2yPIIkRuQOO0Q9.jpg",
+        "release_date": "1997-10-24",
+        "title": "A Life Less Ordinary",
+        "video": false,
+        "vote_average": 6.127,
+        "vote_count": 486
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

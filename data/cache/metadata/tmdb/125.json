@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:36.677954+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/15JUzyooElSbMXXYl2gnHX62A7X.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      14
+    ],
+    "id": 9294,
+    "original_language": "en",
+    "original_title": "Phenomenon",
+    "overview": "An ordinary man sees a bright light descend from the sky, and discovers he now has super-intelligence and telekinesis.",
+    "popularity": 14.2781,
+    "poster_path": "/p4CGc4HxuMCDoYC3yVsdAMQDzGo.jpg",
+    "release_date": "1996-07-05",
+    "title": "Phenomenon",
+    "video": false,
+    "vote_average": 6.468,
+    "vote_count": 1305
+  },
+  "request": {
+    "query": "Phenomenon",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/15JUzyooElSbMXXYl2gnHX62A7X.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          14
+        ],
+        "id": 9294,
+        "original_language": "en",
+        "original_title": "Phenomenon",
+        "overview": "An ordinary man sees a bright light descend from the sky, and discovers he now has super-intelligence and telekinesis.",
+        "popularity": 14.2781,
+        "poster_path": "/p4CGc4HxuMCDoYC3yVsdAMQDzGo.jpg",
+        "release_date": "1996-07-05",
+        "title": "Phenomenon",
+        "video": false,
+        "vote_average": 6.468,
+        "vote_count": 1305
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

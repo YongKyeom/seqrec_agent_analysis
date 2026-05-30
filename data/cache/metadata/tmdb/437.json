@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:32.791337+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/koavYIvxzxEh8S6cp5y01SvDzsX.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 41671,
+    "original_language": "en",
+    "original_title": "Amityville 1992: It's About Time",
+    "overview": "A hot-shot architect returns home from his latest business trip with a surprise: an ornate old clock rescued out of a soon-to-be-demolished mansion in Amityville, New York, that brings about a seemingly unstoppable demonic force.",
+    "popularity": 0.6775,
+    "poster_path": "/rpNTpxVQu6YnLm8GvpvGyAGMg5g.jpg",
+    "release_date": "1992-07-16",
+    "title": "Amityville 1992: It's About Time",
+    "video": false,
+    "vote_average": 4.734,
+    "vote_count": 141
+  },
+  "request": {
+    "query": "Amityville 1992: It's About Time",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/koavYIvxzxEh8S6cp5y01SvDzsX.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 41671,
+        "original_language": "en",
+        "original_title": "Amityville 1992: It's About Time",
+        "overview": "A hot-shot architect returns home from his latest business trip with a surprise: an ornate old clock rescued out of a soon-to-be-demolished mansion in Amityville, New York, that brings about a seemingly unstoppable demonic force.",
+        "popularity": 0.6775,
+        "poster_path": "/rpNTpxVQu6YnLm8GvpvGyAGMg5g.jpg",
+        "release_date": "1992-07-16",
+        "title": "Amityville 1992: It's About Time",
+        "video": false,
+        "vote_average": 4.734,
+        "vote_count": 141
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

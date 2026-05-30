@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:18:15.788207+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/96cNUk1Uj8fQcmbOTnpBauUdqzC.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 13562,
+    "original_language": "en",
+    "original_title": "My Man Godfrey",
+    "overview": "Fifth Avenue socialite Irene Bullock needs a \"forgotten man\" to win a scavenger hunt, and no one is more forgotten than Godfrey Park, who resides in a dump by the East River. Irene hires Godfrey as a servant for her riotously unhinged family, to the chagrin of her spoiled sister, Cornelia, who tries her best to get Godfrey fired. As Irene falls for her new butler, Godfrey turns the tables and teaches the frivolous Bullocks a lesson or two.",
+    "popularity": 2.237,
+    "poster_path": "/wtfOW7fIxBZWY78rvUoPpWhMSiR.jpg",
+    "release_date": "1936-09-02",
+    "title": "My Man Godfrey",
+    "video": false,
+    "vote_average": 7.565,
+    "vote_count": 384
+  },
+  "request": {
+    "query": "My Man Godfrey",
+    "year": 1936
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/96cNUk1Uj8fQcmbOTnpBauUdqzC.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 13562,
+        "original_language": "en",
+        "original_title": "My Man Godfrey",
+        "overview": "Fifth Avenue socialite Irene Bullock needs a \"forgotten man\" to win a scavenger hunt, and no one is more forgotten than Godfrey Park, who resides in a dump by the East River. Irene hires Godfrey as a servant for her riotously unhinged family, to the chagrin of her spoiled sister, Cornelia, who tries her best to get Godfrey fired. As Irene falls for her new butler, Godfrey turns the tables and teaches the frivolous Bullocks a lesson or two.",
+        "popularity": 2.237,
+        "poster_path": "/wtfOW7fIxBZWY78rvUoPpWhMSiR.jpg",
+        "release_date": "1936-09-02",
+        "title": "My Man Godfrey",
+        "video": false,
+        "vote_average": 7.565,
+        "vote_count": 384
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

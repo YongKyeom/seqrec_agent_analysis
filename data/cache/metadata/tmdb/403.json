@@ -1,0 +1,109 @@
+{
+  "fetched_at": "2026-03-10T14:25:11.170546+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zlsaQEE26TS34ziXAiNIAqa0MLX.jpg",
+    "genre_ids": [
+      14,
+      28,
+      80
+    ],
+    "id": 268,
+    "original_language": "en",
+    "original_title": "Batman",
+    "overview": "Having witnessed his parents' brutal murder as a child, millionaire philanthropist Bruce Wayne fights crime in Gotham City disguised as Batman, a costumed hero who strikes fear into the hearts of villains. But when a deformed madman known as 'The Joker' seizes control of Gotham's criminal underworld, Batman must face his most ruthless nemesis ever while protecting both his identity and his love interest, reporter Vicki Vale.",
+    "popularity": 11.7322,
+    "poster_path": "/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+    "release_date": "1989-06-21",
+    "title": "Batman",
+    "video": false,
+    "vote_average": 7.228,
+    "vote_count": 8449
+  },
+  "request": {
+    "query": "Batman",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zlsaQEE26TS34ziXAiNIAqa0MLX.jpg",
+        "genre_ids": [
+          14,
+          28,
+          80
+        ],
+        "id": 268,
+        "original_language": "en",
+        "original_title": "Batman",
+        "overview": "Having witnessed his parents' brutal murder as a child, millionaire philanthropist Bruce Wayne fights crime in Gotham City disguised as Batman, a costumed hero who strikes fear into the hearts of villains. But when a deformed madman known as 'The Joker' seizes control of Gotham's criminal underworld, Batman must face his most ruthless nemesis ever while protecting both his identity and his love interest, reporter Vicki Vale.",
+        "popularity": 11.7322,
+        "poster_path": "/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+        "release_date": "1989-06-21",
+        "title": "Batman",
+        "video": false,
+        "vote_average": 7.228,
+        "vote_count": 8449
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cZpgEe3RkFsN6GppMAehPJn6KBc.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 157757,
+        "original_language": "en",
+        "original_title": "Batmania: From Comics to Screen",
+        "overview": "This is the fully documented story of Batman—his genesis, his development, and his overall entertainment career. Told with dramatic insight, this action-filled documentary will satisfy every fan who has ever delighted in Batmania.",
+        "popularity": 0.2901,
+        "poster_path": "/vLAx0kqijHk5PczQfBWj1P0tNWS.jpg",
+        "release_date": "1989-01-01",
+        "title": "Batmania: From Comics to Screen",
+        "video": false,
+        "vote_average": 7.8,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 601973,
+        "original_language": "en",
+        "original_title": "Holy Batmania",
+        "overview": "Using behind-the-scenes footage, home movies and rare TV commercials and network promos, this video profiles Batman through the years from its beginnings as a comic book to the successful 1960s TV series.",
+        "popularity": 0.141,
+        "poster_path": "/fopba4TenZeqPm9U2UKBet3sBvV.jpg",
+        "release_date": "1989-11-30",
+        "title": "Holy Batmania",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 158186,
+        "original_language": "en",
+        "original_title": "Batman and Robin and Other Super Heroes",
+        "overview": "A video collection of super heroes put together with film clips, memorabilia, trivia and lots of action. Featuring Batman and Robin, Superman, the Green Hornet, Captain Marvel and many others.",
+        "popularity": 0.072,
+        "poster_path": "/r2aHnyVZIMbgHamMk9jPlpi26IZ.jpg",
+        "release_date": "1989-09-08",
+        "title": "Batman and Robin and Other Super Heroes",
+        "video": true,
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

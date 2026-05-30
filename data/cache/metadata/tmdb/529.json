@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:31.121950+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zKqzUT0ZAljEYPLceye6ZT4H9By.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "id": 8816,
+    "original_language": "sv",
+    "original_title": "Mitt liv som hund",
+    "overview": "A boy, obsessed with comparing himself with those less fortunate, experiences a different life at the home of his aunt and uncle in 1959 Sweden.",
+    "popularity": 1.2612,
+    "poster_path": "/eVg9IsX2HtR1BNYH0UAhF4JPHi7.jpg",
+    "release_date": "1985-12-12",
+    "title": "My Life as a Dog",
+    "video": false,
+    "vote_average": 7.211,
+    "vote_count": 287
+  },
+  "request": {
+    "query": "My Life as a Dog (Mitt liv som hund)",
+    "year": 1985
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zKqzUT0ZAljEYPLceye6ZT4H9By.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 8816,
+        "original_language": "sv",
+        "original_title": "Mitt liv som hund",
+        "overview": "A boy, obsessed with comparing himself with those less fortunate, experiences a different life at the home of his aunt and uncle in 1959 Sweden.",
+        "popularity": 1.2612,
+        "poster_path": "/eVg9IsX2HtR1BNYH0UAhF4JPHi7.jpg",
+        "release_date": "1985-12-12",
+        "title": "My Life as a Dog",
+        "video": false,
+        "vote_average": 7.211,
+        "vote_count": 287
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

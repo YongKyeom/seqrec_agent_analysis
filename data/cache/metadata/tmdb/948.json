@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:23.144471+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yDN1cTJk0JVMlbJ0dwOntEdOpvM.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 21915,
+    "original_language": "en",
+    "original_title": "Booty Call",
+    "overview": "Rushon is sexually pent-up and ready to take thing things to the next level with his girlfriend, Nikki. But when he calls for a date, she asks to make it a double — bringing along her brash friend, Lysterine, whom Rushon sets up with his lewd buddy, Bunz. Things go better than expected. As the evening transitions from the restaurant to the bedroom, the two men go on a madcap search for what will surely make the night complete: condoms.",
+    "popularity": 1.4639,
+    "poster_path": "/1pQpHVm3AXIwbBUnwGEQ0q95E0L.jpg",
+    "release_date": "1997-02-26",
+    "title": "Booty Call",
+    "video": false,
+    "vote_average": 5.262,
+    "vote_count": 126
+  },
+  "request": {
+    "query": "Booty Call",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yDN1cTJk0JVMlbJ0dwOntEdOpvM.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 21915,
+        "original_language": "en",
+        "original_title": "Booty Call",
+        "overview": "Rushon is sexually pent-up and ready to take thing things to the next level with his girlfriend, Nikki. But when he calls for a date, she asks to make it a double — bringing along her brash friend, Lysterine, whom Rushon sets up with his lewd buddy, Bunz. Things go better than expected. As the evening transitions from the restaurant to the bedroom, the two men go on a madcap search for what will surely make the night complete: condoms.",
+        "popularity": 1.4639,
+        "poster_path": "/1pQpHVm3AXIwbBUnwGEQ0q95E0L.jpg",
+        "release_date": "1997-02-26",
+        "title": "Booty Call",
+        "video": false,
+        "vote_average": 5.262,
+        "vote_count": 126
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

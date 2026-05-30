@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:32.940119+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/n2gNVKUwRyxvKBoGBRNjnvl3Fo5.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 32872,
+    "original_language": "en",
+    "original_title": "'Til There Was You",
+    "overview": "Two strangers, whose paths are always crossing, finally meet when fate steps in. It took them twenty years to fall in love at first sight.",
+    "popularity": 1.5129,
+    "poster_path": "/ndbW89bKquf5gMXgncY2fCkrIa.jpg",
+    "release_date": "1997-05-30",
+    "title": "'Til There Was You",
+    "video": false,
+    "vote_average": 3.8,
+    "vote_count": 36
+  },
+  "request": {
+    "query": "'Til There Was You",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n2gNVKUwRyxvKBoGBRNjnvl3Fo5.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 32872,
+        "original_language": "en",
+        "original_title": "'Til There Was You",
+        "overview": "Two strangers, whose paths are always crossing, finally meet when fate steps in. It took them twenty years to fall in love at first sight.",
+        "popularity": 1.5129,
+        "poster_path": "/ndbW89bKquf5gMXgncY2fCkrIa.jpg",
+        "release_date": "1997-05-30",
+        "title": "'Til There Was You",
+        "video": false,
+        "vote_average": 3.8,
+        "vote_count": 36
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

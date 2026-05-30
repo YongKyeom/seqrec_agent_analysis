@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:32.169819+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eTZkq5tI58Ec76AwPf1HOUoKtky.jpg",
+    "genre_ids": [
+      10752,
+      18
+    ],
+    "id": 975,
+    "original_language": "en",
+    "original_title": "Paths of Glory",
+    "overview": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.",
+    "popularity": 6.0344,
+    "poster_path": "/tJXwtzOSNUC8dxJfrdvkNtGrrgW.jpg",
+    "release_date": "1957-10-25",
+    "title": "Paths of Glory",
+    "video": false,
+    "vote_average": 8.258,
+    "vote_count": 3219
+  },
+  "request": {
+    "query": "Paths of Glory",
+    "year": 1957
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eTZkq5tI58Ec76AwPf1HOUoKtky.jpg",
+        "genre_ids": [
+          10752,
+          18
+        ],
+        "id": 975,
+        "original_language": "en",
+        "original_title": "Paths of Glory",
+        "overview": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.",
+        "popularity": 6.0344,
+        "poster_path": "/tJXwtzOSNUC8dxJfrdvkNtGrrgW.jpg",
+        "release_date": "1957-10-25",
+        "title": "Paths of Glory",
+        "video": false,
+        "vote_average": 8.258,
+        "vote_count": 3219
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

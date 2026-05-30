@@ -1,0 +1,93 @@
+{
+  "fetched_at": "2026-03-10T14:18:41.397152+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/kclghqLepNi2ysevncFTUw0qglH.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "id": 37291,
+    "original_language": "en",
+    "original_title": "Trust",
+    "overview": "After being thrown away from home, pregnant high school dropout Maria meets Matthew, a highly educated and extremely moody electronics repairman. The two begin an unusual romance built on their sense of mutual admiration and trust.",
+    "popularity": 1.3487,
+    "poster_path": "/9wE7LuIkvuPfr4Ye6fMqPXHqaiE.jpg",
+    "release_date": "1990-09-09",
+    "title": "Trust",
+    "video": false,
+    "vote_average": 6.806,
+    "vote_count": 162
+  },
+  "request": {
+    "query": "Trust",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kclghqLepNi2ysevncFTUw0qglH.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 37291,
+        "original_language": "en",
+        "original_title": "Trust",
+        "overview": "After being thrown away from home, pregnant high school dropout Maria meets Matthew, a highly educated and extremely moody electronics repairman. The two begin an unusual romance built on their sense of mutual admiration and trust.",
+        "popularity": 1.3487,
+        "poster_path": "/9wE7LuIkvuPfr4Ye6fMqPXHqaiE.jpg",
+        "release_date": "1990-09-09",
+        "title": "Trust",
+        "video": false,
+        "vote_average": 6.806,
+        "vote_count": 162
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 1147000,
+        "original_language": "fr",
+        "original_title": "The Prince's Trust Rock Gala",
+        "overview": "",
+        "popularity": 0.4032,
+        "poster_path": "/2VB5YqJ0a6YqLCYU9Q7u2BO2qCv.jpg",
+        "release_date": "1990-03-20",
+        "title": "The Prince's Trust Rock Gala",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xNvagQfjwD5G7Wk0FYKbO1SoMFV.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18
+        ],
+        "id": 593274,
+        "original_language": "en",
+        "original_title": "In Gold We Trust",
+        "overview": "Story about a group of commandos trying to retrieve some gold, which is stored in a NASA capsule. During the operation, they confront another commando group led by two evil mercenaries (one of them a Communist called Kristoff) and a batallion of Japanese soldiers who are unaware that WWII is over.",
+        "popularity": 0.3983,
+        "poster_path": "/er3FRqgLeIWUVmrOPENJmrI1Eyn.jpg",
+        "release_date": "1990-01-01",
+        "title": "In Gold We Trust",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

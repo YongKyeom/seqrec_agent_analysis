@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:38.024164+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ldLhsXf6sCFPi0FIIGgMT0njaZg.jpg",
+    "genre_ids": [
+      9648,
+      53,
+      27
+    ],
+    "id": 10988,
+    "original_language": "en",
+    "original_title": "Diabolique",
+    "overview": "The wife and mistress of a cruel school master collaborate in a carefully planned and executed scheme to murder him. The plan goes well until the body, which has been strategically dumped, disappears. The psychological strain starts to weigh on the two women when a retired police investigator begins looking into the man's disappearance on a whim.",
+    "popularity": 2.3092,
+    "poster_path": "/zSW4A35r7Vpz0ainYJGb2QVwCh0.jpg",
+    "release_date": "1996-03-22",
+    "title": "Diabolique",
+    "video": false,
+    "vote_average": 5.5,
+    "vote_count": 311
+  },
+  "request": {
+    "query": "Diabolique",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ldLhsXf6sCFPi0FIIGgMT0njaZg.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          27
+        ],
+        "id": 10988,
+        "original_language": "en",
+        "original_title": "Diabolique",
+        "overview": "The wife and mistress of a cruel school master collaborate in a carefully planned and executed scheme to murder him. The plan goes well until the body, which has been strategically dumped, disappears. The psychological strain starts to weigh on the two women when a retired police investigator begins looking into the man's disappearance on a whim.",
+        "popularity": 2.3092,
+        "poster_path": "/zSW4A35r7Vpz0ainYJGb2QVwCh0.jpg",
+        "release_date": "1996-03-22",
+        "title": "Diabolique",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 311
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

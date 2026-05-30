@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:10.312833+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fzJgCQh2NBnUYlms8EGyr4bPNz3.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 900,
+    "original_language": "en",
+    "original_title": "Bringing Up Baby",
+    "overview": "David Huxley is waiting to get a bone he needs for his museum collection. Through a series of strange circumstances, he meets Susan Vance, and the duo have a series of misadventures which include a leopard called Baby.",
+    "popularity": 3.9781,
+    "poster_path": "/vTNNOtemaYmtx3k2NpsLMRJKEwZ.jpg",
+    "release_date": "1938-02-18",
+    "title": "Bringing Up Baby",
+    "video": false,
+    "vote_average": 7.527,
+    "vote_count": 1057
+  },
+  "request": {
+    "query": "Bringing Up Baby",
+    "year": 1938
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fzJgCQh2NBnUYlms8EGyr4bPNz3.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 900,
+        "original_language": "en",
+        "original_title": "Bringing Up Baby",
+        "overview": "David Huxley is waiting to get a bone he needs for his museum collection. Through a series of strange circumstances, he meets Susan Vance, and the duo have a series of misadventures which include a leopard called Baby.",
+        "popularity": 3.9781,
+        "poster_path": "/vTNNOtemaYmtx3k2NpsLMRJKEwZ.jpg",
+        "release_date": "1938-02-18",
+        "title": "Bringing Up Baby",
+        "video": false,
+        "vote_average": 7.527,
+        "vote_count": 1057
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:23:59.049135+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mvBQh4Qy9YRf9ckAGPmNkOQAyUq.jpg",
+    "genre_ids": [
+      18,
+      36,
+      28,
+      53
+    ],
+    "id": 25624,
+    "original_language": "en",
+    "original_title": "Rosewood",
+    "overview": "Spurred by a white woman's lie, vigilantes destroy a black Florida town and slay inhabitants in 1923.",
+    "popularity": 2.4378,
+    "poster_path": "/5EeTYDXdrpD9mZSSwsrFbqgok9U.jpg",
+    "release_date": "1997-02-21",
+    "title": "Rosewood",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 114
+  },
+  "request": {
+    "query": "Rosewood",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mvBQh4Qy9YRf9ckAGPmNkOQAyUq.jpg",
+        "genre_ids": [
+          18,
+          36,
+          28,
+          53
+        ],
+        "id": 25624,
+        "original_language": "en",
+        "original_title": "Rosewood",
+        "overview": "Spurred by a white woman's lie, vigilantes destroy a black Florida town and slay inhabitants in 1923.",
+        "popularity": 2.4378,
+        "poster_path": "/5EeTYDXdrpD9mZSSwsrFbqgok9U.jpg",
+        "release_date": "1997-02-21",
+        "title": "Rosewood",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 114
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ndqctIuccWO10cyvc9plWtcKBxi.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 561852,
+        "original_language": "fi",
+        "original_title": "Ruusutarha",
+        "overview": "Sisters Marjaana and Kreeta live alone in a deteriorating country house. Their mother has abandoned them and left in search of the world’s richest man.",
+        "popularity": 0.1149,
+        "poster_path": "/mIhmescrZnDAe1qumeN3I6MSYec.jpg",
+        "release_date": "1997-02-14",
+        "title": "Rosegarden",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

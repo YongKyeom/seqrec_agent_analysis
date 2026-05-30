@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:20.711604+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7TlGXrB4WQ3wbpOCUQnBXseCuOl.jpg",
+    "genre_ids": [
+      18,
+      14,
+      10749
+    ],
+    "id": 144,
+    "original_language": "de",
+    "original_title": "Der Himmel über Berlin",
+    "overview": "Two angels, Damiel and Cassiel, glide through the streets of Berlin, observing the bustling population, providing invisible rays of hope to the distressed but never interacting with them. When Damiel falls in love with lonely trapeze artist Marion, the angel longs to experience life in the physical world, and finds — with some words of wisdom from actor Peter Falk — that it might be possible for him to take human form.",
+    "popularity": 4.1246,
+    "poster_path": "/iZQs2vUeCzvS1KfZJ6uYNCGJBBV.jpg",
+    "release_date": "1987-09-23",
+    "title": "Wings of Desire",
+    "video": false,
+    "vote_average": 7.763,
+    "vote_count": 1472
+  },
+  "request": {
+    "query": "Wings of Desire",
+    "year": 1987
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7TlGXrB4WQ3wbpOCUQnBXseCuOl.jpg",
+        "genre_ids": [
+          18,
+          14,
+          10749
+        ],
+        "id": 144,
+        "original_language": "de",
+        "original_title": "Der Himmel über Berlin",
+        "overview": "Two angels, Damiel and Cassiel, glide through the streets of Berlin, observing the bustling population, providing invisible rays of hope to the distressed but never interacting with them. When Damiel falls in love with lonely trapeze artist Marion, the angel longs to experience life in the physical world, and finds — with some words of wisdom from actor Peter Falk — that it might be possible for him to take human form.",
+        "popularity": 4.1246,
+        "poster_path": "/iZQs2vUeCzvS1KfZJ6uYNCGJBBV.jpg",
+        "release_date": "1987-09-23",
+        "title": "Wings of Desire",
+        "video": false,
+        "vote_average": 7.763,
+        "vote_count": 1472
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,76 @@
+{
+  "fetched_at": "2026-03-10T14:21:01.953409+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k1HwxcuoCrKzfZ4UbU1fnNKgXGV.jpg",
+    "genre_ids": [
+      18,
+      53,
+      80
+    ],
+    "id": 9303,
+    "original_language": "en",
+    "original_title": "Bound",
+    "overview": "Corky, a tough female ex-convict working on an apartment renovation in a Chicago building, meets a couple living next door, Caesar, a paranoid mobster, and Violet, his seductive girlfriend, who is immediately attracted to her.",
+    "popularity": 9.5274,
+    "poster_path": "/9qAy6UWVw44dGrsyKrdEMt5qIUM.jpg",
+    "release_date": "1996-09-13",
+    "title": "Bound",
+    "video": false,
+    "vote_average": 7.22,
+    "vote_count": 1055
+  },
+  "request": {
+    "query": "Bound",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k1HwxcuoCrKzfZ4UbU1fnNKgXGV.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80
+        ],
+        "id": 9303,
+        "original_language": "en",
+        "original_title": "Bound",
+        "overview": "Corky, a tough female ex-convict working on an apartment renovation in a Chicago building, meets a couple living next door, Caesar, a paranoid mobster, and Violet, his seductive girlfriend, who is immediately attracted to her.",
+        "popularity": 9.5274,
+        "poster_path": "/9qAy6UWVw44dGrsyKrdEMt5qIUM.jpg",
+        "release_date": "1996-09-13",
+        "title": "Bound",
+        "video": false,
+        "vote_average": 7.22,
+        "vote_count": 1055
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sMukEdOweNU9UveS1FPTnzVpB9p.jpg",
+        "genre_ids": [
+          12,
+          35,
+          18,
+          10751
+        ],
+        "id": 25059,
+        "original_language": "en",
+        "original_title": "Homeward Bound II: Lost in San Francisco",
+        "overview": "When the pets accidentally get separated from their vacationing owners, Chance, Shadow, and Sassy navigate the mean streets of San Francisco, trying to find their home across the Golden Gate Bridge. But the road is blocked by a series of hazards, both man and beast.",
+        "popularity": 3.6405,
+        "poster_path": "/kfYawa9SF9MQ3ae0TXAfhDLFGv7.jpg",
+        "release_date": "1996-03-08",
+        "title": "Homeward Bound II: Lost in San Francisco",
+        "video": false,
+        "vote_average": 6.614,
+        "vote_count": 529
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

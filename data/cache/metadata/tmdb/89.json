@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:06.029239+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qr7dUqleMRd0VgollazbmyP9XjI.jpg",
+    "genre_ids": [
+      878,
+      18,
+      53
+    ],
+    "id": 78,
+    "original_language": "en",
+    "original_title": "Blade Runner",
+    "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
+    "popularity": 24.3727,
+    "poster_path": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+    "release_date": "1982-06-25",
+    "title": "Blade Runner",
+    "video": false,
+    "vote_average": 7.94,
+    "vote_count": 14764
+  },
+  "request": {
+    "query": "Blade Runner",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qr7dUqleMRd0VgollazbmyP9XjI.jpg",
+        "genre_ids": [
+          878,
+          18,
+          53
+        ],
+        "id": 78,
+        "original_language": "en",
+        "original_title": "Blade Runner",
+        "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
+        "popularity": 24.3727,
+        "poster_path": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+        "release_date": "1982-06-25",
+        "title": "Blade Runner",
+        "video": false,
+        "vote_average": 7.94,
+        "vote_count": 14764
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

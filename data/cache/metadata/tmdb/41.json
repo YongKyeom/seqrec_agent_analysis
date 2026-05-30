@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:25:15.473590+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xtgQkD280doGaFOL3c2LVokz3tt.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 11017,
+    "original_language": "en",
+    "original_title": "Billy Madison",
+    "overview": "Billy Madison is the 27 year-old son of Bryan Madison, a very rich man who has made his living in the hotel industry. Billy stands to inherit his father's empire, but only if he can make it through all 12 grades, 2 weeks per grade, to prove that he has what it takes to run the family business.",
+    "popularity": 6.2428,
+    "poster_path": "/sOdgtJdFalL9kRKaeJItARLTAEq.jpg",
+    "release_date": "1995-02-10",
+    "title": "Billy Madison",
+    "video": false,
+    "vote_average": 6.189,
+    "vote_count": 1769
+  },
+  "request": {
+    "query": "Billy Madison",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xtgQkD280doGaFOL3c2LVokz3tt.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 11017,
+        "original_language": "en",
+        "original_title": "Billy Madison",
+        "overview": "Billy Madison is the 27 year-old son of Bryan Madison, a very rich man who has made his living in the hotel industry. Billy stands to inherit his father's empire, but only if he can make it through all 12 grades, 2 weeks per grade, to prove that he has what it takes to run the family business.",
+        "popularity": 6.2428,
+        "poster_path": "/sOdgtJdFalL9kRKaeJItARLTAEq.jpg",
+        "release_date": "1995-02-10",
+        "title": "Billy Madison",
+        "video": false,
+        "vote_average": 6.189,
+        "vote_count": 1769
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

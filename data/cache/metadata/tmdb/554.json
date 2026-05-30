@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:47.213421+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yaIu82UiD9QZEkKCGrAd8VAmc0V.jpg",
+    "genre_ids": [
+      12,
+      28,
+      878
+    ],
+    "id": 9804,
+    "original_language": "en",
+    "original_title": "Waterworld",
+    "overview": "In a futuristic world where the polar ice caps have melted and made Earth a liquid planet, a beautiful barmaid rescues a mutant seafarer from a floating island prison. They escape, along with her young charge, Enola, and sail off aboard his ship. But the trio soon becomes the target of a menacing pirate who covets the map to 'Dryland'—which is tattooed on Enola's back.",
+    "popularity": 13.7395,
+    "poster_path": "/X4UyUO5jgzs3c5YafnmYKLKKYw.jpg",
+    "release_date": "1995-07-28",
+    "title": "Waterworld",
+    "video": false,
+    "vote_average": 6.217,
+    "vote_count": 3990
+  },
+  "request": {
+    "query": "Waterworld",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yaIu82UiD9QZEkKCGrAd8VAmc0V.jpg",
+        "genre_ids": [
+          12,
+          28,
+          878
+        ],
+        "id": 9804,
+        "original_language": "en",
+        "original_title": "Waterworld",
+        "overview": "In a futuristic world where the polar ice caps have melted and made Earth a liquid planet, a beautiful barmaid rescues a mutant seafarer from a floating island prison. They escape, along with her young charge, Enola, and sail off aboard his ship. But the trio soon becomes the target of a menacing pirate who covets the map to 'Dryland'—which is tattooed on Enola's back.",
+        "popularity": 13.7395,
+        "poster_path": "/X4UyUO5jgzs3c5YafnmYKLKKYw.jpg",
+        "release_date": "1995-07-28",
+        "title": "Waterworld",
+        "video": false,
+        "vote_average": 6.217,
+        "vote_count": 3990
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

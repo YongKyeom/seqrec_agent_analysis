@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:25.099576+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fy2hkQgAWj1st3FWBzqc27JlytC.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "id": 32574,
+    "original_language": "en",
+    "original_title": "Meet John Doe",
+    "overview": "As a parting shot, fired reporter Ann Mitchell prints a fake letter from unemployed \"John Doe,\" who threatens suicide in protest of social ills. The paper is forced to rehire Ann and hires John Willoughby to impersonate \"Doe.\" Ann and her bosses cynically milk the story for all it's worth, until the made-up \"John Doe\" philosophy starts a whole political movement.",
+    "popularity": 1.8862,
+    "poster_path": "/dnBZbFE2OGlTGNGBVTn6t83tJtd.jpg",
+    "release_date": "1941-03-14",
+    "title": "Meet John Doe",
+    "video": false,
+    "vote_average": 7.323,
+    "vote_count": 279
+  },
+  "request": {
+    "query": "Meet John Doe",
+    "year": 1941
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fy2hkQgAWj1st3FWBzqc27JlytC.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 32574,
+        "original_language": "en",
+        "original_title": "Meet John Doe",
+        "overview": "As a parting shot, fired reporter Ann Mitchell prints a fake letter from unemployed \"John Doe,\" who threatens suicide in protest of social ills. The paper is forced to rehire Ann and hires John Willoughby to impersonate \"Doe.\" Ann and her bosses cynically milk the story for all it's worth, until the made-up \"John Doe\" philosophy starts a whole political movement.",
+        "popularity": 1.8862,
+        "poster_path": "/dnBZbFE2OGlTGNGBVTn6t83tJtd.jpg",
+        "release_date": "1941-03-14",
+        "title": "Meet John Doe",
+        "video": false,
+        "vote_average": 7.323,
+        "vote_count": 279
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

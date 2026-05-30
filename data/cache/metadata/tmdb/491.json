@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:06.587151+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yjnfM8QmrXQkWl8dUimsDGl73el.jpg",
+    "genre_ids": [
+      12,
+      10749,
+      36
+    ],
+    "id": 10907,
+    "original_language": "en",
+    "original_title": "The Adventures of Robin Hood",
+    "overview": "Robin Hood fights nobly for justice against the evil Sir Guy of Gisbourne while striving to win the hand of the beautiful Maid Marian.",
+    "popularity": 2.63,
+    "poster_path": "/4mazyXEMkmLw5h6076yyNSm9uv0.jpg",
+    "release_date": "1938-05-13",
+    "title": "The Adventures of Robin Hood",
+    "video": false,
+    "vote_average": 7.483,
+    "vote_count": 834
+  },
+  "request": {
+    "query": "The Adventures of Robin Hood",
+    "year": 1938
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yjnfM8QmrXQkWl8dUimsDGl73el.jpg",
+        "genre_ids": [
+          12,
+          10749,
+          36
+        ],
+        "id": 10907,
+        "original_language": "en",
+        "original_title": "The Adventures of Robin Hood",
+        "overview": "Robin Hood fights nobly for justice against the evil Sir Guy of Gisbourne while striving to win the hand of the beautiful Maid Marian.",
+        "popularity": 2.63,
+        "poster_path": "/4mazyXEMkmLw5h6076yyNSm9uv0.jpg",
+        "release_date": "1938-05-13",
+        "title": "The Adventures of Robin Hood",
+        "video": false,
+        "vote_average": 7.483,
+        "vote_count": 834
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

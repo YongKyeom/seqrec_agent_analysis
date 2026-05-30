@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:31.668934+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tiJ6FupEHWyK5w7uSH5Hsje3B0V.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "id": 7452,
+    "original_language": "en",
+    "original_title": "The Cook, the Thief, His Wife & Her Lover",
+    "overview": "When churlish mobster Albert Spica acquires an upscale French restaurant in London, he dines there nightly, effectively scaring off the clientele with his bad manners. His wife, Georgina, is especially disgusted by him, and soon begins an affair with regular guest Michael. Despite their best efforts to keep it secret, Spica learns about their trysts, and he plots a terrible revenge.",
+    "popularity": 2.1033,
+    "poster_path": "/fNkl7o1VQQqy1nEX9x56CDHULmr.jpg",
+    "release_date": "1989-10-13",
+    "title": "The Cook, the Thief, His Wife & Her Lover",
+    "video": false,
+    "vote_average": 7.327,
+    "vote_count": 695
+  },
+  "request": {
+    "query": "The Cook the Thief His Wife & Her Lover",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tiJ6FupEHWyK5w7uSH5Hsje3B0V.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 7452,
+        "original_language": "en",
+        "original_title": "The Cook, the Thief, His Wife & Her Lover",
+        "overview": "When churlish mobster Albert Spica acquires an upscale French restaurant in London, he dines there nightly, effectively scaring off the clientele with his bad manners. His wife, Georgina, is especially disgusted by him, and soon begins an affair with regular guest Michael. Despite their best efforts to keep it secret, Spica learns about their trysts, and he plots a terrible revenge.",
+        "popularity": 2.1033,
+        "poster_path": "/fNkl7o1VQQqy1nEX9x56CDHULmr.jpg",
+        "release_date": "1989-10-13",
+        "title": "The Cook, the Thief, His Wife & Her Lover",
+        "video": false,
+        "vote_average": 7.327,
+        "vote_count": 695
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

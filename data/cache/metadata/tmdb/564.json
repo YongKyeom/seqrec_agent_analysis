@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:26:53.071488+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bfoOP1RN7N6FzF0MQYx3v5yi3WU.jpg",
+    "genre_ids": [
+      27,
+      80,
+      53,
+      18,
+      14
+    ],
+    "id": 25066,
+    "original_language": "en",
+    "original_title": "Tales from the Hood",
+    "overview": "A strange mortician tells four horrific tales to three drug dealers that he traps in their local funeral parlor.",
+    "popularity": 1.1634,
+    "poster_path": "/glPNCcI7V8zTTI3BG0iIUJJcwXN.jpg",
+    "release_date": "1995-05-24",
+    "title": "Tales from the Hood",
+    "video": false,
+    "vote_average": 6.265,
+    "vote_count": 183
+  },
+  "request": {
+    "query": "Tales from the Hood",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bfoOP1RN7N6FzF0MQYx3v5yi3WU.jpg",
+        "genre_ids": [
+          27,
+          80,
+          53,
+          18,
+          14
+        ],
+        "id": 25066,
+        "original_language": "en",
+        "original_title": "Tales from the Hood",
+        "overview": "A strange mortician tells four horrific tales to three drug dealers that he traps in their local funeral parlor.",
+        "popularity": 1.1634,
+        "poster_path": "/glPNCcI7V8zTTI3BG0iIUJJcwXN.jpg",
+        "release_date": "1995-05-24",
+        "title": "Tales from the Hood",
+        "video": false,
+        "vote_average": 6.265,
+        "vote_count": 183
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

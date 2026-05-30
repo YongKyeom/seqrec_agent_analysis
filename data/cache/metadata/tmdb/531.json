@@ -1,0 +1,69 @@
+{
+  "fetched_at": "2026-03-10T14:26:32.151018+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2NU8w8djgX6SzLrg7rN6yMXWAzC.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 7863,
+    "original_language": "en",
+    "original_title": "Shine",
+    "overview": "Pianist David Helfgott, driven by his father and teachers, has a breakdown. Years later he returns to the piano, to popular if not critical acclaim.",
+    "popularity": 2.4941,
+    "poster_path": "/cbmThowj2XAW7lKlMAXmnhZvjGI.jpg",
+    "release_date": "1996-08-15",
+    "title": "Shine",
+    "video": false,
+    "vote_average": 7.362,
+    "vote_count": 694
+  },
+  "request": {
+    "query": "Shine",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2NU8w8djgX6SzLrg7rN6yMXWAzC.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 7863,
+        "original_language": "en",
+        "original_title": "Shine",
+        "overview": "Pianist David Helfgott, driven by his father and teachers, has a breakdown. Years later he returns to the piano, to popular if not critical acclaim.",
+        "popularity": 2.4941,
+        "poster_path": "/cbmThowj2XAW7lKlMAXmnhZvjGI.jpg",
+        "release_date": "1996-08-15",
+        "title": "Shine",
+        "video": false,
+        "vote_average": 7.362,
+        "vote_count": 694
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nceeABb8MbbxLIzRL1DFspTOq6h.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 411059,
+        "original_language": "ja",
+        "original_title": "銀河お嬢様伝説ユナ 深闇のフェアリィ",
+        "overview": "Just when everything seems peaceful again for Yuna and her friends, a new enemy appears in the form of three robotic sisters. Yuna must once again become the Savoir of Light to fight this strong, new evil.",
+        "popularity": 0.7765,
+        "poster_path": "/e2NJ0gXQmMWexjSCw4HvbR8m8e4.jpg",
+        "release_date": "1996-12-21",
+        "title": "Galaxy Fraulein Yuna Returns: Dawn of the Dark Sisters",
+        "video": false,
+        "vote_average": 4.714,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

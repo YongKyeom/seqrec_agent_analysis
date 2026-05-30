@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:41.570817+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/c70FgVZ2e34xyJqN4rEGuiAAre2.jpg",
+    "genre_ids": [
+      53,
+      28,
+      80
+    ],
+    "id": 18355,
+    "original_language": "en",
+    "original_title": "The Assignment",
+    "overview": "Jack Shaw has experienced the terror first-hand. He's a top CIA agent who's tracked international killer-for-hire Carlos \"The Jackal\" Sanchez for over twenty years and barely survived Carlos' devastating bombing of a Parisian cafe. Now, he finally gets a break when he discovers Carlos' dead ringer: American naval officer and dedicated family man Annibal Ramirez.",
+    "popularity": 7.9588,
+    "poster_path": "/lhuV5cvxFhUrB6F4smVZGmdSwbT.jpg",
+    "release_date": "1997-09-28",
+    "title": "The Assignment",
+    "video": false,
+    "vote_average": 6.343,
+    "vote_count": 156
+  },
+  "request": {
+    "query": "The Assignment",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c70FgVZ2e34xyJqN4rEGuiAAre2.jpg",
+        "genre_ids": [
+          53,
+          28,
+          80
+        ],
+        "id": 18355,
+        "original_language": "en",
+        "original_title": "The Assignment",
+        "overview": "Jack Shaw has experienced the terror first-hand. He's a top CIA agent who's tracked international killer-for-hire Carlos \"The Jackal\" Sanchez for over twenty years and barely survived Carlos' devastating bombing of a Parisian cafe. Now, he finally gets a break when he discovers Carlos' dead ringer: American naval officer and dedicated family man Annibal Ramirez.",
+        "popularity": 7.9588,
+        "poster_path": "/lhuV5cvxFhUrB6F4smVZGmdSwbT.jpg",
+        "release_date": "1997-09-28",
+        "title": "The Assignment",
+        "video": false,
+        "vote_average": 6.343,
+        "vote_count": 156
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

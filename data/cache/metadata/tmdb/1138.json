@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:00.379283+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5VwdwYzid9LHYL1yMtvkENfM9NQ.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 19952,
+    "original_language": "en",
+    "original_title": "Best Men",
+    "overview": "Four tuxedo clad men show up at a penitentiary to meet a friend who has just been released after three years in prison and is going straight from the jail to marry his girlfriend. En route to the wedding, one of the men asks to stop by a bank to pick up some cash. As it turns out, he is a wanted bank robber who uses Shakespeare passages during his robberies and thus has become known as \"Hamlet\". Soon all five men are caught up in the bank and involved in the robbery as they end up in a hostage situation. The hostage negotiator shows up who turns out to be Hamlet's father.",
+    "popularity": 1.0258,
+    "poster_path": "/dDutboDhQeIGZ0VOMI8RkM7MWm3.jpg",
+    "release_date": "1997-10-17",
+    "title": "Best Men",
+    "video": false,
+    "vote_average": 5.2,
+    "vote_count": 59
+  },
+  "request": {
+    "query": "Best Men",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5VwdwYzid9LHYL1yMtvkENfM9NQ.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 19952,
+        "original_language": "en",
+        "original_title": "Best Men",
+        "overview": "Four tuxedo clad men show up at a penitentiary to meet a friend who has just been released after three years in prison and is going straight from the jail to marry his girlfriend. En route to the wedding, one of the men asks to stop by a bank to pick up some cash. As it turns out, he is a wanted bank robber who uses Shakespeare passages during his robberies and thus has become known as \"Hamlet\". Soon all five men are caught up in the bank and involved in the robbery as they end up in a hostage situation. The hostage negotiator shows up who turns out to be Hamlet's father.",
+        "popularity": 1.0258,
+        "poster_path": "/dDutboDhQeIGZ0VOMI8RkM7MWm3.jpg",
+        "release_date": "1997-10-17",
+        "title": "Best Men",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 59
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:21:33.197095+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Prisoner of the Mountains (Kavkazsky Plennik)",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9HguisYwGUiEE9ajopMEBmjvDwN.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 55936,
+        "original_language": "ru",
+        "original_title": "Кавказский пленник",
+        "overview": "Two Russian soldiers, one battle-seasoned and the other barely into his boots and uniform, are taken prisoner by an anxious Islamic father from a remote village hoping to trade them for his captured son.",
+        "popularity": 1.5382,
+        "poster_path": "/82WdNsibYEwZI3u3XB0ndfKKKLe.jpg",
+        "release_date": "1996-03-15",
+        "title": "Prisoner of the Mountains",
+        "video": false,
+        "vote_average": 6.563,
+        "vote_count": 64
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

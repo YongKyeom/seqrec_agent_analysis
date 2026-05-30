@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-03-10T14:23:15.704352+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 1573,
+    "original_language": "en",
+    "original_title": "Die Hard 2",
+    "overview": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead.",
+    "popularity": 12.1105,
+    "poster_path": "/ybki0UWO3OPhaM6MSniuKC7sy1R.jpg",
+    "release_date": "1990-07-03",
+    "title": "Die Hard 2",
+    "video": false,
+    "vote_average": 6.965,
+    "vote_count": 6293
+  },
+  "request": {
+    "query": "Die Hard 2",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 1573,
+        "original_language": "en",
+        "original_title": "Die Hard 2",
+        "overview": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead.",
+        "popularity": 12.1105,
+        "poster_path": "/ybki0UWO3OPhaM6MSniuKC7sy1R.jpg",
+        "release_date": "1990-07-03",
+        "title": "Die Hard 2",
+        "video": false,
+        "vote_average": 6.965,
+        "vote_count": 6293
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7QDtMwZ0JJtDoCRsF3scjEhFiKn.jpg",
+        "genre_ids": [
+          28,
+          35,
+          53,
+          80
+        ],
+        "id": 45460,
+        "original_language": "cn",
+        "original_title": "驚天12小時",
+        "overview": "Lui Tai, an Interpol agent, is assigned to protect the Daka Lama, a famous religious leader who's targeted for death by a militant Japanese terrorist group.  When the  Daka Lama is injured, Lui Tai embarks on a quest to find a suitable blood donor.",
+        "popularity": 1.6493,
+        "poster_path": "/3Mol5sn4Jd8fiUvX4rd7i9XdwbA.jpg",
+        "release_date": "1990-12-22",
+        "title": "The Last Blood",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 18
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

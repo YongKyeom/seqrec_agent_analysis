@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:52.199831+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6kN5rkADuRtVw7kLD08JyQHZ5OB.jpg",
+    "genre_ids": [
+      12,
+      878,
+      14
+    ],
+    "id": 173,
+    "original_language": "en",
+    "original_title": "20,000 Leagues Under the Sea",
+    "overview": "A ship sent to investigate a wave of mysterious sinkings encounters the advanced submarine, the Nautilus, commanded by Captain Nemo.",
+    "popularity": 3.1236,
+    "poster_path": "/heAEH85fdxEgV98LizHbQCL95iZ.jpg",
+    "release_date": "1954-12-23",
+    "title": "20,000 Leagues Under the Sea",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 963
+  },
+  "request": {
+    "query": "20,000 Leagues Under the Sea",
+    "year": 1954
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6kN5rkADuRtVw7kLD08JyQHZ5OB.jpg",
+        "genre_ids": [
+          12,
+          878,
+          14
+        ],
+        "id": 173,
+        "original_language": "en",
+        "original_title": "20,000 Leagues Under the Sea",
+        "overview": "A ship sent to investigate a wave of mysterious sinkings encounters the advanced submarine, the Nautilus, commanded by Captain Nemo.",
+        "popularity": 3.1236,
+        "poster_path": "/heAEH85fdxEgV98LizHbQCL95iZ.jpg",
+        "release_date": "1954-12-23",
+        "title": "20,000 Leagues Under the Sea",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 963
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

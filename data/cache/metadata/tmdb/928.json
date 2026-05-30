@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:10.844861+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yAaAsbossCADVFdiqm8qAhd2gL0.jpg",
+    "genre_ids": [
+      27,
+      18,
+      14
+    ],
+    "id": 9100,
+    "original_language": "en",
+    "original_title": "The Craft",
+    "overview": "A Catholic school newcomer falls in with a clique of teen witches who wield their powers against all who dare to cross them -- be they teachers, rivals or meddlesome parents.",
+    "popularity": 12.911,
+    "poster_path": "/8bW2RdRkloYtEPhbQZN4wcdmJP4.jpg",
+    "release_date": "1996-05-03",
+    "title": "The Craft",
+    "video": false,
+    "vote_average": 6.778,
+    "vote_count": 2016
+  },
+  "request": {
+    "query": "The Craft",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yAaAsbossCADVFdiqm8qAhd2gL0.jpg",
+        "genre_ids": [
+          27,
+          18,
+          14
+        ],
+        "id": 9100,
+        "original_language": "en",
+        "original_title": "The Craft",
+        "overview": "A Catholic school newcomer falls in with a clique of teen witches who wield their powers against all who dare to cross them -- be they teachers, rivals or meddlesome parents.",
+        "popularity": 12.911,
+        "poster_path": "/8bW2RdRkloYtEPhbQZN4wcdmJP4.jpg",
+        "release_date": "1996-05-03",
+        "title": "The Craft",
+        "video": false,
+        "vote_average": 6.778,
+        "vote_count": 2016
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

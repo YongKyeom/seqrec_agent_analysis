@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:20:32.667905+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/elG982NKWQDhAdJ7KO5i3mBsbtW.jpg",
+    "genre_ids": [
+      28,
+      18,
+      53
+    ],
+    "id": 4485,
+    "original_language": "fr",
+    "original_title": "Diva",
+    "overview": "Jules, a young Parisian postman, secretly records a concert performance given by the opera singer Cynthia Hawkins, whom he idolises. The following day, Jules runs into a woman who is being pursued by armed thugs. Before she is killed, the woman slips an audio cassette into his mail bag...",
+    "popularity": 1.1418,
+    "poster_path": "/x5fOCdfv0lRdeI71qLFdNEKWDsc.jpg",
+    "release_date": "1981-03-11",
+    "title": "Diva",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 261
+  },
+  "request": {
+    "query": "Diva",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/elG982NKWQDhAdJ7KO5i3mBsbtW.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 4485,
+        "original_language": "fr",
+        "original_title": "Diva",
+        "overview": "Jules, a young Parisian postman, secretly records a concert performance given by the opera singer Cynthia Hawkins, whom he idolises. The following day, Jules runs into a woman who is being pursued by armed thugs. Before she is killed, the woman slips an audio cassette into his mail bag...",
+        "popularity": 1.1418,
+        "poster_path": "/x5fOCdfv0lRdeI71qLFdNEKWDsc.jpg",
+        "release_date": "1981-03-11",
+        "title": "Diva",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 261
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/A2xr7qo3Ba8XV5h6XUWk4E5iXU8.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 442181,
+        "original_language": "fr",
+        "original_title": "La Dame de chez Maxim",
+        "overview": "",
+        "popularity": 0.8389,
+        "poster_path": "/mX5xDSZDZ5TRMqR5j0JSptxiMLg.jpg",
+        "release_date": "1981-02-12",
+        "title": "La Dame de chez Maxim",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:33.513379+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5gx3ZkoETzszwhEgdFW6M3roasH.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      878
+    ],
+    "id": 14370,
+    "original_language": "en",
+    "original_title": "Real Genius",
+    "overview": "When teenage geniuses Mitch Taylor and Chris Knight, working on an advanced laser project, learn that the military wants to use it as a weapon, they decide to thwart the plan.",
+    "popularity": 2.9981,
+    "poster_path": "/8az0Tr8hEGDmrUH9WlFz1QIKsMy.jpg",
+    "release_date": "1985-08-07",
+    "title": "Real Genius",
+    "video": false,
+    "vote_average": 6.649,
+    "vote_count": 488
+  },
+  "request": {
+    "query": "Real Genius",
+    "year": 1985
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5gx3ZkoETzszwhEgdFW6M3roasH.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          878
+        ],
+        "id": 14370,
+        "original_language": "en",
+        "original_title": "Real Genius",
+        "overview": "When teenage geniuses Mitch Taylor and Chris Knight, working on an advanced laser project, learn that the military wants to use it as a weapon, they decide to thwart the plan.",
+        "popularity": 2.9981,
+        "poster_path": "/8az0Tr8hEGDmrUH9WlFz1QIKsMy.jpg",
+        "release_date": "1985-08-07",
+        "title": "Real Genius",
+        "video": false,
+        "vote_average": 6.649,
+        "vote_count": 488
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

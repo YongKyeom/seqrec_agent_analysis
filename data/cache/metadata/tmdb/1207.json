@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T14:19:39.504316+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k19u7EVyMqhfQrH9KMlyCNbnvBZ.jpg",
+    "genre_ids": [
+      9648,
+      53
+    ],
+    "id": 11863,
+    "original_language": "en",
+    "original_title": "Jade",
+    "overview": "When a prominent art dealer is found murdered, the man's death leads to an intriguing investigation steeped in sex, corruption and crime. District Attorney David Corelli gets assigned to the case and discovers that a key suspect is his ex-lover Katrina Gavin, a beautiful psychologist who has settled down with his old friend and peer. As Corelli gets deeper into the case, he uncovers dark secrets with far-reaching implications.",
+    "popularity": 2.0543,
+    "poster_path": "/8KWiZKDYpAgh8n27lanvTuDquyX.jpg",
+    "release_date": "1995-10-13",
+    "title": "Jade",
+    "video": false,
+    "vote_average": 5.47,
+    "vote_count": 285
+  },
+  "request": {
+    "query": "Jade",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k19u7EVyMqhfQrH9KMlyCNbnvBZ.jpg",
+        "genre_ids": [
+          9648,
+          53
+        ],
+        "id": 11863,
+        "original_language": "en",
+        "original_title": "Jade",
+        "overview": "When a prominent art dealer is found murdered, the man's death leads to an intriguing investigation steeped in sex, corruption and crime. District Attorney David Corelli gets assigned to the case and discovers that a key suspect is his ex-lover Katrina Gavin, a beautiful psychologist who has settled down with his old friend and peer. As Corelli gets deeper into the case, he uncovers dark secrets with far-reaching implications.",
+        "popularity": 2.0543,
+        "poster_path": "/8KWiZKDYpAgh8n27lanvTuDquyX.jpg",
+        "release_date": "1995-10-13",
+        "title": "Jade",
+        "video": false,
+        "vote_average": 5.47,
+        "vote_count": 285
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          35
+        ],
+        "id": 877758,
+        "original_language": "en",
+        "original_title": "Yuckie Duck: I'm On My Way",
+        "overview": "Yuckie Duck works as a paramedic but does more harm than good to his patients.",
+        "popularity": 0.2357,
+        "poster_path": "/7zcuCYGaMwiUVAnjxmTtMBVr56z.jpg",
+        "release_date": "1995-08-06",
+        "title": "Yuckie Duck: I'm On My Way",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

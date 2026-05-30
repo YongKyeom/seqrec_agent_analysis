@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T16:19:40.055866+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rCZfdhDuJJTwdUMpuaRiCm9jS0k.jpg",
+    "genre_ids": [
+      878,
+      27,
+      28,
+      53
+    ],
+    "id": 11525,
+    "original_language": "en",
+    "original_title": "Lawnmower Man 2: Beyond Cyberspace",
+    "overview": "After being rescued from the ruins of Virtual Space Industries, Jobe is rebuilt and reconnected to virtual reality by corporate mogul Jonathan Walker. Years later, teenage hacker Peter Parkette helps Jobe locate Benjamin Trace, the original creator of virtual reality, only to uncover Jobe’s plan to launch a new world order using Walker’s tech. Now, Peter, Trace, Cori, and a band of runaways must stop Jobe and Walker before they enslave humanity through cyberspace.",
+    "popularity": 1.9996,
+    "poster_path": "/aP8eGsCyZVCHgSMxhDa4KiC7H9B.jpg",
+    "release_date": "1996-01-12",
+    "title": "Lawnmower Man 2: Beyond Cyberspace",
+    "video": false,
+    "vote_average": 3.274,
+    "vote_count": 170
+  },
+  "request": {
+    "query": "Lawnmower Man 2: Beyond Cyberspace",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rCZfdhDuJJTwdUMpuaRiCm9jS0k.jpg",
+        "genre_ids": [
+          878,
+          27,
+          28,
+          53
+        ],
+        "id": 11525,
+        "original_language": "en",
+        "original_title": "Lawnmower Man 2: Beyond Cyberspace",
+        "overview": "After being rescued from the ruins of Virtual Space Industries, Jobe is rebuilt and reconnected to virtual reality by corporate mogul Jonathan Walker. Years later, teenage hacker Peter Parkette helps Jobe locate Benjamin Trace, the original creator of virtual reality, only to uncover Jobe’s plan to launch a new world order using Walker’s tech. Now, Peter, Trace, Cori, and a band of runaways must stop Jobe and Walker before they enslave humanity through cyberspace.",
+        "popularity": 1.9996,
+        "poster_path": "/aP8eGsCyZVCHgSMxhDa4KiC7H9B.jpg",
+        "release_date": "1996-01-12",
+        "title": "Lawnmower Man 2: Beyond Cyberspace",
+        "video": false,
+        "vote_average": 3.274,
+        "vote_count": 170
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

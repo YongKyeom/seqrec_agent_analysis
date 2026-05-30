@@ -1,0 +1,183 @@
+{
+  "fetched_at": "2026-03-10T16:22:09.955266+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vY89P28kXOJCJDfbgjibKqFCydL.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18
+    ],
+    "id": 9103,
+    "original_language": "en",
+    "original_title": "The Quest",
+    "overview": "Ghang-gheng, the ancient winner-take-all competition in which the deadliest fighters from around the world employ the most spectacular feats of martial arts skills ever displayed in order to win the prized Golden Dragon. But fighting prowess alone will not be enough for Chris to triumph over such daunting foes.",
+    "popularity": 9.4955,
+    "poster_path": "/xMDo0ewl6XMZei44UNGMfho6eBq.jpg",
+    "release_date": "1996-04-19",
+    "title": "The Quest",
+    "video": false,
+    "vote_average": 6.161,
+    "vote_count": 778
+  },
+  "request": {
+    "query": "The Quest",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vY89P28kXOJCJDfbgjibKqFCydL.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18
+        ],
+        "id": 9103,
+        "original_language": "en",
+        "original_title": "The Quest",
+        "overview": "Ghang-gheng, the ancient winner-take-all competition in which the deadliest fighters from around the world employ the most spectacular feats of martial arts skills ever displayed in order to win the prized Golden Dragon. But fighting prowess alone will not be enough for Chris to triumph over such daunting foes.",
+        "popularity": 9.4955,
+        "poster_path": "/xMDo0ewl6XMZei44UNGMfho6eBq.jpg",
+        "release_date": "1996-04-19",
+        "title": "The Quest",
+        "video": false,
+        "vote_average": 6.161,
+        "vote_count": 778
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3M4kaEnUIKODMvCKPWuE5L9WENO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 288151,
+        "original_language": "es",
+        "original_title": "El acto en cuestión",
+        "overview": "Miguel steals a trick from a magic book and becomes a world-renowned magician. However, the idea of ​​the public discovering that this great trick is plagiarized from a book eats at his mind more and more.",
+        "popularity": 4.5747,
+        "poster_path": "/uweda7xneGnOeXH5nzY3M95SFXz.jpg",
+        "release_date": "1994-01-30",
+        "title": "The Act in Question",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2WEtljyjRj8RixDrtwUpC1biSSA.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1592172,
+        "original_language": "en",
+        "original_title": "The Barrens Quest",
+        "overview": "This feature documentary examines the destruction of the tundra barrens of northern Canada for mineral mining, including that of Canadian diamonds. Many species have been threatened by this development, including the caribou and the Eskimo Curlew, a bird that flew the sky in thousands which is now nearly extinct. This film makes a compelling case for planned conservation in one of the last unspoiled wilderness regions left in the world.",
+        "popularity": 0.1315,
+        "poster_path": "/2VhzYWzFsS58Hi20rjXdhjtKlAw.jpg",
+        "release_date": "1996-01-01",
+        "title": "The Barrens Quest",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qYQlWnwO2TaUFEQurq1WIeeyEeJ.jpg",
+        "genre_ids": [
+          14,
+          16,
+          12
+        ],
+        "id": 280825,
+        "original_language": "ja",
+        "original_title": "ドラゴンクエスト列伝 ロトの紋章",
+        "overview": "After monsters possessed the king of Carmen seven years ago, the kingdom fell to the hordes of evil. The only survivors were the king's son, Arus, and the army general's daughter Lunafrea. In the kingdom of Loran, a child is born and christened with the name \"Jagan,\" as per the orders of the Demon Lord Imagine. While Arus is honest and good, Jagan is allied with the forces of evil. With the blood of the hero Roto coursing through his veins, Arus must find the courage to become the hero he is destined to be.",
+        "popularity": 3.0829,
+        "poster_path": "/sg030zMVLuBxhaT2IN62iDIKyZd.jpg",
+        "release_date": "1996-04-20",
+        "title": "Dragon Quest - Emblem of Roto",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qOipnp8NAzGl6k7Djyd84Y0bEvF.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 35912,
+        "original_language": "es",
+        "original_title": "Cuestión de suerte",
+        "overview": "Julio is at a turning point in his life. His fish farm business has collapsed, and his attractive fiancee, Concha is pushing Julio to get married. But Julio seems strangely unenthusiastic about marrying into Concha’s affluent family lottery business. Things get complicated when he finds a fortune in jewels...",
+        "popularity": 0.5694,
+        "poster_path": "/5go1RUoZkJ8zIVTc7NAKIMjG6mj.jpg",
+        "release_date": "1996-01-01",
+        "title": "Question of Luck",
+        "video": false,
+        "vote_average": 4.875,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tCqhQRYOccgo8zpYOWZpS08YVxk.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1164238,
+        "original_language": "en",
+        "original_title": "Évangéline en quête",
+        "overview": "Explores the creation of Henry Wadsworth Longfellow’s poem, “Evangeline: A Tale of Acadie,” and the phenomenon it became.",
+        "popularity": 0.0717,
+        "poster_path": "/y6egd0EuGGkdDmz3JcR9pOXr8A9.jpg",
+        "release_date": "1996-09-20",
+        "title": "Evangeline's Quest",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 974818,
+        "original_language": "ar",
+        "original_title": "استجواب",
+        "overview": "Corruption in administrations dealt with by comedy.",
+        "popularity": 2.5233,
+        "poster_path": "/A389kkO30mBg3YC4K7hamJD4bZp.jpg",
+        "release_date": "1996-03-01",
+        "title": "Questioning",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/t8CPqOkau7SeozptcnmoSnkOrLO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 72483,
+        "original_language": "en",
+        "original_title": "The Twilight of the Golds",
+        "overview": "A woman discovers her unborn baby has a genetic predisposition to homosexuality, unwittingly exposing deep-seated prejudices within her family.",
+        "popularity": 0.6851,
+        "poster_path": "/5p0c5yZxFzWaClp7wrv38vtAm8Q.jpg",
+        "release_date": "1996-10-10",
+        "title": "The Twilight of the Golds",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 22
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "status": "matched"
+}

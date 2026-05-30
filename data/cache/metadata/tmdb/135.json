@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:41.908411+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/30XRuUQGk5P9XB6mlfEF1eoWFgq.jpg",
+    "genre_ids": [
+      878,
+      9648,
+      12
+    ],
+    "id": 62,
+    "original_language": "en",
+    "original_title": "2001: A Space Odyssey",
+    "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+    "popularity": 13.1916,
+    "poster_path": "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+    "release_date": "1968-04-02",
+    "title": "2001: A Space Odyssey",
+    "video": false,
+    "vote_average": 8.055,
+    "vote_count": 12400
+  },
+  "request": {
+    "query": "2001: A Space Odyssey",
+    "year": 1968
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/30XRuUQGk5P9XB6mlfEF1eoWFgq.jpg",
+        "genre_ids": [
+          878,
+          9648,
+          12
+        ],
+        "id": 62,
+        "original_language": "en",
+        "original_title": "2001: A Space Odyssey",
+        "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+        "popularity": 13.1916,
+        "poster_path": "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+        "release_date": "1968-04-02",
+        "title": "2001: A Space Odyssey",
+        "video": false,
+        "vote_average": 8.055,
+        "vote_count": 12400
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:26.723963+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uiUpvnv8zgA2pm1J7tT8DPLxh84.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      10752
+    ],
+    "id": 15764,
+    "original_language": "en",
+    "original_title": "Sophie's Choice",
+    "overview": "Stingo, a young writer, moves to Brooklyn in 1947 to begin work on his first novel. As he becomes friendly with Sophie and her lover Nathan, he learns that she is a Holocaust survivor. Flashbacks reveal her harrowing story, from pre-war prosperity to Auschwitz. In the present, Sophie and Nathan's relationship increasingly unravels as Stingo grows closer to Sophie and Nathan's fragile mental state becomes ever more apparent.",
+    "popularity": 5.2158,
+    "poster_path": "/rZDPbPTFwuKgr5b9jixGFNYkGYt.jpg",
+    "release_date": "1982-12-08",
+    "title": "Sophie's Choice",
+    "video": false,
+    "vote_average": 7.323,
+    "vote_count": 919
+  },
+  "request": {
+    "query": "Sophie's Choice",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uiUpvnv8zgA2pm1J7tT8DPLxh84.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10752
+        ],
+        "id": 15764,
+        "original_language": "en",
+        "original_title": "Sophie's Choice",
+        "overview": "Stingo, a young writer, moves to Brooklyn in 1947 to begin work on his first novel. As he becomes friendly with Sophie and her lover Nathan, he learns that she is a Holocaust survivor. Flashbacks reveal her harrowing story, from pre-war prosperity to Auschwitz. In the present, Sophie and Nathan's relationship increasingly unravels as Stingo grows closer to Sophie and Nathan's fragile mental state becomes ever more apparent.",
+        "popularity": 5.2158,
+        "poster_path": "/rZDPbPTFwuKgr5b9jixGFNYkGYt.jpg",
+        "release_date": "1982-12-08",
+        "title": "Sophie's Choice",
+        "video": false,
+        "vote_average": 7.323,
+        "vote_count": 919
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

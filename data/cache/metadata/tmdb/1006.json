@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:21:54.952077+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wF08MKJWgBIJqmTQXSWwXbQe0OU.jpg",
+    "genre_ids": [
+      18,
+      878,
+      12
+    ],
+    "id": 10341,
+    "original_language": "de",
+    "original_title": "Bis ans Ende der Welt",
+    "overview": "In 1999, a woman's life is forever changed after she survives a car crash with two bank robbers, who enlist her help to take the money to a drop in Paris. On the way, she runs into another fugitive from the law — an American doctor on the run from the CIA. They want to confiscate his father's invention – a device which allows anyone to record their dreams and visions.",
+    "popularity": 16.1056,
+    "poster_path": "/sDpYWgYkBlrVnpySXQNsxVvDAAG.jpg",
+    "release_date": "1991-09-12",
+    "title": "Until the End of the World",
+    "video": false,
+    "vote_average": 6.747,
+    "vote_count": 235
+  },
+  "request": {
+    "query": "Until the End of the World (Bis ans Ende der Welt)",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wF08MKJWgBIJqmTQXSWwXbQe0OU.jpg",
+        "genre_ids": [
+          18,
+          878,
+          12
+        ],
+        "id": 10341,
+        "original_language": "de",
+        "original_title": "Bis ans Ende der Welt",
+        "overview": "In 1999, a woman's life is forever changed after she survives a car crash with two bank robbers, who enlist her help to take the money to a drop in Paris. On the way, she runs into another fugitive from the law — an American doctor on the run from the CIA. They want to confiscate his father's invention – a device which allows anyone to record their dreams and visions.",
+        "popularity": 16.1056,
+        "poster_path": "/sDpYWgYkBlrVnpySXQNsxVvDAAG.jpg",
+        "release_date": "1991-09-12",
+        "title": "Until the End of the World",
+        "video": false,
+        "vote_average": 6.747,
+        "vote_count": 235
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

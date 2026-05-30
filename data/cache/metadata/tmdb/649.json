@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:36.640766+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xlDUjb0Q5Dv6jPQRF5VE4IMjIy.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 311,
+    "original_language": "en",
+    "original_title": "Once Upon a Time in America",
+    "overview": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the ghosts and regrets of his old life.",
+    "popularity": 12.2048,
+    "poster_path": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+    "release_date": "1984-05-23",
+    "title": "Once Upon a Time in America",
+    "video": false,
+    "vote_average": 8.385,
+    "vote_count": 5929
+  },
+  "request": {
+    "query": "Once Upon a Time in America",
+    "year": 1984
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xlDUjb0Q5Dv6jPQRF5VE4IMjIy.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 311,
+        "original_language": "en",
+        "original_title": "Once Upon a Time in America",
+        "overview": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the ghosts and regrets of his old life.",
+        "popularity": 12.2048,
+        "poster_path": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+        "release_date": "1984-05-23",
+        "title": "Once Upon a Time in America",
+        "video": false,
+        "vote_average": 8.385,
+        "vote_count": 5929
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,69 @@
+{
+  "fetched_at": "2026-03-10T14:19:20.427989+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dQoqaOal5WLkvY2moxUmX2f4xsM.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 63945,
+    "original_language": "en",
+    "original_title": "Bliss",
+    "overview": "On his wedding day, Joseph nervously admits that his wife is not quite like other women. But his beautiful bride is more than just the \"impulsive, compulsive, obsessive\" woman he thinks he knows. And when Joseph discovers she is hiding troubling secrets, it sends them both on a sexual odyssey that will either destroy or redeem their relationship.",
+    "popularity": 1.8241,
+    "poster_path": "/zGdGINvf9oSysprbWnu85dIM7rc.jpg",
+    "release_date": "1997-04-14",
+    "title": "Bliss",
+    "video": false,
+    "vote_average": 5.415,
+    "vote_count": 65
+  },
+  "request": {
+    "query": "Bliss",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dQoqaOal5WLkvY2moxUmX2f4xsM.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 63945,
+        "original_language": "en",
+        "original_title": "Bliss",
+        "overview": "On his wedding day, Joseph nervously admits that his wife is not quite like other women. But his beautiful bride is more than just the \"impulsive, compulsive, obsessive\" woman he thinks he knows. And when Joseph discovers she is hiding troubling secrets, it sends them both on a sexual odyssey that will either destroy or redeem their relationship.",
+        "popularity": 1.8241,
+        "poster_path": "/zGdGINvf9oSysprbWnu85dIM7rc.jpg",
+        "release_date": "1997-04-14",
+        "title": "Bliss",
+        "video": false,
+        "vote_average": 5.415,
+        "vote_count": 65
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1287684,
+        "original_language": "en",
+        "original_title": "Bliss",
+        "overview": "Bliss features Ratboy antics flying all over the Santa Cruz. Also great stuff of Kirra in Australia. The waves are just below sea level and grinding. Tom Curren also has an amazing segment where he jumps off a pier into thirty foot surf in Santa Barbara. As well as shaping a surfboard with eight fins and surfing it backwards and forwards! Awesome!",
+        "popularity": 0.1344,
+        "poster_path": "/37gVmZ9Kt9Vf8ZEZtKKxZoBhsis.jpg",
+        "release_date": "1997-01-01",
+        "title": "Bliss",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

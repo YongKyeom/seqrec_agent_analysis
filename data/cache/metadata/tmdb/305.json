@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:24:07.222154+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/r700X6U2hVX0haLRItATSVn5Rj4.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 68924,
+    "original_language": "en",
+    "original_title": "The Ice Storm",
+    "overview": "In the weekend after thanksgiving 1973 the Hood family is skidding out of control. Then an ice storm hits, the worst in a century.",
+    "popularity": 2.7829,
+    "poster_path": "/3a6uLta7K8Dzojps4RoJAPHD0km.jpg",
+    "release_date": "1997-09-27",
+    "title": "The Ice Storm",
+    "video": false,
+    "vote_average": 6.866,
+    "vote_count": 729
+  },
+  "request": {
+    "query": "The Ice Storm",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r700X6U2hVX0haLRItATSVn5Rj4.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 68924,
+        "original_language": "en",
+        "original_title": "The Ice Storm",
+        "overview": "In the weekend after thanksgiving 1973 the Hood family is skidding out of control. Then an ice storm hits, the worst in a century.",
+        "popularity": 2.7829,
+        "poster_path": "/3a6uLta7K8Dzojps4RoJAPHD0km.jpg",
+        "release_date": "1997-09-27",
+        "title": "The Ice Storm",
+        "video": false,
+        "vote_average": 6.866,
+        "vote_count": 729
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

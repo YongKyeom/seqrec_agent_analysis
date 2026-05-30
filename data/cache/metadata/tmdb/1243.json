@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:20:00.755992+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Night Flier",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5iOZanJYpxfmexpG7RQwi9qAZHM.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 12238,
+        "original_language": "en",
+        "original_title": "The Night Flier",
+        "overview": "For cynical tabloid journo Richard Dees, facts are always stranger than fiction. Every headline is a dead-line. Serial killers, UFO abductions, tales of molestation, mayhem and murder. To some the tales are mere sleazy fantasy – but his faithful readers believe. And now there's a new story: The Night Flier. What is it that travels by night in a dark-winged Cessna, lands at secluded airfields and murders local residents? Dees begins to track the unknown killer in a Cessna of his own, uncovering clues that reveal a pilot more terrifying than he could have ever imagined.",
+        "popularity": 1.2546,
+        "poster_path": "/3bMb6CzdKfpw0pZWVW2RbQRneIC.jpg",
+        "release_date": "1997-04-30",
+        "title": "The Night Flier",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 265
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

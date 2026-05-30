@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:22.172467+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+    "genre_ids": [
+      12,
+      14,
+      10751
+    ],
+    "id": 630,
+    "original_language": "en",
+    "original_title": "The Wizard of Oz",
+    "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+    "popularity": 12.1009,
+    "poster_path": "/hpjssLLLrYuefDqR2iAl8wYUxy9.jpg",
+    "release_date": "1939-08-15",
+    "title": "The Wizard of Oz",
+    "video": false,
+    "vote_average": 7.586,
+    "vote_count": 6032
+  },
+  "request": {
+    "query": "The Wizard of Oz",
+    "year": 1939
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10751
+        ],
+        "id": 630,
+        "original_language": "en",
+        "original_title": "The Wizard of Oz",
+        "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+        "popularity": 12.1009,
+        "poster_path": "/hpjssLLLrYuefDqR2iAl8wYUxy9.jpg",
+        "release_date": "1939-08-15",
+        "title": "The Wizard of Oz",
+        "video": false,
+        "vote_average": 7.586,
+        "vote_count": 6032
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

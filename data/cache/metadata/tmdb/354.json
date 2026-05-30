@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:38.847594+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7Kfuj85Bbi6EJqfhg2wKUh2fEkN.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 11003,
+    "original_language": "en",
+    "original_title": "The Wedding Singer",
+    "overview": "Robbie, a local rock star turned wedding singer, is dumped on the day of his wedding. Meanwhile, waitress Julia finally sets a wedding date with her fiancée Glenn. When Julia and Robbie meet and hit it off, they find that things are more complicated than anybody thought.",
+    "popularity": 3.9618,
+    "poster_path": "/zVvyTrcZQb7kC2DPDzyo25WcxXp.jpg",
+    "release_date": "1998-02-13",
+    "title": "The Wedding Singer",
+    "video": false,
+    "vote_average": 6.768,
+    "vote_count": 1881
+  },
+  "request": {
+    "query": "The Wedding Singer",
+    "year": 1998
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7Kfuj85Bbi6EJqfhg2wKUh2fEkN.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 11003,
+        "original_language": "en",
+        "original_title": "The Wedding Singer",
+        "overview": "Robbie, a local rock star turned wedding singer, is dumped on the day of his wedding. Meanwhile, waitress Julia finally sets a wedding date with her fiancée Glenn. When Julia and Robbie meet and hit it off, they find that things are more complicated than anybody thought.",
+        "popularity": 3.9618,
+        "poster_path": "/zVvyTrcZQb7kC2DPDzyo25WcxXp.jpg",
+        "release_date": "1998-02-13",
+        "title": "The Wedding Singer",
+        "video": false,
+        "vote_average": 6.768,
+        "vote_count": 1881
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

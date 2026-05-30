@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T14:25:46.057154+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zAaFQHZV23SJgSwRBvW5PeD219H.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 10858,
+    "original_language": "en",
+    "original_title": "Nixon",
+    "overview": "A look at President Richard M. Nixon—a man carrying the fate of the world on his shoulders while battling the self-destructive demands from within—spanning his troubled boyhood in California to the shocking Watergate scandal that would end his Presidency.",
+    "popularity": 2.34,
+    "poster_path": "/cz2MTGr2wpDZLirgV2rGHBdA2t3.jpg",
+    "release_date": "1995-12-22",
+    "title": "Nixon",
+    "video": false,
+    "vote_average": 6.852,
+    "vote_count": 391
+  },
+  "request": {
+    "query": "Nixon",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zAaFQHZV23SJgSwRBvW5PeD219H.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 10858,
+        "original_language": "en",
+        "original_title": "Nixon",
+        "overview": "A look at President Richard M. Nixon—a man carrying the fate of the world on his shoulders while battling the self-destructive demands from within—spanning his troubled boyhood in California to the shocking Watergate scandal that would end his Presidency.",
+        "popularity": 2.34,
+        "poster_path": "/cz2MTGr2wpDZLirgV2rGHBdA2t3.jpg",
+        "release_date": "1995-12-22",
+        "title": "Nixon",
+        "video": false,
+        "vote_average": 6.852,
+        "vote_count": 391
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10770,
+          18
+        ],
+        "id": 265763,
+        "original_language": "en",
+        "original_title": "Kissinger and Nixon",
+        "overview": "A dramatization of the relationship between Kissinger and Nixon during the six-month period in 1972-73 when Kissinger was negotiating an end to the Vietnam War and Nixon was grandstanding politically.",
+        "popularity": 0.9699,
+        "poster_path": "/9AebtwwQXc93mVdkjKNUaEAExbv.jpg",
+        "release_date": "1995-12-10",
+        "title": "Kissinger and Nixon",
+        "video": false,
+        "vote_average": 7.9,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

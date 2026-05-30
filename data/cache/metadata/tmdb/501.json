@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:12.385971+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eEKpOowAkVAF3sKJKqY2h4h12GV.jpg",
+    "genre_ids": [
+      16,
+      10751
+    ],
+    "id": 11360,
+    "original_language": "en",
+    "original_title": "Dumbo",
+    "overview": "Dumbo is a baby elephant born with over-sized ears and a supreme lack of confidence. But thanks to his even more diminutive buddy Timothy the Mouse,  the pint-sized pachyderm learns to surmount all obstacles.",
+    "popularity": 10.0524,
+    "poster_path": "/4x9FmvdJ464Fg7A9XcbYSmxfVw3.jpg",
+    "release_date": "1941-10-31",
+    "title": "Dumbo",
+    "video": false,
+    "vote_average": 6.986,
+    "vote_count": 5238
+  },
+  "request": {
+    "query": "Dumbo",
+    "year": 1941
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eEKpOowAkVAF3sKJKqY2h4h12GV.jpg",
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 11360,
+        "original_language": "en",
+        "original_title": "Dumbo",
+        "overview": "Dumbo is a baby elephant born with over-sized ears and a supreme lack of confidence. But thanks to his even more diminutive buddy Timothy the Mouse,  the pint-sized pachyderm learns to surmount all obstacles.",
+        "popularity": 10.0524,
+        "poster_path": "/4x9FmvdJ464Fg7A9XcbYSmxfVw3.jpg",
+        "release_date": "1941-10-31",
+        "title": "Dumbo",
+        "video": false,
+        "vote_average": 6.986,
+        "vote_count": 5238
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

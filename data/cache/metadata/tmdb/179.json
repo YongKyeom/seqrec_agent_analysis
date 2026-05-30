@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:44.811561+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nLFxvLokHe3bQmrmAfljIfax2jQ.jpg",
+    "genre_ids": [
+      878,
+      80
+    ],
+    "id": 185,
+    "original_language": "en",
+    "original_title": "A Clockwork Orange",
+    "overview": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?",
+    "popularity": 9.2542,
+    "poster_path": "/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
+    "release_date": "1971-10-28",
+    "title": "A Clockwork Orange",
+    "video": false,
+    "vote_average": 8.179,
+    "vote_count": 13657
+  },
+  "request": {
+    "query": "A Clockwork Orange",
+    "year": 1971
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nLFxvLokHe3bQmrmAfljIfax2jQ.jpg",
+        "genre_ids": [
+          878,
+          80
+        ],
+        "id": 185,
+        "original_language": "en",
+        "original_title": "A Clockwork Orange",
+        "overview": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?",
+        "popularity": 9.2542,
+        "poster_path": "/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
+        "release_date": "1971-10-28",
+        "title": "A Clockwork Orange",
+        "video": false,
+        "vote_average": 8.179,
+        "vote_count": 13657
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

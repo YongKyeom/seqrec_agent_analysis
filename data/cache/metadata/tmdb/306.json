@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T14:24:07.781391+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Mrs. Brown (Her Majesty, Mrs. Brown)",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fxjiafn34SRjU4olPBRBbGLPwd6.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10749
+        ],
+        "id": 17589,
+        "original_language": "en",
+        "original_title": "Mrs Brown",
+        "overview": "When Queen Victoria's husband Prince Albert dies, she finds solace in her trusted servant, Mr. John Brown. But their relationship also brings scandal and turmoil to the monarchy.",
+        "popularity": 1.5422,
+        "poster_path": "/zFLaeGWglaWfdLiUNcvmUeg0KRJ.jpg",
+        "release_date": "1997-07-18",
+        "title": "Mrs Brown",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 183
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

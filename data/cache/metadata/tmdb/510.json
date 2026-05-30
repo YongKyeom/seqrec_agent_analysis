@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:26:18.906877+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Magnificent Seven",
+    "year": 1954
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 346,
+        "original_language": "ja",
+        "original_title": "七人の侍",
+        "overview": "A samurai answers a village's request for protection after he falls on hard times. The town needs protection from bandits, so the samurai gathers six others to help him teach the people how to defend themselves, and the villagers provide the soldiers with food.",
+        "popularity": 9.2682,
+        "poster_path": "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg",
+        "release_date": "1954-04-26",
+        "title": "Seven Samurai",
+        "video": false,
+        "vote_average": 8.451,
+        "vote_count": 4136
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

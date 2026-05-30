@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:24:04.017875+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/c1BaOxC8bo5ACFYkYYxL0bBWRaq.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 5,
+    "original_language": "en",
+    "original_title": "Four Rooms",
+    "overview": "It's Ted the Bellhop's first night on the job...and the hotel's very unusual guests are about to place him in some outrageous predicaments. It seems that this evening's room service is serving up one unbelievable happening after another.",
+    "popularity": 5.0769,
+    "poster_path": "/75aHn1NOYXh4M7L5shoeQ6NGykP.jpg",
+    "release_date": "1995-12-09",
+    "title": "Four Rooms",
+    "video": false,
+    "vote_average": 5.891,
+    "vote_count": 2808
+  },
+  "request": {
+    "query": "Four Rooms",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c1BaOxC8bo5ACFYkYYxL0bBWRaq.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 5,
+        "original_language": "en",
+        "original_title": "Four Rooms",
+        "overview": "It's Ted the Bellhop's first night on the job...and the hotel's very unusual guests are about to place him in some outrageous predicaments. It seems that this evening's room service is serving up one unbelievable happening after another.",
+        "popularity": 5.0769,
+        "poster_path": "/75aHn1NOYXh4M7L5shoeQ6NGykP.jpg",
+        "release_date": "1995-12-09",
+        "title": "Four Rooms",
+        "video": false,
+        "vote_average": 5.891,
+        "vote_count": 2808
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

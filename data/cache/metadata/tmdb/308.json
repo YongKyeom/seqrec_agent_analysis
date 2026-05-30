@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:24:09.206190+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qUWr7fJRsiccFcOAKvIJV30gZsP.jpg",
+    "genre_ids": [
+      14,
+      18,
+      9648,
+      10751
+    ],
+    "id": 29911,
+    "original_language": "en",
+    "original_title": "FairyTale: A True Story",
+    "overview": "In 1917, two children take a photograph, which is soon believed by some to be the first scientific evidence of the existence of fairies. Based on the true story of the Cottingley Fairies.",
+    "popularity": 1.262,
+    "poster_path": "/5H86i0qE8zCAbg0vTBKG7S7I2Vi.jpg",
+    "release_date": "1997-10-24",
+    "title": "FairyTale: A True Story",
+    "video": false,
+    "vote_average": 6.391,
+    "vote_count": 119
+  },
+  "request": {
+    "query": "FairyTale: A True Story",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qUWr7fJRsiccFcOAKvIJV30gZsP.jpg",
+        "genre_ids": [
+          14,
+          18,
+          9648,
+          10751
+        ],
+        "id": 29911,
+        "original_language": "en",
+        "original_title": "FairyTale: A True Story",
+        "overview": "In 1917, two children take a photograph, which is soon believed by some to be the first scientific evidence of the existence of fairies. Based on the true story of the Cottingley Fairies.",
+        "popularity": 1.262,
+        "poster_path": "/5H86i0qE8zCAbg0vTBKG7S7I2Vi.jpg",
+        "release_date": "1997-10-24",
+        "title": "FairyTale: A True Story",
+        "video": false,
+        "vote_average": 6.391,
+        "vote_count": 119
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:29.713268+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sGEqHTylawwS6hwKultk1mKUjdB.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 114,
+    "original_language": "en",
+    "original_title": "Pretty Woman",
+    "overview": "Vivian is a carefree, streetwise diamond in the rough when she meets sophisticated billionaire Edward in a chance encounter that turns into a week-long business arrangement. But Vivian's energetic spirit challenges Edward's no-nonsense approach to life, and soon they are teaching each other – and falling in love!",
+    "popularity": 8.7758,
+    "poster_path": "/hVHUfT801LQATGd26VPzhorIYza.jpg",
+    "release_date": "1990-03-23",
+    "title": "Pretty Woman",
+    "video": false,
+    "vote_average": 7.452,
+    "vote_count": 8866
+  },
+  "request": {
+    "query": "Pretty Woman",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sGEqHTylawwS6hwKultk1mKUjdB.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 114,
+        "original_language": "en",
+        "original_title": "Pretty Woman",
+        "overview": "Vivian is a carefree, streetwise diamond in the rough when she meets sophisticated billionaire Edward in a chance encounter that turns into a week-long business arrangement. But Vivian's energetic spirit challenges Edward's no-nonsense approach to life, and soon they are teaching each other – and falling in love!",
+        "popularity": 8.7758,
+        "poster_path": "/hVHUfT801LQATGd26VPzhorIYza.jpg",
+        "release_date": "1990-03-23",
+        "title": "Pretty Woman",
+        "video": false,
+        "vote_average": 7.452,
+        "vote_count": 8866
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

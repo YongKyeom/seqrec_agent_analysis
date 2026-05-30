@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:00.907426+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mXkUfzJfdWx9y4Zlm7wsvQ0uvYo.jpg",
+    "genre_ids": [
+      10751,
+      12,
+      18
+    ],
+    "id": 1634,
+    "original_language": "en",
+    "original_title": "Free Willy",
+    "overview": "When maladjusted orphan Jesse vandalizes a theme park, he is placed with foster parents and must work at the park to make amends. There he meets Willy, a young Orca whale who has been separated from his family. Sensing kinship, they form a bond and, with the help of kindly whale trainer Rae Lindley, develop a routine of tricks. However, greedy park owner Dial soon catches wind of the duo and makes plans to profit from them.",
+    "popularity": 4.1182,
+    "poster_path": "/9iBgd9gi9ztWiVcYSG6zl8wDFBN.jpg",
+    "release_date": "1993-07-16",
+    "title": "Free Willy",
+    "video": false,
+    "vote_average": 6.182,
+    "vote_count": 1937
+  },
+  "request": {
+    "query": "Free Willy",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mXkUfzJfdWx9y4Zlm7wsvQ0uvYo.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          18
+        ],
+        "id": 1634,
+        "original_language": "en",
+        "original_title": "Free Willy",
+        "overview": "When maladjusted orphan Jesse vandalizes a theme park, he is placed with foster parents and must work at the park to make amends. There he meets Willy, a young Orca whale who has been separated from his family. Sensing kinship, they form a bond and, with the help of kindly whale trainer Rae Lindley, develop a routine of tricks. However, greedy park owner Dial soon catches wind of the duo and makes plans to profit from them.",
+        "popularity": 4.1182,
+        "poster_path": "/9iBgd9gi9ztWiVcYSG6zl8wDFBN.jpg",
+        "release_date": "1993-07-16",
+        "title": "Free Willy",
+        "video": false,
+        "vote_average": 6.182,
+        "vote_count": 1937
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

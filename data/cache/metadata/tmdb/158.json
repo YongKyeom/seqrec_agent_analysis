@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:02.495757+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xbGROemZqyVYrIlMOHKqmV2qmG0.jpg",
+    "genre_ids": [
+      35,
+      80
+    ],
+    "id": 8491,
+    "original_language": "en",
+    "original_title": "Weekend at Bernie's",
+    "overview": "Two young insurance corporation employees try to pretend that their murdered employer is alive by puppeteering his dead body, leading a hitman to attempt to track him down to finish him off.",
+    "popularity": 2.9713,
+    "poster_path": "/4RtjBkBSqHG46uieHgTtM7oKlpo.jpg",
+    "release_date": "1989-07-05",
+    "title": "Weekend at Bernie's",
+    "video": false,
+    "vote_average": 6.396,
+    "vote_count": 1109
+  },
+  "request": {
+    "query": "Weekend at Bernie's",
+    "year": 1989
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xbGROemZqyVYrIlMOHKqmV2qmG0.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 8491,
+        "original_language": "en",
+        "original_title": "Weekend at Bernie's",
+        "overview": "Two young insurance corporation employees try to pretend that their murdered employer is alive by puppeteering his dead body, leading a hitman to attempt to track him down to finish him off.",
+        "popularity": 2.9713,
+        "poster_path": "/4RtjBkBSqHG46uieHgTtM7oKlpo.jpg",
+        "release_date": "1989-07-05",
+        "title": "Weekend at Bernie's",
+        "video": false,
+        "vote_average": 6.396,
+        "vote_count": 1109
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

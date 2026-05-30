@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:27:00.127992+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lUJQIpDsnhicKAN7jIt6fqgE0WZ.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      53
+    ],
+    "id": 18215,
+    "original_language": "en",
+    "original_title": "Boxing Helena",
+    "overview": "A top surgeon is besotted with a beautiful woman who once rebuffed him. Unable to come to terms with life without her, he tries to convince her that they need each other. She has other ideas, but a horrific accident leaves her at his mercy.",
+    "popularity": 1.704,
+    "poster_path": "/vgs0h94IllpZRheIjBTonjR7Zf2.jpg",
+    "release_date": "1993-03-22",
+    "title": "Boxing Helena",
+    "video": false,
+    "vote_average": 5.018,
+    "vote_count": 244
+  },
+  "request": {
+    "query": "Boxing Helena",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lUJQIpDsnhicKAN7jIt6fqgE0WZ.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          53
+        ],
+        "id": 18215,
+        "original_language": "en",
+        "original_title": "Boxing Helena",
+        "overview": "A top surgeon is besotted with a beautiful woman who once rebuffed him. Unable to come to terms with life without her, he tries to convince her that they need each other. She has other ideas, but a horrific accident leaves her at his mercy.",
+        "popularity": 1.704,
+        "poster_path": "/vgs0h94IllpZRheIjBTonjR7Zf2.jpg",
+        "release_date": "1993-03-22",
+        "title": "Boxing Helena",
+        "video": false,
+        "vote_average": 5.018,
+        "vote_count": 244
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:45.858133+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/rYc1uOnyVsomi5AZwzWrVoEf04d.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 101230,
+    "original_language": "nl",
+    "original_title": "06",
+    "overview": "Sarah, 30, single, well educated, likes art, places a voice ad for phone sex, inviting replies from men under 35, sturdy and sensual. Wilbert, a chubby middle aged architect, leaves a message that he is Thomas, 32 and well formed. A week later, she phones. She likes his voice, he likes her laugh, so once a week she phones him (he's not to know her last name, where she lives, or her number). Portraits emerge of humor and sadness. He presses for details of her life and tells her about his work; she wants these Thursday calls to be fantasy and release, separate from the rest of who she is. The film dramatizes these tensions of lies and truth, connection and distance. Written by",
+    "popularity": 0.3554,
+    "poster_path": "/lSf3TgDjG7gPoAp3lfpOE6mVPjl.jpg",
+    "release_date": "1994-09-01",
+    "title": "1-900",
+    "video": false,
+    "vote_average": 3.714,
+    "vote_count": 7
+  },
+  "request": {
+    "query": "1-900",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rYc1uOnyVsomi5AZwzWrVoEf04d.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 101230,
+        "original_language": "nl",
+        "original_title": "06",
+        "overview": "Sarah, 30, single, well educated, likes art, places a voice ad for phone sex, inviting replies from men under 35, sturdy and sensual. Wilbert, a chubby middle aged architect, leaves a message that he is Thomas, 32 and well formed. A week later, she phones. She likes his voice, he likes her laugh, so once a week she phones him (he's not to know her last name, where she lives, or her number). Portraits emerge of humor and sadness. He presses for details of her life and tells her about his work; she wants these Thursday calls to be fantasy and release, separate from the rest of who she is. The film dramatizes these tensions of lies and truth, connection and distance. Written by",
+        "popularity": 0.3554,
+        "poster_path": "/lSf3TgDjG7gPoAp3lfpOE6mVPjl.jpg",
+        "release_date": "1994-09-01",
+        "title": "1-900",
+        "video": false,
+        "vote_average": 3.714,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:19:49.182677+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vfign3pdE9qeQoFChMA3rOKHO7r.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 35233,
+    "original_language": "en",
+    "original_title": "The Scout",
+    "overview": "When his star recruit botches a Major League Baseball debut, humiliated talent scout Al Percolo gets banished to rural Mexico, where he finds a potential gold mine in the arm of young phenom Steve Nebraska. Soon, the New York Yankees put a $55 million contract on the table—provided a psychiatrist can affirm Nebraska's mental stability.",
+    "popularity": 2.2821,
+    "poster_path": "/a5b1k4wmZShLu1Fo19SzcOJKRlD.jpg",
+    "release_date": "1994-09-30",
+    "title": "The Scout",
+    "video": false,
+    "vote_average": 5.201,
+    "vote_count": 117
+  },
+  "request": {
+    "query": "The Scout",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vfign3pdE9qeQoFChMA3rOKHO7r.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 35233,
+        "original_language": "en",
+        "original_title": "The Scout",
+        "overview": "When his star recruit botches a Major League Baseball debut, humiliated talent scout Al Percolo gets banished to rural Mexico, where he finds a potential gold mine in the arm of young phenom Steve Nebraska. Soon, the New York Yankees put a $55 million contract on the table—provided a psychiatrist can affirm Nebraska's mental stability.",
+        "popularity": 2.2821,
+        "poster_path": "/a5b1k4wmZShLu1Fo19SzcOJKRlD.jpg",
+        "release_date": "1994-09-30",
+        "title": "The Scout",
+        "video": false,
+        "vote_average": 5.201,
+        "vote_count": 117
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

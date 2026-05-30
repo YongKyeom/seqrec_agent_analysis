@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:20.529096+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uS9QP9WfHMjNW65BYdY4nL80SRP.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      14
+    ],
+    "id": 433,
+    "original_language": "en",
+    "original_title": "Mary Poppins",
+    "overview": "In turn of the century London, a magical nanny employs music and adventure to help two neglected children become closer to their father.",
+    "popularity": 12.7953,
+    "poster_path": "/pHyWpWn2pRIfhS3Arcn4SKtKKW4.jpg",
+    "release_date": "1964-12-17",
+    "title": "Mary Poppins",
+    "video": false,
+    "vote_average": 7.545,
+    "vote_count": 4951
+  },
+  "request": {
+    "query": "Mary Poppins",
+    "year": 1964
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uS9QP9WfHMjNW65BYdY4nL80SRP.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 433,
+        "original_language": "en",
+        "original_title": "Mary Poppins",
+        "overview": "In turn of the century London, a magical nanny employs music and adventure to help two neglected children become closer to their father.",
+        "popularity": 12.7953,
+        "poster_path": "/pHyWpWn2pRIfhS3Arcn4SKtKKW4.jpg",
+        "release_date": "1964-12-17",
+        "title": "Mary Poppins",
+        "video": false,
+        "vote_average": 7.545,
+        "vote_count": 4951
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

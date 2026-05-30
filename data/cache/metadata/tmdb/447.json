@@ -1,0 +1,127 @@
+{
+  "fetched_at": "2026-03-10T14:25:38.118418+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zwJFfKQdfiptK2GY6N8GkZFrAxJ.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 7340,
+    "original_language": "en",
+    "original_title": "Carrie",
+    "overview": "Withdrawn and sensitive teenager Carrie White faces bullying from classmates and abuse from her fanatically pious mother. When she begins to suspect that she has supernatural powers, things take a dark and violent turn.",
+    "popularity": 11.2803,
+    "poster_path": "/8tT1rqlsTguyfUBMrbHR9cv1rxM.jpg",
+    "release_date": "1976-11-03",
+    "title": "Carrie",
+    "video": false,
+    "vote_average": 7.328,
+    "vote_count": 4233
+  },
+  "request": {
+    "query": "Carrie",
+    "year": 1976
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zwJFfKQdfiptK2GY6N8GkZFrAxJ.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 7340,
+        "original_language": "en",
+        "original_title": "Carrie",
+        "overview": "Withdrawn and sensitive teenager Carrie White faces bullying from classmates and abuse from her fanatically pious mother. When she begins to suspect that she has supernatural powers, things take a dark and violent turn.",
+        "popularity": 11.2803,
+        "poster_path": "/8tT1rqlsTguyfUBMrbHR9cv1rxM.jpg",
+        "release_date": "1976-11-03",
+        "title": "Carrie",
+        "video": false,
+        "vote_average": 7.328,
+        "vote_count": 4233
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 454043,
+        "original_language": "ru",
+        "original_title": "Почтовая рыбка",
+        "overview": "",
+        "popularity": 1.2364,
+        "poster_path": "/g0tyUMtPddxPRAm7ScrbOWEFSMD.jpg",
+        "release_date": "1976-04-24",
+        "title": "Carrier Fish",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/v5nW6lEflq2ZV71ov9bbptx7g5c.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 107300,
+        "original_language": "it",
+        "original_title": "La poliziotta fa carriera",
+        "overview": "Gianna Amicucci works in the house of the head of her hometown police force and enters the academy with a kickback from him. She is a beautiful woman (she generously sheds clothes during the film) and has to overcome her male colleagues prejudices, but she gains their respect through a series of brilliant operations.",
+        "popularity": 1.4827,
+        "poster_path": "/u0jm8icvIu9FrMbWsFY6B0bKt4W.jpg",
+        "release_date": "1976-02-12",
+        "title": "Confessions of a Lady Cop",
+        "video": false,
+        "vote_average": 5.841,
+        "vote_count": 41
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wrbWKHgm3QILZCXqxEhAFGpRQRu.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 5064,
+        "original_language": "en",
+        "original_title": "Carry On Doctor",
+        "overview": "Francis Bigger, a notorious charlatan who tours the country lecturing on the subject of mind over matter, slips off the platform in the middle of his performance and ends up in hospital under the care of Dr Tinkle. The hospital is about to enter a period of total chaos.",
+        "popularity": 1.1062,
+        "poster_path": "/97lWSFqD1LU13Acj4TS1um4ltMH.jpg",
+        "release_date": "1967-12-02",
+        "title": "Carry On Doctor",
+        "video": false,
+        "vote_average": 6.506,
+        "vote_count": 82
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nIXB9r0jLpzUNesrXSkTnWf7kYb.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 129941,
+        "original_language": "it",
+        "original_title": "Telefoni bianchi",
+        "overview": "This slight skewering of the mindset of the Fascist era when  Italy’s “White Telephone” films (conservative minded sophisticated comedy-dramas revolving around the bourgeoisie) were in vogue gives Agostina Belli her best role – an ambitious Venetian girl that goes from chambermaid to prostitute to singer to film-star to mistress of ‘Il Duce’! – for which she received a special David Di Donatello award, the Italian equivalent of the Oscar.",
+        "popularity": 0.5446,
+        "poster_path": "/4uXHpLbjiRchUAOkHzB1ZBrLOJT.jpg",
+        "release_date": "1976-02-06",
+        "title": "The Career of a Chambermaid",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 22
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

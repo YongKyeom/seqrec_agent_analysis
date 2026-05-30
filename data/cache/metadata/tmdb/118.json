@@ -1,0 +1,166 @@
+{
+  "fetched_at": "2026-03-10T14:19:57.339029+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5oCAo7LFj2x0yByfi5JYirGnK8I.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18
+    ],
+    "id": 664,
+    "original_language": "en",
+    "original_title": "Twister",
+    "overview": "An unprecedented series of violent tornadoes is sweeping across Oklahoma. Tornado chasers, headed by Dr. Jo Harding, attempt to release a groundbreaking device that will allow them to track them and create a more advanced warning system. They are joined by Jo's soon to be ex-husband Bill, a former tornado chaser himself, and his girlfriend Melissa.",
+    "popularity": 12.377,
+    "poster_path": "/d4ie3f6QTvNw40V770Uzo87SDZn.jpg",
+    "release_date": "1996-05-10",
+    "title": "Twister",
+    "video": false,
+    "vote_average": 6.546,
+    "vote_count": 3762
+  },
+  "request": {
+    "query": "Twister",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5oCAo7LFj2x0yByfi5JYirGnK8I.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18
+        ],
+        "id": 664,
+        "original_language": "en",
+        "original_title": "Twister",
+        "overview": "An unprecedented series of violent tornadoes is sweeping across Oklahoma. Tornado chasers, headed by Dr. Jo Harding, attempt to release a groundbreaking device that will allow them to track them and create a more advanced warning system. They are joined by Jo's soon to be ex-husband Bill, a former tornado chaser himself, and his girlfriend Melissa.",
+        "popularity": 12.377,
+        "poster_path": "/d4ie3f6QTvNw40V770Uzo87SDZn.jpg",
+        "release_date": "1996-05-10",
+        "title": "Twister",
+        "video": false,
+        "vote_average": 6.546,
+        "vote_count": 3762
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aNqkhakQaoqExxXDIXjTIkRSK1e.jpg",
+        "genre_ids": [
+          28,
+          18,
+          10770
+        ],
+        "id": 34138,
+        "original_language": "en",
+        "original_title": "Night of the Twisters",
+        "overview": "A coming-of-age story, adapted from Irv Ruckman's 1984 novel, about a teenager who bonds with his stepfather while the Blainsworth, Nebraska farm family battles a series of killer twisters.",
+        "popularity": 0.6152,
+        "poster_path": "/ht5Xjl6tz0ocJW9RRPN8JljN4cp.jpg",
+        "release_date": "1996-02-18",
+        "title": "Night of the Twisters",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 62
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 465249,
+        "original_language": "en",
+        "original_title": "Twister: Fury on the Plains",
+        "overview": "With the roar of a thousand freight rains, tornadoes inflict the awesome fury of nature few people ever dare to experience. Driven by their life threatening obsession, storm chasers repeatedly test their courage in a brave attempt to record these natural wonders on videotape. Now for the first time, you can witness some of the most destructive, mesmerizing twisters of recorded history in this real life video. Every inch of footage in this video is real... not just a Hollywood simulation. Real storm chasers captured giant Twisters throwing real cars in the air like toys, crushing real houses in seconds, and wiping out whole communities like blades of grass. Plus, from the safety of your living room, you'll witness an extraordinary event as a stranded news crew clings to the underside of a highway overpass and a killer tornado rips directly over their heads with their camera running!",
+        "popularity": 0.0143,
+        "poster_path": "/sytijmBp87J8skeCym9rpwtNdvD.jpg",
+        "release_date": "1995-01-01",
+        "title": "Twister: Fury on the Plains",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 789298,
+        "original_language": "en",
+        "original_title": "Twisters: Nature's Deadly Force",
+        "overview": "Uses actual tornado footage to explore one of nature's deadliest forces. Also, features life saving tips from an award winning meteorologist.",
+        "popularity": 0.0214,
+        "poster_path": null,
+        "release_date": "1996-01-01",
+        "title": "Twisters: Nature's Deadly Force",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 362006,
+        "original_language": "en",
+        "original_title": "Twisters! Nature's Fury",
+        "overview": "Join storm chasers, scientists and video camera amateurs as they film the fury of tornadoes. In the first part of the video, it features scientists using \"Project Vortex\" as they place instruments around the twisters to record data and following storm chasers with their best video sequences on the dangerous cyclones. In part two, watch as amateurs capture video sequences and witness the damage after the storm is over. It also features a countdown of the top ten most destructive video sequences.",
+        "popularity": 0.0338,
+        "poster_path": "/8WnkkMKo72P9YeEnFpApZLnQiEA.jpg",
+        "release_date": "1996-09-29",
+        "title": "Twisters! Nature's Fury",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 789296,
+        "original_language": "en",
+        "original_title": "Twister 2: The Terror Continues",
+        "overview": "Storm Chasers test their courage by capturing on video the fury of some of the most destructive tornadoes that have occurred in the United States.",
+        "popularity": 0.0143,
+        "poster_path": "/tNaG2ipbzhHY2tRmYE6ISTmVgLh.jpg",
+        "release_date": "1996-01-01",
+        "title": "Twister 2: The Terror Continues",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pArPMLvKOKfF2waNpkhOPncxPo1.jpg",
+        "genre_ids": [
+          28,
+          10770
+        ],
+        "id": 36983,
+        "original_language": "en",
+        "original_title": "Tornado!",
+        "overview": "An accountant sent to produce an evaluation of a tornado research project, and the scientist running the project pursue tornadoes and each other.",
+        "popularity": 1.3283,
+        "poster_path": "/kzQNHyfqdbUdpJqHyqtZSQYxq5F.jpg",
+        "release_date": "1996-05-06",
+        "title": "Tornado!",
+        "video": false,
+        "vote_average": 5.611,
+        "vote_count": 45
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "status": "matched"
+}

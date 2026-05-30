@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:43.193640+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1fZlLZxYI2kmsymlrOrGXHyWkXS.jpg",
+    "genre_ids": [
+      12,
+      18,
+      10751
+    ],
+    "id": 30765,
+    "original_language": "en",
+    "original_title": "The Amazing Panda Adventure",
+    "overview": "Far from home in the lush bamboo forests of China, ten-year-old Ryan Tyler, with the help of a young girl, goes on a wonderful journey to rescue a baby panda taken by poachers.",
+    "popularity": 1.0907,
+    "poster_path": "/tIK40vCE9i8g4VhyJ3LLr5y1ROJ.jpg",
+    "release_date": "1995-08-25",
+    "title": "The Amazing Panda Adventure",
+    "video": false,
+    "vote_average": 5.633,
+    "vote_count": 94
+  },
+  "request": {
+    "query": "The Amazing Panda Adventure",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1fZlLZxYI2kmsymlrOrGXHyWkXS.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10751
+        ],
+        "id": 30765,
+        "original_language": "en",
+        "original_title": "The Amazing Panda Adventure",
+        "overview": "Far from home in the lush bamboo forests of China, ten-year-old Ryan Tyler, with the help of a young girl, goes on a wonderful journey to rescue a baby panda taken by poachers.",
+        "popularity": 1.0907,
+        "poster_path": "/tIK40vCE9i8g4VhyJ3LLr5y1ROJ.jpg",
+        "release_date": "1995-08-25",
+        "title": "The Amazing Panda Adventure",
+        "video": false,
+        "vote_average": 5.633,
+        "vote_count": 94
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

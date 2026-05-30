@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:20:41.714681+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bY6KE2RjsesYoQbAG602jyCLjDB.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 49462,
+    "original_language": "en",
+    "original_title": "Career Girls",
+    "overview": "A young college student in London moves into a flat and becomes best friends with a flatmate; the former moves into her own flat 4 years later but 6 years after their parting, the former returns to London to pay the latter a visit.",
+    "popularity": 0.8112,
+    "poster_path": "/bV6ezK5Qcqv9ul9B6yGiKcfA0pG.jpg",
+    "release_date": "1997-06-01",
+    "title": "Career Girls",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 88
+  },
+  "request": {
+    "query": "Career Girls",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bY6KE2RjsesYoQbAG602jyCLjDB.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 49462,
+        "original_language": "en",
+        "original_title": "Career Girls",
+        "overview": "A young college student in London moves into a flat and becomes best friends with a flatmate; the former moves into her own flat 4 years later but 6 years after their parting, the former returns to London to pay the latter a visit.",
+        "popularity": 0.8112,
+        "poster_path": "/bV6ezK5Qcqv9ul9B6yGiKcfA0pG.jpg",
+        "release_date": "1997-06-01",
+        "title": "Career Girls",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 88
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

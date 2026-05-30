@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:24:32.390121+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ikr0UILfvRerzMNoBTtJtyuWAEV.jpg",
+    "genre_ids": [
+      878,
+      27,
+      28
+    ],
+    "id": 8078,
+    "original_language": "en",
+    "original_title": "Alien Resurrection",
+    "overview": "Two hundred years after Lt. Ripley died, a group of scientists clone her, hoping to breed the ultimate weapon. But the new Ripley is full of surprises … as are the new aliens. Ripley must team with a band of smugglers to keep the creatures from reaching Earth.",
+    "popularity": 11.0249,
+    "poster_path": "/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg",
+    "release_date": "1997-11-12",
+    "title": "Alien Resurrection",
+    "video": false,
+    "vote_average": 6.163,
+    "vote_count": 5454
+  },
+  "request": {
+    "query": "Alien: Resurrection",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ikr0UILfvRerzMNoBTtJtyuWAEV.jpg",
+        "genre_ids": [
+          878,
+          27,
+          28
+        ],
+        "id": 8078,
+        "original_language": "en",
+        "original_title": "Alien Resurrection",
+        "overview": "Two hundred years after Lt. Ripley died, a group of scientists clone her, hoping to breed the ultimate weapon. But the new Ripley is full of surprises … as are the new aliens. Ripley must team with a band of smugglers to keep the creatures from reaching Earth.",
+        "popularity": 11.0249,
+        "poster_path": "/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg",
+        "release_date": "1997-11-12",
+        "title": "Alien Resurrection",
+        "video": false,
+        "vote_average": 6.163,
+        "vote_count": 5454
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

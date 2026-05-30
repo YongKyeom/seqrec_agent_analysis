@@ -1,0 +1,131 @@
+{
+  "fetched_at": "2026-03-10T14:24:20.536859+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vQNknPEVSAui6IL6eUlDBPfUzcW.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "id": 884,
+    "original_language": "en",
+    "original_title": "Crash",
+    "overview": "A car crash victim suddenly finds himself turned on by car accidents and becomes involved with an underground sub-culture of like-minded souls.",
+    "popularity": 9.4328,
+    "poster_path": "/gpai5oUFyFGLHOCsYTvVMqlbY7A.jpg",
+    "release_date": "1996-07-17",
+    "title": "Crash",
+    "video": false,
+    "vote_average": 6.451,
+    "vote_count": 1309
+  },
+  "request": {
+    "query": "Crash",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vQNknPEVSAui6IL6eUlDBPfUzcW.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 884,
+        "original_language": "en",
+        "original_title": "Crash",
+        "overview": "A car crash victim suddenly finds himself turned on by car accidents and becomes involved with an underground sub-culture of like-minded souls.",
+        "popularity": 9.4328,
+        "poster_path": "/gpai5oUFyFGLHOCsYTvVMqlbY7A.jpg",
+        "release_date": "1996-07-17",
+        "title": "Crash",
+        "video": false,
+        "vote_average": 6.451,
+        "vote_count": 1309
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 767100,
+        "original_language": "en",
+        "original_title": "Crash! Boom! Live! ’95",
+        "overview": "Filmed at Ellis Park, Johannesburg, South Africa on 14 Jan 1995",
+        "popularity": 0.1057,
+        "poster_path": "/agW1sInG0bntKvgSAzDGwE7w2Zl.jpg",
+        "release_date": "1996-09-19",
+        "title": "Crash! Boom! Live! ’95",
+        "video": true,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zW3guydPMAnqEcia0PJGZnDuWJm.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 45549,
+        "original_language": "en",
+        "original_title": "Shopping",
+        "overview": "A dark, hip, urban story of a barren and anonymous city where the underclass' sport of choice is ram-raiding. An exciting game in which stolen cars are driven through shop windows to aid large-scale looting before the police arrive. For Tommy, it's a business, but for Billy and Jo, it's a labour of love. As the competition between Tommy and Billy grows more fierce, the stakes become higher and the \"shopping\" trips increasingly risky.",
+        "popularity": 1.1614,
+        "poster_path": "/jiIQO8UWyvVkdJEujb6VWKUBzaz.jpg",
+        "release_date": "1994-12-06",
+        "title": "Shopping",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 57
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wIk9HEB5VI3N4kc1ltchhOk8IPR.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 54655,
+        "original_language": "en",
+        "original_title": "Jersey Girl",
+        "overview": "A working girl from New Jersey looks for love with a fast-lane Manhattan salesman from Queens.",
+        "popularity": 0.9919,
+        "poster_path": "/5yQ3QSyZ4jDgqmn7Stb9A4GxUb9.jpg",
+        "release_date": "1992-08-01",
+        "title": "Jersey Girl",
+        "video": false,
+        "vote_average": 5.248,
+        "vote_count": 29
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          28,
+          18
+        ],
+        "id": 279578,
+        "original_language": "en",
+        "original_title": "Breach of Trust",
+        "overview": "For opposite reasons, an undercover federal agent and a small time hood join forces to take on a union of drug lords and dirty cops.",
+        "popularity": 5.0958,
+        "poster_path": "/nRkhR2L09SmDrVe4ARpwPf0JTuB.jpg",
+        "release_date": "1995-01-01",
+        "title": "Breach of Trust",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

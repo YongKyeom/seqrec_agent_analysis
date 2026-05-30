@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:05.610107+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mo2O5ESdB7PWnY3OBS9jjvjeskB.jpg",
+    "genre_ids": [
+      18,
+      36,
+      10752
+    ],
+    "id": 11101,
+    "original_language": "de",
+    "original_title": "Stalingrad",
+    "overview": "A German Platoon is explored through the brutal fighting of the Battle of Stalingrad. After half of their number is wiped out and they're placed under the command of a sadistic captain, the platoon lieutenant leads his men to desert. The platoon members attempt escape from the city, now surrounded by the Soviet Army.",
+    "popularity": 8.2046,
+    "poster_path": "/rB78VDAOK94KJWp9ofgE3GSQEor.jpg",
+    "release_date": "1993-01-20",
+    "title": "Stalingrad",
+    "video": false,
+    "vote_average": 7.311,
+    "vote_count": 616
+  },
+  "request": {
+    "query": "Stalingrad",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mo2O5ESdB7PWnY3OBS9jjvjeskB.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 11101,
+        "original_language": "de",
+        "original_title": "Stalingrad",
+        "overview": "A German Platoon is explored through the brutal fighting of the Battle of Stalingrad. After half of their number is wiped out and they're placed under the command of a sadistic captain, the platoon lieutenant leads his men to desert. The platoon members attempt escape from the city, now surrounded by the Soviet Army.",
+        "popularity": 8.2046,
+        "poster_path": "/rB78VDAOK94KJWp9ofgE3GSQEor.jpg",
+        "release_date": "1993-01-20",
+        "title": "Stalingrad",
+        "video": false,
+        "vote_average": 7.311,
+        "vote_count": 616
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

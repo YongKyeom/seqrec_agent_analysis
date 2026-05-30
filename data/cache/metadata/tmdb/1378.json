@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:50.478342+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xz8wyEWD1BHgtSCStKlLKYkVOR5.jpg",
+    "genre_ids": [
+      99,
+      10402
+    ],
+    "id": 90928,
+    "original_language": "en",
+    "original_title": "Rhyme & Reason",
+    "overview": "A study in the world of hip-hop, done mostly with interviews, in order to see why it is as popular as it is today and what the future holds.",
+    "popularity": 6.6544,
+    "poster_path": "/a7WsScJGSIV1sArdQdpGCYHXN54.jpg",
+    "release_date": "1997-03-04",
+    "title": "Rhyme & Reason",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 21
+  },
+  "request": {
+    "query": "Rhyme & Reason",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xz8wyEWD1BHgtSCStKlLKYkVOR5.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 90928,
+        "original_language": "en",
+        "original_title": "Rhyme & Reason",
+        "overview": "A study in the world of hip-hop, done mostly with interviews, in order to see why it is as popular as it is today and what the future holds.",
+        "popularity": 6.6544,
+        "poster_path": "/a7WsScJGSIV1sArdQdpGCYHXN54.jpg",
+        "release_date": "1997-03-04",
+        "title": "Rhyme & Reason",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 21
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

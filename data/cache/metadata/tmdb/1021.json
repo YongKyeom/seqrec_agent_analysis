@@ -1,0 +1,34 @@
+{
+  "fetched_at": "2026-03-10T16:22:03.618414+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "8 1/2",
+    "year": 1963
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y2FNZLHynsevBnVTocGW6c3pQpr.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 422,
+        "original_language": "it",
+        "original_title": "8½",
+        "overview": "Guido Anselmi, a film director, finds himself creatively barren at the peak of his career. Urged by his doctors to rest, Anselmi heads for a luxurious resort, but a sorry group gathers—his producer, staff, actors, wife, mistress, and relatives—each one begging him to get on with the show. In retreat from their dependency, he fantasizes about past women and dreams of his childhood.",
+        "popularity": 2.946,
+        "poster_path": "/nqOsvzEamX7AyNwSx48OOV2iidE.jpg",
+        "release_date": "1963-02-14",
+        "title": "8½",
+        "video": false,
+        "vote_average": 8.109,
+        "vote_count": 2491
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

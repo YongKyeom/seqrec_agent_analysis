@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T14:26:34.953775+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/35b11n97MKmmkjJoJcx8tqHIVJ2.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 2058,
+    "original_language": "en",
+    "original_title": "Addicted to Love",
+    "overview": "Good-natured astronomer Sam is devastated when the love of his life leaves him for a suave Frenchman. He therefore does what every other normal dumpee would do — go to New York and set up home in the abandoned building opposite his ex-girlfriend's apartment, wait until she decides to leave her current lover, and then win her back.",
+    "popularity": 1.5009,
+    "poster_path": "/sRfuSc6E9GvVaOHdPv4vG3ywfMw.jpg",
+    "release_date": "1997-05-23",
+    "title": "Addicted to Love",
+    "video": false,
+    "vote_average": 6.145,
+    "vote_count": 437
+  },
+  "request": {
+    "query": "Addicted to Love",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/35b11n97MKmmkjJoJcx8tqHIVJ2.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 2058,
+        "original_language": "en",
+        "original_title": "Addicted to Love",
+        "overview": "Good-natured astronomer Sam is devastated when the love of his life leaves him for a suave Frenchman. He therefore does what every other normal dumpee would do — go to New York and set up home in the abandoned building opposite his ex-girlfriend's apartment, wait until she decides to leave her current lover, and then win her back.",
+        "popularity": 1.5009,
+        "poster_path": "/sRfuSc6E9GvVaOHdPv4vG3ywfMw.jpg",
+        "release_date": "1997-05-23",
+        "title": "Addicted to Love",
+        "video": false,
+        "vote_average": 6.145,
+        "vote_count": 437
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 213616,
+        "original_language": "de",
+        "original_title": "Hunger - Sehnsucht nach Liebe",
+        "overview": "Laura loves Simon and Simon loves Laura. But Laura does not love herself enough to let Simon closer to her. The reason being something nobody is allowed to know: she tries to suffocate any kind of feelings by giving in to eating attacks. When Simon finds out, their relationship threatens to break apart.",
+        "popularity": 4.9501,
+        "poster_path": "/jXTmpsLTeCYNDIKBKpSDYnSvJE6.jpg",
+        "release_date": "1997-09-04",
+        "title": "Hunger - Addicted to Love",
+        "video": false,
+        "vote_average": 3.75,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:24:03.488312+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8IFCWQ0fQEukqNY7LAljl7DuFZf.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 9772,
+    "original_language": "en",
+    "original_title": "Air Force One",
+    "overview": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+    "popularity": 5.409,
+    "poster_path": "/evO1iENjLpUnbwjnt5XK85jRYob.jpg",
+    "release_date": "1997-07-25",
+    "title": "Air Force One",
+    "video": false,
+    "vote_average": 6.47,
+    "vote_count": 3260
+  },
+  "request": {
+    "query": "Air Force One",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8IFCWQ0fQEukqNY7LAljl7DuFZf.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 9772,
+        "original_language": "en",
+        "original_title": "Air Force One",
+        "overview": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+        "popularity": 5.409,
+        "poster_path": "/evO1iENjLpUnbwjnt5XK85jRYob.jpg",
+        "release_date": "1997-07-25",
+        "title": "Air Force One",
+        "video": false,
+        "vote_average": 6.47,
+        "vote_count": 3260
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

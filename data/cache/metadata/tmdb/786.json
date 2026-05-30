@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:56.840379+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/34O2EvrVTUup7a0JllQWtXURQw1.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 63020,
+    "original_language": "en",
+    "original_title": "The Perez Family",
+    "overview": "In the midst of the Mariel boat lift -- a hurried exodus of refugees from Cuba going to America -- an immigration clerk accidentally presumes that dissident Juan Raul Perez and Dorita Evita Perez are married. United by their last name and a mutual resolve to emigrate, Dorita and Juan agree to play along. But it gets complicated when the two begin falling for each other just as Juan reunites with his wife, Carmela, whom he hasn't seen in decades.",
+    "popularity": 2.0365,
+    "poster_path": "/jxi3UDHf86kDk5hqJxnpEMzVch2.jpg",
+    "release_date": "1995-05-12",
+    "title": "The Perez Family",
+    "video": false,
+    "vote_average": 6.024,
+    "vote_count": 41
+  },
+  "request": {
+    "query": "The Perez Family",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/34O2EvrVTUup7a0JllQWtXURQw1.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 63020,
+        "original_language": "en",
+        "original_title": "The Perez Family",
+        "overview": "In the midst of the Mariel boat lift -- a hurried exodus of refugees from Cuba going to America -- an immigration clerk accidentally presumes that dissident Juan Raul Perez and Dorita Evita Perez are married. United by their last name and a mutual resolve to emigrate, Dorita and Juan agree to play along. But it gets complicated when the two begin falling for each other just as Juan reunites with his wife, Carmela, whom he hasn't seen in decades.",
+        "popularity": 2.0365,
+        "poster_path": "/jxi3UDHf86kDk5hqJxnpEMzVch2.jpg",
+        "release_date": "1995-05-12",
+        "title": "The Perez Family",
+        "video": false,
+        "vote_average": 6.024,
+        "vote_count": 41
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

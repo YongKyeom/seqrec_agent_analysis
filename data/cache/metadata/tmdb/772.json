@@ -1,0 +1,402 @@
+{
+  "fetched_at": "2026-03-10T16:19:49.684269+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/c6TjV0i5NzUV4MF8N5wxBW7NcrW.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 9344,
+    "original_language": "en",
+    "original_title": "Kids",
+    "overview": "A group of bored, disaffected New York City teenagers spend a day skating, smoking, drinking, partying, deflowering virgins, and getting into fights.",
+    "popularity": 4.0937,
+    "poster_path": "/8qV8hUVCUnFIQKewzlhaFWhdszK.jpg",
+    "release_date": "1995-07-28",
+    "title": "Kids",
+    "video": false,
+    "vote_average": 6.892,
+    "vote_count": 1256
+  },
+  "request": {
+    "query": "Kids",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c6TjV0i5NzUV4MF8N5wxBW7NcrW.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 9344,
+        "original_language": "en",
+        "original_title": "Kids",
+        "overview": "A group of bored, disaffected New York City teenagers spend a day skating, smoking, drinking, partying, deflowering virgins, and getting into fights.",
+        "popularity": 4.0937,
+        "poster_path": "/8qV8hUVCUnFIQKewzlhaFWhdszK.jpg",
+        "release_date": "1995-07-28",
+        "title": "Kids",
+        "video": false,
+        "vote_average": 6.892,
+        "vote_count": 1256
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8VgHWYAJgGZ3Jul1HN7Xlthm7gW.jpg",
+        "genre_ids": [
+          12,
+          14
+        ],
+        "id": 444656,
+        "original_language": "ja",
+        "original_title": "水の旅人－侍KIDS－",
+        "overview": "A special effects filled fantasy adventure, in which an 8-year-old boy encounters an ancient samurai warrior who is only six inches tall.",
+        "popularity": 0.7175,
+        "poster_path": "/pO3ge9M4MHQbtfykf2nmOvdJNlG.jpg",
+        "release_date": "1993-07-17",
+        "title": "Samurai Kids",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 288127,
+        "original_language": "en",
+        "original_title": "5 American Handguns - 5 American Kids",
+        "overview": "When a child gets hold of a loaded handgun, someone often dies. Last year, 24,000 Americans lost their lives to handguns...and 3,600 of them were children. This profoundly disturbing documentary tells the stories of five handguns that killed five children--and how their deaths might have been prevented.",
+        "popularity": 0.4646,
+        "poster_path": "/gmyZ4cQ1inWhmIlLguwPVFG6EHM.jpg",
+        "release_date": "1995-03-11",
+        "title": "5 American Handguns - 5 American Kids",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pgesmz6P0xqAqD1GAUtQOV7WN4s.jpg",
+        "genre_ids": [
+          35,
+          28
+        ],
+        "id": 521275,
+        "original_language": "zh",
+        "original_title": "笑林老祖",
+        "overview": "",
+        "popularity": 0.5583,
+        "poster_path": "/acxxdU40uxYuJyutmZekknmnH4c.jpg",
+        "release_date": "1995-05-04",
+        "title": "Shaolin Kung Fu Kids",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bpLzqzbWQWrAs2ti074r8xJ6Ryz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 830867,
+        "original_language": "zh",
+        "original_title": "童年的风筝",
+        "overview": "Both husband and wife at this well known kite family were killed by the Japanese bombers, leaving behind the grandmother and her two grand-children. The grandma threw herself into the Anti-Japanese War, starting her courageous fight against the invaders.",
+        "popularity": 2.5344,
+        "poster_path": "/fI6CGN9qh1lkvQ6Q7QyT7mspRkg.jpg",
+        "release_date": "1995-01-01",
+        "title": "A Kid's Kite",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 812338,
+        "original_language": "ko",
+        "original_title": "소년 투캅스 - 섬으로 팔려간 아이들",
+        "overview": "The fists of Taekwondo boys explode on a remote uninhabited island...!!  The Taekwondo demonstration team for children who came to the beach for training are caught by gangsters who travel between the beach and the island and are sold to the island. The children who woke up on the island began to live a hellish life, where they are beaten severely even for small mistakes, and even adults had to work hard and live like slaves . On the other hand, Yong-Pal, who has lost the children, searches for the children with the police, but their whereabouts becomes obscure. Then by chance he finds out that gangsters using begging children and he gives chace.",
+        "popularity": 4.805,
+        "poster_path": "/lrSeCnVkRQF8GfBtiuVXxDQoswZ.jpg",
+        "release_date": "1995-01-12",
+        "title": "A Boy & 2 Cops - Kids Sold To The Island",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 226253,
+        "original_language": "ja",
+        "original_title": "キッズキャッスル",
+        "overview": "Short by Koji Yamamura",
+        "popularity": 0.9976,
+        "poster_path": null,
+        "release_date": "1995-12-21",
+        "title": "Kid's Castle",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/81iQJJ7nb4bVjDEps3O3Mmb1fmJ.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          35,
+          12
+        ],
+        "id": 124057,
+        "original_language": "en",
+        "original_title": "Kids of the Round Table",
+        "overview": "Set in modern times, Alex finds King Arthur's sword Excalibur and must prove himself worthy of it.",
+        "popularity": 0.5528,
+        "poster_path": "/1y8KAZOKrdmTI2sddcilcbRsMtI.jpg",
+        "release_date": "1995-12-15",
+        "title": "Kids of the Round Table",
+        "video": false,
+        "vote_average": 4.4,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9EKJqKZk9A23hOnfcnqQnnynpMV.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1145429,
+        "original_language": "en",
+        "original_title": "Bully Smart for Kids",
+        "overview": "In this video, NBA legend Kareem Abdul-Jabbar educates the youth of America about how to deal with bullies.",
+        "popularity": 0.1685,
+        "poster_path": "/uPdUhcYRKnrSKMzxeG54ze2SFpf.jpg",
+        "release_date": "1995-09-11",
+        "title": "Bully Smart for Kids",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          878
+        ],
+        "id": 463262,
+        "original_language": "en",
+        "original_title": "Get Street Smart: A Kid's Guide to Stranger Dangers",
+        "overview": "An alien named Corny fights off repeated attempts at abduction/molestation. Featuring such wisdom as: \"There are so many ways to kidnap kids\"",
+        "popularity": 7.7819,
+        "poster_path": "/ySXHwfVPgDZG2au9a8xqNWwdIpn.jpg",
+        "release_date": "1995-01-01",
+        "title": "Get Street Smart: A Kid's Guide to Stranger Dangers",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zYBnmZlImA2YAfpC6hDf1cAGhix.jpg",
+        "genre_ids": [],
+        "id": 651031,
+        "original_language": "en",
+        "original_title": "Kidsongs: Let's Put On A Show!",
+        "overview": "The fun begins when the Kidsongs Kids and the Biggles decide to put on a show for their dad's birthday! Join them as they rehearse, dress up in fabulous costumes and dance, dance, dance! A young magician amazes the crowd, the boys put on their blue suede shoes for an Elvis routine and the girls show off their tap dancing skills. It's toe-tapping sing-along fun from the beginning until the curtain goes down!",
+        "popularity": 0.0492,
+        "poster_path": "/punRRbjQtCE3A6gnEqr5AVaIzOU.jpg",
+        "release_date": "1995-04-18",
+        "title": "Kidsongs: Let's Put On A Show!",
+        "video": false,
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/obDulRSHQlsZb5bzxyuSNRk01yk.jpg",
+        "genre_ids": [],
+        "id": 310388,
+        "original_language": "en",
+        "original_title": "Kidsongs: Baby Animal Songs",
+        "overview": "Baby animals are the cutest things; no wonder the talented Kidsongs troupe enjoy singing music that's all about them, including such hummable tunes as \"Woolly Bully,\" \"Jeepers Creepers\" and more. Watch as the kids feed a baby lion, pet small fuzzy bear cubs, and laugh at the antics of baby chimpanzees!",
+        "popularity": 0.0387,
+        "poster_path": "/qmg3FSodqTLxc1XGl4k4FGt0r5U.jpg",
+        "release_date": "1995-04-18",
+        "title": "Kidsongs: Baby Animal Songs",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 273177,
+        "original_language": "en",
+        "original_title": "Cedarmont Kids Silly Songs",
+        "overview": "Silly is the fifth album in the Cedarmont Kids classics series from July 6, 1993 and the second video released in 1995. It contains 18 classic kids songs with a few Christian kids songs.  Do Your Ears Hang Low?; The Wise Man and the Foolish Man;  Rocka My Soul;  Skinnymarinky Dinky Dink;  Dry Bones;  Polly Wolly Doodle;  Who Did (Swallow Jonah);  Fingers, Nose and Toes;  Michael Finnegan;  The Bear Went Over the Mountain;  Oh, You Can't Get to Heaven;  S-M-I-L-E;  Who Built the Ark?;  Bingo;  I Got Shoes;  John Jacob Jingleheimer Schmidt;  Looby Loo;  There's a Hole in the Bucket",
+        "popularity": 0.0071,
+        "poster_path": "/1qRKKBUVe0dT88OSpp19tmTMraG.jpg",
+        "release_date": "1995-01-01",
+        "title": "Cedarmont Kids Silly Songs",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 339255,
+        "original_language": "en",
+        "original_title": "Cedarmont Kids Bible Songs",
+        "overview": "Over 30 minutes of live action sing-along video with both English and Spanish versions in stereo and split-track.  Songs included:  Jesus Loves Me  Joshua Fought the Battle of Jericho  I Have Decided to Follow Jesus  This is my Commandment  Little David  Every Promise in the Book is Mine  Peter, James and John in a Sailboat  I Will Sing of the Mercies of the Lord Forever  Dare to be a Daniel  My God is So Big  Silver and Gold Have I None  Jesus Wants Me for A Sunbeam  Jesus Loves Even Me  Give Me Oil in My Lamp  The B-I-B-L-E  Everybody Ought to Know",
+        "popularity": 0.0071,
+        "poster_path": "/4PpYbHdiHNwX2a8Ktn4u54lUPlx.jpg",
+        "release_date": "1995-01-01",
+        "title": "Cedarmont Kids Bible Songs",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 413193,
+        "original_language": "fr",
+        "original_title": "Sale gosse",
+        "overview": "The struggles of a 28-year-old mother in Lyon who tries to combine her love life and raising her 12-year-old rebel son.",
+        "popularity": 0.3104,
+        "poster_path": "/nPmP2BwuYBeI0bYvL6hfFAZeDS9.jpg",
+        "release_date": "1995-09-14",
+        "title": "Bad Kid",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fU8X7GbEkUvhn6rSH58mR8VHcUO.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          28,
+          35
+        ],
+        "id": 40508,
+        "original_language": "en",
+        "original_title": "3 Ninjas Knuckle Up",
+        "overview": "Rocky, Colt and TumTum must battle an evil wealthy toxic waste dumper in order to save a local Indian tribe and their friend Joe. The 3 Ninjas must help find Joe's father and find a secret disk that contains evidence that could stop the toxic landfill that is destroying the Indian community. However the town is owned by the rich man and he controls the police and even the mayor. They must fight a motorcycle gang and renegade cowboys in this non-stop ninja adventure.",
+        "popularity": 1.8365,
+        "poster_path": "/A2664BFz1Xmxyprh9DoxXIEldhb.jpg",
+        "release_date": "1995-04-07",
+        "title": "3 Ninjas Knuckle Up",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 207
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/A92EHPUtlBZSCpJHw4Qxs3Z0hcb.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 91286,
+        "original_language": "zh",
+        "original_title": "中國龍",
+        "overview": "Two agile Hong Kong martial arts kids join up with a pair of bungling Chinese-immigrant beach bums on the sunny shores of Hawaii, where they divide their time between sophomoric kung-fu kid hijinks and their designated mission--tracking down a missing book whose secrets have fallen into the hands of a power-hungry villain.",
+        "popularity": 5.5078,
+        "poster_path": "/gYWpvVbM9NQ5hKuYNIwLRDehou2.jpg",
+        "release_date": "1995-01-28",
+        "title": "China Dragon",
+        "video": false,
+        "vote_average": 7.571,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yOYwoqktnzonLpeGvC0takDFNrh.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          878,
+          14,
+          35
+        ],
+        "id": 201938,
+        "original_language": "en",
+        "original_title": "Prehysteria! 3",
+        "overview": "The dinosaurs help young Ella and her family save their mini-putt business.",
+        "popularity": 5.449,
+        "poster_path": "/nBTW3ME6IQuzuq6puvOhN0IQpQn.jpg",
+        "release_date": "1995-09-26",
+        "title": "Prehysteria! 3",
+        "video": false,
+        "vote_average": 4.316,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 430608,
+        "original_language": "en",
+        "original_title": "The Price of Love",
+        "overview": "16 year old Bret lives with his indifferent father and a stepmother who abhors him. After yet another fight he leaves home. He meets two guys and a girl who are drifting around. He feels attracted to Roxanne and they decide to continue together to LA. Unfortunately Roxanne gets busted by the police, so Bret is on his own again. In LA he meets some nice guys who offer him lodging. However they are involved with (male) prostitution...",
+        "popularity": 1.0904,
+        "poster_path": "/eApLkKlqeSnfo88dVqJwebRGhdJ.jpg",
+        "release_date": "1995-11-28",
+        "title": "The Price of Love",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uDoSetNu4dIOehrygVf8GAac9Tt.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 1041410,
+        "original_language": "zh",
+        "original_title": "神勇小拳童",
+        "overview": "",
+        "popularity": 3.624,
+        "poster_path": "/5q9ZW2TzMUK0KP2yliw6To9AxSi.jpg",
+        "release_date": "1995-01-01",
+        "title": "神勇小拳童",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 21
+  },
+  "status": "matched"
+}

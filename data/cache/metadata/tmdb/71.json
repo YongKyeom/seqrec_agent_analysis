@@ -1,0 +1,133 @@
+{
+  "fetched_at": "2026-03-10T16:19:17.192843+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6GF9uJs7AnbcJvyfoZyjZv063Oo.jpg",
+    "genre_ids": [
+      10751,
+      16,
+      18,
+      12
+    ],
+    "id": 8587,
+    "original_language": "en",
+    "original_title": "The Lion King",
+    "overview": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life.",
+    "popularity": 18.4304,
+    "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+    "release_date": "1994-06-15",
+    "title": "The Lion King",
+    "video": false,
+    "vote_average": 8.253,
+    "vote_count": 19453
+  },
+  "request": {
+    "query": "The Lion King",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6GF9uJs7AnbcJvyfoZyjZv063Oo.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          18,
+          12
+        ],
+        "id": 8587,
+        "original_language": "en",
+        "original_title": "The Lion King",
+        "overview": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life.",
+        "popularity": 18.4304,
+        "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+        "release_date": "1994-06-15",
+        "title": "The Lion King",
+        "video": false,
+        "vote_average": 8.253,
+        "vote_count": 19453
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/71Zq6ajD1X9qaWhM582849IlqsF.jpg",
+        "genre_ids": [
+          16,
+          12,
+          10751
+        ],
+        "id": 256285,
+        "original_language": "da",
+        "original_title": "Leo the Lion: King of the Jungle",
+        "overview": "Leo is the lion king of the jungle, but unfortunately he doesn't know well what a king's job is. He believes it is his right to do as he pleases, even if it means disrupting the peace of others or being plain rude to them, as a king, Leo thinks everyone should look out for his well-being and comfort. One day, Leo meets a lion cub named Tooey whose mother has been recently taken away and who comes to Leo for help, being as selfish as he is, Leo turns the young lion away. However, after several different adventures, Leo learns what his place as a king is and how he must behave and treat the creatures who have almost lost all faith in him. Leo rallies the jungle animals to the rescue, and in the epilogue, the narrator Michael Donovan says that Leo asked Tooey's mother to be his queen, and the cub himself grew into a strong young lion, now called Leo II and one day he would be the Jungle King.",
+        "popularity": 0.5303,
+        "poster_path": "/dCdG9YYEbUzK0Z1fiIPOemV9FLY.jpg",
+        "release_date": "1994-07-20",
+        "title": "Leo the Lion: King of the Jungle",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 20
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 845969,
+        "original_language": "en",
+        "original_title": "The Making of the Lion King",
+        "overview": "A behind-the-scenes look at the making of The Lion King.",
+        "popularity": 0.5044,
+        "poster_path": "/9gyZQ9ARQHQvZ9ad9w4KJttaVqG.jpg",
+        "release_date": "1994-06-24",
+        "title": "The Making of the Lion King",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          16
+        ],
+        "id": 579080,
+        "original_language": "en",
+        "original_title": "Disney Sing-Along-Songs: The Lion King - Circle of Life",
+        "overview": "Disney Sing Along Songs: Circle of Life is a Disney Sing Along Songs video released on December 16, 1994.",
+        "popularity": 0.111,
+        "poster_path": "/lYFPfaCUSLibkmZitsdVVwGx3gO.jpg",
+        "release_date": "1994-12-16",
+        "title": "Disney Sing-Along-Songs: The Lion King - Circle of Life",
+        "video": true,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/teyzRFmBiUmi6agvYJvazmdgEhN.jpg",
+        "genre_ids": [
+          10751,
+          16
+        ],
+        "id": 574051,
+        "original_language": "de",
+        "original_title": "Der König der Tiere",
+        "overview": "Since many years the jungle-animals have been living together peacefully. Of course there had been fights, but the strong and intelligent Lion King always managed to settle them.  The Panther however had been envious on the power of the king for a long time. When the lioness got a baby and the lion did not worry so much about the animals, the Panther instigated the animals against their king. The Lion and his family were brought out of the jungle and the Panther ruled like a tyrant.  The lion baby grew up far away from his homeland. One day he heard from the birds, how much the animals in the jungle had suffered from the Panther’s cruelty. He started thinking, how to help the animals.",
+        "popularity": 0.0818,
+        "poster_path": "/7gXiZYKK3Abt3B4Z5IjJYodgF0P.jpg",
+        "release_date": "1994-01-01",
+        "title": "King of the Animals",
+        "video": false,
+        "vote_average": 3.2,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

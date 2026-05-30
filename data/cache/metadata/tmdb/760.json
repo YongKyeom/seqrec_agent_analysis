@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:41.731175+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7LMy4tZggDRa31ycv5ccnPtLspV.jpg",
+    "genre_ids": [
+      27,
+      878,
+      10752
+    ],
+    "id": 9102,
+    "original_language": "en",
+    "original_title": "Screamers",
+    "overview": "SIRIUS 6B, Year 2078. On a distant mining planet ravaged by a decade of war, scientists have created the perfect weapon: a blade-wielding, self-replicating race of killing devices known as Screamers designed for one purpose only -- to hunt down and destroy all enemy life forms.",
+    "popularity": 2.916,
+    "poster_path": "/eqgBf791rMZG7ywHfObpXeMpiRf.jpg",
+    "release_date": "1995-09-08",
+    "title": "Screamers",
+    "video": false,
+    "vote_average": 6.222,
+    "vote_count": 589
+  },
+  "request": {
+    "query": "Screamers",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7LMy4tZggDRa31ycv5ccnPtLspV.jpg",
+        "genre_ids": [
+          27,
+          878,
+          10752
+        ],
+        "id": 9102,
+        "original_language": "en",
+        "original_title": "Screamers",
+        "overview": "SIRIUS 6B, Year 2078. On a distant mining planet ravaged by a decade of war, scientists have created the perfect weapon: a blade-wielding, self-replicating race of killing devices known as Screamers designed for one purpose only -- to hunt down and destroy all enemy life forms.",
+        "popularity": 2.916,
+        "poster_path": "/eqgBf791rMZG7ywHfObpXeMpiRf.jpg",
+        "release_date": "1995-09-08",
+        "title": "Screamers",
+        "video": false,
+        "vote_average": 6.222,
+        "vote_count": 589
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

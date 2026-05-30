@@ -1,0 +1,91 @@
+{
+  "fetched_at": "2026-03-10T16:20:20.315259+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gTodo59kxoc1siYPVmSOhVTEYsi.jpg",
+    "genre_ids": [
+      10751,
+      18,
+      12
+    ],
+    "id": 36344,
+    "original_language": "en",
+    "original_title": "Alaska",
+    "overview": "Jake Barnes and his two kids, Sean and Jessie, have moved to Alaska after his wife died. He is a former airline pilot now delivering toilet paper across the mountains. During an emergency delivery in a storm his plane goes down somewhere in the mountains. Annoyed that the authorities aren't doing enough, Jessie and Sean set out on an adventure to find their father with the help of a polar bear which they have saved from a ferocious poacher. Conflict ensues.",
+    "popularity": 2.7657,
+    "poster_path": "/8TtnhRd4ls1xWzz3h9F5AyJuxil.jpg",
+    "release_date": "1996-08-14",
+    "title": "Alaska",
+    "video": false,
+    "vote_average": 5.821,
+    "vote_count": 140
+  },
+  "request": {
+    "query": "Alaska",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gTodo59kxoc1siYPVmSOhVTEYsi.jpg",
+        "genre_ids": [
+          10751,
+          18,
+          12
+        ],
+        "id": 36344,
+        "original_language": "en",
+        "original_title": "Alaska",
+        "overview": "Jake Barnes and his two kids, Sean and Jessie, have moved to Alaska after his wife died. He is a former airline pilot now delivering toilet paper across the mountains. During an emergency delivery in a storm his plane goes down somewhere in the mountains. Annoyed that the authorities aren't doing enough, Jessie and Sean set out on an adventure to find their father with the help of a polar bear which they have saved from a ferocious poacher. Conflict ensues.",
+        "popularity": 2.7657,
+        "poster_path": "/8TtnhRd4ls1xWzz3h9F5AyJuxil.jpg",
+        "release_date": "1996-08-14",
+        "title": "Alaska",
+        "video": false,
+        "vote_average": 5.821,
+        "vote_count": 140
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/r9m7jARZ8UGJfF441QWPJ2EXroO.jpg",
+        "genre_ids": [
+          18,
+          12,
+          10770
+        ],
+        "id": 206002,
+        "original_language": "en",
+        "original_title": "To Brave Alaska",
+        "overview": "True story of a yuppie couple's Alaskan trip turning into a wilderness survival struggle.",
+        "popularity": 1.0519,
+        "poster_path": "/v5tntEsYubzJAVQWtEjvw7OqHP7.jpg",
+        "release_date": "1996-11-03",
+        "title": "To Brave Alaska",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 552153,
+        "original_language": "en",
+        "original_title": "Alaska 3D",
+        "overview": "Take the ultimate Alaska adventure.  Combining NEW 3D TECHNOLOGY with fearless cinematography like no other you've ever enjoyed!  You'll flightsee MT. MCKINLEY in 3D...from the wing of a bi-plane!  See huge GRIZZLY BEARS practically come to life in your livingroom as they crash through rapids in their hunt for salmon!  Plus, wade into a herd of reindeer, explore an oil rig on the NORTH SLOPE.  Experience up-close the beauty and grace of NATIVE DANCE  - all in vivid 3D.  Spectacular 3D technology lets you experience the GREATLAND like no on ever has before!",
+        "popularity": 0.0214,
+        "poster_path": "/mdHC9NIMuvkvHhTSLVJehXHBCZB.jpg",
+        "release_date": "1996-10-04",
+        "title": "Alaska 3D",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

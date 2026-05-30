@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:06.132041+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3kdSGx028h48Zzr6PFbGZWY4fJM.jpg",
+    "genre_ids": [
+      80,
+      28,
+      9648,
+      53
+    ],
+    "id": 11074,
+    "original_language": "en",
+    "original_title": "Striking Distance",
+    "overview": "Coming from a police family, Tom Hardy ends up fighting his uncle after the murder of his father. Tom believes the killer is another cop, and goes on the record with his allegations. Demoted to water-way duty Tom, along with new partner Jo Christman, navigate the three rivers looking for clues and discovering bodies. This time the victims are women Tom knows, he must find the killer to prove his innocence.",
+    "popularity": 2.0352,
+    "poster_path": "/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+    "release_date": "1993-09-17",
+    "title": "Striking Distance",
+    "video": false,
+    "vote_average": 5.849,
+    "vote_count": 876
+  },
+  "request": {
+    "query": "Striking Distance",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3kdSGx028h48Zzr6PFbGZWY4fJM.jpg",
+        "genre_ids": [
+          80,
+          28,
+          9648,
+          53
+        ],
+        "id": 11074,
+        "original_language": "en",
+        "original_title": "Striking Distance",
+        "overview": "Coming from a police family, Tom Hardy ends up fighting his uncle after the murder of his father. Tom believes the killer is another cop, and goes on the record with his allegations. Demoted to water-way duty Tom, along with new partner Jo Christman, navigate the three rivers looking for clues and discovering bodies. This time the victims are women Tom knows, he must find the killer to prove his innocence.",
+        "popularity": 2.0352,
+        "poster_path": "/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+        "release_date": "1993-09-17",
+        "title": "Striking Distance",
+        "video": false,
+        "vote_average": 5.849,
+        "vote_count": 876
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

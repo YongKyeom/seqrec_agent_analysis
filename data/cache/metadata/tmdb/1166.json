@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:19:15.534091+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Love & Human Remains",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wcgo1CZkwBlX9OqX8YzJPQc9e4M.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 15730,
+        "original_language": "en",
+        "original_title": "Love & Human Remains",
+        "overview": "In a Canadian metropolis, failed actor David shares a place with the bookish Candy, whom he dated before coming out as gay. While David, who now waits tables, pursues an aimless romance with a younger coworker, Candy dabbles in both same-sex and heterosexual affairs. As David and Candy's odd assortment of friends — including a telepathic sex worker and an ill-tempered yuppie — pass in and out of their beds, a serial murder stalks the city's women.",
+        "popularity": 2.1488,
+        "poster_path": "/9QVw6cPXfsjr4PncE1TeWudeLmh.jpg",
+        "release_date": "1994-07-22",
+        "title": "Love & Human Remains",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 45
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

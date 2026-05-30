@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:29.020852+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hSmX0ZyYZk2ECIWtJ1JSHINPZIK.jpg",
+    "genre_ids": [
+      9648,
+      80,
+      53
+    ],
+    "id": 910,
+    "original_language": "en",
+    "original_title": "The Big Sleep",
+    "overview": "Private Investigator Philip Marlowe is hired by wealthy General Sternwood regarding a matter involving his youngest daughter Carmen. Before the complex case is over, Marlowe sees murder, blackmail, deception, and what might be love.",
+    "popularity": 2.45,
+    "poster_path": "/lraHo9D8c0YWfxsKqT5P5sVqMKN.jpg",
+    "release_date": "1946-08-22",
+    "title": "The Big Sleep",
+    "video": false,
+    "vote_average": 7.597,
+    "vote_count": 1135
+  },
+  "request": {
+    "query": "The Big Sleep",
+    "year": 1946
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hSmX0ZyYZk2ECIWtJ1JSHINPZIK.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          53
+        ],
+        "id": 910,
+        "original_language": "en",
+        "original_title": "The Big Sleep",
+        "overview": "Private Investigator Philip Marlowe is hired by wealthy General Sternwood regarding a matter involving his youngest daughter Carmen. Before the complex case is over, Marlowe sees murder, blackmail, deception, and what might be love.",
+        "popularity": 2.45,
+        "poster_path": "/lraHo9D8c0YWfxsKqT5P5sVqMKN.jpg",
+        "release_date": "1946-08-22",
+        "title": "The Big Sleep",
+        "video": false,
+        "vote_average": 7.597,
+        "vote_count": 1135
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

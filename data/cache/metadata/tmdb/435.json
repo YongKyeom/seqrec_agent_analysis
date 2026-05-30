@@ -1,0 +1,79 @@
+{
+  "fetched_at": "2026-03-10T14:25:31.683704+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/C6jcUqld8M6hZQmzBxgwHuQ4qT.jpg",
+    "genre_ids": [
+      12,
+      37,
+      80,
+      18,
+      36
+    ],
+    "id": 642,
+    "original_language": "en",
+    "original_title": "Butch Cassidy and the Sundance Kid",
+    "overview": "As the west rapidly becomes civilized, a pair of outlaws in 1890s Wyoming find themselves pursued by a posse and decide to flee to South America in hopes of evading the law.",
+    "popularity": 22.6178,
+    "poster_path": "/gFmmykF1Ym3OGzENo50nZQaD1dx.jpg",
+    "release_date": "1969-09-23",
+    "title": "Butch Cassidy and the Sundance Kid",
+    "video": false,
+    "vote_average": 7.607,
+    "vote_count": 2418
+  },
+  "request": {
+    "query": "Butch Cassidy and the Sundance Kid",
+    "year": 1969
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/C6jcUqld8M6hZQmzBxgwHuQ4qT.jpg",
+        "genre_ids": [
+          12,
+          37,
+          80,
+          18,
+          36
+        ],
+        "id": 642,
+        "original_language": "en",
+        "original_title": "Butch Cassidy and the Sundance Kid",
+        "overview": "As the west rapidly becomes civilized, a pair of outlaws in 1890s Wyoming find themselves pursued by a posse and decide to flee to South America in hopes of evading the law.",
+        "popularity": 22.6178,
+        "poster_path": "/gFmmykF1Ym3OGzENo50nZQaD1dx.jpg",
+        "release_date": "1969-09-23",
+        "title": "Butch Cassidy and the Sundance Kid",
+        "video": false,
+        "vote_average": 7.607,
+        "vote_count": 2418
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/c6Gf6XkHB9YhgztXqnQ6SBXpOE7.jpg",
+        "genre_ids": [
+          28,
+          35,
+          37
+        ],
+        "id": 102949,
+        "original_language": "it",
+        "original_title": "Vivi o, preferibilmente, morti",
+        "overview": "Two brothers, Monty and Ted, will inherit $300,000 if they manage to live together for six months.",
+        "popularity": 0.6499,
+        "poster_path": "/jqarjX9iZ4xtFQxiQ3WZNlp5XTF.jpg",
+        "release_date": "1969-09-17",
+        "title": "Alive or Preferably Dead",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:19:02.470424+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/evCHYeumw4Y4hikG4AG9o5yZXUW.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 17015,
+    "original_language": "en",
+    "original_title": "Persuasion",
+    "overview": "In early 19th-century England, dire financial straits reacquaint the aristocratic Anne Elliot with her wealthy ex-fiance Frederick Wentworth. The two must choose between either putting the past behind them or listening to their hearts.",
+    "popularity": 2.4379,
+    "poster_path": "/10hycdhFLq3M3y0ONxIMSiY8Mrs.jpg",
+    "release_date": "1995-05-01",
+    "title": "Persuasion",
+    "video": false,
+    "vote_average": 7.132,
+    "vote_count": 140
+  },
+  "request": {
+    "query": "Persuasion",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/evCHYeumw4Y4hikG4AG9o5yZXUW.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 17015,
+        "original_language": "en",
+        "original_title": "Persuasion",
+        "overview": "In early 19th-century England, dire financial straits reacquaint the aristocratic Anne Elliot with her wealthy ex-fiance Frederick Wentworth. The two must choose between either putting the past behind them or listening to their hearts.",
+        "popularity": 2.4379,
+        "poster_path": "/10hycdhFLq3M3y0ONxIMSiY8Mrs.jpg",
+        "release_date": "1995-05-01",
+        "title": "Persuasion",
+        "video": false,
+        "vote_average": 7.132,
+        "vote_count": 140
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 498358,
+        "original_language": "en",
+        "original_title": "Fanci's Persuasion",
+        "overview": "Fanci and Loretta are getting married tomorrow, and a series of crises hits. Fanci's not sure her parents will come, and that upsets her; this focus on her parents, in turn, upsets Loretta. Sam, Fanci's ex-boyfriend and now the boyfriend of Fanci's house-mate, Sophia, has accidentally torn Fanci's wedding dress. Plus, all over San Francisco are mysterious power outages. That night, strange adventures befall the principals: Fanci has a terrifying vision that sends her running naked into the streets; her father visits a cross-dressing dominant; her mother follows him into the night and has her own misadventures; Sam, looking for a tailor, calls on Loretta. Can all be set right?",
+        "popularity": 0.1215,
+        "poster_path": "/jL2nVIw5jFMWDNkRLxCdENv6BrJ.jpg",
+        "release_date": "1995-05-25",
+        "title": "Fanci's Persuasion",
+        "video": false,
+        "vote_average": 0.8,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

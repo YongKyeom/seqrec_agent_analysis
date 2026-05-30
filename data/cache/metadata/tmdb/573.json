@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:59.421230+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2EO0OlRS9E1rSbjTogENd7OzrWx.jpg",
+    "genre_ids": [
+      27,
+      878
+    ],
+    "id": 4722,
+    "original_language": "en",
+    "original_title": "Body Snatchers",
+    "overview": "When Environmental Protection Agency inspector Steve Malone travels to a remote military base in order to check for toxic materials, he brings his family along for the ride. After arriving at the base, his teenage daughter Marti befriends Jean Platt, daughter of the base's commander, General Platt. When people at the base begin acting strangely, Marti becomes convinced that they are slowly being replaced by plant-like aliens.",
+    "popularity": 2.0341,
+    "poster_path": "/52uEKbVSpCyilZl0zRApq3zvVs3.jpg",
+    "release_date": "1993-06-09",
+    "title": "Body Snatchers",
+    "video": false,
+    "vote_average": 6.15,
+    "vote_count": 460
+  },
+  "request": {
+    "query": "Body Snatchers",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2EO0OlRS9E1rSbjTogENd7OzrWx.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 4722,
+        "original_language": "en",
+        "original_title": "Body Snatchers",
+        "overview": "When Environmental Protection Agency inspector Steve Malone travels to a remote military base in order to check for toxic materials, he brings his family along for the ride. After arriving at the base, his teenage daughter Marti befriends Jean Platt, daughter of the base's commander, General Platt. When people at the base begin acting strangely, Marti becomes convinced that they are slowly being replaced by plant-like aliens.",
+        "popularity": 2.0341,
+        "poster_path": "/52uEKbVSpCyilZl0zRApq3zvVs3.jpg",
+        "release_date": "1993-06-09",
+        "title": "Body Snatchers",
+        "video": false,
+        "vote_average": 6.15,
+        "vote_count": 460
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T14:26:57.933178+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Priest",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7kxUMxyE3uTVRUEOmnxsmyEQp64.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 40156,
+        "original_language": "en",
+        "original_title": "Priest",
+        "overview": "The deeply held religious convictions of an idealistic young priest are challenged when he must face extraordinary events within his own congregation.",
+        "popularity": 1.8306,
+        "poster_path": "/yCZ2eGJb78HzaYthNwVF8R0G6BG.jpg",
+        "release_date": "1995-03-24",
+        "title": "Priest",
+        "video": false,
+        "vote_average": 6.257,
+        "vote_count": 146
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rzc7MnChGRNAFYeMjJ125XKghan.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 44103,
+        "original_language": "nl",
+        "original_title": "Daens",
+        "overview": "In the 1890s, Father Adolf Daens goes to Aalst, a textile town where child labor is rife, pay and working conditions are horrible, the poor have no vote, and the Catholic church backs the petite bourgeoisie in oppressing workers. He writes a few columns for the Catholic paper, and soon workers are listening and the powerful are in an uproar. He's expelled from the Catholic party, so he starts the Christian Democrats and is elected to Parliament. After Rome disciplines him, he must choose between two callings, as priest and as champion of workers. In subplots, a courageous young woman falls in love with a socialist and survives a shop foreman's rape; children die; prelates play billiards.",
+        "popularity": 1.3498,
+        "poster_path": "/jH0dtpIBt0w0KGsj60zXtHCABqT.jpg",
+        "release_date": "1992-10-01",
+        "title": "Priest Daens",
+        "video": false,
+        "vote_average": 7.063,
+        "vote_count": 64
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 684465,
+        "original_language": "en",
+        "original_title": "The Priest and the Pirate",
+        "overview": "A priest is transferred to Edinburgh where he becomes involved with a pirate television station supporting Scottish independence.",
+        "popularity": 0.3208,
+        "poster_path": null,
+        "release_date": "1994-04-08",
+        "title": "The Priest and the Pirate",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "no_match"
+}

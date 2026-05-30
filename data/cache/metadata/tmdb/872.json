@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:40.674428+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/e9ZX5bzErTNVACJ4bBRlCmmsPMJ.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 27322,
+    "original_language": "en",
+    "original_title": "Love Jones",
+    "overview": "Darius Lovehall is a young black poet in Chicago who starts dating Nina Moseley, a beautiful and talented photographer. While trying to figure out if they've got a \"love thing\" or are just \"kicking it,\" they hang out with their friends, talking about love and sex. Then Nina tests the strength of Darius' feelings and sets a chain of romantic complications into motion.",
+    "popularity": 1.6091,
+    "poster_path": "/iuwimPkDm7kfptKm5zlK0pIzqXM.jpg",
+    "release_date": "1997-03-14",
+    "title": "Love Jones",
+    "video": false,
+    "vote_average": 7.3,
+    "vote_count": 72
+  },
+  "request": {
+    "query": "Love Jones",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e9ZX5bzErTNVACJ4bBRlCmmsPMJ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 27322,
+        "original_language": "en",
+        "original_title": "Love Jones",
+        "overview": "Darius Lovehall is a young black poet in Chicago who starts dating Nina Moseley, a beautiful and talented photographer. While trying to figure out if they've got a \"love thing\" or are just \"kicking it,\" they hang out with their friends, talking about love and sex. Then Nina tests the strength of Darius' feelings and sets a chain of romantic complications into motion.",
+        "popularity": 1.6091,
+        "poster_path": "/iuwimPkDm7kfptKm5zlK0pIzqXM.jpg",
+        "release_date": "1997-03-14",
+        "title": "Love Jones",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 72
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

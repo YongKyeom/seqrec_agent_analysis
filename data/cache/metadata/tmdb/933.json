@@ -1,0 +1,91 @@
+{
+  "fetched_at": "2026-03-10T16:21:14.639312+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3ON157Dt5FfwOl9LF3tCxVEdKSJ.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "id": 21612,
+    "original_language": "en",
+    "original_title": "The Funeral",
+    "overview": "After the funeral of one of their own, a criminal family decides to embark on an emotionally unnerving journey in an attempt to exact bloody revenge.",
+    "popularity": 6.8596,
+    "poster_path": "/sHbJbr6BvVwRJhliiX1PKPERejO.jpg",
+    "release_date": "1996-01-26",
+    "title": "The Funeral",
+    "video": false,
+    "vote_average": 6.745,
+    "vote_count": 194
+  },
+  "request": {
+    "query": "The Funeral",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ON157Dt5FfwOl9LF3tCxVEdKSJ.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 21612,
+        "original_language": "en",
+        "original_title": "The Funeral",
+        "overview": "After the funeral of one of their own, a criminal family decides to embark on an emotionally unnerving journey in an attempt to exact bloody revenge.",
+        "popularity": 6.8596,
+        "poster_path": "/sHbJbr6BvVwRJhliiX1PKPERejO.jpg",
+        "release_date": "1996-01-26",
+        "title": "The Funeral",
+        "video": false,
+        "vote_average": 6.745,
+        "vote_count": 194
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 1241701,
+        "original_language": "ja",
+        "original_title": "稲川淳二の冥土 in お葬式",
+        "overview": "Junji Inagawa guides you through a \"funeral\" how-to video in a drama style. From choosing a funeral home to issuing a cremation permit, we show you everything you need to know about funerals!",
+        "popularity": 0.1223,
+        "poster_path": "/9WeS3CzXhGR5IKgCbeqwKAQlg5b.jpg",
+        "release_date": "1996-05-17",
+        "title": "Junji Inagawa: Hades in the Funeral",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/srCUjSUPXaMad9X3Zz3XlMBlS6A.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 23570,
+        "original_language": "en",
+        "original_title": "The Pallbearer",
+        "overview": "Aspiring architect Tom Thompson is told by mysterious Ruth Abernathy that his best friend, \"Bill,\" has taken his own life. Except that Tom has never met Bill and neither have his incredulous friends. So when Tom foolishly agrees to give the eulogy at Bill's funeral, it sets him on a collision course with Ruth -- who is revealed to be Bill's oversexed mother -- and Julie DeMarco, the longtime crush Tom hasn't seen since they were teens.",
+        "popularity": 1.2626,
+        "poster_path": "/zwHI9B3kcj3WqZoE2LaLDi6ZeAO.jpg",
+        "release_date": "1996-05-03",
+        "title": "The Pallbearer",
+        "video": false,
+        "vote_average": 4.925,
+        "vote_count": 129
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

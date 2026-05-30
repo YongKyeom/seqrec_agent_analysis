@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:04.484159+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/n0MyuZW9WJBGCYhzhfCI3d4zlRo.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      18
+    ],
+    "id": 804,
+    "original_language": "en",
+    "original_title": "Roman Holiday",
+    "overview": "Overwhelmed by her suffocating schedule, touring European princess Ann takes off for a night while in Rome. When a sedative she took from her doctor kicks in, however, she falls asleep on a park bench and is found by an American reporter, Joe Bradley, who takes her back to his apartment for safety. At work the next morning, Joe finds out Ann's regal identity and bets his editor he can get exclusive interview with her, but romance soon gets in the way.",
+    "popularity": 12.2886,
+    "poster_path": "/8lI9dmz1RH20FAqltkGelY1v4BE.jpg",
+    "release_date": "1953-08-26",
+    "title": "Roman Holiday",
+    "video": false,
+    "vote_average": 7.89,
+    "vote_count": 2220
+  },
+  "request": {
+    "query": "Roman Holiday",
+    "year": 1953
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n0MyuZW9WJBGCYhzhfCI3d4zlRo.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 804,
+        "original_language": "en",
+        "original_title": "Roman Holiday",
+        "overview": "Overwhelmed by her suffocating schedule, touring European princess Ann takes off for a night while in Rome. When a sedative she took from her doctor kicks in, however, she falls asleep on a park bench and is found by an American reporter, Joe Bradley, who takes her back to his apartment for safety. At work the next morning, Joe finds out Ann's regal identity and bets his editor he can get exclusive interview with her, but romance soon gets in the way.",
+        "popularity": 12.2886,
+        "poster_path": "/8lI9dmz1RH20FAqltkGelY1v4BE.jpg",
+        "release_date": "1953-08-26",
+        "title": "Roman Holiday",
+        "video": false,
+        "vote_average": 7.89,
+        "vote_count": 2220
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

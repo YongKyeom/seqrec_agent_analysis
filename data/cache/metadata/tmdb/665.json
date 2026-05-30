@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-03-10T16:18:45.762707+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Alien 3",
+    "year": 1992
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lU0zVj8KcQVkPczdGGraYGiRC72.jpg",
+        "genre_ids": [
+          878,
+          28,
+          27
+        ],
+        "id": 8077,
+        "original_language": "en",
+        "original_title": "Alien³",
+        "overview": "After escaping with Newt and Hicks from the alien planet, Ripley crash lands on Fiorina 161, a prison planet and host to a correctional facility. Unfortunately, although Newt and Hicks do not survive the crash, a more unwelcome visitor does. The prison does not allow weapons of any kind, and with aid being a long time away, the prisoners must simply survive in any way they can.",
+        "popularity": 10.4747,
+        "poster_path": "/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+        "release_date": "1992-05-22",
+        "title": "Alien³",
+        "video": false,
+        "vote_average": 6.377,
+        "vote_count": 6256
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

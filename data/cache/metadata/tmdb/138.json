@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:21:50.001744+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/QWr0ojY3eG6KsMJvPifPw0eAzH.jpg",
+    "genre_ids": [
+      35,
+      28,
+      10751,
+      18
+    ],
+    "id": 10680,
+    "original_language": "en",
+    "original_title": "D3: The Mighty Ducks",
+    "overview": "The Ducks are offered scholarships at Eden Hall Academy but struggle with their new coach's methods and come under pressure from the board to retain their scholarships before their big game against the Varsity team.",
+    "popularity": 3.5295,
+    "poster_path": "/wltMr1loUKSCaEV4EDgh21eCRI3.jpg",
+    "release_date": "1996-10-04",
+    "title": "D3: The Mighty Ducks",
+    "video": false,
+    "vote_average": 5.963,
+    "vote_count": 480
+  },
+  "request": {
+    "query": "D3: The Mighty Ducks",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/QWr0ojY3eG6KsMJvPifPw0eAzH.jpg",
+        "genre_ids": [
+          35,
+          28,
+          10751,
+          18
+        ],
+        "id": 10680,
+        "original_language": "en",
+        "original_title": "D3: The Mighty Ducks",
+        "overview": "The Ducks are offered scholarships at Eden Hall Academy but struggle with their new coach's methods and come under pressure from the board to retain their scholarships before their big game against the Varsity team.",
+        "popularity": 3.5295,
+        "poster_path": "/wltMr1loUKSCaEV4EDgh21eCRI3.jpg",
+        "release_date": "1996-10-04",
+        "title": "D3: The Mighty Ducks",
+        "video": false,
+        "vote_average": 5.963,
+        "vote_count": 480
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

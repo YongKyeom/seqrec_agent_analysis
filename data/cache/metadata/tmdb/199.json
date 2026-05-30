@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:22:57.451813+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dRHfCeAoJ6SsMffQ6lavNU9E55z.jpg",
+    "genre_ids": [
+      18,
+      36,
+      10752
+    ],
+    "id": 826,
+    "original_language": "en",
+    "original_title": "The Bridge on the River Kwai",
+    "overview": "The classic story of English POWs in Burma forced to build a bridge to aid the war effort of their Japanese captors. British and American intelligence officers conspire to blow up the structure, but Col. Nicholson, the commander who supervised the bridge's construction, has acquired a sense of pride in his creation and tries to foil their plans.",
+    "popularity": 4.6851,
+    "poster_path": "/7paXMt2e3Tr5dLmEZOGgFEn2Vo7.jpg",
+    "release_date": "1957-10-11",
+    "title": "The Bridge on the River Kwai",
+    "video": false,
+    "vote_average": 7.82,
+    "vote_count": 2330
+  },
+  "request": {
+    "query": "The Bridge on the River Kwai",
+    "year": 1957
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dRHfCeAoJ6SsMffQ6lavNU9E55z.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 826,
+        "original_language": "en",
+        "original_title": "The Bridge on the River Kwai",
+        "overview": "The classic story of English POWs in Burma forced to build a bridge to aid the war effort of their Japanese captors. British and American intelligence officers conspire to blow up the structure, but Col. Nicholson, the commander who supervised the bridge's construction, has acquired a sense of pride in his creation and tries to foil their plans.",
+        "popularity": 4.6851,
+        "poster_path": "/7paXMt2e3Tr5dLmEZOGgFEn2Vo7.jpg",
+        "release_date": "1957-10-11",
+        "title": "The Bridge on the River Kwai",
+        "video": false,
+        "vote_average": 7.82,
+        "vote_count": 2330
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

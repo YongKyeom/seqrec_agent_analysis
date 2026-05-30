@@ -1,0 +1,77 @@
+{
+  "fetched_at": "2026-03-10T14:25:07.289070+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1M7eNvLkrAbhQDbcoBnVfzanHcT.jpg",
+    "genre_ids": [
+      28,
+      12,
+      35,
+      10749
+    ],
+    "id": 10057,
+    "original_language": "en",
+    "original_title": "The Three Musketeers",
+    "overview": "D'Artagnan travels to Paris hoping to become a musketeer, one of the French king's elite bodyguards, only to discover that the corps has been disbanded by conniving Cardinal Richelieu, who secretly hopes to usurp the throne. Fortunately, Athos, Porthos and Aramis have refused to lay down their weapons and continue to protect their king. D'Artagnan joins with the rogues to expose Richelieu's plot against the crown.",
+    "popularity": 3.522,
+    "poster_path": "/mk8UH7JRmK8adcqJJpB1ygP7B1C.jpg",
+    "release_date": "1993-11-11",
+    "title": "The Three Musketeers",
+    "video": false,
+    "vote_average": 6.389,
+    "vote_count": 1036
+  },
+  "request": {
+    "query": "The Three Musketeers",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1M7eNvLkrAbhQDbcoBnVfzanHcT.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          10749
+        ],
+        "id": 10057,
+        "original_language": "en",
+        "original_title": "The Three Musketeers",
+        "overview": "D'Artagnan travels to Paris hoping to become a musketeer, one of the French king's elite bodyguards, only to discover that the corps has been disbanded by conniving Cardinal Richelieu, who secretly hopes to usurp the throne. Fortunately, Athos, Porthos and Aramis have refused to lay down their weapons and continue to protect their king. D'Artagnan joins with the rogues to expose Richelieu's plot against the crown.",
+        "popularity": 3.522,
+        "poster_path": "/mk8UH7JRmK8adcqJJpB1ygP7B1C.jpg",
+        "release_date": "1993-11-11",
+        "title": "The Three Musketeers",
+        "video": false,
+        "vote_average": 6.389,
+        "vote_count": 1036
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xLDopLJ2A34hSx96k4ShZix138z.jpg",
+        "genre_ids": [
+          16,
+          12,
+          10751
+        ],
+        "id": 337077,
+        "original_language": "en",
+        "original_title": "The Three Musketeers",
+        "overview": "In 17th century France, young D'Artagnan wants to join the King's Musketeers, but instead befriends three legendary musketeers—Athos, Porthos, and Aramis—and together, they become embroiled in the political intrigue surrounding King Louis XIII and his adversaries, particularly the powerful Cardinal Richelieu.",
+        "popularity": 0.4657,
+        "poster_path": "/9E9BuFdFMXD9q5UX9dPY4UbHon9.jpg",
+        "release_date": "1992-06-01",
+        "title": "The Three Musketeers",
+        "video": false,
+        "vote_average": 5.813,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

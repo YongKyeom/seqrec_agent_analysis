@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:23:32.388141+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/utumW9rZtRymRQuFJXG3uZlowPG.jpg",
+    "genre_ids": [
+      10402,
+      35,
+      18,
+      10749
+    ],
+    "id": 11239,
+    "original_language": "ja",
+    "original_title": "Shall we ダンス?",
+    "overview": "A bored accountant spots a beautiful woman in the window of a ballroom dance studio. He secretly starts taking dancing lessons to be near her, and then over time discovers how much he loves dancing. His wife, meanwhile, has hired a private detective to find out why he has started coming home late smelling of perfume.",
+    "popularity": 2.9156,
+    "poster_path": "/rCpqoo4phrDQSaLs9ToJnAqPG83.jpg",
+    "release_date": "1996-01-27",
+    "title": "Shall We Dance?",
+    "video": false,
+    "vote_average": 7.444,
+    "vote_count": 177
+  },
+  "request": {
+    "query": "Shall We Dance?",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/utumW9rZtRymRQuFJXG3uZlowPG.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          18,
+          10749
+        ],
+        "id": 11239,
+        "original_language": "ja",
+        "original_title": "Shall we ダンス?",
+        "overview": "A bored accountant spots a beautiful woman in the window of a ballroom dance studio. He secretly starts taking dancing lessons to be near her, and then over time discovers how much he loves dancing. His wife, meanwhile, has hired a private detective to find out why he has started coming home late smelling of perfume.",
+        "popularity": 2.9156,
+        "poster_path": "/rCpqoo4phrDQSaLs9ToJnAqPG83.jpg",
+        "release_date": "1996-01-27",
+        "title": "Shall We Dance?",
+        "video": false,
+        "vote_average": 7.444,
+        "vote_count": 177
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

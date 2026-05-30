@@ -1,0 +1,113 @@
+{
+  "fetched_at": "2026-03-10T14:26:56.873929+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8Nhn88ZaR8txXSLptWMBgWm3QnJ.jpg",
+    "genre_ids": [
+      37,
+      18,
+      28,
+      12
+    ],
+    "id": 12160,
+    "original_language": "en",
+    "original_title": "Wyatt Earp",
+    "overview": "From Wichita to Dodge City, to the O.K. Corral in Tombstone, Wyatt Earp is taught that nothing matters more than family and the law. Joined by his brothers and Doc Holliday, Earp wages war on the dreaded Clanton and McLaury gangs.",
+    "popularity": 8.0586,
+    "poster_path": "/51LItgyecu2KMAtIchYogEykCIu.jpg",
+    "release_date": "1994-06-24",
+    "title": "Wyatt Earp",
+    "video": false,
+    "vote_average": 6.773,
+    "vote_count": 913
+  },
+  "request": {
+    "query": "Wyatt Earp",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8Nhn88ZaR8txXSLptWMBgWm3QnJ.jpg",
+        "genre_ids": [
+          37,
+          18,
+          28,
+          12
+        ],
+        "id": 12160,
+        "original_language": "en",
+        "original_title": "Wyatt Earp",
+        "overview": "From Wichita to Dodge City, to the O.K. Corral in Tombstone, Wyatt Earp is taught that nothing matters more than family and the law. Joined by his brothers and Doc Holliday, Earp wages war on the dreaded Clanton and McLaury gangs.",
+        "popularity": 8.0586,
+        "poster_path": "/51LItgyecu2KMAtIchYogEykCIu.jpg",
+        "release_date": "1994-06-24",
+        "title": "Wyatt Earp",
+        "video": false,
+        "vote_average": 6.773,
+        "vote_count": 913
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/30vJ55XmEXBy04YfSnDinoxKG6u.jpg",
+        "genre_ids": [
+          10770,
+          37
+        ],
+        "id": 383992,
+        "original_language": "en",
+        "original_title": "Wyatt Earp: Return to Tombstone",
+        "overview": "Combining colorized footage from the television series The Life and Legend of Wyatt Earp (1955) with new scenes shot in Tombstone, Arizona, this film shows the return of the legendary former Marshal Wyatt Earp to his old stomping grounds. He visits old friends, teaches bad guys some manners and reveals secrets about his early life.",
+        "popularity": 5.351,
+        "poster_path": "/wjIkdnBXuMQh92dg9zeGQ3VoifV.jpg",
+        "release_date": "1994-07-01",
+        "title": "Wyatt Earp: Return to Tombstone",
+        "video": true,
+        "vote_average": 6.464,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9zw694LFIW185KzAV55ZvG2xvDk.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 390240,
+        "original_language": "en",
+        "original_title": "Wyatt Earp: Walk with a Legend",
+        "overview": "A special that pays tribute to epic western movies, with particular emphasis given to the making of the theatrical release, \"Wyatt Earp\" and an interview with its star, Kevin Costner.",
+        "popularity": 0.0143,
+        "poster_path": "/dSMbtjE90lSEIRpVFS8w8cFRMwW.jpg",
+        "release_date": "1994-01-01",
+        "title": "Wyatt Earp: Walk with a Legend",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/djPXXv9pPyTLGl9kMPCTyiBmIA5.jpg",
+        "genre_ids": [
+          37,
+          28
+        ],
+        "id": 11969,
+        "original_language": "en",
+        "original_title": "Tombstone",
+        "overview": "Legendary marshal Wyatt Earp, now a weary gunfighter, joins his brothers Morgan and Virgil to pursue their collective fortune in the thriving mining town of Tombstone. But Earp is forced to don a badge again and get help from his notorious pal Doc Holliday when a gang of renegade brigands and rustlers begins terrorizing the town.",
+        "popularity": 9.9875,
+        "poster_path": "/wGFCvylul8iEQhJOKfwZGGvXMzA.jpg",
+        "release_date": "1993-12-25",
+        "title": "Tombstone",
+        "video": false,
+        "vote_average": 7.577,
+        "vote_count": 2394
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

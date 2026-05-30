@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:24.166305+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/adnSTomHU9YyqV2lx38CgM0UxLS.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 696,
+    "original_language": "en",
+    "original_title": "Manhattan",
+    "overview": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress.",
+    "popularity": 7.8631,
+    "poster_path": "/k4eT3EvfxW1L9Wmt04UqJqCvCR6.jpg",
+    "release_date": "1979-04-25",
+    "title": "Manhattan",
+    "video": false,
+    "vote_average": 7.716,
+    "vote_count": 2578
+  },
+  "request": {
+    "query": "Manhattan",
+    "year": 1979
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/adnSTomHU9YyqV2lx38CgM0UxLS.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 696,
+        "original_language": "en",
+        "original_title": "Manhattan",
+        "overview": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress.",
+        "popularity": 7.8631,
+        "poster_path": "/k4eT3EvfxW1L9Wmt04UqJqCvCR6.jpg",
+        "release_date": "1979-04-25",
+        "title": "Manhattan",
+        "video": false,
+        "vote_average": 7.716,
+        "vote_count": 2578
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

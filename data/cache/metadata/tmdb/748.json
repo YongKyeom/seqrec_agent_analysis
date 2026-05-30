@@ -1,0 +1,136 @@
+{
+  "fetched_at": "2026-03-10T16:19:34.619636+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/3cdfnihGSrMiQWzmVPaEs3p2Mp1.jpg",
+    "genre_ids": [
+      53,
+      28,
+      10749,
+      878,
+      12
+    ],
+    "id": 10003,
+    "original_language": "en",
+    "original_title": "The Saint",
+    "overview": "Simon Templar (The Saint), is a thief for hire, whose latest job to steal the secret process for cold fusion puts him at odds with a traitor bent on toppling the Russian government, as well as the woman who holds its secret.",
+    "popularity": 3.4372,
+    "poster_path": "/k43wPAVeepqzGwP52dKcknQjquj.jpg",
+    "release_date": "1997-04-03",
+    "title": "The Saint",
+    "video": false,
+    "vote_average": 6.103,
+    "vote_count": 1214
+  },
+  "request": {
+    "query": "The Saint",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3cdfnihGSrMiQWzmVPaEs3p2Mp1.jpg",
+        "genre_ids": [
+          53,
+          28,
+          10749,
+          878,
+          12
+        ],
+        "id": 10003,
+        "original_language": "en",
+        "original_title": "The Saint",
+        "overview": "Simon Templar (The Saint), is a thief for hire, whose latest job to steal the secret process for cold fusion puts him at odds with a traitor bent on toppling the Russian government, as well as the woman who holds its secret.",
+        "popularity": 3.4372,
+        "poster_path": "/k43wPAVeepqzGwP52dKcknQjquj.jpg",
+        "release_date": "1997-04-03",
+        "title": "The Saint",
+        "video": false,
+        "vote_average": 6.103,
+        "vote_count": 1214
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oxxAyJvL73JyCtrQdERTjQYxYqh.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 346495,
+        "original_language": "es",
+        "original_title": "Santo Luzbel",
+        "overview": "A conflict arises between the people of the town and the local priest when they have to decide how to represent certain biblical episode.",
+        "popularity": 0.2242,
+        "poster_path": "/rhXvVDsmF9AXA1i1HNL4E2yGXtr.jpg",
+        "release_date": "1997-04-15",
+        "title": "Saint Lucifer",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/t5Pk18EBcg7ZKaAmjyrnrhNTeL4.jpg",
+        "genre_ids": [
+          14,
+          878,
+          18,
+          10749
+        ],
+        "id": 55394,
+        "original_language": "he",
+        "original_title": "קלרה הקדושה",
+        "overview": "The year is 1999 and the storyline is actually a number of sub-plots all revolving around the 13-year old Clara, a girl that can predict the future and has telekinetic powers. The sub-plots include a boy in her class who has a crush on her, his family, her family and her principal that keeps talking French for some strange reason.",
+        "popularity": 7.7688,
+        "poster_path": "/7CjldlI2PXlVbh8hTTsc5AfwCOS.jpg",
+        "release_date": "1996-06-06",
+        "title": "Saint Clara",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 22
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          36,
+          18
+        ],
+        "id": 272400,
+        "original_language": "mn",
+        "original_title": "Догшин Хутагтын Сахиус",
+        "overview": "A lavish period costume picture that traces, from birth to death, the life of Ravjaa Khutagt, a 19th century Mongolian priest, \"a living Buddha\" who exerted a large influence over his country's literature, music, and drama.",
+        "popularity": 0.0336,
+        "poster_path": null,
+        "release_date": "1997-01-01",
+        "title": "Ferocious Saint Lord of Gobi",
+        "video": false,
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 618201,
+        "original_language": "ru",
+        "original_title": "Петербургский дневник - Открытие памятника Достоевскому",
+        "overview": "Petersburg Diary - Opening of the monument to Dostoevsky",
+        "popularity": 1.6007,
+        "poster_path": "/kaUaPWZTapFqPF5kjH2UtCxWBP7.jpg",
+        "release_date": "1997-04-04",
+        "title": "The Diary of St. Petersburg: Inauguration of the Monument to Dostoevsky",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

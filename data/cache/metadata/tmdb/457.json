@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:45.537486+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/emAXd9Pj7ziQudv8TuxaXu2pHb2.jpg",
+    "genre_ids": [
+      10751,
+      12
+    ],
+    "id": 18519,
+    "original_language": "en",
+    "original_title": "Free Willy 3: The Rescue",
+    "overview": "Willy the whale is back, this time threatened by illegal whalers making money off sushi. Jesse, now 16, has taken a job on an orca-researching ship, along with old friend Randolph and a sarcastic scientist, Drew. On the whaler's ship is captain John Wesley and his son, Max, who isn't really pleased about his father's job, but doesn't have the gut to say so. Along the way, Willy reunites with Jesse.",
+    "popularity": 2.6597,
+    "poster_path": "/xzca4bxgP2aEMlPTyq5vqhsunFB.jpg",
+    "release_date": "1997-08-06",
+    "title": "Free Willy 3: The Rescue",
+    "video": false,
+    "vote_average": 6.107,
+    "vote_count": 366
+  },
+  "request": {
+    "query": "Free Willy 3: The Rescue",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/emAXd9Pj7ziQudv8TuxaXu2pHb2.jpg",
+        "genre_ids": [
+          10751,
+          12
+        ],
+        "id": 18519,
+        "original_language": "en",
+        "original_title": "Free Willy 3: The Rescue",
+        "overview": "Willy the whale is back, this time threatened by illegal whalers making money off sushi. Jesse, now 16, has taken a job on an orca-researching ship, along with old friend Randolph and a sarcastic scientist, Drew. On the whaler's ship is captain John Wesley and his son, Max, who isn't really pleased about his father's job, but doesn't have the gut to say so. Along the way, Willy reunites with Jesse.",
+        "popularity": 2.6597,
+        "poster_path": "/xzca4bxgP2aEMlPTyq5vqhsunFB.jpg",
+        "release_date": "1997-08-06",
+        "title": "Free Willy 3: The Rescue",
+        "video": false,
+        "vote_average": 6.107,
+        "vote_count": 366
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

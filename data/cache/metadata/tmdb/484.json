@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:26:02.522527+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9xzVKUGbVKrrgwlmshJ8SxI5mL7.jpg",
+    "genre_ids": [
+      9648,
+      80,
+      53
+    ],
+    "id": 963,
+    "original_language": "en",
+    "original_title": "The Maltese Falcon",
+    "overview": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
+    "popularity": 4.2845,
+    "poster_path": "/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
+    "release_date": "1941-10-18",
+    "title": "The Maltese Falcon",
+    "video": false,
+    "vote_average": 7.7,
+    "vote_count": 1847
+  },
+  "request": {
+    "query": "The Maltese Falcon",
+    "year": 1941
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9xzVKUGbVKrrgwlmshJ8SxI5mL7.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          53
+        ],
+        "id": 963,
+        "original_language": "en",
+        "original_title": "The Maltese Falcon",
+        "overview": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
+        "popularity": 4.2845,
+        "poster_path": "/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
+        "release_date": "1941-10-18",
+        "title": "The Maltese Falcon",
+        "video": false,
+        "vote_average": 7.7,
+        "vote_count": 1847
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,77 @@
+{
+  "fetched_at": "2026-03-10T16:18:59.810242+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hctm1pdmsk0wW5XV9EwuMUYTuXc.jpg",
+    "genre_ids": [
+      28,
+      53,
+      12,
+      80
+    ],
+    "id": 4824,
+    "original_language": "en",
+    "original_title": "The Jackal",
+    "overview": "Hired by a powerful member of the Russian mafia to avenge an FBI sting that left his brother dead, a psychopathic hitman known only as The Jackal proves an elusive target for the people charged with the task of bringing him down: a deputy FBI director, a Russian MVK Major,  and a jailed IRA terrorist who can recognize him.",
+    "popularity": 8.2793,
+    "poster_path": "/oXF26QmDEaRaH9Fbhs3NXtcnryx.jpg",
+    "release_date": "1997-11-14",
+    "title": "The Jackal",
+    "video": false,
+    "vote_average": 6.38,
+    "vote_count": 2064
+  },
+  "request": {
+    "query": "The Jackal",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hctm1pdmsk0wW5XV9EwuMUYTuXc.jpg",
+        "genre_ids": [
+          28,
+          53,
+          12,
+          80
+        ],
+        "id": 4824,
+        "original_language": "en",
+        "original_title": "The Jackal",
+        "overview": "Hired by a powerful member of the Russian mafia to avenge an FBI sting that left his brother dead, a psychopathic hitman known only as The Jackal proves an elusive target for the people charged with the task of bringing him down: a deputy FBI director, a Russian MVK Major,  and a jailed IRA terrorist who can recognize him.",
+        "popularity": 8.2793,
+        "poster_path": "/oXF26QmDEaRaH9Fbhs3NXtcnryx.jpg",
+        "release_date": "1997-11-14",
+        "title": "The Jackal",
+        "video": false,
+        "vote_average": 6.38,
+        "vote_count": 2064
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/c70FgVZ2e34xyJqN4rEGuiAAre2.jpg",
+        "genre_ids": [
+          53,
+          28,
+          80
+        ],
+        "id": 18355,
+        "original_language": "en",
+        "original_title": "The Assignment",
+        "overview": "Jack Shaw has experienced the terror first-hand. He's a top CIA agent who's tracked international killer-for-hire Carlos \"The Jackal\" Sanchez for over twenty years and barely survived Carlos' devastating bombing of a Parisian cafe. Now, he finally gets a break when he discovers Carlos' dead ringer: American naval officer and dedicated family man Annibal Ramirez.",
+        "popularity": 7.9588,
+        "poster_path": "/lhuV5cvxFhUrB6F4smVZGmdSwbT.jpg",
+        "release_date": "1997-09-28",
+        "title": "The Assignment",
+        "video": false,
+        "vote_average": 6.343,
+        "vote_count": 156
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:57.425109+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/pS0XZuNd7ciH5oDR1xfmAUDnTev.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 12145,
+    "original_language": "en",
+    "original_title": "Fierce Creatures",
+    "overview": "Ex-policeman Rollo Lee is sent to run Marwood Zoo, the newly acquired business of a New Zealand tycoon. In order to meet high profit targets and keep the zoo open, Rollo enforces a new 'fierce creatures' policy, whereby only the most impressive and dangerous animals are allowed to remain in the zoo. However, the keepers are less enthusiastic about complying with these demands.",
+    "popularity": 2.8118,
+    "poster_path": "/1Wl0zSEngmsTXjQMVE0GD5s85cM.jpg",
+    "release_date": "1997-01-23",
+    "title": "Fierce Creatures",
+    "video": false,
+    "vote_average": 6.183,
+    "vote_count": 379
+  },
+  "request": {
+    "query": "Fierce Creatures",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pS0XZuNd7ciH5oDR1xfmAUDnTev.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 12145,
+        "original_language": "en",
+        "original_title": "Fierce Creatures",
+        "overview": "Ex-policeman Rollo Lee is sent to run Marwood Zoo, the newly acquired business of a New Zealand tycoon. In order to meet high profit targets and keep the zoo open, Rollo enforces a new 'fierce creatures' policy, whereby only the most impressive and dangerous animals are allowed to remain in the zoo. However, the keepers are less enthusiastic about complying with these demands.",
+        "popularity": 2.8118,
+        "poster_path": "/1Wl0zSEngmsTXjQMVE0GD5s85cM.jpg",
+        "release_date": "1997-01-23",
+        "title": "Fierce Creatures",
+        "video": false,
+        "vote_average": 6.183,
+        "vote_count": 379
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T16:21:09.245927+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qiHv4wmDEZsz1aMihaAMWhguhio.jpg",
+    "genre_ids": [
+      53,
+      9648,
+      878
+    ],
+    "id": 2045,
+    "original_language": "en",
+    "original_title": "Unforgettable",
+    "overview": "Seattle medical examiner David Krane is obsessed with solving his wife's murder. A possible solution presents itself in an experimental \"memory\" serum designed by a neurobiology professor, which has the ability to transfer memories from one person to another, but with potentially fatal consequences.",
+    "popularity": 1.3503,
+    "poster_path": "/500Ne3EDn3HHpuCQWwGKR74r0cB.jpg",
+    "release_date": "1996-02-23",
+    "title": "Unforgettable",
+    "video": false,
+    "vote_average": 5.598,
+    "vote_count": 112
+  },
+  "request": {
+    "query": "Unforgettable",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qiHv4wmDEZsz1aMihaAMWhguhio.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          878
+        ],
+        "id": 2045,
+        "original_language": "en",
+        "original_title": "Unforgettable",
+        "overview": "Seattle medical examiner David Krane is obsessed with solving his wife's murder. A possible solution presents itself in an experimental \"memory\" serum designed by a neurobiology professor, which has the ability to transfer memories from one person to another, but with potentially fatal consequences.",
+        "popularity": 1.3503,
+        "poster_path": "/500Ne3EDn3HHpuCQWwGKR74r0cB.jpg",
+        "release_date": "1996-02-23",
+        "title": "Unforgettable",
+        "video": false,
+        "vote_average": 5.598,
+        "vote_count": 112
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rwNg5z3kmiwIzPBVyOGHgy4xxz9.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10752
+        ],
+        "id": 81949,
+        "original_language": "fr",
+        "original_title": "Un été inoubliable",
+        "overview": "In 1925 Romania, young Marie-Therese Von Debretsy refuses the flirtatious advances of her husband's commanding officer. As a result, the cosmopolitan family is reassigned to a brutally bleak and dangerous outpost on the Bulgarian/Romanian frontier where both their relationship and humanity are severely tested.",
+        "popularity": 0.747,
+        "poster_path": "/aQeuQzrl1bU4lSz7qklkJEnZTAx.jpg",
+        "release_date": "1994-06-15",
+        "title": "An Unforgettable Summer",
+        "video": false,
+        "vote_average": 5.923,
+        "vote_count": 26
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

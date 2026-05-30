@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:25:25.970755+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8NvaYUSmpe56dBz7B5m3jSpJI3t.jpg",
+    "genre_ids": [
+      16,
+      878,
+      28,
+      12,
+      10751
+    ],
+    "id": 1857,
+    "original_language": "en",
+    "original_title": "The Transformers: The Movie",
+    "overview": "The Autobots must stop a colossal planet-consuming robot who goes after the Autobot Matrix of Leadership. At the same time, they must defend themselves against an all-out attack from the Decepticons.",
+    "popularity": 2.627,
+    "poster_path": "/xJ5W0mOAWCVaXmU0pBZh4NjSRv2.jpg",
+    "release_date": "1986-08-08",
+    "title": "The Transformers: The Movie",
+    "video": false,
+    "vote_average": 7.119,
+    "vote_count": 583
+  },
+  "request": {
+    "query": "The Transformers: The Movie",
+    "year": 1986
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8NvaYUSmpe56dBz7B5m3jSpJI3t.jpg",
+        "genre_ids": [
+          16,
+          878,
+          28,
+          12,
+          10751
+        ],
+        "id": 1857,
+        "original_language": "en",
+        "original_title": "The Transformers: The Movie",
+        "overview": "The Autobots must stop a colossal planet-consuming robot who goes after the Autobot Matrix of Leadership. At the same time, they must defend themselves against an all-out attack from the Decepticons.",
+        "popularity": 2.627,
+        "poster_path": "/xJ5W0mOAWCVaXmU0pBZh4NjSRv2.jpg",
+        "release_date": "1986-08-08",
+        "title": "The Transformers: The Movie",
+        "video": false,
+        "vote_average": 7.119,
+        "vote_count": 583
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

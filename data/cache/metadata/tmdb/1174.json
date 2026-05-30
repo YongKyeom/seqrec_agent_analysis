@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:19:20.963149+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1pZJXiLnfg5rjhCErUCAXBCkhC1.jpg",
+    "genre_ids": [
+      28,
+      18,
+      53
+    ],
+    "id": 47260,
+    "original_language": "en",
+    "original_title": "Caught",
+    "overview": "A middle-aged couple has a drifter enter their lives. The fish-store owners find that the mysterious young man awakens the couple in ways they didn't expect. Things get tense when the drifter begins an affair with the woman of the house.",
+    "popularity": 1.3854,
+    "poster_path": "/33sUPXPUqIe9YnZ80d8xzkiL2gb.jpg",
+    "release_date": "1996-01-24",
+    "title": "Caught",
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 26
+  },
+  "request": {
+    "query": "Caught",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1pZJXiLnfg5rjhCErUCAXBCkhC1.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 47260,
+        "original_language": "en",
+        "original_title": "Caught",
+        "overview": "A middle-aged couple has a drifter enter their lives. The fish-store owners find that the mysterious young man awakens the couple in ways they didn't expect. Things get tense when the drifter begins an affair with the woman of the house.",
+        "popularity": 1.3854,
+        "poster_path": "/33sUPXPUqIe9YnZ80d8xzkiL2gb.jpg",
+        "release_date": "1996-01-24",
+        "title": "Caught",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 26
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1315503,
+        "original_language": "en",
+        "original_title": "Caught Between Two Countries: A Border School Crisis",
+        "overview": "On Caught Between Two Countries: A Border School Crisis, students from Palomas, Mexico travel to Deming, New Mexico to attend school. “For more than 40 years, the small agricultural town of Deming, New Mexico has allowed children from Palomas, Mexico, 34 miles to the south, to attend its schools. It is part of a unique relationship between these two border cities, but this year there may be a break in tradition.”",
+        "popularity": 0.0,
+        "poster_path": "/5YHtMvqoDg9t9ZgJuumaqIniLQD.jpg",
+        "release_date": "1996-11-29",
+        "title": "Caught Between Two Countries: A Border School Crisis",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:21:52.390782+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/66Gmi5MengnR9Thu9CGkC8Imndb.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "id": 17949,
+    "original_language": "en",
+    "original_title": "The Pest",
+    "overview": "Fast-talking Latino con artist Pestario \"Pest\" Vargas is the target of Scottish mobsters to whom he owes a considerable debt. Willing to do anything to raise money and avoid severe injury or death, Vargas agrees to a very unusual job -- he will be transported to a remote island and hunted by Gustav Shank, a racist German executive. If he can survive a full day and night, Vargas gets $50,000 and will be set free. Is he wily enough to elude Shank?",
+    "popularity": 1.7074,
+    "poster_path": "/rmxgXwRgWJ3Ds9VQX7SDRIGJYvk.jpg",
+    "release_date": "1997-02-07",
+    "title": "The Pest",
+    "video": false,
+    "vote_average": 4.683,
+    "vote_count": 161
+  },
+  "request": {
+    "query": "The Pest",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/66Gmi5MengnR9Thu9CGkC8Imndb.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 17949,
+        "original_language": "en",
+        "original_title": "The Pest",
+        "overview": "Fast-talking Latino con artist Pestario \"Pest\" Vargas is the target of Scottish mobsters to whom he owes a considerable debt. Willing to do anything to raise money and avoid severe injury or death, Vargas agrees to a very unusual job -- he will be transported to a remote island and hunted by Gustav Shank, a racist German executive. If he can survive a full day and night, Vargas gets $50,000 and will be set free. Is he wily enough to elude Shank?",
+        "popularity": 1.7074,
+        "poster_path": "/rmxgXwRgWJ3Ds9VQX7SDRIGJYvk.jpg",
+        "release_date": "1997-02-07",
+        "title": "The Pest",
+        "video": false,
+        "vote_average": 4.683,
+        "vote_count": 161
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pLA5S8WLtPfYziz2qr6UIlPfOmi.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 36907,
+        "original_language": "es",
+        "original_title": "La peste",
+        "overview": "In a city in South America an outbreak of bubonic plague occurs. While people try to flee and the military close the city, an idealistic doctor decides to stay and help the sick. In the ever-changing circumstances, he puts up a brave fight, being helped by others but also involving them without being able to control the situation.",
+        "popularity": 0.8655,
+        "poster_path": "/q0h7BR9iXaPYZs30dWaX1Lr4atd.jpg",
+        "release_date": "1992-08-26",
+        "title": "The Plague",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 28
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

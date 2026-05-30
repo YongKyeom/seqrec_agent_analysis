@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:12.922590+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/jcXdQqttGuYHaylBoLx8xdDDJnT.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 108401,
+    "original_language": "en",
+    "original_title": "Star Maps",
+    "overview": "Carlos wants to be an actor. But his father, Pepe, wants him to work in the family business, that is, male prostitution. Carlos decides that he will be one of his father's boys until he can get his foot in the door in Hollywood.",
+    "popularity": 0.7877,
+    "poster_path": "/jXt9Ww1pMKcS1n1uGg7QuGFVaCT.jpg",
+    "release_date": "1997-07-23",
+    "title": "Star Maps",
+    "video": false,
+    "vote_average": 5.105,
+    "vote_count": 19
+  },
+  "request": {
+    "query": "Star Maps",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jcXdQqttGuYHaylBoLx8xdDDJnT.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 108401,
+        "original_language": "en",
+        "original_title": "Star Maps",
+        "overview": "Carlos wants to be an actor. But his father, Pepe, wants him to work in the family business, that is, male prostitution. Carlos decides that he will be one of his father's boys until he can get his foot in the door in Hollywood.",
+        "popularity": 0.7877,
+        "poster_path": "/jXt9Ww1pMKcS1n1uGg7QuGFVaCT.jpg",
+        "release_date": "1997-07-23",
+        "title": "Star Maps",
+        "video": false,
+        "vote_average": 5.105,
+        "vote_count": 19
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

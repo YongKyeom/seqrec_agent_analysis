@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:24:57.980086+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Naked Gun 33 1/3: The Final Insult",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/crWTzII9OYzQmnrY3u9sTJ3L94D.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 36593,
+        "original_language": "en",
+        "original_title": "Naked Gun 33⅓: The Final Insult",
+        "overview": "Frank Drebin is persuaded out of retirement to go undercover in a state prison. There he has to find out what top terrorist, Rocco, has planned for when he escapes. Adding to his problems, Frank's wife, Jane, is desperate for a baby.",
+        "popularity": 4.7223,
+        "poster_path": "/p0AYsdgkudR9P5fNV5AjzbwQt8W.jpg",
+        "release_date": "1994-03-18",
+        "title": "Naked Gun 33⅓: The Final Insult",
+        "video": false,
+        "vote_average": 6.498,
+        "vote_count": 2451
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

@@ -1,0 +1,59 @@
+{
+  "fetched_at": "2026-03-10T14:26:44.064867+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yOwrZDFWdK2hjb4iOg8UEfNvNpJ.jpg",
+    "genre_ids": [
+      12,
+      36,
+      18,
+      28,
+      10752
+    ],
+    "id": 11780,
+    "original_language": "en",
+    "original_title": "Rob Roy",
+    "overview": "In the highlands of Scotland in the 1700s, Rob Roy tries to lead his small town to a better future, by borrowing money from the local nobility to buy cattle to herd to market. When the money is stolen, Rob is forced into a Robin Hood lifestyle to defend his family and honour.",
+    "popularity": 6.9872,
+    "poster_path": "/kWI2rF6RAnRtEjfBlZgsXumgOm5.jpg",
+    "release_date": "1995-04-13",
+    "title": "Rob Roy",
+    "video": false,
+    "vote_average": 6.702,
+    "vote_count": 697
+  },
+  "request": {
+    "query": "Rob Roy",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yOwrZDFWdK2hjb4iOg8UEfNvNpJ.jpg",
+        "genre_ids": [
+          12,
+          36,
+          18,
+          28,
+          10752
+        ],
+        "id": 11780,
+        "original_language": "en",
+        "original_title": "Rob Roy",
+        "overview": "In the highlands of Scotland in the 1700s, Rob Roy tries to lead his small town to a better future, by borrowing money from the local nobility to buy cattle to herd to market. When the money is stolen, Rob is forced into a Robin Hood lifestyle to defend his family and honour.",
+        "popularity": 6.9872,
+        "poster_path": "/kWI2rF6RAnRtEjfBlZgsXumgOm5.jpg",
+        "release_date": "1995-04-13",
+        "title": "Rob Roy",
+        "video": false,
+        "vote_average": 6.702,
+        "vote_count": 697
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

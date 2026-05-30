@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:42.154511+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/q46nyik6GeDkUV6wQGiZQ97UuP6.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 579,
+    "original_language": "en",
+    "original_title": "Jaws 2",
+    "overview": "Police chief Brody must protect the citizens of Amity after a second monstrous shark begins terrorizing the waters.",
+    "popularity": 7.0152,
+    "poster_path": "/cN3ijEwsn4kBaRuHfcJpAQJbeWe.jpg",
+    "release_date": "1978-06-16",
+    "title": "Jaws 2",
+    "video": false,
+    "vote_average": 6.035,
+    "vote_count": 2089
+  },
+  "request": {
+    "query": "Jaws 2",
+    "year": 1978
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q46nyik6GeDkUV6wQGiZQ97UuP6.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 579,
+        "original_language": "en",
+        "original_title": "Jaws 2",
+        "overview": "Police chief Brody must protect the citizens of Amity after a second monstrous shark begins terrorizing the waters.",
+        "popularity": 7.0152,
+        "poster_path": "/cN3ijEwsn4kBaRuHfcJpAQJbeWe.jpg",
+        "release_date": "1978-06-16",
+        "title": "Jaws 2",
+        "video": false,
+        "vote_average": 6.035,
+        "vote_count": 2089
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

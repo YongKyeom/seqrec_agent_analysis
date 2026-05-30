@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:22:52.409666+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4i3Amppd6eW5Qkhjv4gdHk3CCoE.jpg",
+    "genre_ids": [
+      36,
+      10402,
+      18
+    ],
+    "id": 279,
+    "original_language": "en",
+    "original_title": "Amadeus",
+    "overview": "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
+    "popularity": 8.1298,
+    "poster_path": "/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+    "release_date": "1984-09-19",
+    "title": "Amadeus",
+    "video": false,
+    "vote_average": 8.023,
+    "vote_count": 4672
+  },
+  "request": {
+    "query": "Amadeus",
+    "year": 1984
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4i3Amppd6eW5Qkhjv4gdHk3CCoE.jpg",
+        "genre_ids": [
+          36,
+          10402,
+          18
+        ],
+        "id": 279,
+        "original_language": "en",
+        "original_title": "Amadeus",
+        "overview": "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
+        "popularity": 8.1298,
+        "poster_path": "/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+        "release_date": "1984-09-19",
+        "title": "Amadeus",
+        "video": false,
+        "vote_average": 8.023,
+        "vote_count": 4672
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

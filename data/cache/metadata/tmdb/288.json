@@ -1,0 +1,248 @@
+{
+  "fetched_at": "2026-03-10T14:23:56.266137+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg",
+    "genre_ids": [
+      80,
+      27,
+      9648
+    ],
+    "id": 4232,
+    "original_language": "en",
+    "original_title": "Scream",
+    "overview": "A year after the murder of her mother, a teenage girl is terrorized by a masked killer who targets her and her friends by using scary movies as part of a deadly game.",
+    "popularity": 29.2479,
+    "poster_path": "/lr9ZIrmuwVmZhpZuTCW8D9g0ZJe.jpg",
+    "release_date": "1996-12-20",
+    "title": "Scream",
+    "video": false,
+    "vote_average": 7.4,
+    "vote_count": 7753
+  },
+  "request": {
+    "query": "Scream",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg",
+        "genre_ids": [
+          80,
+          27,
+          9648
+        ],
+        "id": 4232,
+        "original_language": "en",
+        "original_title": "Scream",
+        "overview": "A year after the murder of her mother, a teenage girl is terrorized by a masked killer who targets her and her friends by using scary movies as part of a deadly game.",
+        "popularity": 29.2479,
+        "poster_path": "/lr9ZIrmuwVmZhpZuTCW8D9g0ZJe.jpg",
+        "release_date": "1996-12-20",
+        "title": "Scream",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 7753
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1629684,
+        "original_language": "uk",
+        "original_title": "Крик",
+        "overview": "",
+        "popularity": 0.0379,
+        "poster_path": null,
+        "release_date": "1996-01-01",
+        "title": "Scream",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7LMy4tZggDRa31ycv5ccnPtLspV.jpg",
+        "genre_ids": [
+          27,
+          878,
+          10752
+        ],
+        "id": 9102,
+        "original_language": "en",
+        "original_title": "Screamers",
+        "overview": "SIRIUS 6B, Year 2078. On a distant mining planet ravaged by a decade of war, scientists have created the perfect weapon: a blade-wielding, self-replicating race of killing devices known as Screamers designed for one purpose only -- to hunt down and destroy all enemy life forms.",
+        "popularity": 2.916,
+        "poster_path": "/eqgBf791rMZG7ywHfObpXeMpiRf.jpg",
+        "release_date": "1995-09-08",
+        "title": "Screamers",
+        "video": false,
+        "vote_average": 6.222,
+        "vote_count": 589
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 463155,
+        "original_language": "en",
+        "original_title": "Scream, Teen, Scream!",
+        "overview": "In a plot broadly spoofing teen horror movies, three teenage \"girls\" have a slumber party on Halloween night. Gay Power-rangers, pizza delivery guys in jocks, and anorexic ghosts put the best laid plans to shame.",
+        "popularity": 0.3663,
+        "poster_path": "/m2BnMSkGYJpzzvYhxFhXfF35iAv.jpg",
+        "release_date": "1996-01-01",
+        "title": "Scream, Teen, Scream!",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hyG7Y6r0aQnE5ssoTyq8xSQmS25.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 28387,
+        "original_language": "en",
+        "original_title": "Kicking and Screaming",
+        "overview": "After college graduation, Grover's girlfriend Jane tells him she's moving to Prague to study writing. Grover declines to accompany her, deciding instead to move in with several friends, all of whom can't quite work up the inertia to escape their university's pull. Nobody wants to make any big decisions that would radically alter his life, yet none of them wants to end up like Chet, the professional student who tends bar and is in his tenth year of university studies.",
+        "popularity": 1.2032,
+        "poster_path": "/ynAtSpTou7snNOq32djzILw9VCA.jpg",
+        "release_date": "1995-10-06",
+        "title": "Kicking and Screaming",
+        "video": false,
+        "vote_average": 6.184,
+        "vote_count": 234
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          10770
+        ],
+        "id": 30401,
+        "original_language": "en",
+        "original_title": "Scream Queens Naked Christmas",
+        "overview": "Scream Queens celebrate Christmas with no clothes on.",
+        "popularity": 0.2027,
+        "poster_path": "/41vmO4hAeirx1zj5dSimAOx67eV.jpg",
+        "release_date": "1996-10-22",
+        "title": "Scream Queens Naked Christmas",
+        "video": false,
+        "vote_average": 1.75,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          16,
+          53
+        ],
+        "id": 715178,
+        "original_language": "en",
+        "original_title": "Red Scream",
+        "overview": "New Zealand’s first CGI short film gives “eyes on the road” a new meaning as a pair of eyeballs drive to a mind-bending purgatory. A collaboration between visual effects man John Sheils and his brother Michael, Scream was shot in early 1991; finally 25 minutes of footage was “brutally” edited down to three, and fulsomely scored by John Gibson. The sly ‘based on true events’ title-card nods to the makers’ ambitions to “treat animation like live action.” In 1994 it screened in NZ cinemas as opener to the ILM wizardry of Jim Carrey hit The Mask, followed by a number of overseas festivals.",
+        "popularity": 5.3553,
+        "poster_path": null,
+        "release_date": "1994-12-08",
+        "title": "Red Scream",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27
+        ],
+        "id": 965847,
+        "original_language": "ja",
+        "original_title": "Screaming Videotape #2",
+        "overview": "\"Self recognition changes according to the condition of mental health. When the person is not healthy, the image of oneself looks distorted like the ones reflected on a spoon. Maybe screaming happens when the gap between the ideal self and the reflected self is too big. The person is retrieved when he/she forgets about the ideal.\" - Tamami Asada",
+        "popularity": 0.0143,
+        "poster_path": "/kESIeXImcy8NjVOwyHTRJNfMX0X.jpg",
+        "release_date": "1996-01-01",
+        "title": "Screaming Videotape #2",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          9648,
+          18,
+          27
+        ],
+        "id": 223281,
+        "original_language": "en",
+        "original_title": "The Unspeakable",
+        "overview": "When Alice Redmond is required to go deep undercover in an effort to trap number one suspect Darren Metlick, she gets very close to the edge. Her superiors push her past the point of no return because they need additional evidence to make their case air tight. Alice is having an affair with a fellow officer Don Holroyd and his sexual appetite closely resembles that of the hacker, so she has some experience in the dark side.",
+        "popularity": 0.9389,
+        "poster_path": "/ApCMWR2jg45lZTGMjN2JIpIwePj.jpg",
+        "release_date": "1996-08-10",
+        "title": "The Unspeakable",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5J2ijG7v68e1BfoXG5JOQ9dQPgi.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          27
+        ],
+        "id": 6591,
+        "original_language": "it",
+        "original_title": "Cosa avete fatto a Solange?",
+        "overview": "After several Catholic school pupils are murdered, a teacher who is having an affair with one of his students becomes a suspect. When other gruesome murders start occurring shortly thereafter, the teacher suspects that he may be the cause of them.",
+        "popularity": 2.002,
+        "poster_path": "/eMwcPwaqPckzR0c312v0eCyfQ5U.jpg",
+        "release_date": "1972-03-23",
+        "title": "What Have You Done to Solange?",
+        "video": false,
+        "vote_average": 6.643,
+        "vote_count": 147
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/t6coFkKSFUtArXuCkZKTjUSXKJ2.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 33990,
+        "original_language": "en",
+        "original_title": "Little Witches",
+        "overview": "When an ancient book of spells transforms 6 naughty Catholic school girls into a sexy coven of witches, all hell breaks loose. Witness the evil craft of Little Witches as the execute their devilish deeds.",
+        "popularity": 3.4704,
+        "poster_path": "/uX8gPqlnhJYGtMwQ3IeLk5ffJ8r.jpg",
+        "release_date": "1996-12-23",
+        "title": "Little Witches",
+        "video": false,
+        "vote_average": 3.941,
+        "vote_count": 34
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 11
+  },
+  "status": "matched"
+}

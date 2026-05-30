@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:32.717688+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/i8vHWue4YFBQPI4wsnnBJq2RQV9.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "id": 18129,
+    "original_language": "en",
+    "original_title": "The Grifters",
+    "overview": "A small-time conman has his loyalties torn between his estranged mother and his new girlfriend, both of whom are high-stakes grifters with their own angles to play.",
+    "popularity": 2.3812,
+    "poster_path": "/zMpGfkiDIdg5bB7WGcAT3Fdrfpt.jpg",
+    "release_date": "1990-08-08",
+    "title": "The Grifters",
+    "video": false,
+    "vote_average": 6.497,
+    "vote_count": 460
+  },
+  "request": {
+    "query": "The Grifters",
+    "year": 1990
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i8vHWue4YFBQPI4wsnnBJq2RQV9.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 18129,
+        "original_language": "en",
+        "original_title": "The Grifters",
+        "overview": "A small-time conman has his loyalties torn between his estranged mother and his new girlfriend, both of whom are high-stakes grifters with their own angles to play.",
+        "popularity": 2.3812,
+        "poster_path": "/zMpGfkiDIdg5bB7WGcAT3Fdrfpt.jpg",
+        "release_date": "1990-08-08",
+        "title": "The Grifters",
+        "video": false,
+        "vote_average": 6.497,
+        "vote_count": 460
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

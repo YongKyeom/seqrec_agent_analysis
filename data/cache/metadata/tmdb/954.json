@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:21:26.923807+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qVmsH6us23qZPn3SXBJXKvMbXk5.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 77350,
+    "original_language": "en",
+    "original_title": "Unzipped",
+    "overview": "Isaac Mizrahi, one of the most successful designers in high fashion, plans his fall 1994 collection.",
+    "popularity": 0.5958,
+    "poster_path": "/dnIzv4rXr9FXkqW880E3rStYQA7.jpg",
+    "release_date": "1995-08-11",
+    "title": "Unzipped",
+    "video": false,
+    "vote_average": 5.2,
+    "vote_count": 18
+  },
+  "request": {
+    "query": "Unzipped",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qVmsH6us23qZPn3SXBJXKvMbXk5.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 77350,
+        "original_language": "en",
+        "original_title": "Unzipped",
+        "overview": "Isaac Mizrahi, one of the most successful designers in high fashion, plans his fall 1994 collection.",
+        "popularity": 0.5958,
+        "poster_path": "/dnIzv4rXr9FXkqW880E3rStYQA7.jpg",
+        "release_date": "1995-08-11",
+        "title": "Unzipped",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 18
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:10.095541+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hjkAO8GDwipwEL3gyItLxrfiIsw.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "id": 26561,
+    "original_language": "en",
+    "original_title": "Enchanted April",
+    "overview": "When married British women Rose Arbuthnot and Lottie Wilkins decide to take a break from their respective spouses, they stay at a castle in Italy for a quiet holiday. Joining the ladies is Caroline Dester, a young socialite, and Mrs. Fisher, an older aristocrat. Liberated from their daily routines, the four women ease into life in rural Italy, and each finds herself transformed by the experience.",
+    "popularity": 1.105,
+    "poster_path": "/b4Jrg23Q3y7p8GS7aMnPdFiEcnP.jpg",
+    "release_date": "1991-11-27",
+    "title": "Enchanted April",
+    "video": false,
+    "vote_average": 6.747,
+    "vote_count": 75
+  },
+  "request": {
+    "query": "Enchanted April",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hjkAO8GDwipwEL3gyItLxrfiIsw.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 26561,
+        "original_language": "en",
+        "original_title": "Enchanted April",
+        "overview": "When married British women Rose Arbuthnot and Lottie Wilkins decide to take a break from their respective spouses, they stay at a castle in Italy for a quiet holiday. Joining the ladies is Caroline Dester, a young socialite, and Mrs. Fisher, an older aristocrat. Liberated from their daily routines, the four women ease into life in rural Italy, and each finds herself transformed by the experience.",
+        "popularity": 1.105,
+        "poster_path": "/b4Jrg23Q3y7p8GS7aMnPdFiEcnP.jpg",
+        "release_date": "1991-11-27",
+        "title": "Enchanted April",
+        "video": false,
+        "vote_average": 6.747,
+        "vote_count": 75
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

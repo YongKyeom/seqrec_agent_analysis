@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:32.982074+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aorPWXGPhteM64CwNoDAM1NYVaJ.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 30892,
+    "original_language": "en",
+    "original_title": "The Ruling Class",
+    "overview": "When the Earl of Gurney dies in a cross-dressing accident, his schizophrenic son, Jack, inherits the Gurney estate. Jack is not the average nobleman; he sings and dances across the estate and thinks he is Jesus reincarnated. Believing that Jack is mentally unfit to own the estate, the Gurney family plots to steal Jack's inheritance. As their outrageous schemes fail, the family strives to cure Jack of his bizarre behavior, with disastrous results.",
+    "popularity": 1.9133,
+    "poster_path": "/29EZjwr3jDFWtdj9Lpq2BtCvKga.jpg",
+    "release_date": "1972-05-24",
+    "title": "The Ruling Class",
+    "video": false,
+    "vote_average": 6.42,
+    "vote_count": 94
+  },
+  "request": {
+    "query": "The Ruling Class",
+    "year": 1972
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aorPWXGPhteM64CwNoDAM1NYVaJ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 30892,
+        "original_language": "en",
+        "original_title": "The Ruling Class",
+        "overview": "When the Earl of Gurney dies in a cross-dressing accident, his schizophrenic son, Jack, inherits the Gurney estate. Jack is not the average nobleman; he sings and dances across the estate and thinks he is Jesus reincarnated. Believing that Jack is mentally unfit to own the estate, the Gurney family plots to steal Jack's inheritance. As their outrageous schemes fail, the family strives to cure Jack of his bizarre behavior, with disastrous results.",
+        "popularity": 1.9133,
+        "poster_path": "/29EZjwr3jDFWtdj9Lpq2BtCvKga.jpg",
+        "release_date": "1972-05-24",
+        "title": "The Ruling Class",
+        "video": false,
+        "vote_average": 6.42,
+        "vote_count": 94
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

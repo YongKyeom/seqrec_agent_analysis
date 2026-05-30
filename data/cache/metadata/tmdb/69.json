@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:19:04.658918+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/67HggiWaP9ZLv5sPYmyRV37yAJM.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 13,
+    "original_language": "en",
+    "original_title": "Forrest Gump",
+    "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
+    "popularity": 25.9672,
+    "poster_path": "/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+    "release_date": "1994-06-23",
+    "title": "Forrest Gump",
+    "video": false,
+    "vote_average": 8.463,
+    "vote_count": 29351
+  },
+  "request": {
+    "query": "Forrest Gump",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/67HggiWaP9ZLv5sPYmyRV37yAJM.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 13,
+        "original_language": "en",
+        "original_title": "Forrest Gump",
+        "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
+        "popularity": 25.9672,
+        "poster_path": "/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+        "release_date": "1994-06-23",
+        "title": "Forrest Gump",
+        "video": false,
+        "vote_average": 8.463,
+        "vote_count": 29351
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 237353,
+        "original_language": "en",
+        "original_title": "Through the Eyes of Forrest Gump",
+        "overview": "A look behind the scenes of Robert Zemeckis' 1994 Oscar-winning film, 'Forrest Gump'.",
+        "popularity": 3.0539,
+        "poster_path": "/dfjLE1HjdR9XhEpN04elCGUOJfA.jpg",
+        "release_date": "1994-07-03",
+        "title": "Through the Eyes of Forrest Gump",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 20
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

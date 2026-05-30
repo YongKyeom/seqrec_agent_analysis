@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:15.320257+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zqAg8ZvRAUdGzQqY5NZ10jcwBgm.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 18299,
+    "original_language": "en",
+    "original_title": "Love in the Afternoon",
+    "overview": "A middle-aged playboy becomes fascinated by the daughter of a private detective who has been hired to entrap him with a client's wife.",
+    "popularity": 1.094,
+    "poster_path": "/jCHVviBhRQ7OkJFQfziO2N2ZJmh.jpg",
+    "release_date": "1957-05-29",
+    "title": "Love in the Afternoon",
+    "video": false,
+    "vote_average": 7.033,
+    "vote_count": 331
+  },
+  "request": {
+    "query": "Love in the Afternoon",
+    "year": 1957
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zqAg8ZvRAUdGzQqY5NZ10jcwBgm.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 18299,
+        "original_language": "en",
+        "original_title": "Love in the Afternoon",
+        "overview": "A middle-aged playboy becomes fascinated by the daughter of a private detective who has been hired to entrap him with a client's wife.",
+        "popularity": 1.094,
+        "poster_path": "/jCHVviBhRQ7OkJFQfziO2N2ZJmh.jpg",
+        "release_date": "1957-05-29",
+        "title": "Love in the Afternoon",
+        "video": false,
+        "vote_average": 7.033,
+        "vote_count": 331
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

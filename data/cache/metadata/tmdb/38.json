@@ -1,0 +1,97 @@
+{
+  "fetched_at": "2026-03-10T14:24:55.820311+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lmjReP9aoEZFFyqDP1JP4F0Ohsf.jpg",
+    "genre_ids": [
+      80,
+      18,
+      9648,
+      53,
+      28
+    ],
+    "id": 1642,
+    "original_language": "en",
+    "original_title": "The Net",
+    "overview": "Angela Bennett is a freelance computer systems analyst who tracks down software viruses. At night she hooks up to the internet and chats to others 'surfing the net'. While de-bugging a new high-tech game for a cyber friend, she comes across a top secret program and becomes the target of a mysterious organization who will stop at nothing to erase her identity and her existence, in order to protect the project.",
+    "popularity": 8.3939,
+    "poster_path": "/dtupntUFMD5iXBo8HLfALt2ET4R.jpg",
+    "release_date": "1995-07-28",
+    "title": "The Net",
+    "video": false,
+    "vote_average": 6.039,
+    "vote_count": 1484
+  },
+  "request": {
+    "query": "The Net",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lmjReP9aoEZFFyqDP1JP4F0Ohsf.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648,
+          53,
+          28
+        ],
+        "id": 1642,
+        "original_language": "en",
+        "original_title": "The Net",
+        "overview": "Angela Bennett is a freelance computer systems analyst who tracks down software viruses. At night she hooks up to the internet and chats to others 'surfing the net'. While de-bugging a new high-tech game for a cyber friend, she comes across a top secret program and becomes the target of a mysterious organization who will stop at nothing to erase her identity and her existence, in order to protect the project.",
+        "popularity": 8.3939,
+        "poster_path": "/dtupntUFMD5iXBo8HLfALt2ET4R.jpg",
+        "release_date": "1995-07-28",
+        "title": "The Net",
+        "video": false,
+        "vote_average": 6.039,
+        "vote_count": 1484
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 781128,
+        "original_language": "nl",
+        "original_title": "Black Metal In Nederland",
+        "overview": "A television documentary about black metal In The Netherlands. Features the bands Occult, Goddess Of Desire, Enthroned (Belgium), Liar Of Golgotha, Moon Of Sorrow and Displeased Records.",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1995-01-01",
+        "title": "Black Metal In The Netherlands",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oDdRrwTCgaDzAshScrFO09qWqPB.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 10474,
+        "original_language": "en",
+        "original_title": "The Basketball Diaries",
+        "overview": "A high school basketball player’s life turns upside down after free-falling into the harrowing world of drug addiction.",
+        "popularity": 4.056,
+        "poster_path": "/AhvO1GGDPIgN0hOqZEgaFCbswMK.jpg",
+        "release_date": "1995-04-21",
+        "title": "The Basketball Diaries",
+        "video": false,
+        "vote_average": 7.402,
+        "vote_count": 2153
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

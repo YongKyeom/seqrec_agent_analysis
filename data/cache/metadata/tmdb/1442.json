@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:16.795198+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tZJIL1n3eGZd3mZyto3Ux2xNEBW.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 10533,
+    "original_language": "en",
+    "original_title": "The Scarlet Letter",
+    "overview": "Set in puritanical Boston in the mid 1600s, the story of seamstress Hester Prynne, who is outcast after she becomes pregnant by a respected reverend. She refuses to divulge the name of the father, is \"convicted\" of adultery and forced to wear a scarlet \"A\" until an Indian attack unites the Puritans and leads to a reevaluation of their laws and morals.",
+    "popularity": 2.187,
+    "poster_path": "/8gIU7O3oV6NyWUjlL6ppbpnIZLW.jpg",
+    "release_date": "1995-10-13",
+    "title": "The Scarlet Letter",
+    "video": false,
+    "vote_average": 6.119,
+    "vote_count": 513
+  },
+  "request": {
+    "query": "The Scarlet Letter",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tZJIL1n3eGZd3mZyto3Ux2xNEBW.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 10533,
+        "original_language": "en",
+        "original_title": "The Scarlet Letter",
+        "overview": "Set in puritanical Boston in the mid 1600s, the story of seamstress Hester Prynne, who is outcast after she becomes pregnant by a respected reverend. She refuses to divulge the name of the father, is \"convicted\" of adultery and forced to wear a scarlet \"A\" until an Indian attack unites the Puritans and leads to a reevaluation of their laws and morals.",
+        "popularity": 2.187,
+        "poster_path": "/8gIU7O3oV6NyWUjlL6ppbpnIZLW.jpg",
+        "release_date": "1995-10-13",
+        "title": "The Scarlet Letter",
+        "video": false,
+        "vote_average": 6.119,
+        "vote_count": 513
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

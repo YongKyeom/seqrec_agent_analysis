@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:38.040237+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/l8g9VAYVZ0LcvbNk0nZ3iLRnVXz.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 18451,
+    "original_language": "en",
+    "original_title": "The Whole Wide World",
+    "overview": "In 1930s Texas, pulp fiction master Robert E. Howard is introduced to Novalyne Price, a teacher with aspirations of becoming an author herself, and they begin a unique relationship filled with conversation and imagination. Although the possibility exists for romance, Howard's obsession with his work and dedication to his sick mother leads Price to look elsewhere for love, leaving Howard feeling betrayed and alone.",
+    "popularity": 3.0561,
+    "poster_path": "/ajMk4ueXcOCbxwJjJecltiGhYrn.jpg",
+    "release_date": "1996-09-08",
+    "title": "The Whole Wide World",
+    "video": false,
+    "vote_average": 6.6,
+    "vote_count": 50
+  },
+  "request": {
+    "query": "The Whole Wide World",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l8g9VAYVZ0LcvbNk0nZ3iLRnVXz.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 18451,
+        "original_language": "en",
+        "original_title": "The Whole Wide World",
+        "overview": "In 1930s Texas, pulp fiction master Robert E. Howard is introduced to Novalyne Price, a teacher with aspirations of becoming an author herself, and they begin a unique relationship filled with conversation and imagination. Although the possibility exists for romance, Howard's obsession with his work and dedication to his sick mother leads Price to look elsewhere for love, leaving Howard feeling betrayed and alone.",
+        "popularity": 3.0561,
+        "poster_path": "/ajMk4ueXcOCbxwJjJecltiGhYrn.jpg",
+        "release_date": "1996-09-08",
+        "title": "The Whole Wide World",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 50
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

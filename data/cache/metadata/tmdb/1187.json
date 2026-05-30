@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:19:27.969581+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ogHI9aLHXPIT8awXKyo2WEHbQii.jpg",
+    "genre_ids": [
+      28,
+      80,
+      18
+    ],
+    "id": 52633,
+    "original_language": "en",
+    "original_title": "Switchblade Sisters",
+    "overview": "The leader of an inner city girl gang is challenged when a new girl moves into the neighborhood.",
+    "popularity": 0.6324,
+    "poster_path": "/axVIxmkYZFBDwMMhifeUXLHzu56.jpg",
+    "release_date": "1975-01-05",
+    "title": "Switchblade Sisters",
+    "video": false,
+    "vote_average": 6.284,
+    "vote_count": 97
+  },
+  "request": {
+    "query": "Switchblade Sisters",
+    "year": 1975
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ogHI9aLHXPIT8awXKyo2WEHbQii.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 52633,
+        "original_language": "en",
+        "original_title": "Switchblade Sisters",
+        "overview": "The leader of an inner city girl gang is challenged when a new girl moves into the neighborhood.",
+        "popularity": 0.6324,
+        "poster_path": "/axVIxmkYZFBDwMMhifeUXLHzu56.jpg",
+        "release_date": "1975-01-05",
+        "title": "Switchblade Sisters",
+        "video": false,
+        "vote_average": 6.284,
+        "vote_count": 97
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

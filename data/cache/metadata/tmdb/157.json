@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:22:01.930983+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/xywFHPls3rMTiRtZUhrCghMCsMe.jpg",
+    "genre_ids": [
+      18,
+      10752,
+      28
+    ],
+    "id": 792,
+    "original_language": "en",
+    "original_title": "Platoon",
+    "overview": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
+    "popularity": 15.26,
+    "poster_path": "/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
+    "release_date": "1986-12-19",
+    "title": "Platoon",
+    "video": false,
+    "vote_average": 7.746,
+    "vote_count": 5001
+  },
+  "request": {
+    "query": "Platoon",
+    "year": 1986
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xywFHPls3rMTiRtZUhrCghMCsMe.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          28
+        ],
+        "id": 792,
+        "original_language": "en",
+        "original_title": "Platoon",
+        "overview": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
+        "popularity": 15.26,
+        "poster_path": "/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
+        "release_date": "1986-12-19",
+        "title": "Platoon",
+        "video": false,
+        "vote_average": 7.746,
+        "vote_count": 5001
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:57.881983+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6uVp7XiaaF2sdvYHRrvT8zjsna1.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "id": 12799,
+    "original_language": "fr",
+    "original_title": "À toute vitesse",
+    "overview": "A brief extract of four kids' lives somewhere in France. Quentin, who won a writers contest and now pays more attention to his career as an author than to his friends, beautiful Julie, his girl-friend, much more mature than she looks, falling in love with Quentin's very best friend Jimmy, who is kind of stuck in his unability of self-expression and grown up under bad social circumstances. And there is the shy boy Samir, exiled from Algeria, who lost his \"brother\" and only friend some time ago. Samir heavily falls in love with Quentin, but he can't handle it...",
+    "popularity": 1.0163,
+    "poster_path": "/7IBinPgeZtAOx5qFxTEbJozc6a1.jpg",
+    "release_date": "1996-09-25",
+    "title": "Full Speed",
+    "video": false,
+    "vote_average": 5.2,
+    "vote_count": 25
+  },
+  "request": {
+    "query": "Full Speed",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6uVp7XiaaF2sdvYHRrvT8zjsna1.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 12799,
+        "original_language": "fr",
+        "original_title": "À toute vitesse",
+        "overview": "A brief extract of four kids' lives somewhere in France. Quentin, who won a writers contest and now pays more attention to his career as an author than to his friends, beautiful Julie, his girl-friend, much more mature than she looks, falling in love with Quentin's very best friend Jimmy, who is kind of stuck in his unability of self-expression and grown up under bad social circumstances. And there is the shy boy Samir, exiled from Algeria, who lost his \"brother\" and only friend some time ago. Samir heavily falls in love with Quentin, but he can't handle it...",
+        "popularity": 1.0163,
+        "poster_path": "/7IBinPgeZtAOx5qFxTEbJozc6a1.jpg",
+        "release_date": "1996-09-25",
+        "title": "Full Speed",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 25
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

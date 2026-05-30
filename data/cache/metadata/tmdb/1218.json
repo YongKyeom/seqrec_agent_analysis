@@ -1,0 +1,169 @@
+{
+  "fetched_at": "2026-03-10T14:19:46.054110+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eDY7eBe5EE2djDGwdTPhfH9ZcdG.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 10634,
+    "original_language": "en",
+    "original_title": "Friday",
+    "overview": "Craig and Smokey are two guys in Los Angeles hanging out on their porch on a Friday afternoon, smoking and drinking, looking for something to do.",
+    "popularity": 6.0235,
+    "poster_path": "/2lReF53F8trkC68piGSfk0JVwWU.jpg",
+    "release_date": "1995-04-26",
+    "title": "Friday",
+    "video": false,
+    "vote_average": 7.131,
+    "vote_count": 1966
+  },
+  "request": {
+    "query": "Friday",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eDY7eBe5EE2djDGwdTPhfH9ZcdG.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10634,
+        "original_language": "en",
+        "original_title": "Friday",
+        "overview": "Craig and Smokey are two guys in Los Angeles hanging out on their porch on a Friday afternoon, smoking and drinking, looking for something to do.",
+        "popularity": 6.0235,
+        "poster_path": "/2lReF53F8trkC68piGSfk0JVwWU.jpg",
+        "release_date": "1995-04-26",
+        "title": "Friday",
+        "video": false,
+        "vote_average": 7.131,
+        "vote_count": 1966
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/g6W23BWY4cZbMcpqD1USzAsgHNV.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14,
+          10770
+        ],
+        "id": 196257,
+        "original_language": "en",
+        "original_title": "Freaky Friday",
+        "overview": "Fun-loving Annabelle Andrews and her uptight mother, Ellen, have a hard time getting along with each other. One Friday the 13th, they both wear magical necklaces that make them switch bodies for the day.",
+        "popularity": 1.4012,
+        "poster_path": "/vQljMYQKVApQFXfTXKt9J8diVLG.jpg",
+        "release_date": "1995-05-06",
+        "title": "Freaky Friday",
+        "video": false,
+        "vote_average": 5.606,
+        "vote_count": 33
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6U5sEPgkf3nnQC51kUUKcKzNSyR.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10283,
+        "original_language": "en",
+        "original_title": "Friday the 13th Part VIII: Jason Takes Manhattan",
+        "overview": "Jason ships out aboard a teen-filled \"love boat\" bound for New York, which he soon transforms into the ultimate voyage of the damned.",
+        "popularity": 10.4185,
+        "poster_path": "/6ezOsZ9UzqGnbDokaatxdOWP6e9.jpg",
+        "release_date": "1989-07-28",
+        "title": "Friday the 13th Part VIII: Jason Takes Manhattan",
+        "video": false,
+        "vote_average": 4.945,
+        "vote_count": 1183
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wqRyyOZcMaUxTnKsxDexPp4IAZ5.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10285,
+        "original_language": "en",
+        "original_title": "Jason Goes to Hell: The Final Friday",
+        "overview": "Jason Voorhees is tracked down and blown to bits by a special FBI task force, reborn with the bone-chilling ability to assume the identity of anyone he touches.",
+        "popularity": 3.3786,
+        "poster_path": "/Aacq05foqiWdXqetFv02HBvMoJy.jpg",
+        "release_date": "1993-08-13",
+        "title": "Jason Goes to Hell: The Final Friday",
+        "video": false,
+        "vote_average": 4.602,
+        "vote_count": 1084
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/93tvkTtV6tQQiYhxhij9tuODNOq.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10225,
+        "original_language": "en",
+        "original_title": "Jason Lives - Friday the 13th Part VI",
+        "overview": "Tommy Jarvis, tormented by the fear that maybe Jason isn't really dead, unwittingly resurrects the mass murderer for another bloody rampage.",
+        "popularity": 11.9471,
+        "poster_path": "/6vdUpHvkspQonXBdWcLWW5ciEPJ.jpg",
+        "release_date": "1986-08-01",
+        "title": "Jason Lives - Friday the 13th Part VI",
+        "video": false,
+        "vote_average": 6.253,
+        "vote_count": 1318
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10770,
+          18
+        ],
+        "id": 964940,
+        "original_language": "mk",
+        "original_title": "Велипеток",
+        "overview": "Macedonian TV drama happening around Good Friday.",
+        "popularity": 0.0214,
+        "poster_path": "/uspMUSUhlktPKZb4JAfnT1ZHB2u.jpg",
+        "release_date": "1995-04-21",
+        "title": "Good Friday",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/roHX6N0VkySKBlramHUw1zdMQHB.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10281,
+        "original_language": "en",
+        "original_title": "Friday the 13th Part VII - The New Blood",
+        "overview": "Tina Shepard, a telekinetic teenage girl, accidentally unchains Jason from his watery grave, allowing him to go on another killing spree in the area.",
+        "popularity": 5.7698,
+        "poster_path": "/rUzk9Qnyz2FZGxHMBrq6DYIQZkO.jpg",
+        "release_date": "1988-05-13",
+        "title": "Friday the 13th Part VII - The New Blood",
+        "video": false,
+        "vote_average": 5.48,
+        "vote_count": 1182
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "status": "matched"
+}

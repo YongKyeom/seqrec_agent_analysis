@@ -1,0 +1,221 @@
+{
+  "dataset": "ml-100k",
+  "gateway_mode": "direct",
+  "agent_health": "ai_agent model=openai:gpt-4.1-mini configured=true langsmith=true project=seqrec_agent_analysis",
+  "search_checks": [
+    {
+      "query": "toy story",
+      "total": 3,
+      "top_titles": [
+        "Toy Story",
+        "The Philadelphia Story",
+        "The Story of Xinghua"
+      ]
+    },
+    {
+      "query": "star wars",
+      "total": 3,
+      "top_titles": [
+        "Star Wars",
+        "Lone Star",
+        "Star Maps"
+      ]
+    },
+    {
+      "query": "heat",
+      "total": 3,
+      "top_titles": [
+        "Heat",
+        "Heathers",
+        "Mystery Science Theater 3000: The Movie"
+      ]
+    },
+    {
+      "query": "fargo",
+      "total": 1,
+      "top_titles": [
+        "Fargo"
+      ]
+    },
+    {
+      "query": "zzzzzz",
+      "total": 0,
+      "top_titles": []
+    }
+  ],
+  "changed_case": {
+    "case_name": "reverse_tail6",
+    "raw_user_id": "196",
+    "original_sequence": [
+      627,
+      650,
+      985,
+      929,
+      364,
+      520
+    ],
+    "edited_sequence": [
+      520,
+      364,
+      929,
+      985,
+      650,
+      627
+    ],
+    "original_titles": [
+      "A Christmas Carol",
+      "The Manchurian Candidate",
+      "Die xue shuang xiong (Killer, The)",
+      "Naked",
+      "Powder",
+      "Down by Law"
+    ],
+    "edited_titles": [
+      "Down by Law",
+      "Powder",
+      "Naked",
+      "Die xue shuang xiong (Killer, The)",
+      "The Manchurian Candidate",
+      "A Christmas Carol"
+    ]
+  },
+  "compare_checks": {
+    "changed_summary": {
+      "status": "ok",
+      "message": "custom compare를 계산했다. before=5개, after=5개 / 신규 진입 4개 / 이탈 4개 / Agent 설명을 함께 생성했다",
+      "before_titles": [
+        "Dumb & Dumber",
+        "My Life as a Dog (Mitt liv som hund)",
+        "The Terminator",
+        "Dead Man Walking",
+        "The Arrival"
+      ],
+      "after_titles": [
+        "The Terminator",
+        "Father of the Bride",
+        "The Sting",
+        "Rob Roy",
+        "The Quest"
+      ],
+      "rank_changes": [
+        {
+          "title": "The Terminator",
+          "before": 3,
+          "after": 1,
+          "movement": "up"
+        },
+        {
+          "title": "Father of the Bride",
+          "before": null,
+          "after": 2,
+          "movement": "new"
+        },
+        {
+          "title": "The Sting",
+          "before": null,
+          "after": 3,
+          "movement": "new"
+        },
+        {
+          "title": "Rob Roy",
+          "before": null,
+          "after": 4,
+          "movement": "new"
+        },
+        {
+          "title": "The Quest",
+          "before": null,
+          "after": 5,
+          "movement": "new"
+        },
+        {
+          "title": "Dumb & Dumber",
+          "before": 1,
+          "after": null,
+          "movement": "dropped"
+        },
+        {
+          "title": "My Life as a Dog (Mitt liv som hund)",
+          "before": 2,
+          "after": null,
+          "movement": "dropped"
+        },
+        {
+          "title": "Dead Man Walking",
+          "before": 4,
+          "after": null,
+          "movement": "dropped"
+        },
+        {
+          "title": "The Arrival",
+          "before": 5,
+          "after": null,
+          "movement": "dropped"
+        }
+      ],
+      "agent_status": "ok",
+      "agent_intent": "summarize_change",
+      "agent_message": "전체 추천 순위 및 아이템의 변화가 두드러집니다. 기존 top5에서 다수 아이템들이 빠지고 새로운 아이템들이 다수 진입하여 추천 결과의 장르 구성이 크게 변화했습니다. 특히, 기존 3위였던 'The Terminator'가 1위로 상승하면서 점수가 크게 올랐습니다. 신작으로 5개의 새로운 작품이 top5에 모습을 드러내 점수와 순위가 큰 폭으로 변동되었음을 알 수 있습니다. 기존 top5 아이템 중 'Dumb & Dumber', 'My Life as a Dog', 'Dead Man Walking', 'The Arrival' 등은 top5 밖으로 밀려났습니다. 또한 분석 결과에 따르면 추천 시퀀스와 전략이 변경되어 일부 아이템들 간의 주목도가 변함에 따라 최종 추천의 중심 아이템들도 이동한 점이 주목됩니다.",
+      "agent_highlights": [
+        "새로 진입한 'Father of the Bride', 'The Sting', 'Rob Roy', 'The Quest' 등 5개 작품이 상위 5위권에 포진하며 추천 군이 크게 변화했습니다.",
+        "기존 3위 'The Terminator' 작품은 점수 약 0.72 상승과 함께 1위로 등극, 추천 순위 및 선호도가 크게 올라갔습니다.",
+        "기존 top5 아이템 'Dumb & Dumber', 'My Life as a Dog', 'Dead Man Walking', 'The Arrival'는 top5에서 제외되었습니다.",
+        "추천 모델의 주목 중심이 일부 유지되었으나 Down by Law에서 Naked로 이동하여 아이템 간 주목도와 추천 포커스가 일부 바뀌었습니다."
+      ]
+    },
+    "changed_rerank": {
+      "agent_status": "ok",
+      "agent_intent": "rerank_candidates",
+      "agent_message": "코미디 장르 영화 우선 재배치 후 기존 점수 기준 유지하여 순서 재조정.",
+      "reranked_item_ids": [
+        604,
+        193,
+        194,
+        547,
+        998
+      ]
+    },
+    "blocked_request": {
+      "agent_status": "blocked",
+      "agent_intent": "unsupported_request",
+      "blocked_reason": "prompt_injection"
+    },
+    "unchanged_summary": {
+      "agent_status": "ok",
+      "agent_message": "before/after Top-K에 유의미한 추천 변화가 없었다.",
+      "before_titles": [
+        "Dumb & Dumber",
+        "My Life as a Dog (Mitt liv som hund)",
+        "The Terminator",
+        "Dead Man Walking",
+        "The Arrival"
+      ],
+      "after_titles": [
+        "Dumb & Dumber",
+        "My Life as a Dog (Mitt liv som hund)",
+        "The Terminator",
+        "Dead Man Walking",
+        "The Arrival"
+      ]
+    },
+    "follow_up_agent": {
+      "status": "unavailable",
+      "intent": "summarize_change",
+      "message": "AI Agent orchestration 실행에 실패했다.",
+      "highlights": []
+    },
+    "item_explanation": {
+      "status": "unavailable",
+      "message": "AI Agent 아이템 설명 생성에 실패했다.",
+      "highlights": []
+    }
+  },
+  "preset_checks": {
+    "catalog_status": "placeholder",
+    "catalog_message": "manifest는 준비돼 있지만 실제 preset case 본문은 아직 생성되지 않았다.",
+    "candidate_user_count": 3,
+    "lookup_preset_id": null,
+    "lookup_status": "skipped",
+    "lookup_message": "생성된 preset case JSON이 없어 단건 lookup은 건너뛰었다."
+  }
+}

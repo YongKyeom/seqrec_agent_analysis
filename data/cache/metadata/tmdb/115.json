@@ -1,0 +1,34 @@
+{
+  "fetched_at": "2026-03-10T14:19:37.849417+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "The Haunted World of Edward D. Wood Jr.",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ewEIZ4n84WQFd3AKQAV9DAvJCVZ.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 73183,
+        "original_language": "en",
+        "original_title": "The Haunted World of Edward D. Wood, Jr.",
+        "overview": "Often called the worst director in the history of cinema, Ed Wood is nevertheless a beloved figure among cult-film aficionados for his oddball productions. This documentary takes a look back at Wood's unique career at the margins of 1950s Hollywood, speaking to those who loved him and hated him. Bela Lugosi Jr. discusses his father's work in the abysmal \"Plan 9 From Outer Space,\" while a Baptist reverend recalls how he was tricked into financing the film.",
+        "popularity": 0.4896,
+        "poster_path": "/gWbwYJIRisTiur9aqMQKSHkiGTB.jpg",
+        "release_date": "1996-05-01",
+        "title": "The Haunted World of Edward D. Wood, Jr.",
+        "video": false,
+        "vote_average": 7.6,
+        "vote_count": 11
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

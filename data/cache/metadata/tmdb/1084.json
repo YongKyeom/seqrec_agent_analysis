@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:18:29.173114+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yeE0TxjBrOM7j2mSYPSwizsM9bR.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 51352,
+    "original_language": "en",
+    "original_title": "Anne Frank Remembered",
+    "overview": "Using previously unreleased archival material in addition to contemporary interviews, this Academy Award-winning documentary tells the story of the Frank family and presents the first fully-rounded portrait of their brash and free-spirited daughter Anne, perhaps the world's most famous victim of the Holocaust.",
+    "popularity": 0.5672,
+    "poster_path": "/6nyhzrSGimCbdxiY8DEO7kI7xx4.jpg",
+    "release_date": "1995-06-08",
+    "title": "Anne Frank Remembered",
+    "video": false,
+    "vote_average": 7.625,
+    "vote_count": 24
+  },
+  "request": {
+    "query": "Anne Frank Remembered",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yeE0TxjBrOM7j2mSYPSwizsM9bR.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 51352,
+        "original_language": "en",
+        "original_title": "Anne Frank Remembered",
+        "overview": "Using previously unreleased archival material in addition to contemporary interviews, this Academy Award-winning documentary tells the story of the Frank family and presents the first fully-rounded portrait of their brash and free-spirited daughter Anne, perhaps the world's most famous victim of the Holocaust.",
+        "popularity": 0.5672,
+        "poster_path": "/6nyhzrSGimCbdxiY8DEO7kI7xx4.jpg",
+        "release_date": "1995-06-08",
+        "title": "Anne Frank Remembered",
+        "video": false,
+        "vote_average": 7.625,
+        "vote_count": 24
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

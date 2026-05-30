@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:26:17.557502+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/7NzsBCM8cj53yLEPWYhN0YfGZG.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1630,
+    "original_language": "en",
+    "original_title": "The People vs. Larry Flynt",
+    "overview": "Larry Flynt is the hedonistically obnoxious, but indomitable, publisher of Hustler magazine. The film recounts his struggle to make an honest living publishing his girlie magazine and how it changes into a battle to protect the freedom of speech for all people.",
+    "popularity": 2.6741,
+    "poster_path": "/sAgHn7ys6TiVXBDTZ0UBEjinIUk.jpg",
+    "release_date": "1996-12-25",
+    "title": "The People vs. Larry Flynt",
+    "video": false,
+    "vote_average": 6.974,
+    "vote_count": 1221
+  },
+  "request": {
+    "query": "The People vs. Larry Flynt",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7NzsBCM8cj53yLEPWYhN0YfGZG.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 1630,
+        "original_language": "en",
+        "original_title": "The People vs. Larry Flynt",
+        "overview": "Larry Flynt is the hedonistically obnoxious, but indomitable, publisher of Hustler magazine. The film recounts his struggle to make an honest living publishing his girlie magazine and how it changes into a battle to protect the freedom of speech for all people.",
+        "popularity": 2.6741,
+        "poster_path": "/sAgHn7ys6TiVXBDTZ0UBEjinIUk.jpg",
+        "release_date": "1996-12-25",
+        "title": "The People vs. Larry Flynt",
+        "video": false,
+        "vote_average": 6.974,
+        "vote_count": 1221
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

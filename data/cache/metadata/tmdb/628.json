@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:24.595155+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/w2rWEjAMYErpNfoK2Z0GFh1LFhN.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 819,
+    "original_language": "en",
+    "original_title": "Sleepers",
+    "overview": "Two gangsters seek revenge on the state jail worker who during their stay at a youth prison sexually abused them. A sensational court hearing takes place to charge him for the crimes.",
+    "popularity": 10.4649,
+    "poster_path": "/yUpiEk2EojS9ZEXb3nIQonQCYYF.jpg",
+    "release_date": "1996-10-18",
+    "title": "Sleepers",
+    "video": false,
+    "vote_average": 7.601,
+    "vote_count": 3789
+  },
+  "request": {
+    "query": "Sleepers",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w2rWEjAMYErpNfoK2Z0GFh1LFhN.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 819,
+        "original_language": "en",
+        "original_title": "Sleepers",
+        "overview": "Two gangsters seek revenge on the state jail worker who during their stay at a youth prison sexually abused them. A sensational court hearing takes place to charge him for the crimes.",
+        "popularity": 10.4649,
+        "poster_path": "/yUpiEk2EojS9ZEXb3nIQonQCYYF.jpg",
+        "release_date": "1996-10-18",
+        "title": "Sleepers",
+        "video": false,
+        "vote_average": 7.601,
+        "vote_count": 3789
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

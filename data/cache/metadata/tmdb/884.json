@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:47.529917+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/4tODjTeNOvM1XUqGtSzFrG2rHKo.jpg",
+    "genre_ids": [
+      99,
+      10402
+    ],
+    "id": 62422,
+    "original_language": "en",
+    "original_title": "Year of the Horse",
+    "overview": "A document of Neil Young and Crazy Horse's 1996 concert tour. Director Jarmusch conducts interviews about the band's long history, interspersed with backstage footage from the 1970s and 1980s.",
+    "popularity": 0.5455,
+    "poster_path": "/kLO7UAx8OalCeW2JqTAispzNBJr.jpg",
+    "release_date": "1997-10-08",
+    "title": "Year of the Horse",
+    "video": false,
+    "vote_average": 6.348,
+    "vote_count": 23
+  },
+  "request": {
+    "query": "Year of the Horse",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4tODjTeNOvM1XUqGtSzFrG2rHKo.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 62422,
+        "original_language": "en",
+        "original_title": "Year of the Horse",
+        "overview": "A document of Neil Young and Crazy Horse's 1996 concert tour. Director Jarmusch conducts interviews about the band's long history, interspersed with backstage footage from the 1970s and 1980s.",
+        "popularity": 0.5455,
+        "poster_path": "/kLO7UAx8OalCeW2JqTAispzNBJr.jpg",
+        "release_date": "1997-10-08",
+        "title": "Year of the Horse",
+        "video": false,
+        "vote_average": 6.348,
+        "vote_count": 23
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

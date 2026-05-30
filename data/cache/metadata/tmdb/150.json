@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:57.068119+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/urQRrvRzsBztqjOt7yuxX9gpqw1.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 10218,
+    "original_language": "en",
+    "original_title": "Swingers",
+    "overview": "After 6 years together, Mike's girlfriend leaves him, so he travels to LA to be a star. Six months on, he's still not doing very well— so a few of his friends try to reconnect him to the social scene and hopefully help him forget his failed relationship.",
+    "popularity": 2.2119,
+    "poster_path": "/rRjWk68kU3a2so4lgr3TKB7Y5vA.jpg",
+    "release_date": "1996-10-18",
+    "title": "Swingers",
+    "video": false,
+    "vote_average": 6.85,
+    "vote_count": 792
+  },
+  "request": {
+    "query": "Swingers",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/urQRrvRzsBztqjOt7yuxX9gpqw1.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10218,
+        "original_language": "en",
+        "original_title": "Swingers",
+        "overview": "After 6 years together, Mike's girlfriend leaves him, so he travels to LA to be a star. Six months on, he's still not doing very well— so a few of his friends try to reconnect him to the social scene and hopefully help him forget his failed relationship.",
+        "popularity": 2.2119,
+        "poster_path": "/rRjWk68kU3a2so4lgr3TKB7Y5vA.jpg",
+        "release_date": "1996-10-18",
+        "title": "Swingers",
+        "video": false,
+        "vote_average": 6.85,
+        "vote_count": 792
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

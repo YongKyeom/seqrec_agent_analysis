@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:25:56.282614+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dkfBKDUIWP1peEszdqK10MkMZCP.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 627,
+    "original_language": "en",
+    "original_title": "Trainspotting",
+    "overview": "Heroin addict Mark Renton stumbles through bad ideas and sobriety attempts with his unreliable friends --Sick Boy, Begbie, Spud and Tommy. He also has an underage girlfriend, Diane, along for the ride. After cleaning up and moving from Edinburgh to London, Mark finds he can't escape the life he left behind as Begbie and Sick Boy come knocking.",
+    "popularity": 11.0814,
+    "poster_path": "/y0HmDV0bZDTtXWHqqYYbT9XoshB.jpg",
+    "release_date": "1996-02-23",
+    "title": "Trainspotting",
+    "video": false,
+    "vote_average": 7.959,
+    "vote_count": 10258
+  },
+  "request": {
+    "query": "Trainspotting",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dkfBKDUIWP1peEszdqK10MkMZCP.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 627,
+        "original_language": "en",
+        "original_title": "Trainspotting",
+        "overview": "Heroin addict Mark Renton stumbles through bad ideas and sobriety attempts with his unreliable friends --Sick Boy, Begbie, Spud and Tommy. He also has an underage girlfriend, Diane, along for the ride. After cleaning up and moving from Edinburgh to London, Mark finds he can't escape the life he left behind as Begbie and Sick Boy come knocking.",
+        "popularity": 11.0814,
+        "poster_path": "/y0HmDV0bZDTtXWHqqYYbT9XoshB.jpg",
+        "release_date": "1996-02-23",
+        "title": "Trainspotting",
+        "video": false,
+        "vote_average": 7.959,
+        "vote_count": 10258
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hRGwqDgtPi9dhjfyABUWKztXeQ3.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 42758,
+        "original_language": "en",
+        "original_title": "Small Faces",
+        "overview": "Three teenage brothers, gang-member Bobby, troubled mama's boy Alan and self-assured prankster Lex, reside in a downtrodden section of Glasgow, Scotland, circa 1968. But while Bobby and Alan are beginning to experience the power of raging hormones, the story focuses on Lex, who begins a downward spiral after he accidentally shoots the leader of Bobby's gang. Lex's cockiness and immaturity unfortunately prevent him from understanding the effect his subsequent crimes will have on both himself, and on those around him.",
+        "popularity": 8.8006,
+        "poster_path": "/pYFtU8vFj86TY435w99aK5fNjzl.jpg",
+        "release_date": "1996-04-05",
+        "title": "Small Faces",
+        "video": false,
+        "vote_average": 6.286,
+        "vote_count": 28
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

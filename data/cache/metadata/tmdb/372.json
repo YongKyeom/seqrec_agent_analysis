@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T14:24:50.859258+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8dCgk9uer8DvMHKdC7wcyzPTwiA.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 17447,
+    "original_language": "en",
+    "original_title": "Jeffrey",
+    "overview": "Jeffrey, a gay man living in New York City with an overwhelming fear of contracting AIDS, concludes that being celibate is the only option to protect himself. As fate would have it, shortly after his declaration of a sex-free existence, he meets the handsome Steve Howard, his dream man -- except for his HIV-positive status. Facing this dilemma, Jeffrey turns to his best friend and an outrageous priest for guidance.",
+    "popularity": 1.2654,
+    "poster_path": "/cacIqtIkUaD5xYqUUN1J7qJjciQ.jpg",
+    "release_date": "1995-08-18",
+    "title": "Jeffrey",
+    "video": false,
+    "vote_average": 6.213,
+    "vote_count": 68
+  },
+  "request": {
+    "query": "Jeffrey",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8dCgk9uer8DvMHKdC7wcyzPTwiA.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 17447,
+        "original_language": "en",
+        "original_title": "Jeffrey",
+        "overview": "Jeffrey, a gay man living in New York City with an overwhelming fear of contracting AIDS, concludes that being celibate is the only option to protect himself. As fate would have it, shortly after his declaration of a sex-free existence, he meets the handsome Steve Howard, his dream man -- except for his HIV-positive status. Facing this dilemma, Jeffrey turns to his best friend and an outrageous priest for guidance.",
+        "popularity": 1.2654,
+        "poster_path": "/cacIqtIkUaD5xYqUUN1J7qJjciQ.jpg",
+        "release_date": "1995-08-18",
+        "title": "Jeffrey",
+        "video": false,
+        "vote_average": 6.213,
+        "vote_count": 68
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1044674,
+        "original_language": "en",
+        "original_title": "Billabong Challenge: Jeffrey's Bay",
+        "overview": "The second BILLABONG CHALLENGE continued the pursuit of great surfing waves. Held in massive surf on the last day of the 10 day waiting period at one of the world's most perfect rights, Jeffrey's Bay South Africa. Top international surfers battled the rising swell for US $50,000:00; challenging each other, the awesome forces of the sea and their own personal stamina. Featuring the surfing of Kelly Slater, Mark Occhilupo, Warren Dean, Brenden Margieson, Johnny Boy Gomes and Shane Powell.",
+        "popularity": 0.0658,
+        "poster_path": "/vpUaKIOddZmsiRtq7n7OSnxDXWH.jpg",
+        "release_date": "1995-01-01",
+        "title": "Billabong Challenge: Jeffrey's Bay",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

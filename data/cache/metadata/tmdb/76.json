@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:19:48.028648+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tqlCsB6AFjQ9dpAOHkd3sEdFS13.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "id": 6075,
+    "original_language": "en",
+    "original_title": "Carlito's Way",
+    "overview": "Free after years in prison, Carlito Brigante intends to give up his criminal ways, but it's not long before the ex-con is sucked back into the New York City underworld.",
+    "popularity": 5.8164,
+    "poster_path": "/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
+    "release_date": "1993-11-10",
+    "title": "Carlito's Way",
+    "video": false,
+    "vote_average": 7.828,
+    "vote_count": 3402
+  },
+  "request": {
+    "query": "Carlito's Way",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tqlCsB6AFjQ9dpAOHkd3sEdFS13.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 6075,
+        "original_language": "en",
+        "original_title": "Carlito's Way",
+        "overview": "Free after years in prison, Carlito Brigante intends to give up his criminal ways, but it's not long before the ex-con is sucked back into the New York City underworld.",
+        "popularity": 5.8164,
+        "poster_path": "/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
+        "release_date": "1993-11-10",
+        "title": "Carlito's Way",
+        "video": false,
+        "vote_average": 7.828,
+        "vote_count": 3402
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

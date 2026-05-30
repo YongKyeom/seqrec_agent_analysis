@@ -1,0 +1,401 @@
+{
+  "fetched_at": "2026-03-10T14:18:13.947084+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/flsBbMFOiD7kXFs5Jmm7qR47cd4.jpg",
+    "genre_ids": [
+      18,
+      10752
+    ],
+    "id": 19855,
+    "original_language": "en",
+    "original_title": "The War",
+    "overview": "The son of a Vietnam War Veteran must deal with neighborhood bullies as well as his dad's post-traumatic stress disorder while growing up in the deep south in the 1970's.",
+    "popularity": 9.9561,
+    "poster_path": "/eMJYqr5zs7rz54oZhiX4ez1BI5E.jpg",
+    "release_date": "1994-11-04",
+    "title": "The War",
+    "video": false,
+    "vote_average": 6.635,
+    "vote_count": 218
+  },
+  "request": {
+    "query": "The War",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/flsBbMFOiD7kXFs5Jmm7qR47cd4.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 19855,
+        "original_language": "en",
+        "original_title": "The War",
+        "overview": "The son of a Vietnam War Veteran must deal with neighborhood bullies as well as his dad's post-traumatic stress disorder while growing up in the deep south in the 1970's.",
+        "popularity": 9.9561,
+        "poster_path": "/eMJYqr5zs7rz54oZhiX4ez1BI5E.jpg",
+        "release_date": "1994-11-04",
+        "title": "The War",
+        "video": false,
+        "vote_average": 6.635,
+        "vote_count": 218
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xiFXpylVeZGaFjZLvptYj6KtQ6z.jpg",
+        "genre_ids": [
+          28,
+          14,
+          35,
+          80
+        ],
+        "id": 252505,
+        "original_language": "cn",
+        "original_title": "黑豹天下",
+        "overview": "A group of specialists are recruited to steal from a police station.",
+        "popularity": 6.0703,
+        "poster_path": "/5pB8Ti73bPTdh9Os8G59k9OaBBz.jpg",
+        "release_date": "1993-11-18",
+        "title": "The Black Panther Warriors",
+        "video": false,
+        "vote_average": 6.25,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28
+        ],
+        "id": 433775,
+        "original_language": "zh",
+        "original_title": "生死一線",
+        "overview": "Escaped convicts from the Mainland bound for Taiwan collide with the Taiwan police in a murderous shootout. An explosive, action-packed underworld thriller that indeed proves deadly.",
+        "popularity": 0.5804,
+        "poster_path": "/4ldusj3AudsL6uDfnoZ69AYAevw.jpg",
+        "release_date": "1994-12-12",
+        "title": "The Deadly Warrant",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/meOtdGhHZIOCmCdBqVe1AzTG7M2.jpg",
+        "genre_ids": [
+          14,
+          27,
+          878,
+          28
+        ],
+        "id": 24126,
+        "original_language": "en",
+        "original_title": "Warlock: The Armageddon",
+        "overview": "Every six hundred years, a great evil has the opportunity to escape and unleash Armageddon. A group of five stones has the power to either free the evil, or banish it for another six hundred years. An order of Druids battles with a Warlock determined to unleash his father upon the world.",
+        "popularity": 1.0607,
+        "poster_path": "/qpRtxbnLb0qFP93db5vwDDXvWz2.jpg",
+        "release_date": "1993-05-01",
+        "title": "Warlock: The Armageddon",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 187
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/k715ev14cNXUXnxSPsgpjKTD3le.jpg",
+        "genre_ids": [
+          12,
+          14
+        ],
+        "id": 46500,
+        "original_language": "en",
+        "original_title": "The Warrior and the Sorceress",
+        "overview": "The mighty warrior, Kain, crosses the barren wastelands of the planet Ura, where two arch enemies, Zeg and the evil degenerate Balcaz, fight incessantly for control of the village's only well. Kain sees his opportunity and announces that his sword is for hire... but his eyes stay clearly on the beautiful captive sorceress Naja, and his newly awakened purpose.",
+        "popularity": 0.8177,
+        "poster_path": "/8jSoWzOuuNQgeAXWGK3cB64H18I.jpg",
+        "release_date": "1984-09-07",
+        "title": "The Warrior and the Sorceress",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 54
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4q0beOBxa6PsmUrle87AdAOWitw.jpg",
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 124107,
+        "original_language": "en",
+        "original_title": "The Clothes in the Wardrobe",
+        "overview": "Margaret is a shy, pale, middle-class Englishwoman who is reluctantly engaged to her older, twittish neighbor Syl. Both bride- and groom-to-be still live with their mothers in the humdrum suburb of Croydon. However Margaret has been acting strangely ever since a vacation in Egypt, where she stayed with her mother's friend Marie-Claire. She secretly despises Syl, but does not resist when her mother, who has repressed the failure of her own matrimony, insists on marriage for the sake of social convention.",
+        "popularity": 4.6604,
+        "poster_path": "/qI0l7U01U849dprYMAYqCdBhXwP.jpg",
+        "release_date": "1993-12-21",
+        "title": "The Clothes in the Wardrobe",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 307290,
+        "original_language": "ja",
+        "original_title": "美少女戦士セーラームーンＳ うさぎ・愛の戦士への道",
+        "overview": "The 4th Sailor Moon musical (and the 2nd to get a physical release.) While Usagi Tsukino and her friends are enjoying their summer vacation and planning on making their dreams for the future come true, they must deal with the Death Busters and two new Sailor Senshi who are on the hunt for the Talismans, as well as the arrival of Chibiusa.",
+        "popularity": 0.1358,
+        "poster_path": "/lbEpGDREmLRPLn0xkUhQhk3vhje.jpg",
+        "release_date": "1994-07-26",
+        "title": "Sailor Moon S - Usagi - The Path to Become the Warrior of Love",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lRMUqLDihl9AEsGDMLoAToqeOGl.jpg",
+        "genre_ids": [
+          35,
+          18,
+          12,
+          10751
+        ],
+        "id": 38348,
+        "original_language": "en",
+        "original_title": "War of the Buttons",
+        "overview": "War between two Irish youth gangs consists of removing and retrieving buttons from each other's clothing.",
+        "popularity": 2.6018,
+        "poster_path": "/uqsNLBj1MKzq2uqvegAgoE0gG1M.jpg",
+        "release_date": "1994-08-05",
+        "title": "War of the Buttons",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 112
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80
+        ],
+        "id": 1624740,
+        "original_language": "ja",
+        "original_title": "新書ワル４　決着篇",
+        "overview": "Fourth movie of the series starring Hakuryu.",
+        "popularity": 0.2116,
+        "poster_path": null,
+        "release_date": "1994-04-22",
+        "title": "New Book of the Waru 4: Decision",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1578659,
+        "original_language": "en",
+        "original_title": "Animaniacs: The Warners Escape",
+        "overview": "At long last the Warner Brothers... and the Warner Sister have escaped from the studio's famous water tower to continue the legacy of lunacy they began over 50 years ago! So here's the inside scoop on the silliest siblings in show business-how they got started and why they're impossible to stop!",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1994-08-24",
+        "title": "Animaniacs: The Warners Escape",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1391681,
+        "original_language": "en",
+        "original_title": "The World of Hammer: Trials of War",
+        "overview": "A look at Hammer's war films.",
+        "popularity": 5.112,
+        "poster_path": null,
+        "release_date": "1994-09-16",
+        "title": "The World of Hammer: Trials of War",
+        "video": false,
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kxZZeG6LKLOYS988CodlHDVdABz.jpg",
+        "genre_ids": [],
+        "id": 17508,
+        "original_language": "en",
+        "original_title": "UFC 4: Revenge of the Warriors",
+        "overview": "UFC 4: Revenge of the Warriors was a mixed martial arts (MMA) event held by the Ultimate Fighting Championship (UFC) on December 16, 1994, at the Expo Center Pavilion in Tulsa, Oklahoma. The event was seen live on pay-per-view, and later released on home video.",
+        "popularity": 0.2492,
+        "poster_path": "/7nSVvrAHQvGRCsnRO2PI9KVCtJh.jpg",
+        "release_date": "1994-12-16",
+        "title": "UFC 4: Revenge of the Warriors",
+        "video": true,
+        "vote_average": 6.9,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10752
+        ],
+        "id": 1562460,
+        "original_language": "en",
+        "original_title": "Which Way to the War",
+        "overview": "Libya, October 1942. A party of British Desert Rat soldiers and two Australian soldiers are holed up in a remote building, when an ambulance of Italian \"nurses\" arrives.",
+        "popularity": 1.0612,
+        "poster_path": "/gm8QviDn0lgrYo3r5AuRLOGgbxD.jpg",
+        "release_date": "1994-08-19",
+        "title": "Which Way to the War",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          36
+        ],
+        "id": 789281,
+        "original_language": "en",
+        "original_title": "The Hollywood Censorship Wars",
+        "overview": "Traces the bitter and often spirited battle over the morality and censorship of movies from the birth of the motion picture industry in the early 1900s. Describes how early censorship was local and how the original Hollywood Production Code rules dictated that kisses could last no longer than six seconds and married people must sleep in twin beds. Shows some of the most controversial film scenes of all time and discusses the relationship between movies and sex and violence. Looks at censorship from the perspective of stars, critics, and historians, as well as censors, such as the MPAA.",
+        "popularity": 0.0,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "The Hollywood Censorship Wars",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1558410,
+        "original_language": "en",
+        "original_title": "UFC 4: Revenge of the Warriors",
+        "overview": "UFC 4 - used an eight-man tournament format, with the winner receiving $64,000. The event also featured three alternate fights. All seven tournament fights were shown on the live pay-per-view broadcast.",
+        "popularity": 0.1457,
+        "poster_path": "/z13ewXKiPXJUI9NfIAo68jxjN0S.jpg",
+        "release_date": "1994-12-16",
+        "title": "UFC 4: Revenge of the Warriors",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3qLuGWrMQeLLlbFsV28RTTkSvcR.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 462243,
+        "original_language": "en",
+        "original_title": "Songs That Won the War",
+        "overview": "Wartime sweetheart Vera Lynn presents this documentary which sets archive footage and newsreel film from World War Two to the popular sounds of the day. Artists featured include Flanagan and Allen, Gracie Fields, George Formby, Bing Crosby, the Glenn Miller Orchestra, the Andrews Sisters and the Mills Brothers.",
+        "popularity": 5.3142,
+        "poster_path": "/8z1txW61sumJOMpHaX65dbCIFfS.jpg",
+        "release_date": "1994-05-01",
+        "title": "Songs That Won the War",
+        "video": true,
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 405710,
+        "original_language": "en",
+        "original_title": "The Century of Warfare [DVD Release]",
+        "overview": "The Century of Warfare is a 26 part British TV documentary first released in 1993 and shown on A&amp;E Television Networks. It was narrated by Robert Powell, and produced by Nugus/Martin Productions Ltd, and coincided with another Powell/Nugus-Martin project called Great Crimes and Trials.",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "The Century of Warfare [DVD Release]",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 264410,
+        "original_language": "en",
+        "original_title": "Bob Hope Remembers...: World War II The European Theater & D-Day",
+        "overview": "A special commemorative video chronicling Bob Hope's tireless efforts on behalf of American troops during World War II. Includes two CDs or cassettes and a souvenir book.",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1994-10-12",
+        "title": "Bob Hope Remembers...: World War II The European Theater & D-Day",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eEyCiluDMwk61LsH9aZvnsNvYDj.jpg",
+        "genre_ids": [
+          28,
+          16,
+          878
+        ],
+        "id": 31769,
+        "original_language": "ja",
+        "original_title": "ヴイナス戦記",
+        "overview": "The new frontier of Venus has degenerated into a dystopia ravaged by the civil war between Ishtar and Aphrodia. Bubbly reporter Susan Sommers arrives in the capitol of Aphrodia just before it's captured by Ishtar. She falls in with a bunch of teen-agers who live for a sort of motorcycle version of Roller Derby. Daredevil rider Hiro and his friends reluctantly join the struggle to free Aphrodia from the invaders. Not surprisingly, Hiro proves an ace at piloting the mono-cycles that are the Aphrodians' secret weapon in the key battle.",
+        "popularity": 6.8925,
+        "poster_path": "/jiinIVM64yRulfzxzZAfZKV9LmY.jpg",
+        "release_date": "1989-03-11",
+        "title": "Venus Wars",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 61
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28,
+          10752
+        ],
+        "id": 205948,
+        "original_language": "it",
+        "original_title": "Il quinto giorno",
+        "overview": "The two mercenaries Robert and Brian, specialists in dangerous missions, are given the task of freeing a kidnapped medical team from the clutches of the South American dictator General Rodriguez. With a team of mercenaries they look for the hostages with whom Rodriguez wants to blackmail the American government. In a bloody battle, the hostages, including the young doctor Denise, manage to free themselves from the general's house. After a bomb attack, Robert and Denise are separated from their troops and must make their way alone through the wilderness to the agreed meeting point...",
+        "popularity": 2.5626,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "War Dogs",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 36
+  },
+  "status": "matched"
+}

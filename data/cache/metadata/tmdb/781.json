@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:54.592752+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/nZbIezWkPHVR2WLkdGqiR5Cy5do.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 397,
+    "original_language": "en",
+    "original_title": "French Kiss",
+    "overview": "After her fiancee admits to infidelity while on a business trip in France, a woman attempts to get her lover back and marry him by traveling to Paris despite her crippling fear of flying.  On the way she unwittingly smuggles something of value that has a charming crook chasing her across France as she chases after her future husband.",
+    "popularity": 4.1875,
+    "poster_path": "/q5hXdMfxSwhuOmWmkTJmm5qVijc.jpg",
+    "release_date": "1995-05-05",
+    "title": "French Kiss",
+    "video": false,
+    "vote_average": 6.462,
+    "vote_count": 783
+  },
+  "request": {
+    "query": "French Kiss",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nZbIezWkPHVR2WLkdGqiR5Cy5do.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 397,
+        "original_language": "en",
+        "original_title": "French Kiss",
+        "overview": "After her fiancee admits to infidelity while on a business trip in France, a woman attempts to get her lover back and marry him by traveling to Paris despite her crippling fear of flying.  On the way she unwittingly smuggles something of value that has a charming crook chasing her across France as she chases after her future husband.",
+        "popularity": 4.1875,
+        "poster_path": "/q5hXdMfxSwhuOmWmkTJmm5qVijc.jpg",
+        "release_date": "1995-05-05",
+        "title": "French Kiss",
+        "video": false,
+        "vote_average": 6.462,
+        "vote_count": 783
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

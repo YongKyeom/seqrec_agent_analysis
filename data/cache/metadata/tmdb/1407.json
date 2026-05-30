@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:02.530612+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fvBshQMwOnYZdUXySGMdT6LiqsI.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 2636,
+    "original_language": "en",
+    "original_title": "The Specialist",
+    "overview": "May Munro is a woman obsessed with getting revenge on the people who murdered her parents when she was still a girl. She hires Ray Quick, a retired explosives expert, to kill her parents' killers. When Ned Trent, embittered ex-partner of Quick's, is assigned to protect one of Quick's potential victims, a deadly game of cat and mouse ensues.",
+    "popularity": 11.9813,
+    "poster_path": "/9CVAjtkSaFs9FyddGfThj11ZuQq.jpg",
+    "release_date": "1994-10-07",
+    "title": "The Specialist",
+    "video": false,
+    "vote_average": 5.928,
+    "vote_count": 1412
+  },
+  "request": {
+    "query": "The Specialist",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fvBshQMwOnYZdUXySGMdT6LiqsI.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 2636,
+        "original_language": "en",
+        "original_title": "The Specialist",
+        "overview": "May Munro is a woman obsessed with getting revenge on the people who murdered her parents when she was still a girl. She hires Ray Quick, a retired explosives expert, to kill her parents' killers. When Ned Trent, embittered ex-partner of Quick's, is assigned to protect one of Quick's potential victims, a deadly game of cat and mouse ensues.",
+        "popularity": 11.9813,
+        "poster_path": "/9CVAjtkSaFs9FyddGfThj11ZuQq.jpg",
+        "release_date": "1994-10-07",
+        "title": "The Specialist",
+        "video": false,
+        "vote_average": 5.928,
+        "vote_count": 1412
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

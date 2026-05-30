@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:25:31.149381+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9EUmwXS6EbY5djAhLtBGzUbBwNV.jpg",
+    "genre_ids": [
+      878,
+      12
+    ],
+    "id": 830,
+    "original_language": "en",
+    "original_title": "Forbidden Planet",
+    "overview": "Starship C57D travels to planet Altair 4 in search of the crew of spaceship \"Bellerophon,\" a scientific expedition that has been missing for twenty years. They find themselves unwelcome by the expedition's lone survivor and warned of destruction by an invisible force if they don't turn back immediately.",
+    "popularity": 4.9881,
+    "poster_path": "/aq0OQfRS7hDDI8vyD0ICbH9eguC.jpg",
+    "release_date": "1956-03-02",
+    "title": "Forbidden Planet",
+    "video": false,
+    "vote_average": 7.252,
+    "vote_count": 1036
+  },
+  "request": {
+    "query": "Forbidden Planet",
+    "year": 1956
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9EUmwXS6EbY5djAhLtBGzUbBwNV.jpg",
+        "genre_ids": [
+          878,
+          12
+        ],
+        "id": 830,
+        "original_language": "en",
+        "original_title": "Forbidden Planet",
+        "overview": "Starship C57D travels to planet Altair 4 in search of the crew of spaceship \"Bellerophon,\" a scientific expedition that has been missing for twenty years. They find themselves unwelcome by the expedition's lone survivor and warned of destruction by an invisible force if they don't turn back immediately.",
+        "popularity": 4.9881,
+        "poster_path": "/aq0OQfRS7hDDI8vyD0ICbH9eguC.jpg",
+        "release_date": "1956-03-02",
+        "title": "Forbidden Planet",
+        "video": false,
+        "vote_average": 7.252,
+        "vote_count": 1036
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

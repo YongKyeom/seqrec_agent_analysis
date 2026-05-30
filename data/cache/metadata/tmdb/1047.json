@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:18:07.766470+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sihsl8L0G0RDIaKpQhNYQvIXJap.jpg",
+    "genre_ids": [
+      35,
+      14,
+      878,
+      10749
+    ],
+    "id": 9304,
+    "original_language": "en",
+    "original_title": "Multiplicity",
+    "overview": "Construction worker Doug Kinney finds that the pressures of his working life, combined with his duties to his wife Laura and daughter Jennifer leaves him with little time for himself. However, he is approached by geneticist Dr. Owen Leeds, who offers Doug a rather unusual solution to his problems: cloning.",
+    "popularity": 3.0655,
+    "poster_path": "/rlG2vi85uSEwWigVTtqDecVFTxR.jpg",
+    "release_date": "1996-07-19",
+    "title": "Multiplicity",
+    "video": false,
+    "vote_average": 5.796,
+    "vote_count": 586
+  },
+  "request": {
+    "query": "Multiplicity",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sihsl8L0G0RDIaKpQhNYQvIXJap.jpg",
+        "genre_ids": [
+          35,
+          14,
+          878,
+          10749
+        ],
+        "id": 9304,
+        "original_language": "en",
+        "original_title": "Multiplicity",
+        "overview": "Construction worker Doug Kinney finds that the pressures of his working life, combined with his duties to his wife Laura and daughter Jennifer leaves him with little time for himself. However, he is approached by geneticist Dr. Owen Leeds, who offers Doug a rather unusual solution to his problems: cloning.",
+        "popularity": 3.0655,
+        "poster_path": "/rlG2vi85uSEwWigVTtqDecVFTxR.jpg",
+        "release_date": "1996-07-19",
+        "title": "Multiplicity",
+        "video": false,
+        "vote_average": 5.796,
+        "vote_count": 586
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

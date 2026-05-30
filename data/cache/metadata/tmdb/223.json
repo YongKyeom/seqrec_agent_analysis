@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T14:23:13.887137+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/s0MYaSiEZy9H0cXxxay5LEdcxYs.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 12498,
+    "original_language": "en",
+    "original_title": "Sling Blade",
+    "overview": "Karl Childers, a mentally disabled man, has been in the custody of the state mental hospital since the age of 12 for killing his mother and her lover. Although thoroughly institutionalized, he is deemed fit to be released into the outside world.",
+    "popularity": 6.2922,
+    "poster_path": "/ivBIBd1LNaozcmytZUyE1yIXZms.jpg",
+    "release_date": "1996-08-30",
+    "title": "Sling Blade",
+    "video": false,
+    "vote_average": 7.542,
+    "vote_count": 845
+  },
+  "request": {
+    "query": "Sling Blade",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s0MYaSiEZy9H0cXxxay5LEdcxYs.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 12498,
+        "original_language": "en",
+        "original_title": "Sling Blade",
+        "overview": "Karl Childers, a mentally disabled man, has been in the custody of the state mental hospital since the age of 12 for killing his mother and her lover. Although thoroughly institutionalized, he is deemed fit to be released into the outside world.",
+        "popularity": 6.2922,
+        "poster_path": "/ivBIBd1LNaozcmytZUyE1yIXZms.jpg",
+        "release_date": "1996-08-30",
+        "title": "Sling Blade",
+        "video": false,
+        "vote_average": 7.542,
+        "vote_count": 845
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

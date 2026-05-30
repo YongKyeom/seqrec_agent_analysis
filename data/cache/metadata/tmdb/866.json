@@ -1,0 +1,363 @@
+{
+  "fetched_at": "2026-03-10T16:20:37.482865+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/z5SNckbpdKEdx8N3FFOB93l9kp1.jpg",
+    "genre_ids": [
+      35,
+      18,
+      14
+    ],
+    "id": 2928,
+    "original_language": "en",
+    "original_title": "Michael",
+    "overview": "Tabloid reporters are sent by their editor to investigate after the paper recieves a letter from a woman claiming an angel is living with her.",
+    "popularity": 2.0299,
+    "poster_path": "/oprNZ2BvJG9ZV2g3JYeWQgsOZHe.jpg",
+    "release_date": "1996-12-25",
+    "title": "Michael",
+    "video": false,
+    "vote_average": 5.71,
+    "vote_count": 672
+  },
+  "request": {
+    "query": "Michael",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z5SNckbpdKEdx8N3FFOB93l9kp1.jpg",
+        "genre_ids": [
+          35,
+          18,
+          14
+        ],
+        "id": 2928,
+        "original_language": "en",
+        "original_title": "Michael",
+        "overview": "Tabloid reporters are sent by their editor to investigate after the paper recieves a letter from a woman claiming an angel is living with her.",
+        "popularity": 2.0299,
+        "poster_path": "/oprNZ2BvJG9ZV2g3JYeWQgsOZHe.jpg",
+        "release_date": "1996-12-25",
+        "title": "Michael",
+        "video": false,
+        "vote_average": 5.71,
+        "vote_count": 672
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dtMZGNAM3Kg8fodq0saAXDLGZFG.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 438801,
+        "original_language": "en",
+        "original_title": "George Michael: MTV Unplugged",
+        "overview": "George Michael, recorded live at Three Mills Studios, London in October 1996 for MTV Unplugged, aired only once in 1997.  George performs his hits in front of a live studio audience.",
+        "popularity": 0.125,
+        "poster_path": "/uYKtCOWYwyfelGHKxaOLtCLTIQ1.jpg",
+        "release_date": "1996-10-11",
+        "title": "George Michael: MTV Unplugged",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yxVI7Zr4roGgkTTpsjWp9Ciabuc.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 295625,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory Tour Live in Brunei",
+        "overview": "The HIStory World Tour was the third and final worldwide solo concert tour by American artist Michael Jackson, covering Europe, Africa, Asia, Oceania and North America. The tour included a total of 82 concerts and was attended by approximately 4.5 million fans, beating his previous Bad World Tour with 4.4 million. The HIStory World Tour spanned the globe with stops in 58 cities, 35 countries on 5 continents. Unlike the Bad and Dangerous World Tours, the History World Tour has never been released on DVD, despite many fans requesting it. However, there have been several full concerts leaked on the internet.",
+        "popularity": 0.3086,
+        "poster_path": "/a36j2teps3wRMaGpc2dO1JzBoiN.jpg",
+        "release_date": "1996-12-31",
+        "title": "Michael Jackson: HIStory World Tour - Live in Brunei",
+        "video": false,
+        "vote_average": 8.4,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pAHWyuP7UKDRaEr08hgUzery9cH.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 423726,
+        "original_language": "en",
+        "original_title": "마이클 잭슨 내한공연",
+        "overview": "Olympic Stadium - Seoul, South Korea 11/10/1996 HIStory World Tour was Michael Jackson's third solo concert tour worldwide, spanning Europe, Africa, Asia, Oceania and Hawaii that began on September 7, 1996 in Prague, Czech Republic and ended on October 15, 1997 at Kings Park Stadium, Durban. The tour, which grossed a total of $163.5 million, included a total of 82 concerts attended by 4.5 million fans. This would be the singer's last tour. During the performance of Earth Song, Jackson, (who was hanging from a crane) was interfered with by a Korean fan who climbed the crane just to meet Jackson. Michael stayed with the man because there was a risk of falling. The man was taken away by security after the crane was lowered. This concert was released commercially on VHS in Korea. Before the release of the 1992 Dangerous Tour in Bucharest, this concert was the only commercially released concert.",
+        "popularity": 0.3615,
+        "poster_path": "/nprHLDVMAxxMxeZ4w1ccPuXlC7l.jpg",
+        "release_date": "1996-10-11",
+        "title": "Michael Jackson: HIStory World Tour - Live in Seoul",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8xLsFPeMC2AjPiJPZlQeBKiTIqE.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10987,
+        "original_language": "en",
+        "original_title": "Halloween: The Curse of Michael Myers",
+        "overview": "Six years after being presumed dead in a fire, and just as the town prepares to finally celebrate Halloween again, Michael Myers returns to Haddonfield to continue his reign of terror.",
+        "popularity": 4.9509,
+        "poster_path": "/noCnM8nEI2bEDSdKHh0RKbwBwbC.jpg",
+        "release_date": "1995-09-29",
+        "title": "Halloween: The Curse of Michael Myers",
+        "video": false,
+        "vote_average": 5.147,
+        "vote_count": 1219
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/A4Ikk4bR7R16rMFrDUsbUrurEHM.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          53,
+          36
+        ],
+        "id": 1770,
+        "original_language": "en",
+        "original_title": "Michael Collins",
+        "overview": "Michael Collins plays a crucial role in the establishment of the Irish Free State in the 1920s, but becomes vilified by those hoping to create a completely independent Irish republic.",
+        "popularity": 2.062,
+        "poster_path": "/brIBbU6t9glEGAKRTJ4PMj9OiDC.jpg",
+        "release_date": "1996-10-25",
+        "title": "Michael Collins",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 509
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zOdcys6mGRANhzbJ4Eh7roFveMd.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 401331,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Auckland 1996",
+        "overview": "Television Broadcast of Michael Jackson's HIStory Tour Live at the Ericsson Stadium, Auckland, New Zealand 1996",
+        "popularity": 0.5276,
+        "poster_path": "/dH9C59NQzSRgIEzN9QzYArFE9T4.jpg",
+        "release_date": "1996-11-11",
+        "title": "Michael Jackson: HIStory World Tour - Live in Auckland 1996",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 1336658,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Manila",
+        "overview": "Michael Jackson holds a concert in Manila, Philippines on 8 December 1996 during the HIStory World Tour. The concert was attended by 55,000 people and broadcast by the local TV channels.",
+        "popularity": 0.3989,
+        "poster_path": "/eO9OQwnOkpTvOQtmaSpcpIZ7La7.jpg",
+        "release_date": "1996-12-08",
+        "title": "Michael Jackson: HIStory World Tour - Live in Manila",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tIBPEZnPAR70pVPxgkuTHgtzvIy.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 51952,
+        "original_language": "en",
+        "original_title": "Michael Jordan: Above and Beyond",
+        "overview": "\"Michael Jordan Above and Beyond\" provides a much-needed look at Michael Jordan's fantastic return from retirement in 1995. The first 20 minutes or so recap his retirement, attempt at minor league baseball, and his dealing with his father's murder. It picks up when it starts looking at the huge frenzy that was his return to the NBA in the Spring of 1995. It covers his mediocre first game back against the Pacers, his Friday night Chicago return against the Magic, and his subsequent return to form with a game-winning shot against Atlanta, and a career night dropping 55 on the Knicks.",
+        "popularity": 0.4732,
+        "poster_path": "/uWRPzmCMalOW8DuYsysn0c486jz.jpg",
+        "release_date": "1996-05-07",
+        "title": "Michael Jordan: Above and Beyond",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vbb4bsUfUJR1tQ599sjhgFlnwR1.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 155559,
+        "original_language": "en",
+        "original_title": "Michael Jackson: Live in Brunei Royal Concert 1996",
+        "overview": "Prior to the HISTory World Tour, Jackson performed a free concert at the Jerudong Park Amphitheatre in Bandar Seri Begawan, Brunei on 16 July 1996, attended by 60,000 throughout the park. The concert was in celebration of the fiftieth birthday of Hassanal Bolkiah, the Sultan of Brunei and was attended by the Brunei royal family.  Much of the concert resembled Jackson's Dangerous World Tour, including his outfit, stage, and the setlist, keeping the details of the upcoming HIStory Tour a close secret. This concert was not part of the Dangerous World Tour nor the History World Tour. The concert also marked the debut live performance of \"You Are Not Alone\" and \"Earth Song\" as well as the last performances of \"Jam\", \"Human Nature\", \"I Just Can't Stop Loving You\" and \"She's Out of My Life\" at a Jackson concert. This concert was also among the last performances of \"Billie Jean\" and \"Beat It\" being sung fully live; most subsequent performances have been partially lip-synched.",
+        "popularity": 0.3328,
+        "poster_path": "/wh0EWNj12AecV2zHOZj2Rf8wY36.jpg",
+        "release_date": "1996-07-16",
+        "title": "Michael Jackson: Live in Brunei Royal Concert 1996",
+        "video": false,
+        "vote_average": 7.9,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 200705,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live at Jerudong Park Garden",
+        "overview": "01. Jam  02. Wanna Be Startin Something  03. Human Nature  04. Smooth Criminal  05. I Just Cant Sot Loving You  06. Shes Out Of My Life  07. I Want You Back / The Love You  08. Ill Be There  09. Thriller  10. Billie Jean  11. The Way You Make Me Feel  12. Beat It  13. You Are Not Alone  14. Dangerous  15. Black Or White  16. Man In the mirror  17. Earth Song",
+        "popularity": 0.1636,
+        "poster_path": "/enxVOTsKoRm7tbcexNcQKbDX8IF.jpg",
+        "release_date": "1996-01-01",
+        "title": "Michael Jackson: HIStory World Tour - Live at Jerudong Park Garden",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 327446,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Sydney",
+        "overview": "Michael Jackson makes a stop in Australia during his HIStory World Tour to perform in Syndey on 14 and 16 November 1996. The concerts were attended by 86,000 people.",
+        "popularity": 0.2466,
+        "poster_path": "/y5PAsYPRpfkyx7ISfTwJRgFRaiF.jpg",
+        "release_date": "1996-11-16",
+        "title": "Michael Jackson: HIStory World Tour - Live in Sydney",
+        "video": true,
+        "vote_average": 7.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 976396,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Bucharest",
+        "overview": "Maybe the longest concert by Michael during the HIStory Tour, including the Off the wall medley, The way you make me feel, D.S., Come together and as extra the visit to Romania.  Intro  Scream  They don’t care about us  In the closet medley  Wanna be startin somethin  Stranger in Moscow  Smooth criminal  You are not alone  The way you make me feel  Motown medley  Off the wall medley  Billie Jean  Thriller  Beat it  D.S.  Come Together  Dangerous  Black or white  Earth song  Heal the world  History",
+        "popularity": 0.2726,
+        "poster_path": "/lX88olbvsjNiYcDz15432pKYWtz.jpg",
+        "release_date": "1996-09-14",
+        "title": "Michael Jackson: HIStory World Tour - Live in Bucharest",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/item0SPesnEZnfo5UzBI9O120wI.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 1172905,
+        "original_language": "en",
+        "original_title": "Michael Jackson: HIStory World Tour - Live in Tunis",
+        "overview": "Setlist  0:00:00  The Great Gate Of Kiev (Opening)  0:07:38  Scream  0:10:29  The Drill  0:11:26  They Don't Care About Us  0:14:13  In The Closet  0:16:13  Wanna Be Startin' Somethin'  0:22:45  Stranger In Moscow  0:30:39  Smooth Criminal (Intro)  0:31:18  Smooth Criminal  0:36:29  The Wind (Interlude)  0:37:42  You Are Not Alone  0:43:41  The Way You Make Me Feel  0:48:35  I Want You Back  0:49:53  The Love You Save  0:50:55  I'll Be There  0:59:55  Remember The Time (Interlude)  1:04:51  Billie Jean (Intro)  1:06:31  Billie Jean  1:15:05  Thriller  1:21:43  Beat It  1:31:03  Come Together  1:32:35  D.S.  1:34:56  BRACE YOURSELF (Interlude)  1:38:11  Dangerous  1:42:30  Black Or White (Interlude)  1:44:03  Black Or White  1:49:45  Earth Song  1:59:53  We Are The World (Interlude)  2:03:04  Heal The World  2:11:55  TDCAU & The Great Gate Of Kiev (Interlude)  2:15:02  HIStory",
+        "popularity": 0.3091,
+        "poster_path": "/oSx3EbiNEX3B6h3ezbdAfqLtP4h.jpg",
+        "release_date": "1996-10-07",
+        "title": "Michael Jackson: HIStory World Tour - Live in Tunis",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 309221,
+        "original_language": "en",
+        "original_title": "The Fantastic World of Michael Crawford",
+        "overview": "Though perhaps best known for his star turn in Broadway's \"The Phantom of the Opera,\" Michael Crawford has more than 30 years' worth of credits to his name. He also has plenty of stories to tell, as Tony Palmer's witty documentary reveals. Clips from rehearsals, performances, films and home movies illuminate Crawford's reflections on \"Phantom,\" the Vegas spectacle \"EFX,\" \"Barnum,\" his work with Benjamin Britten, international success and more.",
+        "popularity": 0.0646,
+        "poster_path": "/yrNUMwLT6Jm3hQoUe1V9qKlhGym.jpg",
+        "release_date": "1996-11-11",
+        "title": "The Fantastic World of Michael Crawford",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 293977,
+        "original_language": "en",
+        "original_title": "Michael Snow Up Close",
+        "overview": "MICHAEL SNOW UP CLOSE was produced on the occasion of The Michael Snow Project, a major, career-spanning, multi-venue retrospective of the artist. The documentary celebrates the multi-faceted shape of Snow's creative genius, including glimpses of his work in painting, sculpture, film, photo-works, performance, installations, and holography. Discussions with Snow, original documentation of his music and performance work, and excerpts from his avant-garde films, are complemented by interviews with filmmakers Jonas Mekas and Bruce Elder, Snow's dealer Av Isaacs, the architect Eb Zeidler, museum director Pierre Théberge, curator Louise Dompierre, and others. A deliberately conventional documentary about a deliberately unconventional artist.",
+        "popularity": 0.3882,
+        "poster_path": "/ukoEQj2oQ1S6YTcqmHriVFUs3W7.jpg",
+        "release_date": "1996-01-01",
+        "title": "Michael Snow Up Close",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mYi8ZYtHaoEBSJU8pbOAjfATUtF.jpg",
+        "genre_ids": [
+          10402,
+          27
+        ],
+        "id": 37793,
+        "original_language": "en",
+        "original_title": "Ghosts",
+        "overview": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
+        "popularity": 4.5443,
+        "poster_path": "/aLMS2GWnJwkAADd8Dnl2dK1eg13.jpg",
+        "release_date": "1997-09-04",
+        "title": "Ghosts",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 268
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 49196,
+        "original_language": "en",
+        "original_title": "Lord of the Dance",
+        "overview": "Filmed at the Point Theatre in Dublin 'Lord of the Dance' takes Irish dancing to spectacular new heights. Orchestrated and conducted by Anne Dudley, inspiring original music by Ronan Hardiman and exhilarating dance starring the sensational Michael Flatley with supporting characters Bernadette Flynn, Daire Nolan, Gillian Norris, Helen Egan and Anne Buckley - Lord of the Dance is a rare and magical experience.  Michael Flatley takes to the stage in a stunning Celtic dance spectacular which re-tells Irish folk legend in a dazzling and updated style.  Join us when time stood still and Erin was goddess of all... The stories had all been written and everyone knew their parts. But the ancient clans, sitting in their stone circles, heard mumblings and the spirits dream was troubled. A new dark power had emerged to challenge the Lord of the Dance.",
+        "popularity": 0.4239,
+        "poster_path": "/uGtX414kMDViXzkb36AXgj33F3T.jpg",
+        "release_date": "1997-10-14",
+        "title": "Lord of the Dance",
+        "video": true,
+        "vote_average": 7.1,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 18
+  },
+  "status": "matched"
+}

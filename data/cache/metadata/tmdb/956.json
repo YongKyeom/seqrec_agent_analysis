@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:27.961070+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sY5U9A21r93qT7hbEDLFWMEM4b0.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "id": 11593,
+    "original_language": "en",
+    "original_title": "Nobody's Fool",
+    "overview": "A rascally nearing-retirement man juggles a workers' compensation suit while secretly working for his nemesis and flirting with his nemesis' young wife. As his estranged son returns, he faces new family responsibilities, while a banker plots to evict him from his home.",
+    "popularity": 2.8323,
+    "poster_path": "/xyAXFy6mOfgZcVWbceCeuTYadeq.jpg",
+    "release_date": "1994-12-23",
+    "title": "Nobody's Fool",
+    "video": false,
+    "vote_average": 6.892,
+    "vote_count": 334
+  },
+  "request": {
+    "query": "Nobody's Fool",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sY5U9A21r93qT7hbEDLFWMEM4b0.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 11593,
+        "original_language": "en",
+        "original_title": "Nobody's Fool",
+        "overview": "A rascally nearing-retirement man juggles a workers' compensation suit while secretly working for his nemesis and flirting with his nemesis' young wife. As his estranged son returns, he faces new family responsibilities, while a banker plots to evict him from his home.",
+        "popularity": 2.8323,
+        "poster_path": "/xyAXFy6mOfgZcVWbceCeuTYadeq.jpg",
+        "release_date": "1994-12-23",
+        "title": "Nobody's Fool",
+        "video": false,
+        "vote_average": 6.892,
+        "vote_count": 334
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

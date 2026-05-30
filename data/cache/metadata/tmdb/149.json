@@ -1,0 +1,146 @@
+{
+  "fetched_at": "2026-03-10T14:21:56.535898+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dWqE64mFDsOxkzn8Sx6pu3NEVva.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 25147,
+    "original_language": "en",
+    "original_title": "Jude",
+    "overview": "In late 19th-century England, Jude aspires to be an academic, but is hobbled by his blue-collar background. Instead, he works as a stonemason and is trapped in an unloving marriage to a farmer's daughter named Arabella. But when his wife leaves him, Jude sees an opportunity to improve himself. He moves to the city and begins an affair with his married cousin, Sue, courting tragedy every step of the way.",
+    "popularity": 8.3102,
+    "poster_path": "/pK7hcjrvgRisQC7i1XwiA1B97sJ.jpg",
+    "release_date": "1996-02-06",
+    "title": "Jude",
+    "video": false,
+    "vote_average": 6.3,
+    "vote_count": 139
+  },
+  "request": {
+    "query": "Jude",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dWqE64mFDsOxkzn8Sx6pu3NEVva.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 25147,
+        "original_language": "en",
+        "original_title": "Jude",
+        "overview": "In late 19th-century England, Jude aspires to be an academic, but is hobbled by his blue-collar background. Instead, he works as a stonemason and is trapped in an unloving marriage to a farmer's daughter named Arabella. But when his wife leaves him, Jude sees an opportunity to improve himself. He moves to the city and begins an affair with his married cousin, Sue, courting tragedy every step of the way.",
+        "popularity": 8.3102,
+        "poster_path": "/pK7hcjrvgRisQC7i1XwiA1B97sJ.jpg",
+        "release_date": "1996-02-06",
+        "title": "Jude",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 139
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 344759,
+        "original_language": "uk",
+        "original_title": "Judenkreis, або Вічне колесо",
+        "overview": "A completely true story about how a real-life Don Juan comes to a Bukovynsky border town and what happens as a result. In the center of the story is the Ukrainian maiden Marichka’s love, which takes place against the background of numerous coup d’états during the Second World War.",
+        "popularity": 0.1031,
+        "poster_path": "/zfMoZ8XXT3HP0xxBt62VLJ45oWz.jpg",
+        "release_date": "1996-01-02",
+        "title": "Judenkreis: The Eternal Wheel",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2Xh5WisJZU48YkZAh5Nu21XoVkp.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 394531,
+        "original_language": "pt",
+        "original_title": "O Judeu",
+        "overview": "The story of Brazilian Antônio José da Silva, a jewish poet, playwright and lawyer living in the 18th Century Lisbon, who managed to avoid Inquisition by converting himself to Catholicism, after being tortured. But his fierce criticism of Portugal's élite led him to persecution and torture, becoming kind of a scapegoat.",
+        "popularity": 4.9785,
+        "poster_path": "/s8vS5biPEkcwlqKSLNJfhkjqWwx.jpg",
+        "release_date": "1996-01-16",
+        "title": "The Jew",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/baJHUXBcoaHnMf2sjwegbuhIjEV.jpg",
+        "genre_ids": [
+          878,
+          28
+        ],
+        "id": 9482,
+        "original_language": "en",
+        "original_title": "Judge Dredd",
+        "overview": "In a dystopian future, Dredd, the most famous judge (a cop with instant field judiciary powers) is convicted for a crime he did not commit while his murderous counterpart escapes.",
+        "popularity": 6.6059,
+        "poster_path": "/cfSnKn8NDU3m8UxihjVcYprA0Aq.jpg",
+        "release_date": "1995-06-30",
+        "title": "Judge Dredd",
+        "video": false,
+        "vote_average": 5.845,
+        "vote_count": 2676
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 688,
+        "original_language": "en",
+        "original_title": "The Bridges of Madison County",
+        "overview": "Photographer Robert Kincaid wanders into the life of housewife Francesca Johnson for four days in the 1960s.",
+        "popularity": 5.1308,
+        "poster_path": "/aCBrhOQjhG397GLkEZ49zReQEKX.jpg",
+        "release_date": "1995-06-02",
+        "title": "The Bridges of Madison County",
+        "video": false,
+        "vote_average": 7.702,
+        "vote_count": 2331
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 454158,
+        "original_language": "en",
+        "original_title": "I Was a Jewish Sex Worker",
+        "overview": "I Was a Jewish Sex Worker is a humorous, no-holds-barred autobiographical film about the director’s former career as a sex worker and his relationship with his Jewish family.  From graphic, erotic massages to a revealing interview with his grandmother, Roth tells a unique tale and explores themes of sexual wellness, connection and self-realization. Featuring guest appearances by German filmmaker Rosa von Praunheim and sexologist/performer Annie Sprinkle.",
+        "popularity": 0.1412,
+        "poster_path": "/2uMkxMLv7fCV0XgsRRv88vWwVw3.jpg",
+        "release_date": "1996-10-22",
+        "title": "I Was a Jewish Sex Worker",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "status": "matched"
+}

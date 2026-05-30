@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:19:09.594279+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/A21CdNF0nsnTPPreSkTsjmGmHQU.jpg",
+    "genre_ids": [
+      27,
+      9648,
+      53,
+      878
+    ],
+    "id": 11015,
+    "original_language": "en",
+    "original_title": "The Relic",
+    "overview": "A homicide detective teams up with an evolutionary biologist to hunt a giant creature that is killing people in a Chicago museum.",
+    "popularity": 2.009,
+    "poster_path": "/fAG4nKPUWEIwGBpP38H64GGV8kl.jpg",
+    "release_date": "1997-01-10",
+    "title": "The Relic",
+    "video": false,
+    "vote_average": 6.018,
+    "vote_count": 588
+  },
+  "request": {
+    "query": "The Relic",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A21CdNF0nsnTPPreSkTsjmGmHQU.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53,
+          878
+        ],
+        "id": 11015,
+        "original_language": "en",
+        "original_title": "The Relic",
+        "overview": "A homicide detective teams up with an evolutionary biologist to hunt a giant creature that is killing people in a Chicago museum.",
+        "popularity": 2.009,
+        "poster_path": "/fAG4nKPUWEIwGBpP38H64GGV8kl.jpg",
+        "release_date": "1997-01-10",
+        "title": "The Relic",
+        "video": false,
+        "vote_average": 6.018,
+        "vote_count": 588
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:19:14.316840+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/67rDbJBnh5BxrjNvgx51jIEJgpo.jpg",
+    "genre_ids": [
+      12,
+      35,
+      10751,
+      10749
+    ],
+    "id": 42424,
+    "original_language": "en",
+    "original_title": "Zeus & Roxanne",
+    "overview": "Mary Beth is a marine biologist that gets annoyed when a dog called Zeus stows aboard her research boat. Nevertheless she is intrigued when the intrusive canine makes best-friends with her captive dolphin, Roxanne. She falls in love with Zeus's owner, Terry, a musician who rides a bike.",
+    "popularity": 0.979,
+    "poster_path": "/igyTJ9cFwjcuzMM5oa0lknRyvYv.jpg",
+    "release_date": "1997-01-24",
+    "title": "Zeus & Roxanne",
+    "video": false,
+    "vote_average": 5.188,
+    "vote_count": 85
+  },
+  "request": {
+    "query": "Zeus and Roxanne",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/67rDbJBnh5BxrjNvgx51jIEJgpo.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10751,
+          10749
+        ],
+        "id": 42424,
+        "original_language": "en",
+        "original_title": "Zeus & Roxanne",
+        "overview": "Mary Beth is a marine biologist that gets annoyed when a dog called Zeus stows aboard her research boat. Nevertheless she is intrigued when the intrusive canine makes best-friends with her captive dolphin, Roxanne. She falls in love with Zeus's owner, Terry, a musician who rides a bike.",
+        "popularity": 0.979,
+        "poster_path": "/igyTJ9cFwjcuzMM5oa0lknRyvYv.jpg",
+        "release_date": "1997-01-24",
+        "title": "Zeus & Roxanne",
+        "video": false,
+        "vote_average": 5.188,
+        "vote_count": 85
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

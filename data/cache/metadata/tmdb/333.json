@@ -1,0 +1,296 @@
+{
+  "fetched_at": "2026-03-10T14:24:25.340311+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/k7GM13qRYSour3lk90Dq1EwdpoW.jpg",
+    "genre_ids": [
+      18,
+      53,
+      9648
+    ],
+    "id": 2649,
+    "original_language": "en",
+    "original_title": "The Game",
+    "overview": "In honor of his birthday, San Francisco banker Nicholas Van Orton, a financial genius and a cold-hearted loner, receives an unusual present from his younger brother, Conrad: a gift certificate to play a unique kind of game. In nary a nanosecond, Nicholas finds himself consumed by a dangerous set of ever-changing rules, unable to distinguish where the charade ends and reality begins.",
+    "popularity": 9.7489,
+    "poster_path": "/4UOa079915QjiTA2u5hT2yKVgUu.jpg",
+    "release_date": "1997-09-12",
+    "title": "The Game",
+    "video": false,
+    "vote_average": 7.568,
+    "vote_count": 7197
+  },
+  "request": {
+    "query": "The Game",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k7GM13qRYSour3lk90Dq1EwdpoW.jpg",
+        "genre_ids": [
+          18,
+          53,
+          9648
+        ],
+        "id": 2649,
+        "original_language": "en",
+        "original_title": "The Game",
+        "overview": "In honor of his birthday, San Francisco banker Nicholas Van Orton, a financial genius and a cold-hearted loner, receives an unusual present from his younger brother, Conrad: a gift certificate to play a unique kind of game. In nary a nanosecond, Nicholas finds himself consumed by a dangerous set of ever-changing rules, unable to distinguish where the charade ends and reality begins.",
+        "popularity": 9.7489,
+        "poster_path": "/4UOa079915QjiTA2u5hT2yKVgUu.jpg",
+        "release_date": "1997-09-12",
+        "title": "The Game",
+        "video": false,
+        "vote_average": 7.568,
+        "vote_count": 7197
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qB3fLRugWeeIPCe2Z5EtsDtCnRb.jpg",
+        "genre_ids": [
+          14,
+          878,
+          28,
+          27
+        ],
+        "id": 54433,
+        "original_language": "ja",
+        "original_title": "ガメラ 大怪獣空中決戦",
+        "overview": "A ship runs aground on a mysterious atoll leading to an investigation by insurance representative Kusanagi, who discovers an ancient bead that he gives to his daughter Asagi. Meanwhile, ornithologist Nagamine investigates reports of a new species of large bird named Gyaos. As the Gyaos begin to attack, an ancient guardian with a bond to Asagi emerges.",
+        "popularity": 9.5086,
+        "poster_path": "/dR48KVkILzcXGm7G4SzKlAt6XbD.jpg",
+        "release_date": "1995-03-11",
+        "title": "Gamera: Guardian of the Universe",
+        "video": false,
+        "vote_average": 7.355,
+        "vote_count": 162
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          28
+        ],
+        "id": 333024,
+        "original_language": "cn",
+        "original_title": "衝破死亡遊戲",
+        "overview": "Tong causes the death of a drug lord called Lion. Years later, his vengeance obsessed son Tiger Shelly (Kim-Maree Penn) are back to settle the score. Tiger assassinates Tong and then goes after Tong's best buddy Kao Fu (Leung Kar Yan). Fu has adopted Tong's daughter Jin, who has come to stay with her new sister Min. They befriend martial arts instructor Kao Hwa (Fan Siu Wong), whose late father was also a good friend of Tong's. He looks after them as it was his Dad's wish to pay back Tong and the fight-fest begins...",
+        "popularity": 0.6894,
+        "poster_path": "/kmxCa4uWNDXGlsv2I9gASHz6VY1.jpg",
+        "release_date": "1997-12-26",
+        "title": "The Death Games",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4VBgbfrKGiR1IJH7b7etVuWxMEa.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 278601,
+        "original_language": "it",
+        "original_title": "Il carniere",
+        "overview": "In late summer 1991, three Italians reach a hunting reserve in Croatia with a station wagon. They go to deer, but, unaware of what's in store for months, they do not decipher the enigmatic signs that surround them. One of the three is suddendly wounded in the knee by a bullet of unknown provenance, and they end up in a hotel targeted by snipers night and day.",
+        "popularity": 6.9582,
+        "poster_path": "/bFrNEI2VsPqktGIH3jG4mXzVXUe.jpg",
+        "release_date": "1997-03-14",
+        "title": "The Game Bag",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 565364,
+        "original_language": "ja",
+        "original_title": "ゲーム天国",
+        "overview": "OVA based on The Game Paradise!",
+        "popularity": 0.0379,
+        "poster_path": "/vhfhsa0SH7wx74Iq23c0Bpx9bKP.jpg",
+        "release_date": "1997-06-06",
+        "title": "The Game Paradise!",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 1209498,
+        "original_language": "en",
+        "original_title": "The Devil Game",
+        "overview": "Detectives are trying to cracking down on a drug smuggling ring in a local fishing village.",
+        "popularity": 0.4676,
+        "poster_path": "/g6AhQsHtUNKdbBnEHekO5gpFZoj.jpg",
+        "release_date": "1997-01-01",
+        "title": "The Devil Game",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kd8I3WPaISdqZNs8yiFQ5XnEDYI.jpg",
+        "genre_ids": [
+          10751,
+          9648,
+          18,
+          27
+        ],
+        "id": 268716,
+        "original_language": "en",
+        "original_title": "The Westing Game",
+        "overview": "A girl is angry about having to move to the city, but gets involved in a mystery when a rich neighbor is found dead. His will suggests that one of the people in her apartment house is his killer and doles out clues to find the culprit - as well as win $20 million.",
+        "popularity": 0.6346,
+        "poster_path": "/pVcnS1tnWN74c5WPMK2WBcgDZqv.jpg",
+        "release_date": "1997-09-14",
+        "title": "The Westing Game",
+        "video": false,
+        "vote_average": 7.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/q1v4Kr9LWVPKXuUQmAdhifkIkBi.jpg",
+        "genre_ids": [],
+        "id": 346802,
+        "original_language": "en",
+        "original_title": "The NFL's Greatest Games: The Ice Bowl",
+        "overview": "The 1967 National Football League Championship Game between the Western Conference champion Green Bay Packers and the Eastern Conference champion Dallas Cowboys was the 35th championship game in NFL history. The game was held at Lambeau Field in Green Bay, Wisconsin on December 31, 1967. The winner of the game would meet the champion of the American Football League in Super Bowl II. Because of the adverse conditions in which the game was played, the rivalry between the two teams, and the game's dramatic climax, it has been immortalized as the Ice Bowl (though it was not a Super Bowl) and is considered one of the greatest games in NFL history.",
+        "popularity": 0.0214,
+        "poster_path": "/gLWOpdNmQl2y2DSbH0rAg8NELGT.jpg",
+        "release_date": "1997-09-16",
+        "title": "The NFL's Greatest Games: The Ice Bowl",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          35,
+          878
+        ],
+        "id": 698094,
+        "original_language": "en",
+        "original_title": "Gamebrain: The Official PlayStation Strategy Guide",
+        "overview": "A young boy Tim has played games most of his life, as he got older, he started to build a VR helmet and gloves, then during one night during a thunder storm, Tim gets to travel inside his favorite Playstation games, with the help of a talking brain as his strategy guide.",
+        "popularity": 0.0311,
+        "poster_path": "/7knObZfPF77z73NKFWLX0Y4CQ0o.jpg",
+        "release_date": "1997-03-01",
+        "title": "Gamebrain: The Official PlayStation Strategy Guide",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 256083,
+        "original_language": "cn",
+        "original_title": "飛一般愛情小說",
+        "overview": "Three friends begin a contest to find Karen, a particular girl they all like. The limits: one month, and no advertising or radio. The prize: the losers withdraw and the winner gets free reign to woo her.",
+        "popularity": 6.5162,
+        "poster_path": "/uGXWHPiKFDCMkefdya8mucxTghw.jpg",
+        "release_date": "1997-09-12",
+        "title": "Love Is Not a Game, But a Joke",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1149482,
+        "original_language": "en",
+        "original_title": "死亡遊戲",
+        "overview": "",
+        "popularity": 6.7505,
+        "poster_path": "/1BmFNeABzFUQP0rAV0AWeGI0z7H.jpg",
+        "release_date": "1997-01-01",
+        "title": "Died Game",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/q9rHUBTLT5ozrRFzj6KrcuPvvSD.jpg",
+        "genre_ids": [
+          878
+        ],
+        "id": 864054,
+        "original_language": "ja",
+        "original_title": "禁じられたア・ソ・ビ",
+        "overview": "The Hercules 4th planet is on the verge of death due to a strange disease that affects only men. The existence of organisms with similar genes was needed for making therapeutic drugs. At the end of a long journey in space, they finally arrive on earth. Residents of an apartment start to disappear one after another on that day. And suddenly, a mysterious young man named Suzuki appears.",
+        "popularity": 0.1017,
+        "poster_path": "/zhSbdrl9bDbN1ZQPAOitJndf68J.jpg",
+        "release_date": "1997-10-24",
+        "title": "Forbidden Games",
+        "video": false,
+        "vote_average": 2.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iuVXg34HyZc8ZPZI59gED3Qthy6.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 5076,
+        "original_language": "fr",
+        "original_title": "Combat de fauves",
+        "overview": "Once upon a time a carnivorous advertising methodist (Richard Bohringer) finds himself stuck between floors in an old elevator. The owner of the deserted building (Ute Lemper) does not help, but plays with him like a prey trapped. To get out, he threatens, attempts to seduce, to deceive, to be honest. After this confrontation for several days...",
+        "popularity": 0.0929,
+        "poster_path": "/bMMoTyjel14bCYRrkGazKeBZv2X.jpg",
+        "release_date": "1997-09-01",
+        "title": "Wild Games",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 211140,
+        "original_language": "en",
+        "original_title": "The Last Hand",
+        "overview": "Aging gambler Benny Walsh dies in a suspicious car crash after the biggest poker win of his life. His son, Clyde, comes to the Nevada town in search of answers. He discovers that each of his father's gambling buddies had ample reason to see him dead.",
+        "popularity": 0.299,
+        "poster_path": "/eROzI1zbCk6jHN5trSnnr0L5gbd.jpg",
+        "release_date": "1997-01-07",
+        "title": "The Last Hand",
+        "video": false,
+        "vote_average": 2.2,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 14
+  },
+  "status": "matched"
+}

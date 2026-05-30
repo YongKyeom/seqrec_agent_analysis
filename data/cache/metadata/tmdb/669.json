@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:48.460811+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lqSjo0x0WUNIkL0wDMZI9AjOasU.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 32146,
+    "original_language": "en",
+    "original_title": "Body Parts",
+    "overview": "A criminal psychologist loses his arm in a car crash, and becomes one of three patients to have their missing limbs replaced by those belonging to an executed serial killer. One of them dies violently, and disturbing occurrences start happening to the surviving two.",
+    "popularity": 1.0233,
+    "poster_path": "/8hFSFiLMy0wnyVaaJ4EHFlPD1yf.jpg",
+    "release_date": "1991-08-02",
+    "title": "Body Parts",
+    "video": false,
+    "vote_average": 5.758,
+    "vote_count": 126
+  },
+  "request": {
+    "query": "Body Parts",
+    "year": 1991
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lqSjo0x0WUNIkL0wDMZI9AjOasU.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 32146,
+        "original_language": "en",
+        "original_title": "Body Parts",
+        "overview": "A criminal psychologist loses his arm in a car crash, and becomes one of three patients to have their missing limbs replaced by those belonging to an executed serial killer. One of them dies violently, and disturbing occurrences start happening to the surviving two.",
+        "popularity": 1.0233,
+        "poster_path": "/8hFSFiLMy0wnyVaaJ4EHFlPD1yf.jpg",
+        "release_date": "1991-08-02",
+        "title": "Body Parts",
+        "video": false,
+        "vote_average": 5.758,
+        "vote_count": 126
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

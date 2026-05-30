@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:23.522500+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/cXliQvK1xSi9lSqP7qaBUyED1Az.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "id": 6715,
+    "original_language": "en",
+    "original_title": "The Cure",
+    "overview": "Erik, a loner, finds a friend in Dexter, an eleven-year-old boy with AIDS. They vow to find a cure for AIDS together and save Dexter's life in an eventful summer.",
+    "popularity": 3.627,
+    "poster_path": "/3WN1H5NzLOjhY9AP848v8WPc9uu.jpg",
+    "release_date": "1995-04-21",
+    "title": "The Cure",
+    "video": false,
+    "vote_average": 7.93,
+    "vote_count": 348
+  },
+  "request": {
+    "query": "The Cure",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cXliQvK1xSi9lSqP7qaBUyED1Az.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 6715,
+        "original_language": "en",
+        "original_title": "The Cure",
+        "overview": "Erik, a loner, finds a friend in Dexter, an eleven-year-old boy with AIDS. They vow to find a cure for AIDS together and save Dexter's life in an eventful summer.",
+        "popularity": 3.627,
+        "poster_path": "/3WN1H5NzLOjhY9AP848v8WPc9uu.jpg",
+        "release_date": "1995-04-21",
+        "title": "The Cure",
+        "video": false,
+        "vote_average": 7.93,
+        "vote_count": 348
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T16:21:13.569912+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5kAeJB8wR1Be0EFG7QjKdwFfHx7.jpg",
+    "genre_ids": [
+      878,
+      27
+    ],
+    "id": 9306,
+    "original_language": "en",
+    "original_title": "The Island of Dr. Moreau",
+    "overview": "A plane crash surviving attorney stumbles upon a mysterious island and is shocked to discover that a brilliant scientist and his lab assistant have found a way to combine human and animal DNA—with horrific results.",
+    "popularity": 2.3292,
+    "poster_path": "/hOJeQXve8W9rNRhdgC1WV3GQJyA.jpg",
+    "release_date": "1996-08-23",
+    "title": "The Island of Dr. Moreau",
+    "video": false,
+    "vote_average": 4.894,
+    "vote_count": 554
+  },
+  "request": {
+    "query": "The Island of Dr. Moreau",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5kAeJB8wR1Be0EFG7QjKdwFfHx7.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 9306,
+        "original_language": "en",
+        "original_title": "The Island of Dr. Moreau",
+        "overview": "A plane crash surviving attorney stumbles upon a mysterious island and is shocked to discover that a brilliant scientist and his lab assistant have found a way to combine human and animal DNA—with horrific results.",
+        "popularity": 2.3292,
+        "poster_path": "/hOJeQXve8W9rNRhdgC1WV3GQJyA.jpg",
+        "release_date": "1996-08-23",
+        "title": "The Island of Dr. Moreau",
+        "video": false,
+        "vote_average": 4.894,
+        "vote_count": 554
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/61IefEsvLfIu60mp1WWu144hoHN.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 3031,
+        "original_language": "en",
+        "original_title": "Island of Lost Souls",
+        "overview": "An obsessed scientist conducts profane experiments in evolution, eventually establishing himself as the self-styled demigod to a race of mutated, half-human abominations.",
+        "popularity": 5.9716,
+        "poster_path": "/g7K7r1FojQC52YHxfmuXgwYBq5Q.jpg",
+        "release_date": "1932-12-23",
+        "title": "Island of Lost Souls",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 262
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

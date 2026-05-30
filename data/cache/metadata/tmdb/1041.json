@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:04.007734+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9fxljwrE3gYiFaSNNXnubMa1fvb.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 10525,
+    "original_language": "en",
+    "original_title": "Forget Paris",
+    "overview": "Mickey Gordon is a basketball referee who travels to France to bury his father. Ellen Andrews is an American living in Paris who works for the airline he flies on. They meet and fall in love, but their relationship goes through many difficult patches.",
+    "popularity": 7.9204,
+    "poster_path": "/c2RwGHqWwvh7nmRKpdIyYUWMEvP.jpg",
+    "release_date": "1995-05-19",
+    "title": "Forget Paris",
+    "video": false,
+    "vote_average": 6.3,
+    "vote_count": 159
+  },
+  "request": {
+    "query": "Forget Paris",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9fxljwrE3gYiFaSNNXnubMa1fvb.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 10525,
+        "original_language": "en",
+        "original_title": "Forget Paris",
+        "overview": "Mickey Gordon is a basketball referee who travels to France to bury his father. Ellen Andrews is an American living in Paris who works for the airline he flies on. They meet and fall in love, but their relationship goes through many difficult patches.",
+        "popularity": 7.9204,
+        "poster_path": "/c2RwGHqWwvh7nmRKpdIyYUWMEvP.jpg",
+        "release_date": "1995-05-19",
+        "title": "Forget Paris",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 159
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

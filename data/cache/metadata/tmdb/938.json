@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:17.259652+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5K3PLsbumQ99e9mAnnDnYtFOgl.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 33657,
+    "original_language": "en",
+    "original_title": "A Smile Like Yours",
+    "overview": "Danny and Jennifer are happily married, except for one major issue – he's doubtful about having children, and she desperately wants to have a baby. Soon both Danny and Jennifer are tempted to stray from their marriage as their baby conception woes mount.",
+    "popularity": 0.8652,
+    "poster_path": "/x18HBMhlxCbaWv95VktUavib0Rv.jpg",
+    "release_date": "1997-08-27",
+    "title": "A Smile Like Yours",
+    "video": false,
+    "vote_average": 3.7,
+    "vote_count": 21
+  },
+  "request": {
+    "query": "A Smile Like Yours",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5K3PLsbumQ99e9mAnnDnYtFOgl.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 33657,
+        "original_language": "en",
+        "original_title": "A Smile Like Yours",
+        "overview": "Danny and Jennifer are happily married, except for one major issue – he's doubtful about having children, and she desperately wants to have a baby. Soon both Danny and Jennifer are tempted to stray from their marriage as their baby conception woes mount.",
+        "popularity": 0.8652,
+        "poster_path": "/x18HBMhlxCbaWv95VktUavib0Rv.jpg",
+        "release_date": "1997-08-27",
+        "title": "A Smile Like Yours",
+        "video": false,
+        "vote_average": 3.7,
+        "vote_count": 21
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

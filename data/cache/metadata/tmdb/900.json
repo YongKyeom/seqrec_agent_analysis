@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:56.905062+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hDUGoS4BKEAn5ZwJsFEGPU2fJtS.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 9746,
+    "original_language": "en",
+    "original_title": "Kundun",
+    "overview": "The Tibetans refer to the Dalai Lama as 'Kundun', which means 'The Presence'. He was forced to escape from his native home, Tibet, when communist China invaded and enforced an oppressive regime upon the peaceful nation. The Dalai Lama escaped to India in 1959 and has been living in exile in Dharamsala ever since.",
+    "popularity": 1.5885,
+    "poster_path": "/yvdFRDoQIQ5PBk4u8x8gJT8NJAw.jpg",
+    "release_date": "1997-12-25",
+    "title": "Kundun",
+    "video": false,
+    "vote_average": 6.788,
+    "vote_count": 483
+  },
+  "request": {
+    "query": "Kundun",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hDUGoS4BKEAn5ZwJsFEGPU2fJtS.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 9746,
+        "original_language": "en",
+        "original_title": "Kundun",
+        "overview": "The Tibetans refer to the Dalai Lama as 'Kundun', which means 'The Presence'. He was forced to escape from his native home, Tibet, when communist China invaded and enforced an oppressive regime upon the peaceful nation. The Dalai Lama escaped to India in 1959 and has been living in exile in Dharamsala ever since.",
+        "popularity": 1.5885,
+        "poster_path": "/yvdFRDoQIQ5PBk4u8x8gJT8NJAw.jpg",
+        "release_date": "1997-12-25",
+        "title": "Kundun",
+        "video": false,
+        "vote_average": 6.788,
+        "vote_count": 483
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

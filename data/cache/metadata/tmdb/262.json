@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:39.752572+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ns8yY2OpwwhPMPvEaIGoWmMdQdN.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 14585,
+    "original_language": "en",
+    "original_title": "In the Company of Men",
+    "overview": "Two business executives--one an avowed misogynist, the other recently emotionally wounded by his love interest--set out to exact revenge on the female gender by seeking out the most innocent, uncorrupted girl they can find and ruining her life.",
+    "popularity": 0.5095,
+    "poster_path": "/1gPJ4H4TbGAiuEA6pFalFtqA0eL.jpg",
+    "release_date": "1997-03-28",
+    "title": "In the Company of Men",
+    "video": false,
+    "vote_average": 6.732,
+    "vote_count": 166
+  },
+  "request": {
+    "query": "In the Company of Men",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ns8yY2OpwwhPMPvEaIGoWmMdQdN.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 14585,
+        "original_language": "en",
+        "original_title": "In the Company of Men",
+        "overview": "Two business executives--one an avowed misogynist, the other recently emotionally wounded by his love interest--set out to exact revenge on the female gender by seeking out the most innocent, uncorrupted girl they can find and ruining her life.",
+        "popularity": 0.5095,
+        "poster_path": "/1gPJ4H4TbGAiuEA6pFalFtqA0eL.jpg",
+        "release_date": "1997-03-28",
+        "title": "In the Company of Men",
+        "video": false,
+        "vote_average": 6.732,
+        "vote_count": 166
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

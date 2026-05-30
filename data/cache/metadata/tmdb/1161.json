@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T14:19:12.221013+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Palookaville",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fvD78gniQUBZ4RvRjW35hQZRQMD.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 37616,
+        "original_language": "en",
+        "original_title": "Palookaville",
+        "overview": "Jerry and his two pals, Russ and Syd, are just looking for some easy money to help them break out of their nowhere lives in their nowhere town. Despite a bungled jewelry store heist which exposes their incompetence as criminals, a fateful event (and an old black-and-white film) convinces them that they can pull off an armored-truck robbery. While they are busy plotting their caper, their dysfunctional families spin out of control, all around them.",
+        "popularity": 0.8126,
+        "poster_path": "/vmlO5CbUKmqvn5BVtEprxAmNOkp.jpg",
+        "release_date": "1995-09-07",
+        "title": "Palookaville",
+        "video": false,
+        "vote_average": 5.75,
+        "vote_count": 40
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

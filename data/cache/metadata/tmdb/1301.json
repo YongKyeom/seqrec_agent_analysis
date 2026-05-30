@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:33.455840+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/RtNJPHoCYXLdc0ckyBd4E3Xlkf.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "id": 10890,
+    "original_language": "en",
+    "original_title": "Stripes",
+    "overview": "Hard-luck cabbie John Winger, directionless after being fired from his job and dumped by his girlfriend, enlists in the U.S. Army with his close pal, Russell Ziskey. After his barely satisfactory performance in basic training, the irreverent Winger emerges as the figurehead for a ragtag band of misfits. However, his hijinks threaten to cause an international scandal when he inadvertently commandeers a military assault vehicle behind enemy lines.",
+    "popularity": 3.1731,
+    "poster_path": "/vP8tPOgmJSNOh4bpOv1bFjid3rZ.jpg",
+    "release_date": "1981-06-26",
+    "title": "Stripes",
+    "video": false,
+    "vote_average": 6.559,
+    "vote_count": 1002
+  },
+  "request": {
+    "query": "Stripes",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/RtNJPHoCYXLdc0ckyBd4E3Xlkf.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 10890,
+        "original_language": "en",
+        "original_title": "Stripes",
+        "overview": "Hard-luck cabbie John Winger, directionless after being fired from his job and dumped by his girlfriend, enlists in the U.S. Army with his close pal, Russell Ziskey. After his barely satisfactory performance in basic training, the irreverent Winger emerges as the figurehead for a ragtag band of misfits. However, his hijinks threaten to cause an international scandal when he inadvertently commandeers a military assault vehicle behind enemy lines.",
+        "popularity": 3.1731,
+        "poster_path": "/vP8tPOgmJSNOh4bpOv1bFjid3rZ.jpg",
+        "release_date": "1981-06-26",
+        "title": "Stripes",
+        "video": false,
+        "vote_average": 6.559,
+        "vote_count": 1002
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

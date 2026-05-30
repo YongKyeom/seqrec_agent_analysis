@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:18:11.986624+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/zAL3LOswagN9onjN8DPcNFTqKuD.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 705,
+    "original_language": "en",
+    "original_title": "All About Eve",
+    "overview": "From the moment she glimpses her idol at the stage door, Eve Harrington is determined to take the reins of power away from the great actress Margo Channing. Eve maneuvers her way into Margo's Broadway role, becomes a sensation and even causes turmoil in the lives of Margo's director boyfriend, her playwright and his wife. Only the cynical drama critic sees through Eve, admiring her audacity and perfect pattern of deceit.",
+    "popularity": 12.9088,
+    "poster_path": "/blBzZaatPWVuWpXEnPscMA4Xp6m.jpg",
+    "release_date": "1950-11-09",
+    "title": "All About Eve",
+    "video": false,
+    "vote_average": 8.078,
+    "vote_count": 1668
+  },
+  "request": {
+    "query": "All About Eve",
+    "year": 1950
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zAL3LOswagN9onjN8DPcNFTqKuD.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 705,
+        "original_language": "en",
+        "original_title": "All About Eve",
+        "overview": "From the moment she glimpses her idol at the stage door, Eve Harrington is determined to take the reins of power away from the great actress Margo Channing. Eve maneuvers her way into Margo's Broadway role, becomes a sensation and even causes turmoil in the lives of Margo's director boyfriend, her playwright and his wife. Only the cynical drama critic sees through Eve, admiring her audacity and perfect pattern of deceit.",
+        "popularity": 12.9088,
+        "poster_path": "/blBzZaatPWVuWpXEnPscMA4Xp6m.jpg",
+        "release_date": "1950-11-09",
+        "title": "All About Eve",
+        "video": false,
+        "vote_average": 8.078,
+        "vote_count": 1668
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

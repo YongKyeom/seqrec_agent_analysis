@@ -1,0 +1,95 @@
+{
+  "fetched_at": "2026-03-10T16:20:55.817855+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/5mwd1quVNkdwImOF2RGm90hKZ5P.jpg",
+    "genre_ids": [
+      878,
+      12,
+      28
+    ],
+    "id": 9922,
+    "original_language": "en",
+    "original_title": "The Postman",
+    "overview": "In 2013, there are no highways, no I-ways, no dreams of a better tomorrow, only scattered survivors across what was once the United States. Into this apocalyptic wasteland comes an enigmatic drifter with a mule, a knack for Shakespeare, and something yet undiscovered: the power to inspire hope.",
+    "popularity": 8.6605,
+    "poster_path": "/piVzOuKFLHNGLxnjwNtibC26lTy.jpg",
+    "release_date": "1997-12-25",
+    "title": "The Postman",
+    "video": false,
+    "vote_average": 6.251,
+    "vote_count": 1169
+  },
+  "request": {
+    "query": "The Postman",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5mwd1quVNkdwImOF2RGm90hKZ5P.jpg",
+        "genre_ids": [
+          878,
+          12,
+          28
+        ],
+        "id": 9922,
+        "original_language": "en",
+        "original_title": "The Postman",
+        "overview": "In 2013, there are no highways, no I-ways, no dreams of a better tomorrow, only scattered survivors across what was once the United States. Into this apocalyptic wasteland comes an enigmatic drifter with a mule, a knack for Shakespeare, and something yet undiscovered: the power to inspire hope.",
+        "popularity": 8.6605,
+        "poster_path": "/piVzOuKFLHNGLxnjwNtibC26lTy.jpg",
+        "release_date": "1997-12-25",
+        "title": "The Postman",
+        "video": false,
+        "vote_average": 6.251,
+        "vote_count": 1169
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18,
+          10770
+        ],
+        "id": 377365,
+        "original_language": "en",
+        "original_title": "The Missing Postman",
+        "overview": "When Dorset postman Clive Peacock is forced into early retirement, the years ahead look bleak. But on his last day in the job, in a moment of unexpected rebellion he makes a decision that will change his life. As he makes his final collection from the postbox in the small seaside town where he lives, he decides to deliver the letters himself, by hand, no matter the destination. Mounting his trusty bicycle, he sets off on what proves to be an odyssey of self-discovery. Pursued by the police and lionised by the media, Clive becomes both a fugitive and a reluctant hero.",
+        "popularity": 8.0488,
+        "poster_path": "/c3sOaIO4SPfO0GDHZ2OtvLvfT00.jpg",
+        "release_date": "1997-03-28",
+        "title": "The Missing Postman",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/d6uOeJA9RwAEMbI4tmykkRVObwq.jpg",
+        "genre_ids": [
+          80,
+          18,
+          35
+        ],
+        "id": 36221,
+        "original_language": "ja",
+        "original_title": "ポストマン・ブルース",
+        "overview": "Sawaki is a postman who's not quite thrilled about his boring way of life. But his life is about to change when he delivers mail to his old schoolmate Noguchi, who's now a member of the Yakuza, the Japanese Mafia, and just finished cutting his little finger off.",
+        "popularity": 4.7989,
+        "poster_path": "/1Cx5vhNDL2EojrqpwO129ycaiMu.jpg",
+        "release_date": "1997-08-16",
+        "title": "Postman Blues",
+        "video": false,
+        "vote_average": 7.361,
+        "vote_count": 36
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

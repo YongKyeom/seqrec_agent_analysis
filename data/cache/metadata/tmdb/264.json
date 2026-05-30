@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:40.825578+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bouH0jYhfiAHn28B3AygP0XO6V8.jpg",
+    "genre_ids": [
+      27,
+      878
+    ],
+    "id": 4961,
+    "original_language": "en",
+    "original_title": "Mimic",
+    "overview": "A disease carried by common cockroaches is killing Manhattan children. In an effort to stop the epidemic an entomologist, Susan Tyler, creates a mutant breed of insect that secretes a fluid to kill the roaches. This mutant breed was engineered to die after one generation, but three years later Susan finds out that the species has survived and evolved into a large, gruesome monster that can mimic human form.",
+    "popularity": 2.6528,
+    "poster_path": "/ieRRo78f8JzEKxfiCKqJyFg6l8o.jpg",
+    "release_date": "1997-08-22",
+    "title": "Mimic",
+    "video": false,
+    "vote_average": 6.068,
+    "vote_count": 1207
+  },
+  "request": {
+    "query": "Mimic",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bouH0jYhfiAHn28B3AygP0XO6V8.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 4961,
+        "original_language": "en",
+        "original_title": "Mimic",
+        "overview": "A disease carried by common cockroaches is killing Manhattan children. In an effort to stop the epidemic an entomologist, Susan Tyler, creates a mutant breed of insect that secretes a fluid to kill the roaches. This mutant breed was engineered to die after one generation, but three years later Susan finds out that the species has survived and evolved into a large, gruesome monster that can mimic human form.",
+        "popularity": 2.6528,
+        "poster_path": "/ieRRo78f8JzEKxfiCKqJyFg6l8o.jpg",
+        "release_date": "1997-08-22",
+        "title": "Mimic",
+        "video": false,
+        "vote_average": 6.068,
+        "vote_count": 1207
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

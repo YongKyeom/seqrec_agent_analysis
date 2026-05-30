@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-03-10T16:20:54.224273+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/swXvzkH1oSVHh4flmcthXnusbwc.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 14291,
+    "original_language": "en",
+    "original_title": "Searching for Bobby Fischer",
+    "overview": "A seven-year-old chess prodigy refuses to harden himself in order to become a champion like the famous but unlikable Bobby Fischer.",
+    "popularity": 1.4235,
+    "poster_path": "/oAJpHkMpfXiFY9F3HocIz9fhHLc.jpg",
+    "release_date": "1993-08-13",
+    "title": "Searching for Bobby Fischer",
+    "video": false,
+    "vote_average": 7.064,
+    "vote_count": 628
+  },
+  "request": {
+    "query": "Searching for Bobby Fischer",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/swXvzkH1oSVHh4flmcthXnusbwc.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 14291,
+        "original_language": "en",
+        "original_title": "Searching for Bobby Fischer",
+        "overview": "A seven-year-old chess prodigy refuses to harden himself in order to become a champion like the famous but unlikable Bobby Fischer.",
+        "popularity": 1.4235,
+        "poster_path": "/oAJpHkMpfXiFY9F3HocIz9fhHLc.jpg",
+        "release_date": "1993-08-13",
+        "title": "Searching for Bobby Fischer",
+        "video": false,
+        "vote_average": 7.064,
+        "vote_count": 628
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

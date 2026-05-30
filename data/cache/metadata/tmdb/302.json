@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:24:05.698548+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/hUn13Hom8OWMYpR1ay0diwswwdP.jpg",
+    "genre_ids": [
+      80,
+      9648,
+      53,
+      18
+    ],
+    "id": 2118,
+    "original_language": "en",
+    "original_title": "L.A. Confidential",
+    "overview": "Three detectives in the corrupt and brutal L.A. police force of the 1950s use differing methods to uncover a conspiracy behind the shotgun slayings of the patrons at an all-night diner.",
+    "popularity": 8.8109,
+    "poster_path": "/lWCgf5sD5FpMljjpkRhcC8pXcch.jpg",
+    "release_date": "1997-09-19",
+    "title": "L.A. Confidential",
+    "video": false,
+    "vote_average": 7.801,
+    "vote_count": 5440
+  },
+  "request": {
+    "query": "L.A. Confidential",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hUn13Hom8OWMYpR1ay0diwswwdP.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53,
+          18
+        ],
+        "id": 2118,
+        "original_language": "en",
+        "original_title": "L.A. Confidential",
+        "overview": "Three detectives in the corrupt and brutal L.A. police force of the 1950s use differing methods to uncover a conspiracy behind the shotgun slayings of the patrons at an all-night diner.",
+        "popularity": 8.8109,
+        "poster_path": "/lWCgf5sD5FpMljjpkRhcC8pXcch.jpg",
+        "release_date": "1997-09-19",
+        "title": "L.A. Confidential",
+        "video": false,
+        "vote_average": 7.801,
+        "vote_count": 5440
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

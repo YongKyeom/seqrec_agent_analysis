@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:20:41.187409+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ecZVDPB3ju7jxJy1kEsn2rnsVx6.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      18
+    ],
+    "id": 9413,
+    "original_language": "en",
+    "original_title": "Picture Perfect",
+    "overview": "A young advertising executive's life becomes increasingly complicated when, in order to impress her boss, she pretends to be engaged to a man she has just met.",
+    "popularity": 2.0474,
+    "poster_path": "/xYnvr4o7GEaA2uyt4Q1ASUI5Obv.jpg",
+    "release_date": "1997-08-01",
+    "title": "Picture Perfect",
+    "video": false,
+    "vote_average": 5.851,
+    "vote_count": 447
+  },
+  "request": {
+    "query": "Picture Perfect",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ecZVDPB3ju7jxJy1kEsn2rnsVx6.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 9413,
+        "original_language": "en",
+        "original_title": "Picture Perfect",
+        "overview": "A young advertising executive's life becomes increasingly complicated when, in order to impress her boss, she pretends to be engaged to a man she has just met.",
+        "popularity": 2.0474,
+        "poster_path": "/xYnvr4o7GEaA2uyt4Q1ASUI5Obv.jpg",
+        "release_date": "1997-08-01",
+        "title": "Picture Perfect",
+        "video": false,
+        "vote_average": 5.851,
+        "vote_count": 447
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

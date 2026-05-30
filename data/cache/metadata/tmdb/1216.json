@@ -1,0 +1,89 @@
+{
+  "fetched_at": "2026-03-10T14:19:44.962871+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AtzbBUZ8vvXGrWOrnNvowl9Y24h.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "id": 21626,
+    "original_language": "en",
+    "original_title": "Kissed",
+    "overview": "Over the years, a child's romantic ideals about death blossom into necrophilia, the study of embalming and the most profound relationship of her life.",
+    "popularity": 12.6668,
+    "poster_path": "/sLHamI4Qrtg1YyUVsMbh1diCAyg.jpg",
+    "release_date": "1996-09-07",
+    "title": "Kissed",
+    "video": false,
+    "vote_average": 6.407,
+    "vote_count": 81
+  },
+  "request": {
+    "query": "Kissed",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AtzbBUZ8vvXGrWOrnNvowl9Y24h.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 21626,
+        "original_language": "en",
+        "original_title": "Kissed",
+        "overview": "Over the years, a child's romantic ideals about death blossom into necrophilia, the study of embalming and the most profound relationship of her life.",
+        "popularity": 12.6668,
+        "poster_path": "/sLHamI4Qrtg1YyUVsMbh1diCAyg.jpg",
+        "release_date": "1996-09-07",
+        "title": "Kissed",
+        "video": false,
+        "vote_average": 6.407,
+        "vote_count": 81
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 386007,
+        "original_language": "de",
+        "original_title": "Küsse niemals deinen Chef",
+        "overview": "",
+        "popularity": 0.1476,
+        "poster_path": null,
+        "release_date": "1996-12-17",
+        "title": "Never Kiss Your Boss",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 613414,
+        "original_language": "es",
+        "original_title": "Un beso a esta tierra",
+        "overview": "In the 1920s and 1930s, thousands of Jews from Eastern Europe, Turkey and the Middle East emigrated to Mexico. Their stories are told through archival photographs, film footage, and contemporary interviews with Jewish octogenarians who describe their journeys and their perception of Jewish life in the New World.",
+        "popularity": 0.0409,
+        "poster_path": "/9XcRlGZfGUxhKx2Btjs0Fdg3TBQ.jpg",
+        "release_date": "1996-04-23",
+        "title": "A Kiss to This Land",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:19.882898+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/gja1HJCm1byNL6AsM8BSv6LveNk.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 9382,
+    "original_language": "en",
+    "original_title": "Boys on the Side",
+    "overview": "After breaking up with her girlfriend, a nightclub singer, Jane, answers a personal ad from Robin, a real estate agent with AIDS, seeking a cross-country travel partner. On their journey from New York City to Los Angeles, the two stop by Pittsburgh to pick up Jane's friend Holly, who is trying to escape an abusive relationship. With three distinct personalities, the women must overcome their differences to help one another.",
+    "popularity": 1.8394,
+    "poster_path": "/2dhZnfBjiza5TupvOupRU4hFAcJ.jpg",
+    "release_date": "1995-02-03",
+    "title": "Boys on the Side",
+    "video": false,
+    "vote_average": 6.397,
+    "vote_count": 253
+  },
+  "request": {
+    "query": "Boys on the Side",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gja1HJCm1byNL6AsM8BSv6LveNk.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 9382,
+        "original_language": "en",
+        "original_title": "Boys on the Side",
+        "overview": "After breaking up with her girlfriend, a nightclub singer, Jane, answers a personal ad from Robin, a real estate agent with AIDS, seeking a cross-country travel partner. On their journey from New York City to Los Angeles, the two stop by Pittsburgh to pick up Jane's friend Holly, who is trying to escape an abusive relationship. With three distinct personalities, the women must overcome their differences to help one another.",
+        "popularity": 1.8394,
+        "poster_path": "/2dhZnfBjiza5TupvOupRU4hFAcJ.jpg",
+        "release_date": "1995-02-03",
+        "title": "Boys on the Side",
+        "video": false,
+        "vote_average": 6.397,
+        "vote_count": 253
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

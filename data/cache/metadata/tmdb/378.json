@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-03-10T14:24:54.206716+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
+    "genre_ids": [
+      14,
+      18,
+      10751
+    ],
+    "id": 10510,
+    "original_language": "en",
+    "original_title": "Miracle on 34th Street",
+    "overview": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle—Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all—something to believe in.",
+    "popularity": 4.6751,
+    "poster_path": "/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg",
+    "release_date": "1994-11-18",
+    "title": "Miracle on 34th Street",
+    "video": false,
+    "vote_average": 6.751,
+    "vote_count": 1134
+  },
+  "request": {
+    "query": "Miracle on 34th Street",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hHYoUYgto562dcQRjVuuVlosBKz.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 11881,
+        "original_language": "en",
+        "original_title": "Miracle on 34th Street",
+        "overview": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
+        "popularity": 4.1854,
+        "poster_path": "/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+        "release_date": "1947-06-04",
+        "title": "Miracle on 34th Street",
+        "video": false,
+        "vote_average": 7.367,
+        "vote_count": 828
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
+        "genre_ids": [
+          14,
+          18,
+          10751
+        ],
+        "id": 10510,
+        "original_language": "en",
+        "original_title": "Miracle on 34th Street",
+        "overview": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle—Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all—something to believe in.",
+        "popularity": 4.6751,
+        "poster_path": "/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg",
+        "release_date": "1994-11-18",
+        "title": "Miracle on 34th Street",
+        "video": false,
+        "vote_average": 6.751,
+        "vote_count": 1134
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:21.167872+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tyj0QztA0PkYo6XauifWjkx7UVi.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      14,
+      12
+    ],
+    "id": 12092,
+    "original_language": "en",
+    "original_title": "Alice in Wonderland",
+    "overview": "On a golden afternoon, wildly curious young Alice tumbles into the burrow and enters the merry, madcap world of Wonderland full of whimsical escapades.",
+    "popularity": 8.8834,
+    "poster_path": "/20cvfwfaFqNbe9Fc3VEHJuPRxmn.jpg",
+    "release_date": "1951-07-28",
+    "title": "Alice in Wonderland",
+    "video": false,
+    "vote_average": 7.186,
+    "vote_count": 6209
+  },
+  "request": {
+    "query": "Alice in Wonderland",
+    "year": 1951
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tyj0QztA0PkYo6XauifWjkx7UVi.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          14,
+          12
+        ],
+        "id": 12092,
+        "original_language": "en",
+        "original_title": "Alice in Wonderland",
+        "overview": "On a golden afternoon, wildly curious young Alice tumbles into the burrow and enters the merry, madcap world of Wonderland full of whimsical escapades.",
+        "popularity": 8.8834,
+        "poster_path": "/20cvfwfaFqNbe9Fc3VEHJuPRxmn.jpg",
+        "release_date": "1951-07-28",
+        "title": "Alice in Wonderland",
+        "video": false,
+        "vote_average": 7.186,
+        "vote_count": 6209
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

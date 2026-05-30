@@ -1,0 +1,35 @@
+{
+  "fetched_at": "2026-03-10T16:20:35.357224+00:00",
+  "matched_result": null,
+  "request": {
+    "query": "Garden of Finzi-Contini, The (Giardino dei Finzi-Contini, Il)",
+    "year": 1970
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bMTBDpipkszdWcY9U9lRTVy4zh9.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 4789,
+        "original_language": "it",
+        "original_title": "Il giardino dei Finzi Contini",
+        "overview": "In 1930s Italy, a wealthy Jewish family tries to maintain their privileged lifestyle, hosting friends for tennis and parties at their villa. As anti-Semitism intensifies under Fascism, they must ultimately face the horrors of the Holocaust.",
+        "popularity": 6.9706,
+        "poster_path": "/qHDATOZMoiJjfy2bb1xEFFPzkuG.jpg",
+        "release_date": "1970-12-04",
+        "title": "The Garden of the Finzi-Continis",
+        "video": false,
+        "vote_average": 6.927,
+        "vote_count": 280
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "no_match"
+}

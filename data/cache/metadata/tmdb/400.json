@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:08.133990+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/GGtBQDAl7CtZtTFTCUUoYHVHyJ.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      10751
+    ],
+    "id": 10897,
+    "original_language": "en",
+    "original_title": "The Little Rascals",
+    "overview": "When nine-year-old Alfalfa falls for Darla, his \"He-Man-Woman-Hating\" friends attempt to sabotage their relationship.",
+    "popularity": 5.8619,
+    "poster_path": "/qI7PKX2JSw4yD2iQm3pyHvKir28.jpg",
+    "release_date": "1994-08-05",
+    "title": "The Little Rascals",
+    "video": false,
+    "vote_average": 6.801,
+    "vote_count": 1299
+  },
+  "request": {
+    "query": "The Little Rascals",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/GGtBQDAl7CtZtTFTCUUoYHVHyJ.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          10751
+        ],
+        "id": 10897,
+        "original_language": "en",
+        "original_title": "The Little Rascals",
+        "overview": "When nine-year-old Alfalfa falls for Darla, his \"He-Man-Woman-Hating\" friends attempt to sabotage their relationship.",
+        "popularity": 5.8619,
+        "poster_path": "/qI7PKX2JSw4yD2iQm3pyHvKir28.jpg",
+        "release_date": "1994-08-05",
+        "title": "The Little Rascals",
+        "video": false,
+        "vote_average": 6.801,
+        "vote_count": 1299
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

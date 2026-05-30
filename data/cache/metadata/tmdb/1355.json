@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:46.498178+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/AGT1GHGfNFgtpELarEk8Xpy0zC.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 2033,
+    "original_language": "en",
+    "original_title": "Infinity",
+    "overview": "Story of the early life of genius and Nobel Prize-winning physicist Richard Feynman.",
+    "popularity": 1.2144,
+    "poster_path": "/45cU6BNyRGKhDQZKzVSll4eTgwh.jpg",
+    "release_date": "1996-10-04",
+    "title": "Infinity",
+    "video": false,
+    "vote_average": 6.2,
+    "vote_count": 17
+  },
+  "request": {
+    "query": "Infinity",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AGT1GHGfNFgtpELarEk8Xpy0zC.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 2033,
+        "original_language": "en",
+        "original_title": "Infinity",
+        "overview": "Story of the early life of genius and Nobel Prize-winning physicist Richard Feynman.",
+        "popularity": 1.2144,
+        "poster_path": "/45cU6BNyRGKhDQZKzVSll4eTgwh.jpg",
+        "release_date": "1996-10-04",
+        "title": "Infinity",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

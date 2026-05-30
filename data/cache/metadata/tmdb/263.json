@@ -1,0 +1,242 @@
+{
+  "fetched_at": "2026-03-10T14:23:40.298559+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/61Wj1C1hrOyu6mAHARS8J5ShOzq.jpg",
+    "genre_ids": [
+      878,
+      28,
+      80,
+      14
+    ],
+    "id": 8854,
+    "original_language": "en",
+    "original_title": "Steel",
+    "overview": "When a renegade military reject puts new superweapons in dangerous hands, John Henry Irons becomes Steel. Wearing body armor, wielding a fearsome electrohammer and riding a gadget-packed motorcycle, he's ready to wage war... if he can fix the untimely glitches in his untested gear.",
+    "popularity": 1.3133,
+    "poster_path": "/ufA7d5LT2rGj58KaZErPhcMkJ4U.jpg",
+    "release_date": "1997-08-15",
+    "title": "Steel",
+    "video": false,
+    "vote_average": 4.277,
+    "vote_count": 274
+  },
+  "request": {
+    "query": "Steel",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/61Wj1C1hrOyu6mAHARS8J5ShOzq.jpg",
+        "genre_ids": [
+          878,
+          28,
+          80,
+          14
+        ],
+        "id": 8854,
+        "original_language": "en",
+        "original_title": "Steel",
+        "overview": "When a renegade military reject puts new superweapons in dangerous hands, John Henry Irons becomes Steel. Wearing body armor, wielding a fearsome electrohammer and riding a gadget-packed motorcycle, he's ready to wage war... if he can fix the untimely glitches in his untested gear.",
+        "popularity": 1.3133,
+        "poster_path": "/ufA7d5LT2rGj58KaZErPhcMkJ4U.jpg",
+        "release_date": "1997-08-15",
+        "title": "Steel",
+        "video": false,
+        "vote_average": 4.277,
+        "vote_count": 274
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aT5z9ZNx6UkibsRHJc26si8GYD0.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 308703,
+        "original_language": "zh",
+        "original_title": "长大成人",
+        "overview": "First film directed by Lu Xuechang.",
+        "popularity": 2.3148,
+        "poster_path": "/mViyLvZiol5M2jVsAkrXGYxy0LI.jpg",
+        "release_date": "1997-11-18",
+        "title": "The Making of Steel",
+        "video": false,
+        "vote_average": 9.25,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/itzhGsvjylZJ9G7zUoWObaNtMFf.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 1018487,
+        "original_language": "ja",
+        "original_title": "鉄と鉛",
+        "overview": "A hard-boiled film that follows a detective who will be killed the next morning should he fail his mission, the yakuza assigned to watch over him, and the friendship that develops as they work together.",
+        "popularity": 6.2791,
+        "poster_path": "/etdnSFGvQHKlfreS0hQTkKnaifI.jpg",
+        "release_date": "1997-11-15",
+        "title": "Steel & Lead",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nvrQW1NmhkQ7B4FjNik7uqMOldP.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 10860,
+        "original_language": "en",
+        "original_title": "Steel Magnolias",
+        "overview": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship and welcome her into the fold.",
+        "popularity": 9.7293,
+        "poster_path": "/7ExUSN9s9gX9bhVM17zDLEizano.jpg",
+        "release_date": "1989-11-15",
+        "title": "Steel Magnolias",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 707
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 691275,
+        "original_language": "fa",
+        "original_title": "Foolad-e Mobarakeh",
+        "overview": "Mobarakeh Steel Complex",
+        "popularity": 0.0393,
+        "poster_path": "/kYlRIKmvPitmPo6fyAVZxnkn75k.jpg",
+        "release_date": "1997-01-01",
+        "title": "Mobarakeh Steel Complex",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/78VgXHQwXKeua0RYLkbIScwXEgR.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 30733,
+        "original_language": "en",
+        "original_title": "Rod Steele 0014: You Only Live Until You Die",
+        "overview": "Rod Steele (aka Agent 0014) is anything but the world's greatest super spy, but when diabolical villainess Tangerina threatens the world again, he's the world's last and only hope.",
+        "popularity": 1.1969,
+        "poster_path": "/vVxKzT8NWqr08Bv9ZbmSjWFFxd1.jpg",
+        "release_date": "1997-01-05",
+        "title": "Rod Steele 0014: You Only Live Until You Die",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xdANP9pL48QAUia3mPMV6Qo2Gww.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10770
+        ],
+        "id": 158097,
+        "original_language": "en",
+        "original_title": "Danielle Steel's Zoya",
+        "overview": "A young Russian countess escapes the 1917 revolution and, despite hardship, makes a new life for herself in America.",
+        "popularity": 5.0741,
+        "poster_path": "/hRiztl4SJ1j9ttZacGareruV3UD.jpg",
+        "release_date": "1997-07-26",
+        "title": "Danielle Steel's Zoya",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qMInBjXJJhAaGHTlaoU19LMPEy5.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 12821,
+        "original_language": "en",
+        "original_title": "Steel Sharks",
+        "overview": "In this undersea thriller, a United States submarine is seized by terrorists. But a rescue attempt by an elite group of Navy Seals goes wrong when they are captured. Now they must wage a silent war beneath the waves.",
+        "popularity": 1.972,
+        "poster_path": "/bc4T5RgUGYd27OAtLDrSEI8c0ag.jpg",
+        "release_date": "1997-10-10",
+        "title": "Steel Sharks",
+        "video": false,
+        "vote_average": 5.154,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 8701,
+        "original_language": "en",
+        "original_title": "Steel Chariots",
+        "overview": "Set in the world of NASCAR racing, a family racing team is in danger of being ripped apart by the rivalry between two brothers tempted by fame, money, and beautiful women.",
+        "popularity": 1.1645,
+        "poster_path": null,
+        "release_date": "1997-09-23",
+        "title": "Steel Chariots",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 852338,
+        "original_language": "en",
+        "original_title": "Steel Roots",
+        "overview": "Jeremy McGrath and friends travel the world freeriding motocross",
+        "popularity": 0.0778,
+        "poster_path": "/iKxvUpggkLSI26JGAgeNrq6zL2i.jpg",
+        "release_date": "1997-01-05",
+        "title": "Steel Roots",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 603167,
+        "original_language": "en",
+        "original_title": "Abs of Steel: Target Toning Workout",
+        "overview": "Abs of Steel: Target Toning Workout",
+        "popularity": 0.0,
+        "poster_path": "/cpr3zeu53cl6j8cEpWmywq0rEgU.jpg",
+        "release_date": "1997-09-02",
+        "title": "Abs of Steel: Target Toning Workout",
+        "video": true,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 11
+  },
+  "status": "matched"
+}

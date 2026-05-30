@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-03-10T14:24:51.502499+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/baJHUXBcoaHnMf2sjwegbuhIjEV.jpg",
+    "genre_ids": [
+      878,
+      28
+    ],
+    "id": 9482,
+    "original_language": "en",
+    "original_title": "Judge Dredd",
+    "overview": "In a dystopian future, Dredd, the most famous judge (a cop with instant field judiciary powers) is convicted for a crime he did not commit while his murderous counterpart escapes.",
+    "popularity": 6.6059,
+    "poster_path": "/cfSnKn8NDU3m8UxihjVcYprA0Aq.jpg",
+    "release_date": "1995-06-30",
+    "title": "Judge Dredd",
+    "video": false,
+    "vote_average": 5.845,
+    "vote_count": 2676
+  },
+  "request": {
+    "query": "Judge Dredd",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/baJHUXBcoaHnMf2sjwegbuhIjEV.jpg",
+        "genre_ids": [
+          878,
+          28
+        ],
+        "id": 9482,
+        "original_language": "en",
+        "original_title": "Judge Dredd",
+        "overview": "In a dystopian future, Dredd, the most famous judge (a cop with instant field judiciary powers) is convicted for a crime he did not commit while his murderous counterpart escapes.",
+        "popularity": 6.6059,
+        "poster_path": "/cfSnKn8NDU3m8UxihjVcYprA0Aq.jpg",
+        "release_date": "1995-06-30",
+        "title": "Judge Dredd",
+        "video": false,
+        "vote_average": 5.845,
+        "vote_count": 2676
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 537270,
+        "original_language": "en",
+        "original_title": "Stallone's Law: The Making of 'Judge Dredd'",
+        "overview": "Documentary on the making of the 1995 film 'Judge Dredd.'",
+        "popularity": 2.9534,
+        "poster_path": null,
+        "release_date": "1995-06-30",
+        "title": "Stallone's Law: The Making of 'Judge Dredd'",
+        "video": false,
+        "vote_average": 1.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

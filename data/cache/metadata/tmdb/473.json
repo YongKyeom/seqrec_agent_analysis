@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:25:55.226399+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6kTLm7zfwKAgAcGnaVU0uT4QYug.jpg",
+    "genre_ids": [
+      12,
+      16,
+      10751,
+      14
+    ],
+    "id": 10539,
+    "original_language": "en",
+    "original_title": "James and the Giant Peach",
+    "overview": "When the young orphan boy James spills a magic bag of crocodile tongues, he finds himself in possession of a giant peach that flies him away to strange lands.",
+    "popularity": 4.3179,
+    "poster_path": "/vNEGobe23vW43mSPYVaVaBLP6qV.jpg",
+    "release_date": "1996-04-12",
+    "title": "James and the Giant Peach",
+    "video": false,
+    "vote_average": 6.586,
+    "vote_count": 1414
+  },
+  "request": {
+    "query": "James and the Giant Peach",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6kTLm7zfwKAgAcGnaVU0uT4QYug.jpg",
+        "genre_ids": [
+          12,
+          16,
+          10751,
+          14
+        ],
+        "id": 10539,
+        "original_language": "en",
+        "original_title": "James and the Giant Peach",
+        "overview": "When the young orphan boy James spills a magic bag of crocodile tongues, he finds himself in possession of a giant peach that flies him away to strange lands.",
+        "popularity": 4.3179,
+        "poster_path": "/vNEGobe23vW43mSPYVaVaBLP6qV.jpg",
+        "release_date": "1996-04-12",
+        "title": "James and the Giant Peach",
+        "video": false,
+        "vote_average": 6.586,
+        "vote_count": 1414
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

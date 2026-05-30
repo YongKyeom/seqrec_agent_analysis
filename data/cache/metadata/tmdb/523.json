@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:26:27.895331+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/9TDi0FPOSAePfVLZXAUgFZhiMLf.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 903,
+    "original_language": "en",
+    "original_title": "Cool Hand Luke",
+    "overview": "When petty criminal Luke Jackson is sentenced to two years in a Florida prison farm, he doesn't play by the rules of either the sadistic warden or the yard's resident heavy, Dragline, who ends up admiring the new guy's unbreakable will. Luke's bravado, even in the face of repeated stints in the prison's dreaded solitary confinement cell, \"the box,\" make him a rebel hero to his fellow convicts and a thorn in the side of the prison officers.",
+    "popularity": 4.9277,
+    "poster_path": "/4ykzTiHKLamh3eZJ8orVICtU2Jp.jpg",
+    "release_date": "1967-11-01",
+    "title": "Cool Hand Luke",
+    "video": false,
+    "vote_average": 7.74,
+    "vote_count": 1581
+  },
+  "request": {
+    "query": "Cool Hand Luke",
+    "year": 1967
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9TDi0FPOSAePfVLZXAUgFZhiMLf.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 903,
+        "original_language": "en",
+        "original_title": "Cool Hand Luke",
+        "overview": "When petty criminal Luke Jackson is sentenced to two years in a Florida prison farm, he doesn't play by the rules of either the sadistic warden or the yard's resident heavy, Dragline, who ends up admiring the new guy's unbreakable will. Luke's bravado, even in the face of repeated stints in the prison's dreaded solitary confinement cell, \"the box,\" make him a rebel hero to his fellow convicts and a thorn in the side of the prison officers.",
+        "popularity": 4.9277,
+        "poster_path": "/4ykzTiHKLamh3eZJ8orVICtU2Jp.jpg",
+        "release_date": "1967-11-01",
+        "title": "Cool Hand Luke",
+        "video": false,
+        "vote_average": 7.74,
+        "vote_count": 1581
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:27:06.004783+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8s7FJ9dHXgeFZdvxfjPmrrJh6EC.jpg",
+    "genre_ids": [
+      18,
+      10751,
+      14
+    ],
+    "id": 11236,
+    "original_language": "en",
+    "original_title": "The Secret Garden",
+    "overview": "A young British girl born and reared in India loses her neglectful parents in an earthquake. She is returned to England to live at her uncle's castle. Her uncle is very distant due to the loss of his wife ten years before. Neglected once again, she begins exploring the estate and discovers a garden that has been locked and forgotten. Aided by one of the servants' boys, she begins restoring the garden, and eventually discovers some other secrets of the manor.",
+    "popularity": 2.6672,
+    "poster_path": "/zf6h5dJ7wVG7LqMO9dhHGHVejzj.jpg",
+    "release_date": "1993-08-13",
+    "title": "The Secret Garden",
+    "video": false,
+    "vote_average": 7.425,
+    "vote_count": 963
+  },
+  "request": {
+    "query": "The Secret Garden",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8s7FJ9dHXgeFZdvxfjPmrrJh6EC.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          14
+        ],
+        "id": 11236,
+        "original_language": "en",
+        "original_title": "The Secret Garden",
+        "overview": "A young British girl born and reared in India loses her neglectful parents in an earthquake. She is returned to England to live at her uncle's castle. Her uncle is very distant due to the loss of his wife ten years before. Neglected once again, she begins exploring the estate and discovers a garden that has been locked and forgotten. Aided by one of the servants' boys, she begins restoring the garden, and eventually discovers some other secrets of the manor.",
+        "popularity": 2.6672,
+        "poster_path": "/zf6h5dJ7wVG7LqMO9dhHGHVejzj.jpg",
+        "release_date": "1993-08-13",
+        "title": "The Secret Garden",
+        "video": false,
+        "vote_average": 7.425,
+        "vote_count": 963
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

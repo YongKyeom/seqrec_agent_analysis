@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:58.241080+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/aAL7kV0l3yZtbCFs7J8m4gXldqR.jpg",
+    "genre_ids": [
+      10751,
+      14,
+      35
+    ],
+    "id": 252,
+    "original_language": "en",
+    "original_title": "Willy Wonka & the Chocolate Factory",
+    "overview": "When eccentric candy man Willy Wonka promises a lifetime supply of sweets and a tour of his chocolate factory to five lucky kids, penniless Charlie Bucket seeks the golden ticket that will make him a winner.",
+    "popularity": 6.1561,
+    "poster_path": "/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg",
+    "release_date": "1971-06-29",
+    "title": "Willy Wonka & the Chocolate Factory",
+    "video": false,
+    "vote_average": 7.482,
+    "vote_count": 3883
+  },
+  "request": {
+    "query": "Willy Wonka and the Chocolate Factory",
+    "year": 1971
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aAL7kV0l3yZtbCFs7J8m4gXldqR.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          35
+        ],
+        "id": 252,
+        "original_language": "en",
+        "original_title": "Willy Wonka & the Chocolate Factory",
+        "overview": "When eccentric candy man Willy Wonka promises a lifetime supply of sweets and a tour of his chocolate factory to five lucky kids, penniless Charlie Bucket seeks the golden ticket that will make him a winner.",
+        "popularity": 6.1561,
+        "poster_path": "/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg",
+        "release_date": "1971-06-29",
+        "title": "Willy Wonka & the Chocolate Factory",
+        "video": false,
+        "vote_average": 7.482,
+        "vote_count": 3883
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

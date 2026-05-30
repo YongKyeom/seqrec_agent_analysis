@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:05.870667+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/j5cE2YUjyzEeRgWHuO2ccDL5Wps.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 11816,
+    "original_language": "en",
+    "original_title": "On Golden Pond",
+    "overview": "For Norman and Ethel Thayer, this summer on golden pond is filled with conflict and resolution. When their daughter Chelsea arrives, the family is forced to renew the bonds of love and overcome the generational friction that has existed for years.",
+    "popularity": 3.8573,
+    "poster_path": "/ic4f03J6pnf9cpQmVDABFhUpbCU.jpg",
+    "release_date": "1981-12-04",
+    "title": "On Golden Pond",
+    "video": false,
+    "vote_average": 7.253,
+    "vote_count": 504
+  },
+  "request": {
+    "query": "On Golden Pond",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j5cE2YUjyzEeRgWHuO2ccDL5Wps.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 11816,
+        "original_language": "en",
+        "original_title": "On Golden Pond",
+        "overview": "For Norman and Ethel Thayer, this summer on golden pond is filled with conflict and resolution. When their daughter Chelsea arrives, the family is forced to renew the bonds of love and overcome the generational friction that has existed for years.",
+        "popularity": 3.8573,
+        "poster_path": "/ic4f03J6pnf9cpQmVDABFhUpbCU.jpg",
+        "release_date": "1981-12-04",
+        "title": "On Golden Pond",
+        "video": false,
+        "vote_average": 7.253,
+        "vote_count": 504
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T16:21:18.326043+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+    "genre_ids": [
+      14,
+      16,
+      10751
+    ],
+    "id": 9479,
+    "original_language": "en",
+    "original_title": "The Nightmare Before Christmas",
+    "overview": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly king of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning. But as Christmas approaches, Jack's rag-doll girlfriend, Sally, tries to foil his misguided plans.",
+    "popularity": 8.6113,
+    "poster_path": "/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
+    "release_date": "1993-10-09",
+    "title": "The Nightmare Before Christmas",
+    "video": false,
+    "vote_average": 7.831,
+    "vote_count": 10214
+  },
+  "request": {
+    "query": "The Nightmare Before Christmas",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+        "genre_ids": [
+          14,
+          16,
+          10751
+        ],
+        "id": 9479,
+        "original_language": "en",
+        "original_title": "The Nightmare Before Christmas",
+        "overview": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly king of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning. But as Christmas approaches, Jack's rag-doll girlfriend, Sally, tries to foil his misguided plans.",
+        "popularity": 8.6113,
+        "poster_path": "/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
+        "release_date": "1993-10-09",
+        "title": "The Nightmare Before Christmas",
+        "video": false,
+        "vote_average": 7.831,
+        "vote_count": 10214
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cYCLGaaPbd5R7z6dYaVbkJ781Vi.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1477838,
+        "original_language": "en",
+        "original_title": "The Making of Tim Burton's 'The Nightmare Before Christmas'",
+        "overview": "Cast and crew take viewers behind the scenes into the production and creation of his 1993 stop-motion classic The Nightmare Before Christmas",
+        "popularity": 0.616,
+        "poster_path": "/JjH2KjQFF1blbnUS5ju6G4HN4U.jpg",
+        "release_date": "1993-10-03",
+        "title": "The Making of Tim Burton's 'The Nightmare Before Christmas'",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

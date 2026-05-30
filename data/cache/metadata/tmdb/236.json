@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:22.534960+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tagT0ylSSw3ATnJJFIsgtLy0wxP.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "id": 13891,
+    "original_language": "en",
+    "original_title": "Citizen Ruth",
+    "overview": "\"Citizen Ruth\" is the story of Ruth Stoops, a woman who nobody even noticed -- until she got pregnant. Now, everyone wants a piece of her. The film is a comedy about one woman caught in the ultimate tug-of-war: a clash of wild, noisy, ridiculous people that rapidly dissolves into a media circus.",
+    "popularity": 0.5307,
+    "poster_path": "/hMGWyETjqWpfud4Cmeva6qfVogZ.jpg",
+    "release_date": "1996-11-21",
+    "title": "Citizen Ruth",
+    "video": false,
+    "vote_average": 6.587,
+    "vote_count": 143
+  },
+  "request": {
+    "query": "Citizen Ruth",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tagT0ylSSw3ATnJJFIsgtLy0wxP.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 13891,
+        "original_language": "en",
+        "original_title": "Citizen Ruth",
+        "overview": "\"Citizen Ruth\" is the story of Ruth Stoops, a woman who nobody even noticed -- until she got pregnant. Now, everyone wants a piece of her. The film is a comedy about one woman caught in the ultimate tug-of-war: a clash of wild, noisy, ridiculous people that rapidly dissolves into a media circus.",
+        "popularity": 0.5307,
+        "poster_path": "/hMGWyETjqWpfud4Cmeva6qfVogZ.jpg",
+        "release_date": "1996-11-21",
+        "title": "Citizen Ruth",
+        "video": false,
+        "vote_average": 6.587,
+        "vote_count": 143
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

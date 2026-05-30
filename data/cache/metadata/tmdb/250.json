@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:30.875133+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bx1W729hyWQqNQoiq9LsX30FBf.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "id": 18,
+    "original_language": "fr",
+    "original_title": "Le Cinquième Élément",
+    "overview": "In 2257, a taxi driver is unintentionally given the task of saving a young girl who is part of the key that will ensure the survival of humanity.",
+    "popularity": 15.3375,
+    "poster_path": "/fPtlCO1yQtnoLHOwKtWz7db6RGU.jpg",
+    "release_date": "1997-05-02",
+    "title": "The Fifth Element",
+    "video": false,
+    "vote_average": 7.563,
+    "vote_count": 11505
+  },
+  "request": {
+    "query": "The Fifth Element",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bx1W729hyWQqNQoiq9LsX30FBf.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12
+        ],
+        "id": 18,
+        "original_language": "fr",
+        "original_title": "Le Cinquième Élément",
+        "overview": "In 2257, a taxi driver is unintentionally given the task of saving a young girl who is part of the key that will ensure the survival of humanity.",
+        "popularity": 15.3375,
+        "poster_path": "/fPtlCO1yQtnoLHOwKtWz7db6RGU.jpg",
+        "release_date": "1997-05-02",
+        "title": "The Fifth Element",
+        "video": false,
+        "vote_average": 7.563,
+        "vote_count": 11505
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

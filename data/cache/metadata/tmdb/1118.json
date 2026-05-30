@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:18:49.073376+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fDidG4lYDDnG5gPQIFHBbixWRGS.jpg",
+    "genre_ids": [
+      12,
+      35
+    ],
+    "id": 11455,
+    "original_language": "en",
+    "original_title": "Up in Smoke",
+    "overview": "An unemployed pot-smoking slacker and amateur drummer, Anthony Stoner ditches his strict parents and hits the road, eventually meeting kindred spirit Pedro de Pacas. While the drug-ingesting duo is soon arrested for possession of marijuana, Anthony and Pedro get released on a technicality, allowing them to continue their many misadventures and ultimately compete in a rock band contest, where they perform the raucous tune \"Earache My Eye.\"",
+    "popularity": 2.5992,
+    "poster_path": "/lKXINU3ApbhFPQJ3pqgMzGPCYnH.jpg",
+    "release_date": "1978-05-16",
+    "title": "Up in Smoke",
+    "video": false,
+    "vote_average": 6.642,
+    "vote_count": 619
+  },
+  "request": {
+    "query": "Up in Smoke",
+    "year": 1978
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fDidG4lYDDnG5gPQIFHBbixWRGS.jpg",
+        "genre_ids": [
+          12,
+          35
+        ],
+        "id": 11455,
+        "original_language": "en",
+        "original_title": "Up in Smoke",
+        "overview": "An unemployed pot-smoking slacker and amateur drummer, Anthony Stoner ditches his strict parents and hits the road, eventually meeting kindred spirit Pedro de Pacas. While the drug-ingesting duo is soon arrested for possession of marijuana, Anthony and Pedro get released on a technicality, allowing them to continue their many misadventures and ultimately compete in a rock band contest, where they perform the raucous tune \"Earache My Eye.\"",
+        "popularity": 2.5992,
+        "poster_path": "/lKXINU3ApbhFPQJ3pqgMzGPCYnH.jpg",
+        "release_date": "1978-05-16",
+        "title": "Up in Smoke",
+        "video": false,
+        "vote_average": 6.642,
+        "vote_count": 619
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

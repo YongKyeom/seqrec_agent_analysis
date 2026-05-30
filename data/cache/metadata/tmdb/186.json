@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:22:49.153887+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bk2fTuIhQIvdAA3RbnrnvLvuaTc.jpg",
+    "genre_ids": [
+      10402,
+      35,
+      28,
+      80
+    ],
+    "id": 525,
+    "original_language": "en",
+    "original_title": "The Blues Brothers",
+    "overview": "Jake Blues, just released from prison, puts his old band back together to save the Catholic home where he and his brother Elwood were raised.",
+    "popularity": 7.3776,
+    "poster_path": "/rhYJKOt6UrQq7JQgLyQcSWW5R86.jpg",
+    "release_date": "1980-06-16",
+    "title": "The Blues Brothers",
+    "video": false,
+    "vote_average": 7.719,
+    "vote_count": 4510
+  },
+  "request": {
+    "query": "The Blues Brothers",
+    "year": 1980
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bk2fTuIhQIvdAA3RbnrnvLvuaTc.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          28,
+          80
+        ],
+        "id": 525,
+        "original_language": "en",
+        "original_title": "The Blues Brothers",
+        "overview": "Jake Blues, just released from prison, puts his old band back together to save the Catholic home where he and his brother Elwood were raised.",
+        "popularity": 7.3776,
+        "poster_path": "/rhYJKOt6UrQq7JQgLyQcSWW5R86.jpg",
+        "release_date": "1980-06-16",
+        "title": "The Blues Brothers",
+        "video": false,
+        "vote_average": 7.719,
+        "vote_count": 4510
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

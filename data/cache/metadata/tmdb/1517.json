@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:21:36.965617+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6vfsrnXNROHFBlNNGYURfiS5Qtl.jpg",
+    "genre_ids": [
+      12,
+      35,
+      18
+    ],
+    "id": 55731,
+    "original_language": "en",
+    "original_title": "Race the Sun",
+    "overview": "A bunch of high school misfits in Hawaii, introduced by their new teacher, attend a science fair in which they draw up inspiration to build their own solar car and win a trip to compete in the 1990 World Solar Challenge in Australia.",
+    "popularity": 1.1452,
+    "poster_path": "/jQA7TXgmEi35Zab6fHQ8VZ7Zhfn.jpg",
+    "release_date": "1996-03-22",
+    "title": "Race the Sun",
+    "video": false,
+    "vote_average": 5.1,
+    "vote_count": 64
+  },
+  "request": {
+    "query": "Race the Sun",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6vfsrnXNROHFBlNNGYURfiS5Qtl.jpg",
+        "genre_ids": [
+          12,
+          35,
+          18
+        ],
+        "id": 55731,
+        "original_language": "en",
+        "original_title": "Race the Sun",
+        "overview": "A bunch of high school misfits in Hawaii, introduced by their new teacher, attend a science fair in which they draw up inspiration to build their own solar car and win a trip to compete in the 1990 World Solar Challenge in Australia.",
+        "popularity": 1.1452,
+        "poster_path": "/jQA7TXgmEi35Zab6fHQ8VZ7Zhfn.jpg",
+        "release_date": "1996-03-22",
+        "title": "Race the Sun",
+        "video": false,
+        "vote_average": 5.1,
+        "vote_count": 64
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

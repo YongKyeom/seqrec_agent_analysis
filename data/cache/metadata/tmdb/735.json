@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-03-10T16:19:26.997190+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/qeuwxIkty0n302HVULQpJhwOMiu.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 9800,
+    "original_language": "en",
+    "original_title": "Philadelphia",
+    "overview": "Two competing lawyers join forces to sue a prestigious law firm for AIDS discrimination. As their unlikely friendship develops, their courage overcomes the prejudice and corruption of their powerful adversaries.",
+    "popularity": 9.6803,
+    "poster_path": "/tFe5Yoo5zT495okA49bq1vPPkiV.jpg",
+    "release_date": "1993-12-22",
+    "title": "Philadelphia",
+    "video": false,
+    "vote_average": 7.714,
+    "vote_count": 4554
+  },
+  "request": {
+    "query": "Philadelphia",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qeuwxIkty0n302HVULQpJhwOMiu.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 9800,
+        "original_language": "en",
+        "original_title": "Philadelphia",
+        "overview": "Two competing lawyers join forces to sue a prestigious law firm for AIDS discrimination. As their unlikely friendship develops, their courage overcomes the prejudice and corruption of their powerful adversaries.",
+        "popularity": 9.6803,
+        "poster_path": "/tFe5Yoo5zT495okA49bq1vPPkiV.jpg",
+        "release_date": "1993-12-22",
+        "title": "Philadelphia",
+        "video": false,
+        "vote_average": 7.714,
+        "vote_count": 4554
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uIiFTa0jkv9MN8eNfCNNJCqD88g.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12
+        ],
+        "id": 35610,
+        "original_language": "en",
+        "original_title": "Philadelphia Experiment II",
+        "overview": "It is several years after the events of the first movie, and David Herdeg (the survivor of the Philadelphia Experiment from the first film) and Allison (the woman from 1984 he fell in love with) have married and have a child. David awakes, in agony, to a changed world. Germany won World War II and the United States is now about to mark 50 years as a Nazi conquest.",
+        "popularity": 1.1367,
+        "poster_path": "/6zRtsii1KQuF2KvSda6IDYBEVJg.jpg",
+        "release_date": "1993-11-12",
+        "title": "Philadelphia Experiment II",
+        "video": false,
+        "vote_average": 5.173,
+        "vote_count": 81
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

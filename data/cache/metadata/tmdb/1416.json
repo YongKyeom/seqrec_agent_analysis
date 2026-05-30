@@ -1,0 +1,125 @@
+{
+  "fetched_at": "2026-03-10T14:21:06.332019+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tgp4OH8lBhXMnj23h2jM8A99DHr.jpg",
+    "genre_ids": [
+      28,
+      18,
+      878,
+      53
+    ],
+    "id": 10447,
+    "original_language": "en",
+    "original_title": "No Escape",
+    "overview": "In the year 2022, a ruthless prison warden has created the ultimate solution for his most troublesome and violent inmates: Absolom, a secret jungle island where prisoners are abandoned and left to die. But Marine Captain John Robbins, convicted of murdering a commanding officer, is determined to escape the island in order to reveal the truth behind his murderous actions and clear his name.",
+    "popularity": 8.5784,
+    "poster_path": "/jRwMdEb5bxwVARU2VmOADTflLfZ.jpg",
+    "release_date": "1994-04-29",
+    "title": "No Escape",
+    "video": false,
+    "vote_average": 6.238,
+    "vote_count": 473
+  },
+  "request": {
+    "query": "No Escape",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tgp4OH8lBhXMnj23h2jM8A99DHr.jpg",
+        "genre_ids": [
+          28,
+          18,
+          878,
+          53
+        ],
+        "id": 10447,
+        "original_language": "en",
+        "original_title": "No Escape",
+        "overview": "In the year 2022, a ruthless prison warden has created the ultimate solution for his most troublesome and violent inmates: Absolom, a secret jungle island where prisoners are abandoned and left to die. But Marine Captain John Robbins, convicted of murdering a commanding officer, is determined to escape the island in order to reveal the truth behind his murderous actions and clear his name.",
+        "popularity": 8.5784,
+        "poster_path": "/jRwMdEb5bxwVARU2VmOADTflLfZ.jpg",
+        "release_date": "1994-04-29",
+        "title": "No Escape",
+        "video": false,
+        "vote_average": 6.238,
+        "vote_count": 473
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 685436,
+        "original_language": "en",
+        "original_title": "Divine Mercy No Escape",
+        "overview": "Premiered at Grauman's Chinese Theater in Hollywood, this motion picture was an act of faith in God's mercy for mankind, and a fulfillment of the Congregation of the Marians' commitment to spread the message of mercy brought to the world through a young Polish nun. In a diary, Saint Faustina recorded all that God told her and during the last four years of her life she wrote the equivalent of 600 printed pages. This was a work of faith.  Divine Mercy - No Escape captures the tenderness of Sister Faustina's heart toward her mission as she receives the call. But there is more to this film than the moving story of a young nun whose compassion reaches beyond her to touch all generations. It is the story of Divine Mercy unfolding today.  Filmed in Poland, the Vatican, Germany, and the United States and narrated by Broadway and screen legend Helen Hayes, the screenplay was written and developed by Father Seraphim Michalenko, MIC, and Hermann D. Tauchert.",
+        "popularity": 0.0214,
+        "poster_path": "/xgwgEwRvp06KF0ISJCbmjQiypWk.jpg",
+        "release_date": "1994-01-01",
+        "title": "Divine Mercy No Escape",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1490618,
+        "original_language": "en",
+        "original_title": "Harry Houdini (There’s No Escape That I Can See)",
+        "overview": "A man brilliantly comes to terms with a tricky situation. A breathtaking video. But take a deep breath first!",
+        "popularity": 0.0409,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "Harry Houdini (There’s No Escape That I Can See)",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/e4LUBHHnep4YMvj6p87Mb20pFBw.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 117498,
+        "original_language": "cn",
+        "original_title": "黑太陽731完結篇之死亡列車",
+        "overview": "During the shut down and destruction of the Japanese test camp Squadron 731 in Manchuria, a soldier becomes infected with a virus developed during the camp's testing and risks spreading it into Japan on the train ride home.",
+        "popularity": 2.6813,
+        "poster_path": "/i7PdQJITTEvdGYZc492sgMmYJtC.jpg",
+        "release_date": "1994-10-23",
+        "title": "Men Behind the Sun 3: A Narrow Escape",
+        "video": false,
+        "vote_average": 4.533,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1yvmm0pJQ19KrF78xBPA0hzSPlY.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 553723,
+        "original_language": "zh",
+        "original_title": "绝境逢生",
+        "overview": "",
+        "popularity": 0.1647,
+        "poster_path": "/d1dYwFYIL7N35nY0vRTz0OS47FR.jpg",
+        "release_date": "1994-01-11",
+        "title": "Narrow Escape",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "status": "matched"
+}

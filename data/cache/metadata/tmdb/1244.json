@@ -1,0 +1,244 @@
+{
+  "fetched_at": "2026-03-10T14:20:01.309077+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vGzPiKNj3Tw9NR4F6EyexqniEqm.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80
+    ],
+    "id": 8860,
+    "original_language": "en",
+    "original_title": "Metro",
+    "overview": "Roper, a hostage negotiator catches a murderous bank robber after a blown heist. The bank robber escapes and immediately goes after the man who put him behind bars.",
+    "popularity": 8.1766,
+    "poster_path": "/nvfyHYv1EDpYai5pCGqBeRf3tax.jpg",
+    "release_date": "1997-01-16",
+    "title": "Metro",
+    "video": false,
+    "vote_average": 5.705,
+    "vote_count": 604
+  },
+  "request": {
+    "query": "Metro",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vGzPiKNj3Tw9NR4F6EyexqniEqm.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 8860,
+        "original_language": "en",
+        "original_title": "Metro",
+        "overview": "Roper, a hostage negotiator catches a murderous bank robber after a blown heist. The bank robber escapes and immediately goes after the man who put him behind bars.",
+        "popularity": 8.1766,
+        "poster_path": "/nvfyHYv1EDpYai5pCGqBeRf3tax.jpg",
+        "release_date": "1997-01-16",
+        "title": "Metro",
+        "video": false,
+        "vote_average": 5.705,
+        "vote_count": 604
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xpruvUb86o09QOvOMUNWGOVeEdv.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 30950,
+        "original_language": "en",
+        "original_title": "Metroland",
+        "overview": "In late-1970s suburban London, Chris and Marion have settled into a comfortable yet all-too-predictable middle-class existence. Chris receives an unexpected visit from his free-spirited friend Toni, a reunion that reminds him of a more carefree time in 1960s Paris. Now, with lingering doubts about his marriage bubbling up, Chris must make the choice between revisiting his youthful abandon with Toni or facing the here and now with Marion.",
+        "popularity": 0.6395,
+        "poster_path": "/qUFYBfOY3Ec2S6PR6apgFwfR6je.jpg",
+        "release_date": "1997-08-30",
+        "title": "Metroland",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 54
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 210709,
+        "original_language": "sk",
+        "original_title": "80 metrov pod vrcholom",
+        "overview": "Rising 28,169 feet above the Earth's surface, Nepal's Kanchenjunga  or \"five treasures of snows\" is the world's third-highest mountain and the object of destiny for the members of the Slovak expedition at the heart of this documentary. Weather, geography and legend all conspire against those who set out to conquer the five-peaked behemoth in this film that reveals many of the mountain's most spectacular vistas.",
+        "popularity": 0.0071,
+        "poster_path": "/874Rban0hEJqbFWvQcTWbazPmtS.jpg",
+        "release_date": "1997-11-01",
+        "title": "80 Meters Below the Summit",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 1485455,
+        "original_language": "cs",
+        "original_title": "Krtek a metro",
+        "overview": "The little mole invites his friends to an underground trip. They end up at a beautiful beach. But the sea is not as peaceful as it seems.",
+        "popularity": 0.0379,
+        "poster_path": "/mG1ABPDKE947fl9LQFSNwoBTDh3.jpg",
+        "release_date": "1997-01-01",
+        "title": "The Mole and the Subway",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qr7dUqleMRd0VgollazbmyP9XjI.jpg",
+        "genre_ids": [
+          878,
+          18,
+          53
+        ],
+        "id": 78,
+        "original_language": "en",
+        "original_title": "Blade Runner",
+        "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
+        "popularity": 24.3727,
+        "poster_path": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+        "release_date": "1982-06-25",
+        "title": "Blade Runner",
+        "video": false,
+        "vote_average": 7.94,
+        "vote_count": 14765
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bouH0jYhfiAHn28B3AygP0XO6V8.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 4961,
+        "original_language": "en",
+        "original_title": "Mimic",
+        "overview": "A disease carried by common cockroaches is killing Manhattan children. In an effort to stop the epidemic an entomologist, Susan Tyler, creates a mutant breed of insect that secretes a fluid to kill the roaches. This mutant breed was engineered to die after one generation, but three years later Susan finds out that the species has survived and evolved into a large, gruesome monster that can mimic human form.",
+        "popularity": 2.6528,
+        "poster_path": "/ieRRo78f8JzEKxfiCKqJyFg6l8o.jpg",
+        "release_date": "1997-08-22",
+        "title": "Mimic",
+        "video": false,
+        "vote_average": 6.068,
+        "vote_count": 1207
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1yZPEWvKLVMImVECTgZLKvdYyMa.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 9446,
+        "original_language": "en",
+        "original_title": "Jungle 2 Jungle",
+        "overview": "Uptight New York City executive, Michael Cromwell, pursues his soon-to-be ex-wife to South America and returns home with the son he never knew he had—a boy raised in a tribal village in Brazil. Armed with only his blowgun, the 13-year-old Mimi-Siku discovers that the world outside his jungle home is indeed a strange place.",
+        "popularity": 1.8532,
+        "poster_path": "/xRKfvheWRfkirm0kzdBAydUjiK5.jpg",
+        "release_date": "1997-03-04",
+        "title": "Jungle 2 Jungle",
+        "video": false,
+        "vote_average": 5.304,
+        "vote_count": 495
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mhZr6UcJi3Sqsrwq7FD181DQ6dh.jpg",
+        "genre_ids": [
+          10770,
+          35,
+          18
+        ],
+        "id": 209802,
+        "original_language": "en",
+        "original_title": "Subway Stories",
+        "overview": "An anthology of 10 stories depicting real-life incidents of subway riders in New York City, which range from compassion and love to violence and loss.",
+        "popularity": 1.2009,
+        "poster_path": "/pzy2cwGh3fssoxqaIJFWOnMax5x.jpg",
+        "release_date": "1997-07-24",
+        "title": "Subway Stories",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3DPb10hyznACc0KxPlgjgEbVMxw.jpg",
+        "genre_ids": [
+          28,
+          878,
+          27
+        ],
+        "id": 89904,
+        "original_language": "en",
+        "original_title": "The Demolitionist",
+        "overview": "A murdered police officer is brought back to life by a cold-hearted scientist to serve as \"The Demolitionist\", the ultimate crime-fighting weapon in a city overrun by criminals and internal corruption",
+        "popularity": 0.7132,
+        "poster_path": "/iQTMxblJ58S0PnFK1tAUlYZLVQ4.jpg",
+        "release_date": "1995-03-09",
+        "title": "The Demolitionist",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 39
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402
+        ],
+        "id": 378739,
+        "original_language": "it",
+        "original_title": "La Cenerentola",
+        "overview": "A timeless tale told in a florid bel canto style, Rossini’s take on the Cinderella story offers an ideal propellant for a virtuosic mezzo-soprano to rocket from rags to riches. But in this retelling, the supporting characters soar just as high: Cinderella’s Prince, her stepfather, and the Prince’s valet are given memorable arias, and the composer rounds out his score with ingenious ensemble flourishes. A vivacious masterpiece, La Cenerentola brings stock fairy tale characters to dazzling life.",
+        "popularity": 11.5245,
+        "poster_path": "/wWe7CqciBYnLOSxep54mTIOikFf.jpg",
+        "release_date": "1997-10-27",
+        "title": "La Cenerentola",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xaH81g71DWM1lxHMjZUwFTselVl.jpg",
+        "genre_ids": [
+          10402
+        ],
+        "id": 552973,
+        "original_language": "en",
+        "original_title": "Billy Budd",
+        "overview": "John Dexter’s brilliant production of Britten’s searing opera stars Dwayne Croft in the title role of the handsome young sailor whose kindness and innocence cause his downfall. The great James Morris is Claggart, master-at-arms on the 18th-century warship Indomitable, who falsely accuses Billy of inciting a mutiny. Philip Langridge sings Captain Vere, the honest commander who knows that Billy is innocent but finds himself unable to save him. Steuart Bedford, Britten’s close collaborator during the last years of the composer’s life, is on the podium.",
+        "popularity": 0.0927,
+        "poster_path": "/rV6qSEgehrmDvPSLZsMg130pPa6.jpg",
+        "release_date": "1997-03-11",
+        "title": "Billy Budd",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 11
+  },
+  "status": "matched"
+}

@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:20:07.719945+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/vkvD1Pz00nER4gV1IkD5OaXoqWo.jpg",
+    "genre_ids": [
+      35,
+      9648
+    ],
+    "id": 10440,
+    "original_language": "en",
+    "original_title": "Manhattan Murder Mystery",
+    "overview": "A middle-aged couple suspects foul play when their neighbor's wife suddenly drops dead.",
+    "popularity": 1.985,
+    "poster_path": "/zrzBIlMyAP7Ac9W5qAy5ssAUdK4.jpg",
+    "release_date": "1993-05-02",
+    "title": "Manhattan Murder Mystery",
+    "video": false,
+    "vote_average": 7.251,
+    "vote_count": 1161
+  },
+  "request": {
+    "query": "Manhattan Murder Mystery",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vkvD1Pz00nER4gV1IkD5OaXoqWo.jpg",
+        "genre_ids": [
+          35,
+          9648
+        ],
+        "id": 10440,
+        "original_language": "en",
+        "original_title": "Manhattan Murder Mystery",
+        "overview": "A middle-aged couple suspects foul play when their neighbor's wife suddenly drops dead.",
+        "popularity": 1.985,
+        "poster_path": "/zrzBIlMyAP7Ac9W5qAy5ssAUdK4.jpg",
+        "release_date": "1993-05-02",
+        "title": "Manhattan Murder Mystery",
+        "video": false,
+        "vote_average": 7.251,
+        "vote_count": 1161
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

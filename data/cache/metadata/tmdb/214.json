@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:23:07.974170+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/Ag4eANWzHEwC7rQVyvcGsL34ieP.jpg",
+    "genre_ids": [
+      10402,
+      18
+    ],
+    "id": 12104,
+    "original_language": "en",
+    "original_title": "Pink Floyd: The Wall",
+    "overview": "A troubled rock star descends into madness in the midst of his physical and social isolation from everyone.",
+    "popularity": 5.4555,
+    "poster_path": "/aElHyIdF5jmctFGhlhhaPFsbBJC.jpg",
+    "release_date": "1982-07-14",
+    "title": "Pink Floyd: The Wall",
+    "video": false,
+    "vote_average": 7.939,
+    "vote_count": 1616
+  },
+  "request": {
+    "query": "Pink Floyd - The Wall",
+    "year": 1982
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Ag4eANWzHEwC7rQVyvcGsL34ieP.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 12104,
+        "original_language": "en",
+        "original_title": "Pink Floyd: The Wall",
+        "overview": "A troubled rock star descends into madness in the midst of his physical and social isolation from everyone.",
+        "popularity": 5.4555,
+        "poster_path": "/aElHyIdF5jmctFGhlhhaPFsbBJC.jpg",
+        "release_date": "1982-07-14",
+        "title": "Pink Floyd: The Wall",
+        "video": false,
+        "vote_average": 7.939,
+        "vote_count": 1616
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,108 @@
+{
+  "fetched_at": "2026-03-10T16:18:29.997717+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/mv4fsd6dzuHynHkOtYgfOOYEBVy.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 11298,
+    "original_language": "en",
+    "original_title": "The Howling",
+    "overview": "After a bizarre and near fatal encounter with a serial killer, a newswoman is sent to a rehabilitation center whose inhabitants may not be what they seem.",
+    "popularity": 9.0413,
+    "poster_path": "/nRTonikdpMUYr3y3RXESLBhRUov.jpg",
+    "release_date": "1981-01-21",
+    "title": "The Howling",
+    "video": false,
+    "vote_average": 6.584,
+    "vote_count": 868
+  },
+  "request": {
+    "query": "The Howling",
+    "year": 1981
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mv4fsd6dzuHynHkOtYgfOOYEBVy.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 11298,
+        "original_language": "en",
+        "original_title": "The Howling",
+        "overview": "After a bizarre and near fatal encounter with a serial killer, a newswoman is sent to a rehabilitation center whose inhabitants may not be what they seem.",
+        "popularity": 9.0413,
+        "poster_path": "/nRTonikdpMUYr3y3RXESLBhRUov.jpg",
+        "release_date": "1981-01-21",
+        "title": "The Howling",
+        "video": false,
+        "vote_average": 6.584,
+        "vote_count": 868
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1373153,
+        "original_language": "en",
+        "original_title": "The Goosehill Gang and the Mystery of Howling Woods",
+        "overview": "The Goosehill Gang goes camping and must discover who or what is causing a howling noise in the woods. Did we mention there's also an escaped convict who is armed and dangerous?",
+        "popularity": 0.2718,
+        "poster_path": "/nvb2AaqZ5zkfHgxKj02JppKJP4V.jpg",
+        "release_date": "1981-12-31",
+        "title": "The Goosehill Gang and the Mystery of Howling Woods",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          27,
+          10770
+        ],
+        "id": 881317,
+        "original_language": "en",
+        "original_title": "Making a Monster Movie: Inside 'the Howling'",
+        "overview": "Making-of featurette for 'The Howling' (1981)",
+        "popularity": 0.3974,
+        "poster_path": "/vs0CWjoGe5jocPRD1XqNjxGcfv9.jpg",
+        "release_date": "1981-01-01",
+        "title": "Making a Monster Movie: Inside 'the Howling'",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/neJBbaZYE0mzXyTn0fZ67mTtO1Y.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12,
+          10770
+        ],
+        "id": 461929,
+        "original_language": "ja",
+        "original_title": "荒野の叫び声 吠えろバック",
+        "overview": "Buck is a half German Shepard half Saint Bernard whose life is peaceful and happy living with the Millers in California. However, one day he is tricked and sold off. He ends up in the snowy North where he has become a sled dog during the Gold Rush. His story takes many twists and turns and he has to fight for his own survival.",
+        "popularity": 3.3322,
+        "poster_path": "/AiVm739UkpmVqmrUHkmsnOrW0Qu.jpg",
+        "release_date": "1981-01-03",
+        "title": "Call of the Wild: Howl, Buck",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "status": "matched"
+}

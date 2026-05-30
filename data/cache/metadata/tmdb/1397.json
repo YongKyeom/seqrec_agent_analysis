@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:20:58.126404+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/fbc8uZJ6snwCbOSNjbikBajGUx0.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 43905,
+    "original_language": "en",
+    "original_title": "Of Human Bondage",
+    "overview": "A young man finds himself attracted to a cold and unfeeling waitress who may ultimately destroy them both.",
+    "popularity": 1.0171,
+    "poster_path": "/cpGAPsHnCpifmLKeiLnwNgT157y.jpg",
+    "release_date": "1934-07-20",
+    "title": "Of Human Bondage",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 137
+  },
+  "request": {
+    "query": "Of Human Bondage",
+    "year": 1934
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fbc8uZJ6snwCbOSNjbikBajGUx0.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 43905,
+        "original_language": "en",
+        "original_title": "Of Human Bondage",
+        "overview": "A young man finds himself attracted to a cold and unfeeling waitress who may ultimately destroy them both.",
+        "popularity": 1.0171,
+        "poster_path": "/cpGAPsHnCpifmLKeiLnwNgT157y.jpg",
+        "release_date": "1934-07-20",
+        "title": "Of Human Bondage",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 137
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

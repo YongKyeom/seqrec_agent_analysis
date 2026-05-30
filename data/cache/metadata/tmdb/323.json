@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:24:19.406172+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dMa5IBCZylgIKvpRA13a06RSSvn.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18,
+      53
+    ],
+    "id": 9619,
+    "original_language": "en",
+    "original_title": "Dante's Peak",
+    "overview": "Volcanologist Harry Dalton comes to the sleepy town of Dante's Peak to investigate the recent rumblings of the dormant volcano the burg is named for. Before long, his worst fears are realized when a massive eruption hits, and immediately, Harry, the mayor and the townspeople find themselves fighting for their lives amid a catastrophic nightmare.",
+    "popularity": 3.9496,
+    "poster_path": "/8PRVIfZzDgw8EV3sDWJ6NA1ZMAn.jpg",
+    "release_date": "1997-02-07",
+    "title": "Dante's Peak",
+    "video": false,
+    "vote_average": 6.216,
+    "vote_count": 2026
+  },
+  "request": {
+    "query": "Dante's Peak",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dMa5IBCZylgIKvpRA13a06RSSvn.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          53
+        ],
+        "id": 9619,
+        "original_language": "en",
+        "original_title": "Dante's Peak",
+        "overview": "Volcanologist Harry Dalton comes to the sleepy town of Dante's Peak to investigate the recent rumblings of the dormant volcano the burg is named for. Before long, his worst fears are realized when a massive eruption hits, and immediately, Harry, the mayor and the townspeople find themselves fighting for their lives amid a catastrophic nightmare.",
+        "popularity": 3.9496,
+        "poster_path": "/8PRVIfZzDgw8EV3sDWJ6NA1ZMAn.jpg",
+        "release_date": "1997-02-07",
+        "title": "Dante's Peak",
+        "video": false,
+        "vote_average": 6.216,
+        "vote_count": 2026
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

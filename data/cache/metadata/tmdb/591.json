@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-03-10T14:27:09.756114+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/dZM71rHXh3Oo3WZlw8YpMMsoVB5.jpg",
+    "genre_ids": [
+      80,
+      18,
+      9648,
+      53
+    ],
+    "id": 1592,
+    "original_language": "en",
+    "original_title": "Primal Fear",
+    "overview": "Defense attorney Martin Vail takes on jobs for money and prestige rather than any sense of the greater good. His latest case involves an altar boy, accused of brutally murdering the archbishop of Chicago. Vail finds himself up against his ex-pupil and ex-lover, but as the case progresses and the Church's dark secrets are revealed, Vail finds that what appeared a simple case takes on a darker, more dangerous aspect.",
+    "popularity": 10.7571,
+    "poster_path": "/qJf2TzE8nRTFbFMPJNW6c8mI0KU.jpg",
+    "release_date": "1996-03-06",
+    "title": "Primal Fear",
+    "video": false,
+    "vote_average": 7.655,
+    "vote_count": 3798
+  },
+  "request": {
+    "query": "Primal Fear",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dZM71rHXh3Oo3WZlw8YpMMsoVB5.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648,
+          53
+        ],
+        "id": 1592,
+        "original_language": "en",
+        "original_title": "Primal Fear",
+        "overview": "Defense attorney Martin Vail takes on jobs for money and prestige rather than any sense of the greater good. His latest case involves an altar boy, accused of brutally murdering the archbishop of Chicago. Vail finds himself up against his ex-pupil and ex-lover, but as the case progresses and the Church's dark secrets are revealed, Vail finds that what appeared a simple case takes on a darker, more dangerous aspect.",
+        "popularity": 10.7571,
+        "poster_path": "/qJf2TzE8nRTFbFMPJNW6c8mI0KU.jpg",
+        "release_date": "1996-03-06",
+        "title": "Primal Fear",
+        "video": false,
+        "vote_average": 7.655,
+        "vote_count": 3798
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

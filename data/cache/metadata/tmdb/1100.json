@@ -1,0 +1,73 @@
+{
+  "fetched_at": "2026-03-10T14:18:39.572588+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/8EqsebNbijFWEdiW9poMZ9eXjWf.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "id": 83718,
+    "original_language": "en",
+    "original_title": "What Happened Was...",
+    "overview": "Jackie and Michael are coworkers at a large law firm. They decide to meet at Jackie's for dinner one night.",
+    "popularity": 1.0685,
+    "poster_path": "/mke5aNX5cT6JIWk2ER4ng9dGNNL.jpg",
+    "release_date": "1994-09-09",
+    "title": "What Happened Was...",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 44
+  },
+  "request": {
+    "query": "What Happened Was...",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8EqsebNbijFWEdiW9poMZ9eXjWf.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 83718,
+        "original_language": "en",
+        "original_title": "What Happened Was...",
+        "overview": "Jackie and Michael are coworkers at a large law firm. They decide to meet at Jackie's for dinner one night.",
+        "popularity": 1.0685,
+        "poster_path": "/mke5aNX5cT6JIWk2ER4ng9dGNNL.jpg",
+        "release_date": "1994-09-09",
+        "title": "What Happened Was...",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 44
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 1332808,
+        "original_language": "mn",
+        "original_title": "Ертөнцийн эзэнд тохиолдсон явдал",
+        "overview": "A funny action film about the exchange of a young man who owns a company called \"Ertönts\" and a young man who believes he is the owner of the world and a prophet from heaven.",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1994-01-01",
+        "title": "What Happened to the Lord of the Worlds",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "status": "matched"
+}

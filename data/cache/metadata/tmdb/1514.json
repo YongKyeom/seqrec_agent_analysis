@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:21:36.395729+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/1wrY3Leo7hOEoqJzs6LcmdEUlaU.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 47686,
+    "original_language": "en",
+    "original_title": "Dream with the Fishes",
+    "overview": "Terry is a suicidal voyeur who treats a dying addict to a final binge, but Terry will only do this if he promises to kill him.",
+    "popularity": 0.9198,
+    "poster_path": "/wEYVS0WSCC7ZtT9D1ZnpGA3RvDK.jpg",
+    "release_date": "1997-11-21",
+    "title": "Dream with the Fishes",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 29
+  },
+  "request": {
+    "query": "Dream With the Fishes",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1wrY3Leo7hOEoqJzs6LcmdEUlaU.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 47686,
+        "original_language": "en",
+        "original_title": "Dream with the Fishes",
+        "overview": "Terry is a suicidal voyeur who treats a dying addict to a final binge, but Terry will only do this if he promises to kill him.",
+        "popularity": 0.9198,
+        "poster_path": "/wEYVS0WSCC7ZtT9D1ZnpGA3RvDK.jpg",
+        "release_date": "1997-11-21",
+        "title": "Dream with the Fishes",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 29
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

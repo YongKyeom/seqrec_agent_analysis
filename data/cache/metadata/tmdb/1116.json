@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:18:47.954811+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bdLMfGoQhL8DAsiLjxBHmyAM8Yv.jpg",
+    "genre_ids": [
+      12,
+      10749,
+      28
+    ],
+    "id": 32093,
+    "original_language": "en",
+    "original_title": "The Mark of Zorro",
+    "overview": "In 1820 Spain, the son of a California nobleman comes home to find his native land under a villainous dictatorship. On one hand, he plays the useless fop, while on the other, he is the masked avenger Zorro.",
+    "popularity": 1.0765,
+    "poster_path": "/bJDonmAPnDV8jDv9jLlsejAdAoL.jpg",
+    "release_date": "1940-11-08",
+    "title": "The Mark of Zorro",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 223
+  },
+  "request": {
+    "query": "The Mark of Zorro",
+    "year": 1940
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bdLMfGoQhL8DAsiLjxBHmyAM8Yv.jpg",
+        "genre_ids": [
+          12,
+          10749,
+          28
+        ],
+        "id": 32093,
+        "original_language": "en",
+        "original_title": "The Mark of Zorro",
+        "overview": "In 1820 Spain, the son of a California nobleman comes home to find his native land under a villainous dictatorship. On one hand, he plays the useless fop, while on the other, he is the masked avenger Zorro.",
+        "popularity": 1.0765,
+        "poster_path": "/bJDonmAPnDV8jDv9jLlsejAdAoL.jpg",
+        "release_date": "1940-11-08",
+        "title": "The Mark of Zorro",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 223
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

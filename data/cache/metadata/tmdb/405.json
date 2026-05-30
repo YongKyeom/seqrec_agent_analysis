@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:12.203000+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/sra8XnL96OyLHENcglmZJg6HA8z.jpg",
+    "genre_ids": [
+      12,
+      28,
+      53
+    ],
+    "id": 954,
+    "original_language": "en",
+    "original_title": "Mission: Impossible",
+    "overview": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
+    "popularity": 11.7073,
+    "poster_path": "/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+    "release_date": "1996-05-22",
+    "title": "Mission: Impossible",
+    "video": false,
+    "vote_average": 7.02,
+    "vote_count": 9833
+  },
+  "request": {
+    "query": "Mission: Impossible",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sra8XnL96OyLHENcglmZJg6HA8z.jpg",
+        "genre_ids": [
+          12,
+          28,
+          53
+        ],
+        "id": 954,
+        "original_language": "en",
+        "original_title": "Mission: Impossible",
+        "overview": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
+        "popularity": 11.7073,
+        "poster_path": "/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+        "release_date": "1996-05-22",
+        "title": "Mission: Impossible",
+        "video": false,
+        "vote_average": 7.02,
+        "vote_count": 9833
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

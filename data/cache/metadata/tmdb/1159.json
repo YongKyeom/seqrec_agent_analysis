@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:19:10.148694+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/6yrbWzzrPp7pwz6zHdifspJk8t3.jpg",
+    "genre_ids": [
+      878,
+      18
+    ],
+    "id": 1398,
+    "original_language": "ru",
+    "original_title": "Сталкер",
+    "overview": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
+    "popularity": 8.4346,
+    "poster_path": "/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
+    "release_date": "1979-05-25",
+    "title": "Stalker",
+    "video": false,
+    "vote_average": 8.103,
+    "vote_count": 2457
+  },
+  "request": {
+    "query": "Stalker",
+    "year": 1979
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6yrbWzzrPp7pwz6zHdifspJk8t3.jpg",
+        "genre_ids": [
+          878,
+          18
+        ],
+        "id": 1398,
+        "original_language": "ru",
+        "original_title": "Сталкер",
+        "overview": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
+        "popularity": 8.4346,
+        "poster_path": "/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
+        "release_date": "1979-05-25",
+        "title": "Stalker",
+        "video": false,
+        "vote_average": 8.103,
+        "vote_count": 2457
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

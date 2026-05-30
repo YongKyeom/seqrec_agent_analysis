@@ -1,0 +1,402 @@
+{
+  "fetched_at": "2026-03-10T14:20:25.784759+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/2z5DyXsGhJhngSuE8IwQ4zEhhEM.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 32308,
+    "original_language": "en",
+    "original_title": "Ed",
+    "overview": "Jack Cooper could be a world-class baseball pitcher if he didn't keep buckling under the pressure. He tries to keep his spirits up after he's traded to a minor league team but loses all hope when he discovers that Ed, one of his teammates, is a chimp. Ed used to be the team mascot, but was promoted to third base when the owners realized he had a talent for baseball. As Jack struggles to get used to his new surroundings, Ed helps him regain his confidence on and off the field.",
+    "popularity": 1.8243,
+    "poster_path": "/oSNX3zyTpRMN0ExtOobt7eaJfPD.jpg",
+    "release_date": "1996-03-15",
+    "title": "Ed",
+    "video": false,
+    "vote_average": 4.127,
+    "vote_count": 134
+  },
+  "request": {
+    "query": "Ed",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2z5DyXsGhJhngSuE8IwQ4zEhhEM.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 32308,
+        "original_language": "en",
+        "original_title": "Ed",
+        "overview": "Jack Cooper could be a world-class baseball pitcher if he didn't keep buckling under the pressure. He tries to keep his spirits up after he's traded to a minor league team but loses all hope when he discovers that Ed, one of his teammates, is a chimp. Ed used to be the team mascot, but was promoted to third base when the owners realized he had a talent for baseball. As Jack struggles to get used to his new surroundings, Ed helps him regain his confidence on and off the field.",
+        "popularity": 1.8243,
+        "poster_path": "/oSNX3zyTpRMN0ExtOobt7eaJfPD.jpg",
+        "release_date": "1996-03-15",
+        "title": "Ed",
+        "video": false,
+        "vote_average": 4.127,
+        "vote_count": 134
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 583542,
+        "original_language": "he",
+        "original_title": "Edinboro Lo Mechaka Li",
+        "overview": "A fringe theater group that brings the stories of gay people in Israel to the stage takes on the Edinburgh Theater Festival in Scotland.",
+        "popularity": 0.0256,
+        "poster_path": "/deDi4JGUvhp87c9hGEmFOJNAFfL.jpg",
+        "release_date": "1996-06-11",
+        "title": "Don't Cry for Me, Edinburgh",
+        "video": false,
+        "vote_average": 3.333,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/a19BZX1HZoJYTxS0k0tUV0szc3H.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 36346,
+        "original_language": "ru",
+        "original_title": "Урга — территория любви",
+        "overview": "A farmer and his wife live in a rural part of Inner Mongolia with their three children. Chinese population control policies prevent them from having any more. The farmer sets out for the nearest town to obtain birth control. He comes upon a Russian truck driver who has ended up in a lake. The farmer takes the man back to his farm, and after initially being appalled, the Russian becomes enchanted with the peaceful life of the countryside and decides to stay. But his presence presages big changes for the peasants.",
+        "popularity": 1.7375,
+        "poster_path": "/jeUzgLOzvIMK07Xg1sTpmyqNhxv.jpg",
+        "release_date": "1991-09-25",
+        "title": "Close to Eden",
+        "video": false,
+        "vote_average": 6.692,
+        "vote_count": 59
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wyxxSecRiOqJHTx6fUOUpEiZ0gC.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 758026,
+        "original_language": "zh",
+        "original_title": "耗尽一生",
+        "overview": "",
+        "popularity": 0.3849,
+        "poster_path": "/4EeBBeAMceYJFJoKlJvJrcQFoew.jpg",
+        "release_date": "1996-01-01",
+        "title": "Life on the Edge",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hpP2NfkfXN9K6WGOWKt8zRq87Xx.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 11107,
+        "original_language": "en",
+        "original_title": "Eddie",
+        "overview": "Eddie is a New York limo driver and a fanatical follower of the New York Knicks professional basketball team. The team is struggling with a mediocre record when, in mid-season, \"Wild Bill\" Burgess, the new owner, as a public relations gimmick, stages an 'honorary coach' contest, which Eddie wins. The fans love it, so \"Wild Bill\" fires the coach and hires her. She takes the bunch of overpaid prima",
+        "popularity": 1.5861,
+        "poster_path": "/qIJ4PU6WifgRs8RpiN3LkNYjzlS.jpg",
+        "release_date": "1996-05-31",
+        "title": "Eddie",
+        "video": false,
+        "vote_average": 5.442,
+        "vote_count": 173
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 516861,
+        "original_language": "de",
+        "original_title": "Todas - Am Rande des Paradieses",
+        "overview": "Is this what paradise looks like? The Todas tribe in the southern Indian Nilgiri Mountains know neither war nor work nor calendar. The 1000 members feed on the gifts of the jungle, and women maintain the tradition of polygamy.",
+        "popularity": 0.0793,
+        "poster_path": "/lxwVFjtvTxYhL9HmeqyXAtEiJyu.jpg",
+        "release_date": "1996-07-01",
+        "title": "Todas - On the Edge of Paradise",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 896347,
+        "original_language": "ja",
+        "original_title": "セルロイドの記憶(改訂版)",
+        "overview": "Lengthened version of the film.",
+        "popularity": 0.0214,
+        "poster_path": "/zcJr8dwXmrYSO13zwCKX1483aVF.jpg",
+        "release_date": "1996-12-23",
+        "title": "The Memory of Celluloid (Revised Edition)",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 207127,
+        "original_language": "es",
+        "original_title": "Edipo alcalde",
+        "overview": "Edipo, is appointed mayor of a town plunged in misery and violence. His first mission is to discover and punish the murderers of Layo, a well-known potentate of the region. His investigation is directed towards all the armed factions that exist in Colombia.",
+        "popularity": 0.6016,
+        "poster_path": "/4dHrj4wWdSjs1uL1GruaYkF20FW.jpg",
+        "release_date": "1996-08-23",
+        "title": "Oedipus Mayor",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iZ9ssYStIgQ9NQQJCEX0XLt38mo.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53
+        ],
+        "id": 18395,
+        "original_language": "en",
+        "original_title": "Exit to Eden",
+        "overview": "Photographer Elliot Slater has inadvertently snapped the only existing photos of elusive jewel thief Omar. When Elliot leaves for a private vacation on an S&M island, he is followed by Omar, Omar's partner, Nina, and undercover police officers Fred and Sheila. Unaware of the number of people chasing him, Elliot enjoys his stay at the resort, and finds himself falling in love with head dominatrix Lisa.",
+        "popularity": 6.3372,
+        "poster_path": "/dUtpplO9K03uYCA71Vqj9ZRkVyA.jpg",
+        "release_date": "1994-10-14",
+        "title": "Exit to Eden",
+        "video": false,
+        "vote_average": 4.1,
+        "vote_count": 95
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 124821,
+        "original_language": "en",
+        "original_title": "Eden",
+        "overview": "Story of a New England boys' school and of one of the students who is infatuated with an instructor's wife who has Multiple Sclerosis. The woman struggles to show her strict husband how love rather than demands helps the student to blossom, but finally she falls into a coma. While she is able to have some 'looking down' awareness of what is happening, her coma is what brings her husband to an understanding of the needs of others.",
+        "popularity": 0.83,
+        "poster_path": "/5BywENpd9OTUKPsT4tbZNQvUqHB.jpg",
+        "release_date": "1998-03-27",
+        "title": "Eden",
+        "video": false,
+        "vote_average": 4.1,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/l4QLVm20NY99HVKi9Smmc6ds9SL.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 53698,
+        "original_language": "en",
+        "original_title": "Co-ed Call Girl",
+        "overview": "Thanks to a roommate's practical joke, bookish college student Joanna Halbert finds herself signed up with a Malibu-based escort service which promises her big money and an easy ride. Instead, she becomes entangled in a web of corruption, sleaze, and violence.",
+        "popularity": 0.795,
+        "poster_path": "/vxJW3ix6vmR4jNkP10E62xRJ52C.jpg",
+        "release_date": "1996-02-11",
+        "title": "Co-ed Call Girl",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 571357,
+        "original_language": "fr",
+        "original_title": "L'éducatrice",
+        "overview": "Stephanie is a hostile and mute newcomer in a home for troubled minors. She disorients the staff. Louise, a young educator, is determined and determined to overcome the aggressiveness of the girls, who give her a hard time. She gets caught up in the game and oversteps her role, triggering the teenager to act out in unexpected ways.",
+        "popularity": 0.2665,
+        "poster_path": "/eivGTNtHGn0ouWj1CbYbAj4MwYL.jpg",
+        "release_date": "1996-04-03",
+        "title": "L'éducatrice",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1487088,
+        "original_language": "en",
+        "original_title": "Educating Mom",
+        "overview": "A soccer mom decides to get her high school diploma and ends up sharing classes with her own teen son.",
+        "popularity": 0.4235,
+        "poster_path": "/6HyZhxsJdJTIIX4zz2N30df5MT6.jpg",
+        "release_date": "1996-03-14",
+        "title": "Educating Mom",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/z62RmiVwOHrQLY835kNDweciY4Z.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 210938,
+        "original_language": "en",
+        "original_title": "Edie & Pen",
+        "overview": "In this comedy, two women head for Reno to get simultaneous quicky divorces and end up becoming friends. Edie was married years ago, but her husband abandoned her two weeks after the wedding. Pen spent nine years married to an ice-cold businessman who neglected her.",
+        "popularity": 0.7129,
+        "poster_path": "/hULuY1iTuPZ15Fo4QCLFcxaEl9K.jpg",
+        "release_date": "1996-05-10",
+        "title": "Edie & Pen",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ewEIZ4n84WQFd3AKQAV9DAvJCVZ.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 73183,
+        "original_language": "en",
+        "original_title": "The Haunted World of Edward D. Wood, Jr.",
+        "overview": "Often called the worst director in the history of cinema, Ed Wood is nevertheless a beloved figure among cult-film aficionados for his oddball productions. This documentary takes a look back at Wood's unique career at the margins of 1950s Hollywood, speaking to those who loved him and hated him. Bela Lugosi Jr. discusses his father's work in the abysmal \"Plan 9 From Outer Space,\" while a Baptist reverend recalls how he was tricked into financing the film.",
+        "popularity": 0.4896,
+        "poster_path": "/gWbwYJIRisTiur9aqMQKSHkiGTB.jpg",
+        "release_date": "1996-05-01",
+        "title": "The Haunted World of Edward D. Wood, Jr.",
+        "video": false,
+        "vote_average": 7.6,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cAq5YGJk4qaxKbhFg9901mCdhjB.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648,
+          10770
+        ],
+        "id": 317933,
+        "original_language": "en",
+        "original_title": "Ed McBain's 87th Precinct: Ice",
+        "overview": "Once she'd been a dancer. Now she lies on a sidewalk, her blood seeping into the snow. The detectives of the 87th precinct are learning about ice: in a mulitimillion dollar showbiz scam, in the glittering diamonds that spill out of a dead man's vest, in the veins of a small time pusher. As the detectives scramble for evidence, as the city shivers, a killer is one step ahead, and the heat is still on.",
+        "popularity": 1.0753,
+        "poster_path": "/b8o0Wty7gyJygyV3p8hylPQoINu.jpg",
+        "release_date": "1996-02-18",
+        "title": "Ed McBain's 87th Precinct: Ice",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 124857,
+        "original_language": "en",
+        "original_title": "Trojan Eddie",
+        "overview": "Trojan Eddie sells stolen goods for John Power, aging godfather of a local network of Irish gypsies, known as \"travelers.\" Having done time rather than inform on his partner in a failed burglary, Eddie now struggles to raise his two daughters alone. Power falls for and marries traveler girl Kathleen, but when she runs off with Power's nephew Dermot — and takes the $11,000 dowry with her — Eddie must track the couple down.",
+        "popularity": 7.9063,
+        "poster_path": "/vloeKuBqm81eZ7rj02fWWGZUl6R.jpg",
+        "release_date": "1996-09-09",
+        "title": "Trojan Eddie",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          35,
+          10751,
+          18
+        ],
+        "id": 766385,
+        "original_language": "en",
+        "original_title": "Edith Ann's Christmas (Just Say Noël)",
+        "overview": "Drama engulfs the household of Edith Ann and her family during the holidays.",
+        "popularity": 0.4514,
+        "poster_path": "/yqRMBzglwGyDWKTyrBEd8thyKMN.jpg",
+        "release_date": "1996-12-14",
+        "title": "Edith Ann's Christmas (Just Say Noël)",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uynMTTc0JpVXco9qvWBwCvAHoTl.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 161806,
+        "original_language": "en",
+        "original_title": "Ed's Next Move",
+        "overview": "Ed lives in Wisconsin. He's just been dumped by his girlfriend, so he moves to New York City for a big change...but will he ever find love again? He loves his new job studying the genetics of different strains of rice. Then Ed meets Lee, a quirky singer. She's just what Ed thinks he's looking for, and she's available...or is she?",
+        "popularity": 0.7084,
+        "poster_path": "/65HTeE8ghN3SemUet2SHepxTgsY.jpg",
+        "release_date": "1996-10-18",
+        "title": "Ed's Next Move",
+        "video": false,
+        "vote_average": 3.8,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1511082,
+        "original_language": "en",
+        "original_title": "Edinburgh Pub Tales",
+        "overview": "Four street wise philosophers tell it how it is.",
+        "popularity": 0.1318,
+        "poster_path": null,
+        "release_date": "1996-06-24",
+        "title": "Edinburgh Pub Tales",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 3,
+    "total_results": 57
+  },
+  "status": "matched"
+}

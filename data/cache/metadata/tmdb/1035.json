@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:22:10.515230+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ucFDgf7Nw6cEwPh5o4cacp3k1aW.jpg",
+    "genre_ids": [
+      35,
+      12,
+      18
+    ],
+    "id": 864,
+    "original_language": "en",
+    "original_title": "Cool Runnings",
+    "overview": "When a Jamaican sprinter is disqualified from the Olympic Games, he enlists the help of a dishonored coach to start the first Jamaican bobsled team.",
+    "popularity": 8.1626,
+    "poster_path": "/6fXuGEb7EqGmAeUodxm7l5ELPZ.jpg",
+    "release_date": "1993-10-01",
+    "title": "Cool Runnings",
+    "video": false,
+    "vote_average": 7.008,
+    "vote_count": 2247
+  },
+  "request": {
+    "query": "Cool Runnings",
+    "year": 1993
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ucFDgf7Nw6cEwPh5o4cacp3k1aW.jpg",
+        "genre_ids": [
+          35,
+          12,
+          18
+        ],
+        "id": 864,
+        "original_language": "en",
+        "original_title": "Cool Runnings",
+        "overview": "When a Jamaican sprinter is disqualified from the Olympic Games, he enlists the help of a dishonored coach to start the first Jamaican bobsled team.",
+        "popularity": 8.1626,
+        "poster_path": "/6fXuGEb7EqGmAeUodxm7l5ELPZ.jpg",
+        "release_date": "1993-10-01",
+        "title": "Cool Runnings",
+        "video": false,
+        "vote_average": 7.008,
+        "vote_count": 2247
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

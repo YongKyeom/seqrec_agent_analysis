@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:21:49.183192+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bSE6JsSOvY350NhaT2nhUhl5hUE.jpg",
+    "genre_ids": [
+      10751,
+      35
+    ],
+    "id": 26441,
+    "original_language": "en",
+    "original_title": "The Big Green",
+    "overview": "In a depressed Texas town, British foreign exchange teacher Anna attempts to inject some life into her hopeless kids by introducing them to soccer. They're terrible at first, but Anna and her football-hero assistant whip them into shape. As they work overtime, the pair help kids build their self-esteem and also get involved in solving family squabbles.",
+    "popularity": 1.1873,
+    "poster_path": "/nVHqIuBTcTLmAIrML7T704UwfNI.jpg",
+    "release_date": "1995-09-29",
+    "title": "The Big Green",
+    "video": false,
+    "vote_average": 5.605,
+    "vote_count": 200
+  },
+  "request": {
+    "query": "The Big Green",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bSE6JsSOvY350NhaT2nhUhl5hUE.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 26441,
+        "original_language": "en",
+        "original_title": "The Big Green",
+        "overview": "In a depressed Texas town, British foreign exchange teacher Anna attempts to inject some life into her hopeless kids by introducing them to soccer. They're terrible at first, but Anna and her football-hero assistant whip them into shape. As they work overtime, the pair help kids build their self-esteem and also get involved in solving family squabbles.",
+        "popularity": 1.1873,
+        "poster_path": "/nVHqIuBTcTLmAIrML7T704UwfNI.jpg",
+        "release_date": "1995-09-29",
+        "title": "The Big Green",
+        "video": false,
+        "vote_average": 5.605,
+        "vote_count": 200
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

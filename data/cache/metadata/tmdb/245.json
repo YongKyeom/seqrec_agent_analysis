@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:23:28.087130+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/Bfsoyo6mai2KKhdL5tk85RIB8F.jpg",
+    "genre_ids": [
+      80,
+      53,
+      18
+    ],
+    "id": 4477,
+    "original_language": "en",
+    "original_title": "The Devil's Own",
+    "overview": "Frankie McGuire, one of the IRA's deadliest assassins, draws an American family into the crossfire of terrorism. But when he is sent to the U.S. to buy weapons, Frankie is housed with the family of Tom O'Meara, a New York cop who knows nothing about Frankie's real identity. Their surprising friendship, and Tom's growing suspicions, forces Frankie to choose between the promise of peace or a lifetime of murder.",
+    "popularity": 2.8523,
+    "poster_path": "/3KIPu7H3tST0j4tpqdKpQZUBCQz.jpg",
+    "release_date": "1997-03-13",
+    "title": "The Devil's Own",
+    "video": false,
+    "vote_average": 6.2,
+    "vote_count": 1325
+  },
+  "request": {
+    "query": "The Devil's Own",
+    "year": 1997
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Bfsoyo6mai2KKhdL5tk85RIB8F.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 4477,
+        "original_language": "en",
+        "original_title": "The Devil's Own",
+        "overview": "Frankie McGuire, one of the IRA's deadliest assassins, draws an American family into the crossfire of terrorism. But when he is sent to the U.S. to buy weapons, Frankie is housed with the family of Tom O'Meara, a New York cop who knows nothing about Frankie's real identity. Their surprising friendship, and Tom's growing suspicions, forces Frankie to choose between the promise of peace or a lifetime of murder.",
+        "popularity": 2.8523,
+        "poster_path": "/3KIPu7H3tST0j4tpqdKpQZUBCQz.jpg",
+        "release_date": "1997-03-13",
+        "title": "The Devil's Own",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 1325
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

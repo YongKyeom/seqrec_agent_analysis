@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:57.299071+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/iXlHfi9hq7nfSv31pBab8fpMfZh.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      14
+    ],
+    "id": 10830,
+    "original_language": "en",
+    "original_title": "Matilda",
+    "overview": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her.",
+    "popularity": 13.0541,
+    "poster_path": "/wYoDpWInsBEVSmWStnRH06ddoyk.jpg",
+    "release_date": "1996-08-02",
+    "title": "Matilda",
+    "video": false,
+    "vote_average": 7.171,
+    "vote_count": 4741
+  },
+  "request": {
+    "query": "Matilda",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iXlHfi9hq7nfSv31pBab8fpMfZh.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 10830,
+        "original_language": "en",
+        "original_title": "Matilda",
+        "overview": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her.",
+        "popularity": 13.0541,
+        "poster_path": "/wYoDpWInsBEVSmWStnRH06ddoyk.jpg",
+        "release_date": "1996-08-02",
+        "title": "Matilda",
+        "video": false,
+        "vote_average": 7.171,
+        "vote_count": 4741
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

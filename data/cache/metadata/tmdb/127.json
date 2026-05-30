@@ -1,0 +1,93 @@
+{
+  "fetched_at": "2026-03-10T14:20:49.834714+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 238,
+    "original_language": "en",
+    "original_title": "The Godfather",
+    "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+    "popularity": 34.9917,
+    "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "release_date": "1972-03-14",
+    "title": "The Godfather",
+    "video": false,
+    "vote_average": 8.688,
+    "vote_count": 22564
+  },
+  "request": {
+    "query": "The Godfather",
+    "year": 1972
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 238,
+        "original_language": "en",
+        "original_title": "The Godfather",
+        "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+        "popularity": 34.9917,
+        "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+        "release_date": "1972-03-14",
+        "title": "The Godfather",
+        "video": false,
+        "vote_average": 8.688,
+        "vote_count": 22564
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          28
+        ],
+        "id": 90020,
+        "original_language": "it",
+        "original_title": "La mano lunga del padrino",
+        "overview": "A  treacherous low-level mafioso greedily rips off a shipment of arms from his powerful godfather and tries to sell them to an especially dubious group of Arabs",
+        "popularity": 0.3994,
+        "poster_path": "/eRwiJc2cFguRcx3sxNOIh63gCfJ.jpg",
+        "release_date": "1972-08-11",
+        "title": "The Long Arm of the Godfather",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          28,
+          80,
+          18
+        ],
+        "id": 260892,
+        "original_language": "it",
+        "original_title": "L'amico del padrino",
+        "overview": "Richard Harrison is the Mob hit man who finds friendships can get you into trouble when he meets an old buddy who turns out to be part of an opposing family!",
+        "popularity": 3.6905,
+        "poster_path": "/cPii9mxWJpcvwN72TlNLEGIFWVo.jpg",
+        "release_date": "1972-12-24",
+        "title": "The Godfather's Friend",
+        "video": false,
+        "vote_average": 1.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "status": "matched"
+}

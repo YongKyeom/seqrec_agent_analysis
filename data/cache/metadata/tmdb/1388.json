@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:20:54.316727+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/uv0annzJaX9iGrzQOTTmHD63qPJ.jpg",
+    "genre_ids": [
+      18,
+      9648,
+      10749
+    ],
+    "id": 43771,
+    "original_language": "fa",
+    "original_title": "گبه",
+    "overview": "An elderly couple go about their routine of cleaning their gabbeh, while bickering gently with each other. Magically, a young woman appears, helping the two clean the rug. This young woman belongs to the clan whose history is depicted in the design of the gabbeh, and the rug recounts the story of the courtship of the young woman by a stranger from the clan.",
+    "popularity": 0.5746,
+    "poster_path": "/uT2MCo2YKqMqtUXdtmy1rwR4IwD.jpg",
+    "release_date": "1996-06-26",
+    "title": "Gabbeh",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 60
+  },
+  "request": {
+    "query": "Gabbeh",
+    "year": 1996
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uv0annzJaX9iGrzQOTTmHD63qPJ.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10749
+        ],
+        "id": 43771,
+        "original_language": "fa",
+        "original_title": "گبه",
+        "overview": "An elderly couple go about their routine of cleaning their gabbeh, while bickering gently with each other. Magically, a young woman appears, helping the two clean the rug. This young woman belongs to the clan whose history is depicted in the design of the gabbeh, and the rug recounts the story of the courtship of the young woman by a stranger from the clan.",
+        "popularity": 0.5746,
+        "poster_path": "/uT2MCo2YKqMqtUXdtmy1rwR4IwD.jpg",
+        "release_date": "1996-06-26",
+        "title": "Gabbeh",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 60
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

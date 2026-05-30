@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T16:18:21.887145+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/yrMfznQbmMtz9YgivpPLxShS4RD.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      14
+    ],
+    "id": 24795,
+    "original_language": "en",
+    "original_title": "Angels in the Outfield",
+    "overview": "Roger is a foster child whose irresponsible father promises to get his act together when Roger's favourite baseball team, the California Angels, wins the pennant. The problem is that the Angels are in last place, so Roger prays for help to turn the team around. Sure enough, his prayers are answered in the form of angel Al.",
+    "popularity": 2.176,
+    "poster_path": "/7WRt6l7tiXVPG9zLco1rwy5Ffw9.jpg",
+    "release_date": "1994-07-15",
+    "title": "Angels in the Outfield",
+    "video": false,
+    "vote_average": 6.003,
+    "vote_count": 473
+  },
+  "request": {
+    "query": "Angels in the Outfield",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yrMfznQbmMtz9YgivpPLxShS4RD.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 24795,
+        "original_language": "en",
+        "original_title": "Angels in the Outfield",
+        "overview": "Roger is a foster child whose irresponsible father promises to get his act together when Roger's favourite baseball team, the California Angels, wins the pennant. The problem is that the Angels are in last place, so Roger prays for help to turn the team around. Sure enough, his prayers are answered in the form of angel Al.",
+        "popularity": 2.176,
+        "poster_path": "/7WRt6l7tiXVPG9zLco1rwy5Ffw9.jpg",
+        "release_date": "1994-07-15",
+        "title": "Angels in the Outfield",
+        "video": false,
+        "vote_average": 6.003,
+        "vote_count": 473
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

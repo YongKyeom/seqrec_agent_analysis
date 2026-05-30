@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T14:22:45.342455+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/eN5G8vTWLnZxJ0LTd4g27oPObcZ.jpg",
+    "genre_ids": [
+      18,
+      10752
+    ],
+    "id": 28,
+    "original_language": "en",
+    "original_title": "Apocalypse Now",
+    "overview": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory.",
+    "popularity": 15.035,
+    "poster_path": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+    "release_date": "1979-05-19",
+    "title": "Apocalypse Now",
+    "video": false,
+    "vote_average": 8.267,
+    "vote_count": 8929
+  },
+  "request": {
+    "query": "Apocalypse Now",
+    "year": 1979
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eN5G8vTWLnZxJ0LTd4g27oPObcZ.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 28,
+        "original_language": "en",
+        "original_title": "Apocalypse Now",
+        "overview": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory.",
+        "popularity": 15.035,
+        "poster_path": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+        "release_date": "1979-05-19",
+        "title": "Apocalypse Now",
+        "video": false,
+        "vote_average": 8.267,
+        "vote_count": 8929
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

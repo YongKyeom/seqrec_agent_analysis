@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:18:41.554131+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/bbec0wDUaV8nQnQHC6Fb0fSYwNM.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "id": 982,
+    "original_language": "en",
+    "original_title": "The Manchurian Candidate",
+    "overview": "Near the end of the Korean War, a platoon of U.S. soldiers is captured by communists and brainwashed. Following the war, the platoon is returned home, and Sergeant Raymond Shaw is lauded as a hero by the rest of his platoon. However, the platoon commander, Captain Bennett Marco, finds himself plagued by strange nightmares and soon races to uncover a terrible plot.",
+    "popularity": 5.0447,
+    "poster_path": "/2xQ856kd9hw6bB3OnusGyTvvkwB.jpg",
+    "release_date": "1962-10-24",
+    "title": "The Manchurian Candidate",
+    "video": false,
+    "vote_average": 7.514,
+    "vote_count": 792
+  },
+  "request": {
+    "query": "The Manchurian Candidate",
+    "year": 1962
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bbec0wDUaV8nQnQHC6Fb0fSYwNM.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 982,
+        "original_language": "en",
+        "original_title": "The Manchurian Candidate",
+        "overview": "Near the end of the Korean War, a platoon of U.S. soldiers is captured by communists and brainwashed. Following the war, the platoon is returned home, and Sergeant Raymond Shaw is lauded as a hero by the rest of his platoon. However, the platoon commander, Captain Bennett Marco, finds himself plagued by strange nightmares and soon races to uncover a terrible plot.",
+        "popularity": 5.0447,
+        "poster_path": "/2xQ856kd9hw6bB3OnusGyTvvkwB.jpg",
+        "release_date": "1962-10-24",
+        "title": "The Manchurian Candidate",
+        "video": false,
+        "vote_average": 7.514,
+        "vote_count": 792
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

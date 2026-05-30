@@ -1,0 +1,55 @@
+{
+  "fetched_at": "2026-03-10T14:25:19.494789+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/wl7imDwEkYt1HnlsdEcUDXuxnRw.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      10749
+    ],
+    "id": 19186,
+    "original_language": "en",
+    "original_title": "The Parent Trap",
+    "overview": "Two identical twin sisters, separated at birth by their parents' divorce, are reunited years later at a summer camp, where they scheme to bring their parents back together. The girls, one of whom has been living with their mother and the other with their father, switch places after camp and go to work on their plan, the first objective being to scare off a gold-digger pursuing their father.",
+    "popularity": 2.6787,
+    "poster_path": "/jaZFWy6ZAvQoMW2mo9xP5gx4URo.jpg",
+    "release_date": "1961-05-13",
+    "title": "The Parent Trap",
+    "video": false,
+    "vote_average": 7.013,
+    "vote_count": 415
+  },
+  "request": {
+    "query": "The Parent Trap",
+    "year": 1961
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wl7imDwEkYt1HnlsdEcUDXuxnRw.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          10749
+        ],
+        "id": 19186,
+        "original_language": "en",
+        "original_title": "The Parent Trap",
+        "overview": "Two identical twin sisters, separated at birth by their parents' divorce, are reunited years later at a summer camp, where they scheme to bring their parents back together. The girls, one of whom has been living with their mother and the other with their father, switch places after camp and go to work on their plan, the first objective being to scare off a gold-digger pursuing their father.",
+        "popularity": 2.6787,
+        "poster_path": "/jaZFWy6ZAvQoMW2mo9xP5gx4URo.jpg",
+        "release_date": "1961-05-13",
+        "title": "The Parent Trap",
+        "video": false,
+        "vote_average": 7.013,
+        "vote_count": 415
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}

@@ -1,0 +1,263 @@
+{
+  "fetched_at": "2026-03-10T14:20:16.418578+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/ddtoVAha6yUyuMdHUWMzn5o5njX.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      14,
+      12,
+      18
+    ],
+    "id": 31586,
+    "original_language": "en",
+    "original_title": "North",
+    "overview": "Eleven-year-old North has had it with his parents. They are always busy with their careers and don't give North the attention he needs, so he files a lawsuit against them. The judge rules that North should either find new parents or return to his own parents within two months. Thus North starts off on a journey around the world to find parents that really care about him.",
+    "popularity": 1.8381,
+    "poster_path": "/e4JEG7dstmurXMUPOW9Jy6UDR9F.jpg",
+    "release_date": "1994-07-22",
+    "title": "North",
+    "video": false,
+    "vote_average": 5.036,
+    "vote_count": 277
+  },
+  "request": {
+    "query": "North",
+    "year": 1994
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ddtoVAha6yUyuMdHUWMzn5o5njX.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14,
+          12,
+          18
+        ],
+        "id": 31586,
+        "original_language": "en",
+        "original_title": "North",
+        "overview": "Eleven-year-old North has had it with his parents. They are always busy with their careers and don't give North the attention he needs, so he files a lawsuit against them. The judge rules that North should either find new parents or return to his own parents within two months. Thus North starts off on a journey around the world to find parents that really care about him.",
+        "popularity": 1.8381,
+        "poster_path": "/e4JEG7dstmurXMUPOW9Jy6UDR9F.jpg",
+        "release_date": "1994-07-22",
+        "title": "North",
+        "video": false,
+        "vote_average": 5.036,
+        "vote_count": 277
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iNbILJjog6ZsBkf9ZHrjAmpjrYE.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 5899,
+        "original_language": "nl",
+        "original_title": "De Noorderlingen",
+        "overview": "A black comedy set in the 1960s in a small Netherlands community, populated by a cast of eccentrics, all of whom hold a range of sexual obsessions and frustrated desires.",
+        "popularity": 0.9709,
+        "poster_path": "/urIKSwOoTez21y0kIkRRu0oSrgJ.jpg",
+        "release_date": "1992-04-17",
+        "title": "The Northerners",
+        "video": false,
+        "vote_average": 6.867,
+        "vote_count": 60
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/85PVdQ6rr9vDmwV8FhdhAqiOqDT.jpg",
+        "genre_ids": [
+          16,
+          28,
+          878
+        ],
+        "id": 19877,
+        "original_language": "ja",
+        "original_title": "北斗の拳",
+        "overview": "After a nuclear holocaust tears the world apart, mankind is forced to the harshness of not only the oppression of others who are much more powerful, but the dead earth which seems to be getting worse with every passing moment. But a savior has risen from the ashes, a man who will defeat those who would torment the weak and make the world a livable place once more. A man named Kenshiro...",
+        "popularity": 4.8847,
+        "poster_path": "/2YCNdrSstrYovSYyKMCDxkkDUsC.jpg",
+        "release_date": "1986-03-08",
+        "title": "Fist of the North Star",
+        "video": false,
+        "vote_average": 6.786,
+        "vote_count": 185
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 309483,
+        "original_language": "en",
+        "original_title": "Great Northern Railway Volume I",
+        "overview": "The most complete and comprehensive collection of railroading films ever compiled on any subject - the Anthony DeRosa collection on the Great Northern. Shot in 8mm color film over a 40 year period, this collection covers the GN route from Seattle to Superior. This will be a stunning series of videos that brings you rare and spectacular scenes that you have never seen before. Volume 1 covers the iron ore operations, including the mines and ore docks, from Kelly Lake to Allouez, St. Paul, and Superior. You'll see the mighty N-3 class 2-8-8-0's in action.",
+        "popularity": 0.0478,
+        "poster_path": null,
+        "release_date": "1994-12-09",
+        "title": "Great Northern Railway Volume I",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 309592,
+        "original_language": "en",
+        "original_title": "Great Northern Railway Volume III",
+        "overview": "The most complete and comprehensive collection of railroading films ever compiled on any subject - the Anthony DeRosa collection on the Great Northern. Shot in 8mm color film over a 40 year period, this collection covers the GN route from Seattle to Superior. This will be a stunning series of videos that brings you rare and spectacular scenes that you have never scene before. Volume III covers the vast fleet of steam power from the smallest 0-6-0's to the mighty 2-8-8-2's, including scenes of Northern Pacific and SP&amp;S steam power in action. You'll also pace a huge R-2 class 2-8-8-2!",
+        "popularity": 0.0357,
+        "poster_path": null,
+        "release_date": "1994-12-09",
+        "title": "Great Northern Railway Volume III",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 309582,
+        "original_language": "en",
+        "original_title": "Great Northern Railway Volume II",
+        "overview": "The most complete and comprehensive collection of railroading films ever compiled on any subject - the Anthony DeRosa collection on the Great Northern. Shot in 8mm color film over a 40 year period, this collection covers the GN route from Seattle to Superior. This will be a stunning series of videos that brings you rare and spectacular scenes that you have never scene before. Volume II covers the diesel locomotives that are common to everyday use across the vast Great Northern system, including Northern Pacific and SP&amp;S diesel power. You'll also see GN's mighty electrics!",
+        "popularity": 0.0143,
+        "poster_path": null,
+        "release_date": "1994-12-09",
+        "title": "Great Northern Railway Volume II",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eYNJxvPLpZHa7W5LKvk4y4LhNQq.jpg",
+        "genre_ids": [
+          14,
+          16,
+          12
+        ],
+        "id": 158009,
+        "original_language": "eu",
+        "original_title": "Ipar haizearen erronka",
+        "overview": "To get his hands on a valuable pod of whales, a 17th-century European daredevil in Newfoundland foolishly attempts to release the powers of the mythical North Wind, who was trapped in a pot thanks to a shared effort by Basque sailors and Mi'kmaq Indians. Now, the descendant of those Indian, Watuna, and the descendants of those Basque sailors, Ane and Peiot, must defeat the evil Athanasius before he achieve his purpose.",
+        "popularity": 0.1535,
+        "poster_path": "/tfZ8fMwEkAx6pjMavjAVTfND8zS.jpg",
+        "release_date": "1992-07-02",
+        "title": "The Legend of the North Wind",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6mPVVLa36PHWbo8NbjJuIG3NI9s.jpg",
+        "genre_ids": [
+          16,
+          14,
+          12
+        ],
+        "id": 468192,
+        "original_language": "es",
+        "original_title": "El regreso del viento del Norte",
+        "overview": "Sequel of \"The Legend of the North Wind.\"",
+        "popularity": 0.0338,
+        "poster_path": "/9qceTzKfh867pk4tAONXssHgeaW.jpg",
+        "release_date": "1994-01-01",
+        "title": "The Return of the North Wind",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1223373,
+        "original_language": "ja",
+        "original_title": "金賢姫 私と北朝鮮",
+        "overview": "Kim Hyon-hui, a former North Korean agent who carried out the bombing of the Korean Air Lines, explains a North Korean TV program. It is a valuable document that gives a glimpse of North Korea from the narration. It's a video that's hard to find nowadays.",
+        "popularity": 0.0,
+        "poster_path": "/feiIC6eHGOHvajXMcUvFUHzpPEO.jpg",
+        "release_date": "1994-06-07",
+        "title": "Kim Hyon-hui: I and North Korea",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oJoEjTRBHOFcnryln3VAo0JLPnS.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1331528,
+        "original_language": "en",
+        "original_title": "An African-American’s Journal: Inside North Korea",
+        "overview": "Andrew Jones travels to North Korea with a group of African Americans called \"People to People\" in an effort to learn more about the country. Once there, his mission for the tape becomes dispelling negative American myths about North Korea.",
+        "popularity": 0.0,
+        "poster_path": "/kRMyPKELxCycsN3DqheMPx8futs.jpg",
+        "release_date": "1994-05-26",
+        "title": "An African-American’s Journal: Inside North Korea",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 1443401,
+        "original_language": "en",
+        "original_title": "The Native Americans: The Tribal People of the Northwest",
+        "overview": "A meeting of the Far West Council elders inspires a discussion of Northwest Native American history and traditions, and the struggle to remember and honor their ancestry",
+        "popularity": 6.647,
+        "poster_path": null,
+        "release_date": "1994-10-10",
+        "title": "The Native Americans: The Tribal People of the Northwest",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          12
+        ],
+        "id": 335087,
+        "original_language": "en",
+        "original_title": "Bari",
+        "overview": "A Native American woman flees from an obsessive fur trader who stalks her across the wilds of turn of the century North America. In her travels, a wolf becomes her guardian. Sequel to Eye of the Wolf (1994).",
+        "popularity": 0.4188,
+        "poster_path": "/92y7Qdxya1a3p6kpRuzJby21R8d.jpg",
+        "release_date": "1994-12-30",
+        "title": "Bari",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 12
+  },
+  "status": "matched"
+}

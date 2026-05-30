@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-03-10T16:19:39.484220+00:00",
+  "matched_result": {
+    "adult": false,
+    "backdrop_path": "/lEsjVrGU21BeJjF5AF9EWsihDpw.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 11862,
+    "original_language": "en",
+    "original_title": "Father of the Bride Part II",
+    "overview": "Just when George Banks has recovered from his daughter's wedding, he receives the news that she's pregnant ... and that George's wife is expecting too. He was planning on selling their home, but that's a plan that—like George—will have to change with the arrival of both a grandchild and a kid of his own.",
+    "popularity": 3.241,
+    "poster_path": "/rj4LBtwQ0uGrpBnCELr716Qo3mw.jpg",
+    "release_date": "1995-12-08",
+    "title": "Father of the Bride Part II",
+    "video": false,
+    "vote_average": 6.275,
+    "vote_count": 794
+  },
+  "request": {
+    "query": "Father of the Bride Part II",
+    "year": 1995
+  },
+  "response": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lEsjVrGU21BeJjF5AF9EWsihDpw.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 11862,
+        "original_language": "en",
+        "original_title": "Father of the Bride Part II",
+        "overview": "Just when George Banks has recovered from his daughter's wedding, he receives the news that she's pregnant ... and that George's wife is expecting too. He was planning on selling their home, but that's a plan that—like George—will have to change with the arrival of both a grandchild and a kid of his own.",
+        "popularity": 3.241,
+        "poster_path": "/rj4LBtwQ0uGrpBnCELr716Qo3mw.jpg",
+        "release_date": "1995-12-08",
+        "title": "Father of the Bride Part II",
+        "video": false,
+        "vote_average": 6.275,
+        "vote_count": 794
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "status": "matched"
+}
